@@ -2441,6 +2441,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-121",
       "Artículo 121. Autorizaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto social de la empresa pública Socieda"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-8",
+      "Artículo 8. Encomiendas de gestión a las empresas públi"
     ]
   ],
   "uniformes": [
@@ -3205,6 +3223,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "unicamente": [
@@ -16645,6 +16675,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Separación obligatoria."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-20",
+      "Artículo 20. Deslinde abreviado."
     ]
   ],
   "uniendose": [
@@ -39121,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
     ]
   ],
   "unificadas": [
@@ -40819,6 +40867,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-38",
       "Artículo 38. Solapamiento de categorías."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "unificados": [
@@ -41019,6 +41073,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-23",
       "Artículo 23. Informaciones policiales."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "unitarias": [
@@ -42731,6 +42791,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-58",
       "Artículo 58. Unificación o segregación de los contratos"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "unidireccionales": [
@@ -43117,6 +43183,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "univoco": [

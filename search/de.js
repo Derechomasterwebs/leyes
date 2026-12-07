@@ -5087,6 +5087,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
     ]
   ],
   "desatraque": [
@@ -42201,6 +42213,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-28",
       "Artículo 28. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la formalización del docume"
     ]
   ],
   "desarrollada": [
@@ -50741,6 +50759,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-150",
       "Artículo 150. Régimen urbanístico de los inmuebles públ"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-24",
+      "Artículo 24. Desafectación."
     ]
   ],
   "designados": [
@@ -63539,6 +63563,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-76",
       "Artículo 76. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "delimitar": [
@@ -71099,6 +71135,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "deberes": [
@@ -76621,6 +76663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "debidamente": [
@@ -83813,6 +83861,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-95",
       "Artículo 95. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-24",
+      "Artículo 24. Deberes."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-38",
+      "Artículo 38. Destino de ingresos."
     ]
   ],
   "denominarse": [
@@ -84553,6 +84619,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-71",
       "Artículo 71. Cooperativas de servicios."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuración y funcionamiento de los sist"
     ]
   ],
   "defender": [
@@ -86351,6 +86423,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Organización territorial del sistema de pro"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-22",
+      "Artículo 22. Exigencia de licencia municipal y competen"
     ]
   ],
   "determinados": [
@@ -99179,6 +99257,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "destruccion": [
@@ -108555,6 +108639,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones de los organismos de inspecci"
     ]
   ],
   "deterioro": [
@@ -123897,6 +123999,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "denuncias": [
@@ -138337,6 +138445,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Registro de Pacientes en Lista de Espera d"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-12",
+      "Artículo 12. Estadísticas de ámbito autonómico."
     ]
   ],
   "devolucion": [
@@ -154039,6 +154153,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-11",
+      "Artículo 11. Vías Pecuarias de Especial Interés."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimiento social del voluntario."
     ]
   ],
   "destete": [
@@ -159513,6 +159639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "defectuosa": [
@@ -173793,6 +173925,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-132",
+      "Artículo 132. Planes de Actuación."
     ]
   ],
   "descrita": [
@@ -190787,6 +190931,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Caracterización de cada nivel de protección"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-16",
+      "Artículo 16. Caracterización de cada nivel de protecció"
     ]
   ],
   "desee": [
@@ -195977,6 +196127,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-71",
       "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de instalación."
     ]
   ],
   "desestimatoria": [
@@ -206731,6 +206887,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal funcionario."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral."
     ]
   ],
   "desempenadas": [
@@ -211437,6 +211605,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-91",
       "Artículo 91. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-39",
+      "Artículo 39. Organización del servicio."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "desistimiento": [
@@ -213841,6 +214027,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
     ]
   ],
   "desconexion": [
@@ -222883,6 +223075,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "desapoderamiento": [
@@ -228315,6 +228519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Estatuto profesional de los medios de comu"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
     ]
   ],
   "descubiertos": [
@@ -228979,6 +229189,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-47",
+      "Artículo 47. Subvenciones en materia de educación."
     ]
   ],
   "desafectar": [
@@ -229077,6 +229293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-24",
+      "Artículo 24. Desafectación."
     ]
   ],
   "desprenda": [
@@ -230251,6 +230473,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Productos, bienes y servicios seguros y med"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
     ]
   ],
   "delegada": [
@@ -231865,6 +232093,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-37",
       "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-7",
+      "Artículo 7. Estado de necesidad terapéutica de no infor"
     ]
   ],
   "definitivamente": [
@@ -235547,6 +235781,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-34",
+      "Artículo 34. Facultades de la inspección."
     ]
   ],
   "devengados": [
@@ -237715,6 +237955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
     ]
   ],
   "definitivos": [
@@ -241355,6 +241601,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-151",
       "Artículo 151. Suspensión condicional y remisión de la s"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-43",
+      "Artículo 43. Procedimiento de reconocimiento de los niv"
     ]
   ],
   "denegaciones": [
@@ -244961,6 +245213,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de mediación en los supuesto"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-50",
+      "Artículo 50. Concurso."
     ]
   ],
   "desconcentracion": [
@@ -247873,6 +248131,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-32",
       "Artículo 32. Órganos de contratación."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-19",
+      "Artículo 19. Las direcciones generales."
     ]
   ],
   "determinantes": [
@@ -250749,6 +251013,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "decline": [
@@ -253765,6 +254035,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-39",
       "Artículo 39. Supervisión de los órganos de gestión por "
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-24",
+      "Artículo 24. Creación, modificación y supresión de órga"
     ]
   ],
   "definidoras": [
@@ -266607,6 +266889,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Cese."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-69",
+      "Artículo 69. Mandato de los miembros."
     ]
   ],
   "destinos": [
@@ -272063,6 +272351,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-54",
       "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-101",
+      "Artículo 101. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-16",
+      "Artículo 16. Efectos."
     ]
   ],
   "derivaren": [
@@ -275431,6 +275731,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-22",
       "Artículo 22. El registro de Estudios de Opinión."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "definida": [
@@ -278751,6 +279057,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Valoración de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "delictivas": [
@@ -279943,6 +280255,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-57",
+      "Artículo 57. Revisión de la licencia."
     ]
   ],
   "descritos": [
@@ -283281,6 +283599,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-20",
       "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-62",
+      "Artículo 62. Servicios Farmacéuticos de los Centros de "
     ]
   ],
   "definira": [
@@ -288063,6 +288387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "denunciados": [
@@ -288665,6 +288995,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-56",
       "Artículo 56. Autoridades competentes y personal colabor"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
     ]
   ],
   "deberia": [
@@ -291071,6 +291407,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "detenidos": [
@@ -291945,6 +292287,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-46",
       "Artículo 46. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición y funciones de la Comisión de "
     ]
   ],
   "defensor": [
@@ -293641,6 +293989,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-34",
       "Artículo 34. Ponencias de Valoración."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del Patronato."
     ]
   ],
   "derogados": [
@@ -294021,6 +294375,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificación de la Ley 11/2006, de 22 de d"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
     ]
   ],
   "debate": [
@@ -307671,6 +308031,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
     ]
   ],
   "defuncion": [
@@ -309123,6 +309501,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-59",
       "Artículo 59. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-33",
+      "Artículo 33. Antiguos cantores."
     ]
   ],
   "descentralizadas": [
@@ -310947,6 +311337,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-51",
+      "Artículo 51. Guardias."
     ]
   ],
   "des": [
@@ -311105,6 +311501,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-35",
+      "Artículo 35. Normas generales aplicables a las potestad"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-72",
+      "Artículo 72. Afectación presunta."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "demarcacion": [
@@ -315455,6 +315869,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-20",
       "Artículo 20. Aprobación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-23",
+      "Artículo 23. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "densidad": [
@@ -323977,6 +324409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-71",
       "Artículo 71. Prescripción."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "definan": [
@@ -325631,6 +326069,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-27",
       "Artículo 27. Comprobación de valores."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "determinandose": [
@@ -327737,6 +328181,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-56",
       "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "desembolsado": [
@@ -337437,6 +337887,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-12",
+      "Artículo 12. Formas de gestión."
     ]
   ],
   "decrecientes": [
@@ -344299,6 +344755,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-50",
       "Artículo 50. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-6",
+      "Artículo 6. De la delegación de atribuciones del Presid"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-17",
+      "Artículo 17. Las secretarías generales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación de facultades y apoderamientos."
     ]
   ],
   "delimitador": [
@@ -346939,6 +347419,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-34",
       "Artículo 34. Obtención de ingresos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-32",
+      "Artículo 32. Obtención de ingresos."
     ]
   ],
   "deduciran": [
@@ -348673,6 +349159,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-44",
+      "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas cautelares."
     ]
   ],
   "designando": [
@@ -349281,6 +349779,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-67",
       "Artículo 67. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "describen": [
@@ -359589,6 +360093,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-63",
       "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "dejado": [
@@ -361255,6 +361771,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-26",
       "Artículo 26. Tiempo de emisión dedicado a la publicidad"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
     ]
   ],
   "detallados": [
@@ -364295,6 +364817,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-151",
       "Artículo 151. Compromiso de gasto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "desproporcionados": [
@@ -364945,6 +365473,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "desajustes": [
@@ -367227,6 +367767,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-97",
+      "Artículo 97. Infracciones cometidas por no residentes e"
     ]
   ],
   "decretarse": [
@@ -373529,6 +374081,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "dejandose": [
@@ -375321,6 +375879,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-159",
       "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "decaer": [
@@ -376547,6 +377111,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Final de la mediación familiar."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "defiendan": [
@@ -378631,6 +379201,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "debatirse": [
@@ -381707,6 +382283,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
     ]
   ],
   "demolicion": [
@@ -383215,6 +383797,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-71",
       "Artículo 71. Efectos jurídicos."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de adjudicación. Pliego de c"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones esenciales de las concesiones,"
     ]
   ],
   "destrozos": [
@@ -387991,6 +388585,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-33",
       "Artículo 33. Los órganos de gestión."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "desistir": [
@@ -394275,6 +394875,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-114",
       "Artículo 114. La supervisión de la contratación pública"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "definitorias": [
@@ -398077,6 +398683,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-100",
       "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-51",
+      "Artículo 51. Cesiones administrativas."
     ]
   ],
   "desafecten": [
@@ -398989,6 +399607,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "despegue": [
@@ -401553,6 +402177,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "dedicada": [
@@ -402939,6 +403605,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "deportes": [
@@ -404157,6 +404829,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-95",
       "Artículo 95. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
     ]
   ],
   "demostraciones": [
@@ -414481,6 +415159,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro vitícola."
     ]
   ],
   "deterioradas": [
@@ -420233,6 +420917,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-72",
       "Artículo 72. Excedencia por razón de violencia sobre la"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-52",
+      "Artículo 52. Reasignación de efectivos."
     ]
   ],
   "desempenando": [
@@ -421671,6 +422361,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-83",
       "Artículo 83. Acogimiento en hogar funcional."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-50",
+      "Artículo 50. Competencias y régimen económico."
     ]
   ],
   "dejarlos": [
@@ -423049,6 +423745,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Mapas de ruido. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-49",
+      "Artículo 49. Leyes de bases y textos refundidos."
     ]
   ],
   "defendera": [
@@ -426409,6 +427117,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-141",
       "Artículo 141. Cese de actividades no legalizables."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "denegada": [
@@ -428491,6 +429205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-233",
       "Artículo 233. Formación de la Cuenta General."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-35",
+      "Artículo 35. Elaboración y tramitación."
     ]
   ],
   "denegaran": [
@@ -440145,6 +440865,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Inviolabilidad y fuero judicial."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "determinaron": [
@@ -443425,6 +444151,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-33",
       "Artículo 33. Control subsidiario de la Administración."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-34",
+      "Artículo 34. Concertación del servicio a través de emis"
     ]
   ],
   "deducida": [
@@ -445905,6 +446637,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Competencia para la declaración de Espacio"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-11",
+      "Artículo 11. Vías Pecuarias de Especial Interés."
     ]
   ],
   "declinar": [
@@ -446329,6 +447067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-31",
       "Artículo 31. Alcance del régimen sancionador en materia"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
     ]
   ],
   "desapariciones": [
@@ -446945,6 +447689,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "devolutivos": [
@@ -448335,6 +449085,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-35",
       "Artículo 35. Régimen de disponibilidad de los bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
     ]
   ],
   "decretado": [
@@ -448715,6 +449471,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-208",
       "Artículo 208."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-36",
+      "Artículo 36. Nombramiento, cese y régimen de suplencias"
     ]
   ],
   "desvirtuadas": [
@@ -448887,6 +449649,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-47",
       "Artículo 47. Adquisiciones mediante herencia, legado o "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "declinara": [
@@ -452339,6 +453113,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-55",
       "Artículo 55. Desadscripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "devengando": [
@@ -454505,6 +455285,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen disciplinario colegial."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "desiertas": [
@@ -455339,6 +456125,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-39",
+      "Artículo 39. Selección."
     ]
   ],
   "deberian": [
@@ -455707,6 +456499,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-63",
+      "Artículo 63. Planes específicos de innovación universit"
     ]
   ],
   "dependiesen": [
@@ -456583,6 +457381,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-24",
       "Artículo 24. Rehabilitación de la condición de personal"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
     ]
   ],
   "determino": [
@@ -457017,6 +457821,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-24",
       "Artículo 24. Personal estatutario sustituto."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-91",
+      "Artículo 91. Excedencia voluntaria."
     ]
   ],
   "declararla": [
@@ -457863,6 +458673,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-50",
       "Artículo 50. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-92",
+      "Artículo 92. Excedencia por cuidado de familiares."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-94",
+      "Artículo 94. Expectativa de destino."
     ]
   ],
   "descredito": [
@@ -458695,6 +459517,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones cometidas por el personal al "
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones administrativas de los que re"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-83",
+      "Artículo 83. Faltas leves."
     ]
   ],
   "decretadas": [
@@ -459563,6 +460397,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios de organización y funcionamient"
     ]
   ],
   "desestimatorio": [
@@ -463643,6 +464483,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información y libertad de exp"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "desconcentrados": [
@@ -465554,6 +466400,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2006-8646",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-20122",
       "title1",
       "art-1",
       "Artículo 1."
@@ -468713,6 +469565,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Finalización de funciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-9",
+      "Artículo 9. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de destitución."
     ]
   ],
   "descentralizarse": [
@@ -469599,6 +470475,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos sociales."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación territorial."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-4",
+      "Artículo 4. Títulos habilitantes."
     ]
   ],
   "desfavorecidos": [
@@ -472845,6 +473739,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-29",
       "Artículo 29. Áreas de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de Instrucciones Previas."
     ]
   ],
   "detectasen": [
@@ -475465,6 +476365,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Facultades del personal controlador."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "descubra": [
@@ -479433,6 +480339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
     ]
   ],
   "deficitario": [
@@ -481673,6 +482585,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dediquen": [
@@ -485949,6 +486873,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "descenso": [
@@ -486469,6 +487399,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "deferir": [
@@ -490529,6 +491465,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Protección expresa por los ayuntamientos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-57",
+      "Artículo 57. Derechos."
     ]
   ],
   "destacar": [
@@ -490861,6 +491803,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Acción por responsabilidad."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-109",
+      "Artículo 109. Publicidad institucional."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
     ]
   ],
   "desinversion": [
@@ -493341,6 +494295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-63",
       "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "desburocratizacion": [
@@ -501111,6 +502071,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-68",
       "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
     ]
   ],
   "demostrase": [
@@ -502403,6 +503369,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "demanio": [
@@ -505131,6 +506109,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
     ]
   ],
   "desviarse": [
@@ -507989,6 +508973,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-45",
+      "Artículo 45. De la cuestión de confianza y la moción de"
     ]
   ],
   "deduciendolas": [
@@ -510393,6 +511383,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-37",
       "Artículo 37. Pagos anticipados en las subvenciones con "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-107",
+      "Artículo 107. Prestación ambiental sustitutoria."
     ]
   ],
   "derruidos": [
@@ -515519,6 +516515,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-15",
       "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-38",
+      "Artículo 38. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "destilado": [
@@ -515667,6 +516675,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "destiladores": [
@@ -516269,6 +517289,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-109-bis",
       "Artículo 109 bis. Infractores no residentes."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "descubriere": [
@@ -516623,6 +517649,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "desechables": [
@@ -518409,6 +519441,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-30",
+      "Artículo 30. Conservación de la información."
     ]
   ],
   "demostrado": [
@@ -519577,6 +520615,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "denuncie": [
@@ -520559,6 +521603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Carencia de recursos económicos."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "debatidas": [
@@ -523525,6 +524575,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-17",
+      "Artículo 17. Clasificación."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro de Instrucciones Previas."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-48",
+      "Artículo 48. Recursos jurisdiccionales."
     ]
   ],
   "despachara": [
@@ -524491,6 +525559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-7",
+      "Artículo 7. Eficacia del documento de instrucciones pre"
     ]
   ],
   "debatan": [
@@ -525605,6 +526679,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "denunciare": [
@@ -525847,6 +526927,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Procedimiento de mediación en los supuesto"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "desistiese": [
@@ -526127,6 +527213,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-131",
       "Artículo 131. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
     ]
   ],
   "deslealtad": [
@@ -527047,6 +528139,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title15",
       "art-512",
       "Artículo 512. Plazo de interposición."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-35",
+      "Artículo 35. Normas generales aplicables a las potestad"
     ]
   ],
   "despache": [
@@ -529511,6 +530609,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-29",
+      "Artículo 29. Renuncia a la información."
     ]
   ],
   "devolverle": [
@@ -531409,6 +532519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ],
   "defendidas": [
@@ -532773,6 +533889,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-58",
       "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "desviar": [
@@ -532865,6 +533987,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
     ]
   ],
   "devolverse": [
@@ -534863,6 +535991,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40-bis",
       "Artículo 40 bis. Ventanilla única."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-80",
+      "Artículo 80. Principios básicos de la regulación de los"
     ]
   ],
   "departamental": [
@@ -535159,6 +536299,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Creación y reconocimiento de universidades"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-24",
+      "Artículo 24. Creación, modificación y supresión de órga"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title1",
+      "art-3",
+      "Artículo 3. Asesoramiento jurídico-administrativo depar"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-33",
+      "Artículo 33. Cuerpos y Escalas Docentes."
     ]
   ],
   "desconectadas": [
@@ -535937,6 +537095,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-71",
       "Artículo 71. Retirada, devolución de armas y prohibició"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "denegandola": [
@@ -539657,6 +540821,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
     ]
   ],
   "descargador": [
@@ -539963,6 +541133,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "desflurano": [
@@ -541055,6 +542231,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-88",
       "Artículo 88. Los servicios de apoyo a la educación. Car"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-70",
+      "Artículo 70. Evaluación del desempeño."
     ]
   ],
   "desclasificados": [
@@ -549289,6 +550471,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
     ]
   ],
   "desdoblarse": [
@@ -549871,6 +551059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-38",
       "Artículo 38. Consejo de la Memoria Histórica y Democrát"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
     ]
   ],
   "demandarse": [
@@ -552993,6 +554187,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
     ]
   ],
   "depositarlo": [
@@ -553031,6 +554231,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "depositarlos": [
@@ -553257,6 +554463,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Contabilidad y documentación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-36",
+      "Artículo 36. Aprobación y presentación de cuentas."
     ]
   ],
   "deseada": [
@@ -559997,6 +561209,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-35-bis",
+      "Artículo 35 bis. Subvenciones para la puesta en marcha "
     ]
   ],
   "decisora": [
@@ -561275,6 +562493,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Regularización de superficies de viñedo."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-16",
+      "Artículo 16. Regularización de superficies de viñedo y "
     ]
   ],
   "destileria": [
@@ -561909,6 +563133,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-98",
       "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones administrativas de los obliga"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones administrativas de los que re"
     ]
   ],
   "dema": [
@@ -562129,6 +563365,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Transmisión de titularidad."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-47",
+      "Artículo 47. Limitaciones al derecho de transmisión."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-56-bis",
+      "Artículo 56 bis. Atribución de funciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "destaque": [
@@ -564631,6 +565885,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-20",
+      "Artículo 20. Deslinde abreviado."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento."
     ]
   ],
   "determinase": [
@@ -565839,6 +567105,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-11",
+      "Artículo 11. Incorporación de las personas voluntarias "
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las entidades de voluntari"
     ]
   ],
   "desarrollase": [
@@ -569689,6 +570967,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-37",
       "Artículo 37. Obligaciones de los concesionarios de Tele"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "despoblados": [
@@ -569797,6 +571081,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-36",
       "Artículo 36. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-13",
+      "Artículo 13. Derecho al acompañamiento."
     ]
   ],
   "debilitando": [
@@ -569903,6 +571193,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-106",
       "Artículo 106. Desadscripción por incumplimiento del fin"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "desafectado": [
@@ -569953,6 +571249,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-150",
       "Artículo 150. Régimen urbanístico de los inmuebles públ"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 22/1999, de"
     ]
   ],
   "desuso": [
@@ -572329,6 +573631,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-47",
       "Artículo 47. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
     ]
   ],
   "deliberado": [
@@ -572667,6 +573975,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-31",
       "Artículo 31. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-35",
+      "Artículo 35. Incumplimiento de las obligaciones de los "
     ]
   ],
   "desigual": [
@@ -576941,6 +578261,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "decapodos": [
@@ -578805,6 +580131,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-102",
       "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "desvinculadas": [
@@ -578917,6 +580255,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
     ]
   ],
   "destruya": [
@@ -579457,6 +580807,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "decomisada": [
@@ -579555,6 +580917,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-61",
       "Artículo 61. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "desestacionalizacion": [
@@ -580323,6 +581703,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-130",
       "Artículo 130. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
     ]
   ],
   "derivare": [
@@ -581385,6 +582771,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "descargan": [
@@ -582285,6 +583683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-55",
       "Artículo 55. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "defectuosas": [
@@ -583653,6 +585057,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-72",
       "Artículo 72. Excedencia por razón de violencia sobre la"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-93",
+      "Artículo 93. Excedencia por razón de violencia sobre la"
     ]
   ],
   "detallistas": [
@@ -584021,6 +585431,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-67",
       "Artículo 67. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-65",
+      "Artículo 65. Establecimientos de dispensación de medica"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-67",
+      "Artículo 67. Hospitales y clínicas veterinarias."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen de incompatibilidades."
     ]
   ],
   "deusto": [
@@ -585265,6 +586705,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-86",
       "Artículo 86. Protección de las vías pecuarias (B)."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de vía pecuaria y destino."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "deslindadas": [
@@ -585297,6 +586755,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-55",
       "Artículo 55. Del amojonamiento de montes vecinales en m"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos del deslinde."
     ]
   ],
   "destinaban": [
@@ -586025,6 +587489,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-110",
+      "Artículo 110. Procedimiento sancionador."
     ]
   ],
   "desempleada": [
@@ -586617,6 +588087,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-38",
       "Artículo 38. Consejo Extremeño de Ciudadanos."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-40",
+      "Artículo 40. De los debates sobre la acción del Gobiern"
     ]
   ],
   "descentralizados": [
@@ -588381,6 +589857,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
     ]
   ],
   "decidio": [
@@ -591209,6 +592691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "detectando": [
@@ -592915,6 +594403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del Índice General."
     ]
   ],
   "deliberadas": [
@@ -593215,6 +594709,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-41",
       "Artículo 41. Prescripciones de infracciones y sanciones"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-34",
+      "Artículo 34. Facultades de la inspección."
     ]
   ],
   "desmatriculacion": [
@@ -593409,6 +594909,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos del deslinde."
     ]
   ],
   "desvien": [
@@ -594453,6 +595959,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
     ]
   ],
   "desincentivacion": [
@@ -595095,6 +596613,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-25",
       "Artículo 25. Inscripción."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos del deslinde."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-30",
+      "Artículo 30. Concentraciones parcelarias."
     ]
   ],
   "desafectarse": [
@@ -595225,6 +596761,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-31",
       "Artículo 31. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "detentador": [
@@ -595269,6 +596811,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-31",
       "Artículo 31. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "dependiera": [
@@ -596301,6 +597849,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Integración del transporte de uso general y"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de los vehículos."
     ]
   ],
   "deberse": [
@@ -599425,6 +600979,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-60",
       "Artículo 60. Destino de los bienes demaniales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-69",
+      "Artículo 69. Afectación. Concepto y clases."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-74",
+      "Artículo 74. Mutaciones demaniales. Concepto y clases."
     ]
   ],
   "destacandose": [
@@ -601505,6 +603071,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del sistema."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales."
     ]
   ],
   "depuradores": [
@@ -601687,6 +603265,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-13",
       "Artículo 13. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-65",
+      "Artículo 65. Establecimientos de dispensación de medica"
     ]
   ],
   "detenidamente": [
@@ -603041,6 +604625,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "delanteros": [
@@ -604435,6 +606025,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "desfilaran": [
@@ -604735,6 +606337,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Desafectación y competencia."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-26",
+      "Artículo 26. Afectación y desafectación de los terrenos"
     ]
   ],
   "decilitro": [
@@ -606587,6 +608195,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-89",
       "Artículo 89. Movilidad por razón del servicio."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-50",
+      "Artículo 50. Concurso."
     ]
   ],
   "desmerezca": [
@@ -607671,6 +609285,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. La jurisprudencia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-16",
+      "Artículo 16. Expediente patrimonial."
     ]
   ],
   "desecadas": [
@@ -608021,6 +609641,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-61",
       "Artículo 61. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones de los organismos de inspecci"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "descodificacion": [
@@ -608689,6 +610327,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-101",
       "Artículo 101. Insuficiencia temporal de condiciones psi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
     ]
   ],
   "desniveles": [
@@ -609501,6 +611145,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-216",
       "Artículo 216. Destino de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-24",
+      "Artículo 24. Desafectación."
     ]
   ],
   "deltebre": [
@@ -609949,6 +611599,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Aportación a realizar por los prestadores d"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-39",
+      "Artículo 39. Definiciones."
     ]
   ],
   "desalienten": [
@@ -610425,6 +612081,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Los inspectores de consumo."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspectores."
     ]
   ],
   "desocupadas": [
@@ -612931,6 +614593,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-32",
+      "Artículo 32. Aprovechamientos sobrantes."
     ]
   ],
   "degradada": [
@@ -614391,6 +616059,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Prohibición de instrumentos de captura y m"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "delinquieron": [
@@ -615053,6 +616727,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-36",
+      "Artículo 36. Subvenciones a la explotación de servicios"
     ]
   ],
   "degustar": [
@@ -616555,6 +618235,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-50",
+      "Artículo 50. Concurso."
     ]
   ],
   "desobedezcan": [
@@ -621601,6 +623287,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-27",
+      "Artículo 27. De la asistencia a las sesiones."
     ]
   ],
   "detectables": [
@@ -621693,6 +623385,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-112",
       "Artículo 112. Principios generales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "desobedeciera": [
@@ -621915,6 +623619,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-129",
       "Artículo 129. Diferencias de aprovechamiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-64",
+      "Artículo 64. Contratos mixtos."
     ]
   ],
   "deracion": [
@@ -622307,6 +624017,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-89",
       "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-122",
+      "Artículo 122. Duración de los contratos de explotación "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-138",
+      "Artículo 138. Infracciones."
     ]
   ],
   "desobedecieran": [
@@ -623155,6 +624877,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-72",
+      "Artículo 72. Afectación presunta."
     ]
   ],
   "deberaincluirse": [
@@ -623205,6 +624933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-71",
       "Artículo 71. Infracciones cometidas por no residentes e"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-97",
+      "Artículo 97. Infracciones cometidas por no residentes e"
     ]
   ],
   "desintensificacion": [
@@ -625977,6 +627711,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "desmogues": [
@@ -626589,6 +628335,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Salud y seguridad deportiva en la práctica"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-132",
+      "Artículo 132. Planes de Actuación."
     ]
   ],
   "departa": [
@@ -626651,6 +628403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-28",
       "Artículo 28. Escenarios presupuestarios plurianuales y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
     ]
   ],
   "desecherias": [
@@ -628175,6 +629933,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-46",
       "Artículo 46. Duración y cese."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
     ]
   ],
   "degresiva": [
@@ -628245,6 +630009,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-188",
       "Artículo 188. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-83",
+      "Artículo 83. Condiciones generales para otorgar determi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
     ]
   ],
   "dera": [
@@ -628329,6 +630129,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-168",
       "Artículo 168. Tipos de responsabilidad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
     ]
   ],
   "dedicarlo": [
@@ -628337,6 +630143,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Derechos y deberes de la propiedad del sue"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
     ]
   ],
   "declararen": [
@@ -629347,6 +631159,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "decooperativas": [
@@ -630357,6 +632175,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley 11/2008, de 3 de di"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
     ]
   ],
   "desarrollandolo": [
@@ -630841,6 +632665,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-125",
       "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "descubriesen": [
@@ -631079,6 +632909,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-40",
       "Artículo 40. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-73",
+      "Artículo 73. Desafectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "desestructuradas": [
@@ -631101,6 +632949,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-49",
       "Artículo 49. Órgano plenario."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-127",
+      "Artículo 127. Gestión patrimonial de los edificios admi"
     ]
   ],
   "desheredamiento": [
@@ -631199,6 +633053,78 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ]
+  ],
+  "desplazarlos": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
+    ]
+  ],
+  "de15": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ]
+  ],
+  "defen": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-34",
+      "Artículo 34. Enumeración de potestades."
+    ]
+  ],
+  "deci": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ]
+  ],
+  "demania": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
+    ]
+  ],
+  "desesti": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
+    ]
+  ],
+  "depo": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ]
+  ],
+  "despersonalizaran": [
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-34",
+      "Artículo 34. Conservación de la historia clínica."
+    ]
+  ],
+  "detitula": [
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-2",
+      "Artículo 2. Operaciones de constitución de la nueva Soc"
     ]
   ]
 };

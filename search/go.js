@@ -14351,6 +14351,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "golpeara": [

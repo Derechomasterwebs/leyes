@@ -17951,6 +17951,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-51",
       "Artículo 51. Compatibilidad de las prestaciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "alejado": [
@@ -35737,6 +35743,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-102",
       "Artículo 102. Adscripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
     ]
   ],
   "alegar": [
@@ -50771,6 +50783,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-128",
       "Artículo 128."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-33",
+      "Artículo 33. Concertación del servicio en vía pública."
     ]
   ],
   "alterado": [
@@ -52683,6 +52701,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-137",
       "Artículo 137."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "alternativamente": [
@@ -61685,6 +61709,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Bienes y derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-4",
+      "Artículo 4. Dominio público."
     ]
   ],
   "alojados": [
@@ -62065,6 +62095,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-118",
       "Artículo 118. Ocupación de espacios en edificios admini"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99",
+      "Artículo 99. Ocupación de espacios en edificios adminis"
     ]
   ],
   "aland": [
@@ -67037,6 +67073,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 15/2002."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas y tratamientos enológicos."
     ]
   ],
   "alcoholicas": [
@@ -71615,6 +71687,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alhajas": [
@@ -72457,6 +72553,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-27",
       "Artículo 27. Comisión."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "alcanzable": [
@@ -76033,6 +76141,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "alcanzando": [
@@ -76669,6 +76783,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-24",
+      "Artículo 24. Sistemas especiales de protección."
     ]
   ],
   "alava": [
@@ -83805,6 +83925,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejercicio de acciones."
     ]
   ],
   "altamente": [
@@ -88029,6 +88173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-7",
+      "Artículo 7. Eficacia del documento de instrucciones pre"
     ]
   ],
   "alegare": [
@@ -89841,6 +89991,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title4",
+      "art-39",
+      "Artículo 39. Clasificación y adscripción de los organis"
     ]
   ],
   "alzadas": [
@@ -90215,6 +90371,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-28",
+      "Artículo 28. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -92273,6 +92441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "alambiques": [
@@ -92739,6 +92913,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-33",
+      "Artículo 33. Designación, denominación, presentación y "
     ]
   ],
   "alquitranes": [
@@ -94229,6 +94409,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección jurídica y a la re"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ],
   "alienables": [
@@ -98805,6 +98991,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-71",
       "Artículo 71. Resolución y formalización."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-8",
+      "Artículo 8. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
     ]
   ],
   "alzarse": [
@@ -101975,6 +102173,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-88",
+      "Artículo 88. Derechos de los usuarios de servicios de c"
     ]
   ],
   "alternando": [
@@ -103635,6 +103839,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-10",
+      "Artículo 10. Acto fundacional mortis causa."
     ]
   ],
   "alegorica": [
@@ -106273,6 +106483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido del documento específico de Cons"
     ]
   ],
   "aleatoriamente": [
@@ -112489,6 +112705,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-43",
       "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title1",
+      "art-3",
+      "Artículo 3. Sostenibilidad del recurso."
     ]
   ],
   "alfanumericas": [
@@ -116653,6 +116875,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimientos para la adquisición de inmu"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-131",
+      "Artículo 131. Tipificación y clasificación."
     ]
   ],
   "alterarla": [
@@ -117253,6 +117481,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-78",
       "Artículo 78. Admisibilidad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
     ]
   ],
   "alertar": [
@@ -120405,6 +120645,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-19",
       "Artículo 19. Incorporación de voluntarios y compromiso "
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto de voluntario."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-11",
+      "Artículo 11. Incorporación de las personas voluntarias "
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto de destinatario de la acción volu"
     ]
   ],
   "altruistas": [
@@ -121497,6 +121767,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-21",
+      "Artículo 21. Módulo de población."
     ]
   ],
   "alineando": [
@@ -122179,6 +122455,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "alquila": [
@@ -125855,6 +126137,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "alcocer": [
@@ -126691,6 +126979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-103",
       "Artículo 103. Presupuesto y gestión económica."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
     ]
   ],
   "alimentarla": [
@@ -127871,6 +128165,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "albiztur": [
@@ -128839,6 +129145,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ]
+  ],
+  "alarmistas": [
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ]
 };

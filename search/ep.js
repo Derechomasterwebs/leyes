@@ -5805,6 +5805,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-42",
+      "Artículo 42. Subvenciones para la compra de ganado que "
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-33",
+      "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-34",
+      "Artículo 34. Conservación de la historia clínica."
     ]
   ],
   "epizootias": [
@@ -6515,6 +6533,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas de control."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "episiotomia": [
@@ -6881,6 +6923,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "epidemiologia": [
@@ -7285,6 +7333,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-70",
       "Artículo 70. La Comisión Nacional de los Mercados y la "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-68",
+      "Artículo 68. Garantías de acceso universal de los usuar"
     ]
   ],
   "epe": [
@@ -9177,6 +9231,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "epidermico": [

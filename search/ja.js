@@ -3465,6 +3465,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "jamas": [
@@ -4083,6 +4095,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ]
 };

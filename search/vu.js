@@ -2273,6 +2273,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-57",
       "Artículo 57. Participación en las infracciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-88",
+      "Artículo 88. Derechos de los usuarios de servicios de c"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-93",
+      "Artículo 93. Participación en las infracciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-110",
+      "Artículo 110. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "vuelva": [
@@ -2767,6 +2791,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-15",
       "Artículo 15. Mantenimiento de la iniciativa en caso de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
     ]
   ],
   "vulnera": [
@@ -7167,6 +7197,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "vuelta": [
@@ -9021,6 +9057,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-68",
       "Artículo 68. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "vulnerada": [
@@ -9893,6 +9935,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title12",
       "art-80",
       "Artículo 80. Definición."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
     ]
   ],
   "vuelvan": [

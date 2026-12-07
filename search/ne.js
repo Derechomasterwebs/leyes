@@ -12955,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-136",
+      "Artículo 136. Sanciones."
     ]
   ],
   "negociaciones": [
@@ -14769,6 +14775,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-16",
       "Artículo 16. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-10",
+      "Artículo 10. Licencia de caza."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-35",
+      "Artículo 35. Órganos de contratación."
     ]
   ],
   "negociados": [
@@ -16417,6 +16441,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title14",
       "art-91",
       "Artículo 91. Pactos y acuerdos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-105",
+      "Artículo 105. Estructura de la negociación colectiva."
     ]
   ],
   "negociadoras": [
@@ -16911,6 +16941,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-21",
       "Artículo 21. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-106",
+      "Artículo 106. Negociación de materias comunes al person"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimientos de solución extrajudicial "
     ]
   ],
   "negociacion": [
@@ -20623,6 +20665,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-60",
+      "Artículo 60. Permisos por maternidad y paternidad."
     ]
   ],
   "negocios": [
@@ -24607,6 +24655,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-102",
+      "Artículo 102. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-105",
+      "Artículo 105. Estructura de la negociación colectiva."
     ]
   ],
   "negociador": [
@@ -24657,6 +24717,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-48",
       "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimientos de solución extrajudicial "
     ]
   ],
   "necesitaran": [
@@ -25337,6 +25403,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación de los planes. Publicación y pu"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-67",
+      "Artículo 67. Hospitales y clínicas veterinarias."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85",
+      "Artículo 85. Funciones."
     ]
   ],
   "negociadores": [
@@ -25363,6 +25441,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-145",
       "Artículo 145. Relaciones entre miembros y participantes"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-106",
+      "Artículo 106. Negociación de materias comunes al person"
     ]
   ],
   "negocie": [
@@ -25829,6 +25913,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-262",
       "Artículo 262."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-25",
+      "Artículo 25. Actas de control y toma de muestras."
     ]
   ],
   "necesitados": [
@@ -26185,6 +26281,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. De las personas adultas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
     ]
   ],
   "negociara": [
@@ -32067,6 +32169,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "negativas": [
@@ -33217,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
     ]
   ],
   "negocial": [
@@ -33303,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-106",
+      "Artículo 106. Negociación de materias comunes al person"
     ]
   ],
   "necesitan": [
@@ -34861,6 +34981,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -35279,6 +35411,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-105",
+      "Artículo 105. Estructura de la negociación colectiva."
     ]
   ],
   "neutralizacion": [
@@ -35673,6 +35811,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-224",
       "Artículo 224. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-36",
+      "Artículo 36. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-114",
+      "Artículo 114. Cesiones gratuitas de derechos de superfi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-146",
+      "Artículo 146. Reparación e indemnización de daños y per"
     ]
   ],
   "new": [
@@ -37049,6 +37229,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "negrita": [
@@ -37923,6 +38109,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-40",
       "Artículo 40. Actas de inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-56",
+      "Artículo 56. Toma de muestras."
     ]
   ],
   "neutros": [
@@ -39903,6 +40095,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "nevado": [
@@ -40053,6 +40251,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-209",
       "Artículo 209. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "nematodo": [
@@ -42889,6 +43099,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "neae": [
@@ -43121,6 +43343,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "nextgenerationeu": [
@@ -43283,6 +43511,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-61",
       "Artículo 61. La conservación de la documentación clínic"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "nectarina": [
@@ -43729,6 +43963,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Actualización de los criterios de distribuc"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "nedc": [
@@ -44009,6 +44249,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-38",
       "Artículo 38. Prórroga de los Presupuestos Generales de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
     ]
   ],
   "nerviosos": [
@@ -44703,6 +44949,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-76",
       "Artículo 76. Determinaciones para la incorporación de s"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99",
+      "Artículo 99. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-101",
+      "Artículo 101. Reserva demanial."
     ]
   ],
   "neamiento": [
@@ -45011,6 +45275,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "nerse": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ]
 };

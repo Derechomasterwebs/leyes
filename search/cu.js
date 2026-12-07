@@ -29887,6 +29887,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title4",
+      "art-15",
+      "Artículo 15. Control por las Entidades Externas."
     ]
   ],
   "cubierto": [
@@ -53111,6 +53135,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-39",
       "Artículo 39. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "culminara": [
@@ -53793,6 +53823,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Igualdad de derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-48",
+      "Artículo 48. Reserva de titularidad."
     ]
   ],
   "cumplimentaran": [
@@ -60593,6 +60629,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-103",
       "Artículo 103. Procedimiento para la adscripción."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-36",
+      "Artículo 36. Apertura y funcionamiento."
     ]
   ],
   "cuidado": [
@@ -67743,6 +67785,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del Patronato."
     ]
   ],
   "culpa": [
@@ -78475,6 +78523,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación de la información."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-30",
+      "Artículo 30. Conservación de la información."
     ]
   ],
   "cualitativos": [
@@ -82811,6 +82865,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-62",
+      "Artículo 62. Funcionamiento."
     ]
   ],
   "cumplimentarse": [
@@ -84305,6 +84365,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-54",
       "Artículo 54. Reducción de las sanciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "curador": [
@@ -89129,6 +89201,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "curva": [
@@ -91841,6 +91919,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-19",
+      "Artículo 19. Transportes regulares temporales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento de creación o reconocimiento."
     ]
   ],
   "cumpliria": [
@@ -92259,6 +92349,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-27",
       "Artículo 27. Selección de personal estatutario fijo."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-39",
+      "Artículo 39. Selección."
     ]
   ],
   "cuidara": [
@@ -92891,6 +92993,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30",
       "Artículo 30. Costas y gastos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-93",
+      "Artículo 93. Desarrollo de los procedimientos de la Age"
     ]
   ],
   "cumpliendose": [
@@ -93199,6 +93307,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-10",
+      "Artículo 10. Acto fundacional mortis causa."
     ]
   ],
   "cubriera": [
@@ -95721,6 +95835,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-277",
       "Artículo 277."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-149",
+      "Artículo 149. Ejecución subsidiaria."
     ]
   ],
   "cuantificandolos": [
@@ -98103,6 +98223,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "cuadernos": [
@@ -98683,6 +98809,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-109",
       "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Vitícola de Castilla y León."
     ]
   ],
   "cuarter": [
@@ -102431,6 +102563,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de los artículos 76 y 77 del "
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "cumplidamente": [
@@ -103955,6 +104093,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-51",
       "Artículo 51. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-49",
+      "Artículo 49. Movilidad interadministrativa."
     ]
   ],
   "cubre": [
@@ -104841,6 +104985,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-157",
       "Artículo 157. Constitución de sociedades públicas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-19",
+      "Artículo 19. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "curacion": [
@@ -105445,6 +105595,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los inspeccionados."
     ]
   ],
   "cuartel": [
@@ -106979,6 +107135,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-16",
       "Artículo 16. Control del objetivo de estabilidad tras l"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público."
     ]
   ],
   "cuaderno": [
@@ -108627,6 +108789,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-30",
       "Artículo 30. Costas y gastos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
     ]
   ],
   "cuantificado": [
@@ -108827,6 +108995,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "cubicos": [
@@ -116487,6 +116661,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-78",
       "Artículo 78. Infracciones por transacciones comerciales"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "cultivado": [
@@ -117075,6 +117255,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-117",
       "Artículo 117."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-8",
+      "Artículo 8. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
     ]
   ],
   "cuestionarios": [
@@ -117365,6 +117557,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones cometidas por el personal al "
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-18",
+      "Artículo 18. De la transparencia."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-48",
+      "Artículo 48. Infracciones administrativas de los que re"
     ]
   ],
   "cunicultura": [
@@ -117813,6 +118017,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-101",
       "Artículo 101. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-43",
+      "Artículo 43. Supuestos de cierre provisional."
     ]
   ],
   "cualificar": [
@@ -119377,6 +119587,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-76",
       "Artículo 76. Estancias para el perfeccionamiento de idi"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-47",
+      "Artículo 47. Subvenciones en materia de educación."
     ]
   ],
   "cumulativamente": [
@@ -119851,6 +120067,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "cuidarla": [
@@ -124037,6 +124259,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Gobierno de La Rioja en relac"
     ]
   ],
   "cumplimenten": [
@@ -125541,6 +125769,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-82",
       "Artículo 82. Evaluación y seguimiento de las actividade"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
     ]
   ],
   "cuatrocientos": [
@@ -125639,6 +125873,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Capital social."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-35",
+      "Artículo 35. Auditoría."
     ]
   ],
   "cubricion": [
@@ -125865,6 +126105,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-27",
       "Artículo 27. Principios de funcionamiento de la gestión"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-47",
+      "Artículo 47. Régimen de disponibilidad de los bienes y "
     ]
   ],
   "cubrieran": [
@@ -127299,6 +127545,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-95",
       "Artículo 95. Número de solicitudes."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de instrucciones previas: concept"
     ]
   ],
   "cuadruplicado": [
@@ -129685,6 +129937,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
     ]
   ],
   "cubrirlos": [
@@ -132977,6 +133235,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-78",
       "Artículo 78. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "cugat": [
@@ -133763,6 +134027,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-71",
       "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "cuscuta": [
@@ -134013,6 +134283,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-71",
       "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "cuen": [
@@ -134067,6 +134343,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-89",
       "Artículo 89. Formulación de planeamiento de desarrollo."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "cuencias": [
@@ -134569,6 +134851,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ]
+  ],
+  "cubriendose": [
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-40",
+      "Artículo 40. Subvenciones a la suscripción de pólizas d"
+    ]
+  ],
+  "currencia": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-91",
+      "Artículo 91. Procedimiento."
+    ]
+  ],
+  "cuantificandose": [
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-20",
+      "Artículo 20. Oferta de Empleo Público."
     ]
   ]
 };

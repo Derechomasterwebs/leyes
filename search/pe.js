@@ -35927,6 +35927,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-17",
       "Artículo 17. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "perjuicios": [
@@ -41905,6 +41917,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "perfil": [
@@ -51731,6 +51749,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-79-quater",
       "Artículo 79 quater. Requisitos técnicos de calidad y co"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-32",
+      "Artículo 32. Subvenciones para el desarrollo de las pol"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-50",
+      "Artículo 50. Subvenciones en materia de servicios socia"
     ]
   ],
   "periodicidad": [
@@ -56637,6 +56667,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-25",
+      "Artículo 25. Aprovechamiento cinegético en los cotos lo"
     ]
   ],
   "pequenas": [
@@ -64275,6 +64311,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
     ]
   ],
   "persiguen": [
@@ -65117,6 +65159,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido de los planes estratégicos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "permitiendose": [
@@ -66441,6 +66489,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
     ]
   ],
   "permanentes": [
@@ -82521,6 +82581,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 6/1991, de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-33",
+      "Artículo 33. Recursos económicos de los órganos de gest"
     ]
   ],
   "percibida": [
@@ -84447,6 +84525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-141",
       "Artículo 141. Descalificación de la sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-30",
+      "Artículo 30. Personación de la Comunidad de Madrid en l"
     ]
   ],
   "pedira": [
@@ -88005,6 +88089,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Revocación de la transferencia."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "percibiendo": [
@@ -95423,6 +95513,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-41",
       "Artículo 41. Del procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-30",
+      "Artículo 30. Personación de la Comunidad de Madrid en l"
     ]
   ],
   "pertenecen": [
@@ -102143,6 +102239,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title4",
+      "art-42",
+      "Artículo 42. Extinción y liquidación de organismos públ"
     ]
   ],
   "personificado": [
@@ -104149,6 +104251,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-19",
       "Artículo 19. Formación permanente del profesorado."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-53",
+      "Artículo 53. Financiación vinculada a objetivos."
     ]
   ],
   "pertenecido": [
@@ -127595,6 +127703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
     ]
   ],
   "periodificarse": [
@@ -134925,6 +135039,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-50",
       "Artículo 50. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "perfeccion": [
@@ -135645,6 +135765,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-107",
+      "Artículo 107. Principios generales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-39",
+      "Artículo 39. Funciones."
     ]
   ],
   "penultimo": [
@@ -140995,6 +141127,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-16",
       "Artículo 16. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-12",
+      "Artículo 12. Otorgamiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "pesada": [
@@ -141337,6 +141481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-79",
       "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "penalizables": [
@@ -149929,6 +150079,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-56",
       "Artículo 56. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-76",
+      "Artículo 76. Conceptos retributivos."
     ]
   ],
   "persisten": [
@@ -150195,6 +150351,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-48",
       "Artículo 48. Categorías jurídicas de protección."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-4",
+      "Artículo 4. La Dirección de los Servicios Jurídicos."
     ]
   ],
   "perjudicada": [
@@ -150725,6 +150887,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-32",
       "Artículo 32. Vigilancia, control e inspección."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-30",
+      "Artículo 30. Personación de la Comunidad de Madrid en l"
     ]
   ],
   "permanencias": [
@@ -154685,6 +154853,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "perteneciendo": [
@@ -157769,6 +157943,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-97",
       "Artículo 97. Autorizaciones excepcionales para el contr"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-140",
+      "Artículo 140. Medidas de carácter provisional."
     ]
   ],
   "pertenecia": [
@@ -160233,6 +160413,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-15",
       "Artículo 15. Programa de normalización y estandarizació"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "permutas": [
@@ -161057,6 +161243,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-118",
       "Artículo 118."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-134",
+      "Artículo 134. Facultades del Órgano Superior de Gestión"
     ]
   ],
   "perciben": [
@@ -161551,6 +161749,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-26",
       "Artículo 26. Socios a prueba."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "peores": [
@@ -162483,6 +162687,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-80",
       "Artículo 80. Procedimiento para la permuta de bienes y "
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-13",
+      "Artículo 13. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "pertenecieran": [
@@ -168941,6 +169163,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "peligrosa": [
@@ -169525,6 +169753,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-44",
       "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
     ]
   ],
   "perjudican": [
@@ -170305,6 +170539,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-131",
       "Artículo 131. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
     ]
   ],
   "periodistas": [
@@ -173187,6 +173427,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-30",
       "Artículo 30. De la contribución del Gobierno."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-44",
+      "Artículo 44. Autorizaciones excepcionales."
     ]
   ],
   "permitiesen": [
@@ -173797,6 +174043,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "periferico": [
@@ -178831,6 +179083,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-57",
       "Artículo 57. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-51",
+      "Artículo 51. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
     ]
   ],
   "percebeiros": [
@@ -179729,6 +179999,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "penalizan": [
@@ -186455,6 +186731,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-28",
       "Artículo 28. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
     ]
   ],
   "perpendicularmente": [
@@ -187005,6 +187287,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-57",
       "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-34",
+      "Artículo 34. De la comunicación con fines científicos."
     ]
   ],
   "penalice": [
@@ -190509,6 +190797,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-109-bis",
       "Artículo 109 bis. Infractores no residentes."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
     ]
   ],
   "perfecto": [
@@ -191045,6 +191339,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-57",
+      "Artículo 57. Depósito de las muestras."
     ]
   ],
   "peritacion": [
@@ -191423,6 +191723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title8",
+      "art-51",
+      "Artículo 51. Principios registrales."
     ]
   ],
   "pendera": [
@@ -194187,6 +194493,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-5",
+      "Artículo 5. Los riojanos residentes en el extranjero."
     ]
   ],
   "pescado": [
@@ -200481,6 +200793,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-28",
       "Artículo 28. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-19",
+      "Artículo 19. Portaestandarte y personalidades electas."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-65",
+      "Artículo 65. Representantes de los intereses sociales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-89",
+      "Artículo 89. Director o Directora de la Agencia: Nombra"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-22",
+      "Artículo 22. Congreso de la Comunidad Riojana en el Ext"
     ]
   ],
   "pelagicas": [
@@ -201997,6 +202333,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-65",
       "Artículo 65. Retribuciones básicas personales del perso"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "perfilada": [
@@ -202189,6 +202531,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-93",
       "Artículo 93. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del artículo 93."
     ]
   ],
   "peluqueria": [
@@ -202975,6 +203323,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguimiento del cumplimiento del servicio d"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-51",
+      "Artículo 51. Guardias."
     ]
   ],
   "pegandoles": [
@@ -203361,6 +203715,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "penaran": [
@@ -204899,6 +205259,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-36",
+      "Artículo 36. Plantaciones lineales."
     ]
   ],
   "perteneciese": [
@@ -208755,6 +209121,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-26",
       "Artículo 26. Publicidad dirigida a menores."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "periodistico": [
@@ -210265,6 +210637,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-50",
+      "Artículo 50. Competencias y régimen económico."
     ]
   ],
   "pedaneos": [
@@ -210733,6 +211111,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-94",
       "Artículo 94. Graduación de las sanciones. Circunstancia"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
     ]
   ],
   "pensamientos": [
@@ -210783,6 +211167,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información y libertad de exp"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "perpetradas": [
@@ -211027,6 +211417,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "perpetre": [
@@ -211301,6 +211703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-78",
       "Artículo 78. Admisibilidad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
     ]
   ],
   "pesan": [
@@ -211385,6 +211793,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-20",
       "Artículo 20. Permutas de montes catalogados de utilidad"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "pepp": [
@@ -212111,6 +212525,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "perpetuo": [
@@ -214111,6 +214531,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "perturbando": [
@@ -214821,6 +215247,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-79",
       "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "perseguirlo": [
@@ -215765,6 +216197,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-131",
       "Artículo 131. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-107",
+      "Artículo 107. Enajenación de bienes muebles."
     ]
   ],
   "penaflor": [
@@ -216321,6 +216759,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "perentorias": [
@@ -220519,6 +220963,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "petentes": [
@@ -221717,6 +222167,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
     ]
   ],
   "perpetuan": [
@@ -223481,6 +223937,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "pergola": [
@@ -223757,6 +224219,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "pegamentos": [
@@ -223935,6 +224409,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-93",
       "Artículo 93. Subrogación de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-115",
+      "Artículo 115. Cesiones en precario de bienes inmuebles "
     ]
   ],
   "pensacion": [
@@ -224451,6 +224943,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "peicti": [
@@ -225035,6 +225533,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-24",
       "Artículo 24. Modernización y profesionalización del sec"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-88",
+      "Artículo 88. Consejo Rector: Funciones."
     ]
   ],
   "pedagogos": [
@@ -225171,6 +225675,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-42",
       "Artículo 42. Distancias en presas y escalas."
+    ]
+  ],
+  "peracion": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ]
+  ],
+  "permi": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-127",
+      "Artículo 127. Gestión patrimonial de los edificios admi"
     ]
   ]
 };

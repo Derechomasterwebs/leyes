@@ -4419,6 +4419,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Desconcentración, descentralización y avoca"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title1",
+      "art-7",
+      "Artículo 7. Suscripción de los convenios."
     ]
   ],
   "avocado": [
@@ -4747,6 +4753,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-9",
       "Artículo 9. Desconcentración, descentralización y avoca"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-9",
+      "Artículo 9. Ejercicio de la función contenciosa."
     ]
   ],
   "avalada": [
@@ -15121,6 +15133,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios generales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-91",
+      "Artículo 91. Comité de expertos."
     ]
   ],
   "avisar": [
@@ -20695,6 +20713,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "averiguando": [
@@ -23073,6 +23097,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-24",
+      "Artículo 24. Las misiones de servicio público."
     ]
   ],
   "aveiro": [

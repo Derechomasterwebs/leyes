@@ -34183,6 +34183,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-87",
       "Artículo 87. Simultaneidad de estudios."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-31",
+      "Artículo 31. Ocupaciones temporales."
     ]
   ],
   "significativa": [
@@ -36833,6 +36839,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-36",
       "Artículo 36. Principio de equiparación en la protección"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-29",
+      "Artículo 29. Cruce de las vías pecuarias por una vía pú"
     ]
   ],
   "sindicato": [
@@ -37899,6 +37911,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "sigilo": [
@@ -39097,6 +39121,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-15",
       "Artículo 15. Revisión de los actos de aplicación del im"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-30",
+      "Artículo 30. Reclamaciones económico-administrativas."
     ]
   ],
   "singularmente": [
@@ -42459,6 +42489,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-18",
+      "Artículo 18. Seguros."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-101",
+      "Artículo 101. Facultades de los órganos de representaci"
     ]
   ],
   "significativas": [
@@ -45545,6 +45587,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "siendole": [
@@ -48763,6 +48811,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Obligaciones de los concesionarios de Tele"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "situa": [
@@ -56733,6 +56787,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-47",
       "Artículo 47. Árboles singulares de Cantabria."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-39",
+      "Artículo 39. Subvenciones a la transformación y comerci"
     ]
   ],
   "sindic": [
@@ -58417,6 +58477,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Composición y cargos del órgano de gobiern"
+    ],
+    [
+      "BOE-A-2006-1770",
+      "title1",
+      "art-1",
+      "Artículo 1. Altos cargos de especial relieve institucio"
     ]
   ],
   "sindicatura": [
@@ -60783,6 +60849,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2005-14405",
+      "title1",
+      "art-2",
+      "Artículo 2. Resoluciones recurribles en casación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal interino."
     ]
   ],
   "simplificados": [
@@ -72411,6 +72489,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-6",
+      "Artículo 6. La Junta de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -73429,6 +73519,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-23",
+      "Artículo 23. Vehículos adaptados para transportar usuar"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
     ]
   ],
   "silla": [
@@ -76587,6 +76695,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Centros en el extranjero."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "sirvieren": [
@@ -76867,6 +76981,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "singularizados": [
@@ -78187,6 +78313,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "situen": [
@@ -78921,6 +79053,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-27",
+      "Artículo 27. Constitución."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "simplificada": [
@@ -81337,6 +81481,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-157",
       "Artículo 157. Constitución de sociedades públicas."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-7",
+      "Artículo 7. Fundaciones extranjeras."
     ]
   ],
   "significa": [
@@ -87101,6 +87251,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Comunicaciones comerciales en el mercado i"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "situarles": [
@@ -87857,6 +88013,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-26",
+      "Artículo 26. De la difusión de los resultados sintético"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-29",
+      "Artículo 29. De la publicidad de los resultados."
     ]
   ],
   "simplificadas": [
@@ -88709,6 +88883,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-82",
       "Artículo 82. Evaluación y seguimiento de las actividade"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-24",
+      "Artículo 24. Tramitación y aprobación de las relaciones"
     ]
   ],
   "sirviendo": [
@@ -89143,6 +89323,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de ejercicio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
     ]
   ],
   "simulaciones": [
@@ -89647,6 +89833,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-12",
+      "Artículo 12. De la Secretaría General de la Presidencia"
     ]
   ],
   "sistematicas": [
@@ -90599,6 +90791,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "sida": [
@@ -96013,6 +96217,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-3",
+      "Artículo 3. El Foro Virtual de la Comunidad Riojana en "
     ]
   ],
   "simplificando": [
@@ -99079,6 +99289,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "situarlo": [
@@ -100641,6 +100863,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-205",
       "Artículo 205. Obligaciones del adquirente."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-91",
+      "Artículo 91. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-141",
+      "Artículo 141. Responsables."
     ]
   ],
   "sindicado": [
@@ -103087,6 +103327,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
     ]
   ],
   "simultaneara": [
@@ -104949,6 +105195,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-11",
       "Artículo 11. El Sistema de Indicadores Público de Navar"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
     ]
   ],
   "sinclinales": [
@@ -105109,6 +105361,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ]
+  ],
+  "sidad": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-80",
+      "Artículo 80. Uso común especial."
     ]
   ]
 };

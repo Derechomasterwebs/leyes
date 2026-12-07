@@ -2191,6 +2191,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "icjce": [
@@ -2795,6 +2801,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de la señal óptica"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "icog": [
@@ -2829,6 +2841,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-104",
       "Artículo 104. La producción estadística sanitaria."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title2",
+      "art-7",
+      "Artículo 7. Instituciones y órganos del Sistema Estadís"
     ]
   ],
   "ics": [

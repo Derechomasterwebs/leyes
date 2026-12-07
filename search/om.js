@@ -2321,6 +2321,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-141",
+      "Artículo 141. Responsables."
     ]
   ],
   "omitidos": [
@@ -3165,6 +3171,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-30",
       "Artículo 30. Reserva y protección de datos."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "omitido": [
@@ -4823,6 +4835,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-13",
       "Artículo 13. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "omfn": [

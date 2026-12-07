@@ -13771,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-23",
       "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "editorial": [
@@ -14649,6 +14655,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los sujetos que "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-45",
+      "Artículo 45. Transparencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento."
     ]
   ],
   "editor": [
@@ -14933,6 +14963,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-58",
       "Artículo 58. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-101",
+      "Artículo 101. Deberes y obligaciones principales de los"
     ]
   ],
   "edulcorantes": [
@@ -18037,6 +18079,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "editara": [
@@ -21311,6 +21371,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. De la participación."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos y Escalas de Administración Especi"
     ]
   ],
   "ede": [
@@ -24053,6 +24155,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-28",
       "Artículo 28. Ámbito de actuación de las organizaciones "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
     ]
   ],
   "edu": [
@@ -24739,6 +24847,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-36",
       "Artículo 36. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "educacionfpydeportes": [
@@ -26033,6 +26159,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones de los Consejos Escolares de Loc"
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-18451",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "edic": [
@@ -27109,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención en el ámbito educativo."
     ]
   ],
   "edificarlo": [
@@ -27447,6 +27615,14 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. Currículos educativos."
+    ]
+  ],
+  "edifi": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
     ]
   ]
 };

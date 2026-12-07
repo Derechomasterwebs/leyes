@@ -25925,6 +25925,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 15/2002."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "ordena": [
@@ -32907,6 +32931,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
     ]
   ],
   "organizarse": [
@@ -34411,6 +34441,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-101",
       "Artículo 101. Principios generales de las enseñanzas de"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-76",
+      "Artículo 76. Conceptos retributivos."
     ]
   ],
   "ordenando": [
@@ -47789,6 +47825,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-17",
       "Artículo 17. Planes de seguridad."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenidos de los planes técnicos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-28",
+      "Artículo 28. Ordenación del personal funcionario."
     ]
   ],
   "organizaran": [
@@ -52799,6 +52847,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Vinos de calidad producidos en regiones de"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "oro": [
@@ -64287,6 +64341,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-28",
+      "Artículo 28. Garantía de la presencia del servicio públ"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-66",
+      "Artículo 66. Obligaciones de transmisión obligatoria."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-13",
+      "Artículo 13. Vigencia, visado y suspensión de las licen"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-79",
+      "Artículo 79. Régimen de Seguridad Social."
     ]
   ],
   "ordenaran": [
@@ -65039,6 +65123,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-8",
       "Artículo 8. Planificación de actividades."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-52",
+      "Artículo 52. De la potestad reglamentaria."
     ]
   ],
   "ornamentacion": [
@@ -70085,6 +70175,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-36",
       "Artículo 36. Prestaciones de servicio."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-39",
+      "Artículo 39. Definiciones."
     ]
   ],
   "originadas": [
@@ -71055,6 +71151,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "organizador": [
@@ -75457,6 +75559,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-24",
       "Artículo 24. Inscripciones y su variación."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "organizada": [
@@ -76459,6 +76567,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-unico-municipio-de-gran-poblacion",
       "Artículo único. Municipio de gran población."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "orales": [
@@ -77861,6 +77981,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30. Retención de pagos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-19",
+      "Artículo 19. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
     ]
   ],
   "ordeno": [
@@ -80651,6 +80789,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-15",
       "Artículo 15. De los programas formativos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-84",
+      "Artículo 84. Fines."
     ]
   ],
   "originando": [
@@ -81041,6 +81185,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección de los derechos de los artistas"
     ]
   ],
   "organolepticos": [
@@ -81797,6 +81947,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-52",
       "Artículo 52. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "orientativo": [
@@ -82561,6 +82723,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Agilización de la tramitación."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de adjudicación. Pliego de c"
     ]
   ],
   "ornamentales": [
@@ -83097,6 +83265,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-36",
+      "Artículo 36. Plantaciones lineales."
     ]
   ],
   "orientarse": [
@@ -83573,6 +83747,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-80",
       "Artículo 80. Planes y programas de formación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-31",
+      "Artículo 31. La financiación de la prestación del servi"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los sujetos que "
     ]
   ],
   "ortogonal": [
@@ -83781,6 +83967,42 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-65",
       "Artículo 65. Igualdad de trato en el acceso al uso de b"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen jurídico de los negocios jurídicos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-34",
+      "Artículo 34. Enumeración de potestades."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-81",
+      "Artículo 81. Uso privativo."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-120",
+      "Artículo 120. Explotación por medio de Organismo Públic"
     ]
   ],
   "organohalogenados": [
@@ -85643,6 +85865,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "orquestas": [
@@ -86139,6 +86367,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos de la persona mediadora."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
     ]
   ],
   "origenes": [
@@ -87701,6 +87941,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-88",
       "Artículo 88. Funciones de la Federación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "ordenamientos": [
@@ -92175,6 +92421,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
     ]
   ],
   "orientarlo": [
@@ -94503,6 +94755,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-55",
+      "Artículo 55. Afectación, adscripción y conservación de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-82",
+      "Artículo 82. Competencia para otorgar autorizaciones y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "orde": [
@@ -94517,6 +94787,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-156",
       "Artículo 156. Programa de Actuación Urbanizadora."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "ori": [
@@ -94807,6 +95083,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "oromediterraneos": [
@@ -94845,6 +95133,38 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "organista": [
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-27",
+      "Artículo 27. Organista."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-28",
+      "Artículo 28. Organista suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los cargos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-30",
+      "Artículo 30. Duración de los cargos."
     ]
   ]
 };

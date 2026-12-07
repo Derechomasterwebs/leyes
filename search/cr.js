@@ -10405,6 +10405,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-29",
+      "Artículo 29. Cruce de las vías pecuarias por una vía pú"
     ]
   ],
   "cruces": [
@@ -22835,6 +22841,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-80",
+      "Artículo 80. Principios básicos de la regulación de los"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "creencias": [
@@ -29061,6 +29079,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-36",
       "Artículo 36. Otras modalidades tradicionales."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-42",
+      "Artículo 42. De los empleados públicos y agentes encarg"
     ]
   ],
   "crmf": [
@@ -29167,6 +29191,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción del Patronato Madrileño de Áreas"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "cruzar": [
@@ -29331,6 +29361,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-29",
+      "Artículo 29. Cruce de las vías pecuarias por una vía pú"
     ]
   ],
   "criminales": [
@@ -29753,6 +29789,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejercicio de acciones."
     ]
   ],
   "crucen": [
@@ -32049,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-34",
+      "Artículo 34. Contabilidad."
     ]
   ],
   "creciente": [
@@ -32477,6 +32525,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del sistema."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales."
     ]
   ],
   "cruzadas": [
@@ -32719,6 +32779,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
     ]
   ],
   "creadores": [
@@ -33039,6 +33105,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y ámbito de aplicación."
     ]
   ],
   "critica": [
@@ -37251,6 +37323,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-229",
       "Artículo 229. Documentación que integra la Cuenta Gener"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "creativa": [
@@ -38549,6 +38627,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "crianza": [
@@ -39307,6 +39391,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicaciones relativas a las característica"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-27",
+      "Artículo 27. Almacenamiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalidad y funciones del órgano de gestió"
     ]
   ],
   "criminalizacion": [
@@ -43975,6 +44101,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "criadora": [
@@ -44081,6 +44213,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-26",
       "Artículo 26. Publicidad dirigida a menores."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
     ]
   ],
   "creencia": [
@@ -46541,6 +46679,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 81."
     ]
   ],
   "crioscopico": [
@@ -48197,6 +48341,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "crematorios": [
@@ -49371,6 +49521,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-25",
       "Artículo 25. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-79",
+      "Artículo 79. Uso común general."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "credi": [
@@ -49799,6 +49961,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-48",
       "Artículo 48. Centros de apoyo a las familias."
+    ]
+  ],
+  "crito": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-9",
+      "Artículo 9. Autonomía patrimonial del Parlamento de La "
+    ]
+  ],
+  "cribira": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ]
 };

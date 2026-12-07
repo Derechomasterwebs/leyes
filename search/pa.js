@@ -33787,6 +33787,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
     ]
   ],
   "padre": [
@@ -49647,6 +49653,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-50",
       "Artículo 50. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-26",
+      "Artículo 26. Adjudicación del aprovechamiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "parientes": [
@@ -60075,6 +60093,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-79",
       "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-89",
+      "Artículo 89. Director o Directora de la Agencia: Nombra"
     ]
   ],
   "pactaran": [
@@ -64413,6 +64443,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-228",
       "Artículo 228."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-67",
+      "Artículo 67. Reserva de espacio a programadores indepen"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gestión de la Sociedad de Gestió"
     ]
   ],
   "paliativos": [
@@ -69411,6 +69453,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-197",
       "Artículo 197. Imputación al presupuesto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de derechos de propiedad incor"
     ]
   ],
   "papeletas": [
@@ -88607,6 +88655,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-12",
+      "Artículo 12. Transmisión de licencias."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-49",
+      "Artículo 49. Procedimiento para el establecimiento de l"
     ]
   ],
   "parlamentarios": [
@@ -92381,6 +92441,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-53",
       "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-30",
+      "Artículo 30. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
     ]
   ],
   "paisaje": [
@@ -105971,6 +106043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-50",
+      "Artículo 50. Competencias y régimen económico."
     ]
   ],
   "participada": [
@@ -108577,6 +108655,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-104",
+      "Artículo 104. Pantalla dividida."
     ]
   ],
   "padecidos": [
@@ -109989,6 +110073,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-17",
+      "Artículo 17. Cargos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-18",
+      "Artículo 18. Aceptación del cargo de patrono."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-19",
+      "Artículo 19. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-22",
+      "Artículo 22. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-39",
+      "Artículo 39. Autocontratación."
     ]
   ],
   "patriotica": [
@@ -112449,6 +112575,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "patatas": [
@@ -113961,6 +114093,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "partituras": [
@@ -114083,6 +114221,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "paleontologico": [
@@ -120853,6 +120997,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-17",
+      "Artículo 17. La expresión anticipada de voluntades."
     ]
   ],
   "pair": [
@@ -123869,6 +124025,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
     ]
   ],
   "pareceres": [
@@ -130497,6 +130659,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-13",
+      "Artículo 13. Vigencia, visado y suspensión de las licen"
     ]
   ],
   "particularidad": [
@@ -140243,6 +140417,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-59",
       "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "paralisis": [
@@ -142403,6 +142583,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción y protección de la salud laboral"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites de las instrucciones previas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "pagara": [
@@ -143181,6 +143373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-26",
+      "Artículo 26. Derecho a la asistencia jurídica gratuita."
     ]
   ],
   "pavimento": [
@@ -147663,6 +147861,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
     ]
   ],
   "pactaren": [
@@ -149507,6 +149711,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ],
   "page": [
@@ -151961,6 +152171,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-28",
       "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Jurado de Defensa de la Compe"
     ]
   ],
   "paneles": [
@@ -152689,6 +152905,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Otras terminales y estaciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-39",
+      "Artículo 39. Actividades prohibidas."
     ]
   ],
   "patines": [
@@ -156755,6 +156977,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "parajes": [
@@ -158885,6 +159119,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-77",
       "Artículo 77. Régimen económico de la conservación de lo"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "patologica": [
@@ -158995,6 +159235,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "papiloma": [
@@ -160731,6 +160977,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-104",
+      "Artículo 104. Pantalla dividida."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-136",
+      "Artículo 136. Sanciones."
     ]
   ],
   "pauta": [
@@ -164295,6 +164565,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-100",
       "Artículo 100. Complementariedad con la normativa sector"
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pausa": [
@@ -164527,6 +164803,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-116",
       "Artículo 116. Prescripción."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-52",
+      "Artículo 52. Prescripción de las sanciones."
     ]
   ],
   "patinetes": [
@@ -167081,6 +167363,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-68",
+      "Artículo 68. Medicamentos veterinarios no sujetos a pre"
     ]
   ],
   "patata": [
@@ -169055,6 +169349,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "pastar": [
@@ -169117,6 +169423,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "pastaje": [
@@ -169477,6 +169789,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "panas": [
@@ -170297,6 +170615,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "pascua": [
@@ -170767,6 +171091,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-129",
       "Artículo 129. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-36",
+      "Artículo 36. Aprobación y presentación de cuentas."
     ]
   ],
   "patrona": [
@@ -171117,6 +171453,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-101",
+      "Artículo 101. Deberes y obligaciones principales de los"
     ]
   ],
   "patrocinados": [
@@ -173313,6 +173661,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-54",
       "Artículo 54. Inspección de los vehículos a motor."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "papelera": [
@@ -173879,6 +174239,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-37",
+      "Artículo 37. Usos complementarios."
     ]
   ],
   "padecerla": [
@@ -174225,6 +174591,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-21",
       "Artículo 21. Asignación de fincas de reemplazo en proce"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-30",
+      "Artículo 30. Concentraciones parcelarias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-36",
+      "Artículo 36. Naturaleza."
     ]
   ],
   "paneuropeo": [
@@ -174493,6 +174871,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "paiporta": [
@@ -175437,6 +175821,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
     ]
   ],
   "pagarlo": [
@@ -177183,6 +177573,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "panaderia": [
@@ -177571,6 +177967,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-27",
+      "Artículo 27. Organista."
     ]
   ],
   "pagarla": [
@@ -178635,6 +179037,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-44",
       "Artículo 44. Paso a la segunda actividad."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
     ]
   ],
   "parasitologia": [
@@ -179715,6 +180123,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Los representantes."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-101",
+      "Artículo 101. Deberes y obligaciones principales de los"
     ]
   ],
   "pasarlos": [
@@ -182165,6 +182579,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-70",
+      "Artículo 70. Reserva de espacio público de comunicación"
     ]
   ],
   "pajaro": [
@@ -184885,6 +185305,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "parafarmacia": [
@@ -185471,6 +185909,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "papila": [
@@ -186161,6 +186611,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-137",
       "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
     ]
   ],
   "pacion": [
@@ -186169,6 +186625,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-137",
       "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-81",
+      "Artículo 81. Uso privativo."
     ]
   ],
   "patri": [
@@ -186183,6 +186645,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Afección especial de los bienes de los cóny"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-124",
+      "Artículo 124. Efectos y extinción."
     ]
   ],
   "parcelatorio": [
@@ -186977,6 +187445,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la Junta Rectora del Patronato"
     ]
   ],
   "padeciere": [
@@ -187401,6 +187881,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "pastable": [
@@ -187629,6 +188121,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-102",
+      "Artículo 102. Emisiones y sujetos excluidos de la activ"
+    ]
+  ],
+  "patrocina": [
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-101",
+      "Artículo 101. Deberes y obligaciones principales de los"
+    ]
+  ],
+  "paranys": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ]
+  ],
+  "palomeros": [
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ]
+  ],
+  "patrimo": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-10",
+      "Artículo 10. Autonomía patrimonial de los demás órganos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ]
+  ],
+  "patrimonia": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ]
+  ],
+  "paciones": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
     ]
   ]
 };

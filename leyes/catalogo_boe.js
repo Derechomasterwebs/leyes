@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T01:05:17.627423+00:00",
-  "totalNormas": 5180,
+  "actualizado": "2026-12-07T02:05:45.827043+00:00",
+  "totalNormas": 5230,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -688459,6 +688459,6629 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "1/2006"
+      ]
+    },
+    "BOE-A-2006-3668": {
+      "idBoe": "BOE-A-2006-3668",
+      "titulo": "Ley 7/2005, de 23 de diciembre, de medidas fiscales y administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051223",
+      "fechaPublicacion": "20060302",
+      "fechaActualizacionBoe": "20251218T213447Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2005/12/23/7",
+      "indiceScript": "leyes/BOE-A-2006-3668/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 8,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria única.a) de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria única.a) de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria única.a) de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria única.a) de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única.a) de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación parcial de la Ley 9/1990, de 8 de noviembre, Reguladora de la Hacienda de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación parcial de la Ley 3/2001, de 21 de junio, de Patrimonio de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación parcial de la Ley 3/1999, de 30 de marzo, de Ordenación de los Servicios Jurídicos de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificaciones del régimen aplicable al personal estatutario fijo.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Agencia para la Administración Digital de la Comunidad de Madrid.",
+          "nota": "Se modifican los apartados Uno, Tres, Seis y Catorce por el art. 7 de la Ley 8/2024, de 26 de diciembre. Ref. BOE-A-2025-5523",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación parcial de la Ley 22/1999, de 21 de diciembre, de Creación del Ente de Derecho Público MINTRA (Madrid, Infraestructuras del Transporte).",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cambio de denominación del Instituto Superior de Estudios de Seguridad de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación parcial de la Ley 6/1991, de 4 de abril, de Creación del Consejo Económico y Social.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación parcial de la Ley 6/2004, de 28 de diciembre, de Creación del Tribunal de Defensa de la Competencia.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación parcial de la Ley 11/1999, de 29 de abril, de la Cámara de Cuentas de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación parcial de la Ley 1/1983, de 13 de diciembre, de Gobierno y Administración de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación parcial de la Ley 9/2003, de 26 de marzo, del Régimen Sancionador en Materia de Viviendas Protegidas de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación parcial de la Ley 2/2003, de 11 de marzo, de Administración Local de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación parcial de la Ley 3/2000, de 8 de mayo, de Medidas Urgentes, Fiscales y Administrativas sobre los Juegos de Suerte, Envite y Azar y Apuestas en la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3668 (vigencia 2006-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2005"
+      ]
+    },
+    "BOE-A-2006-3667": {
+      "idBoe": "BOE-A-2006-3667",
+      "titulo": "Ley 5/2005, de 20 de diciembre, integral contra la violencia de género de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051220",
+      "fechaPublicacion": "20060302",
+      "fechaActualizacionBoe": "20251218T213446Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2005/12/20/5",
+      "indiceScript": "leyes/BOE-A-2006-3667/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivo y ámbitos.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Medidas en el ámbito publicitario.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Medidas en el ámbito de los medios de comunicación.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Detección de situaciones de riesgo.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prevención en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prevención en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formación del personal sanitario, docente, de servicios sociales y de otros profesionales.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Programas de investigación.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estadísticas de ámbito autonómico.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Coordinación con Fuerzas y Cuerpos de Seguridad.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Concepto.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Principios de actuación.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Dispositivos de acogida temporal.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.1 de la Ley 3/2018, de 22 de junio. Ref. BOE-A-2018-16538",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Acceso a la vivienda con protección pública.",
+          "nota": "Se modifica por el art. único.2 de la Ley 3/2018, de 22 de junio. Ref. BOE-A-2018-16538",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de ayudas económicas.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Atención Psicológica y Social.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medidas en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas en el ámbito sanitario.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas en el ámbito laboral y del empleo.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Medidas respecto al personal funcionario, laboral y estatutario de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sistemas especiales de protección.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Información y orientación jurídica.",
+          "nota": "Ref. BOE-A-2006-3667 (vigencia 2005-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2005"
+      ]
+    },
+    "BOE-A-2006-3153": {
+      "idBoe": "BOE-A-2006-3153",
+      "titulo": "Ley 9/2005, de 6 de octubre, de creación del Colegio Profesional de Higienistas Dentales de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051006",
+      "fechaPublicacion": "20060223",
+      "fechaActualizacionBoe": "20251218T213445Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051110",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2005/10/06/9",
+      "indiceScript": "leyes/BOE-A-2006-3153/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2006-3153 (vigencia 2005-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza jurídica y ámbito territorial.",
+          "nota": "Ref. BOE-A-2006-3153 (vigencia 2005-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2006-3153 (vigencia 2005-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2006-3153 (vigencia 2005-11-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2006-3153 (vigencia 2005-11-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2005"
+      ]
+    },
+    "BOE-A-2006-2782": {
+      "idBoe": "BOE-A-2006-2782",
+      "titulo": "Ley 12/2005, de 22 de diciembre, por la que se establece la aplicación al municipio de Castellón de la Plana del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051222",
+      "fechaPublicacion": "20060217",
+      "fechaActualizacionBoe": "20251218T213443Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/12/22/12",
+      "indiceScript": "leyes/BOE-A-2006-2782/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2006-2782 (vigencia 2005-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2005"
+      ]
+    },
+    "BOE-A-2006-2783": {
+      "idBoe": "BOE-A-2006-2783",
+      "titulo": "Ley 13/2005, de 22 de diciembre, del Misteri d'Elx.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051222",
+      "fechaPublicacion": "20060217",
+      "fechaActualizacionBoe": "20251218T213443Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/12/22/13",
+      "indiceScript": "leyes/BOE-A-2006-2783/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades del Patronato del Misteri d’Elx.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza del Patronato del Misteri d’Elx.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición del Patronato Rector.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Funciones del Patronato Rector.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición de la Junta Rectora del Patronat del Misteri d’Elx.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de la Junta Rectora del Patronato del Misteri d’Elx.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Atribuciones del presidente o presidenta ejecutivo de la Junta Rectora del Patronato del Misteri d’Elx.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Causas de destitución.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comisiones de la Junta Rectora.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Comisión Económica.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Comisión de Capella.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comisión de Representaciones.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Secretario o secretaria.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tesorero o tesorera.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Archivero o archivera.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Portaestandarte y personalidades electas.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen de los órganos colegiados.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones, composición y dependencia.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Maestro de Capella.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Maestro de Capella suplente.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ayudantes del maestro de Capella.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Maestro de ceremonias.",
+          "nota": "Ref. BOE-A-2006-2783 (vigencia 2005-12-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2005"
+      ]
+    },
+    "BOE-A-2006-2452": {
+      "idBoe": "BOE-A-2006-2452",
+      "titulo": "Ley 22/2005, de 29 de diciembre, de la comunicación audiovisual de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051229",
+      "fechaPublicacion": "20060214",
+      "fechaActualizacionBoe": "20251218T213442Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060103",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2005/12/29/22",
+      "indiceScript": "leyes/BOE-A-2006-2452/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 140,
+      "totalBloques": 9,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 140,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definiciones.",
+          "nota": "Se modifica la letra c) por el art. 99 de la Ley 3/2015, de 11 de marzo. Ref. BOE-A-2015-3637.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación subjetivo.",
+          "nota": "Se suspende la vigencia y aplicación de las letras b), c), d) y e) del apartado 1, desde el 1 de agosto de 2006 para las partes del proceso y desde el 9 de octubre de 2006 para los terceros, por providencia de 26 de septiembre que admite a trámite el recurso de inconstitucionalidad 8112/2006. Ref. BOE-A-2006-17577.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Libertad de comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Libre elección.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pluralismo en la comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Servicio público de comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Veracidad informativa.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Protección de los derechos fundamentales.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección de la infancia y la juventud.",
+          "nota": "Se añade el segundo párrafo por la disposición adicional 6.b) de la Ley 5/2008, de 24 de abril. Ref. BOE-A-2008-9294.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Propiedad intelectual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho de rectificación.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos de los ciudadanos ante el Consejo del Audiovisual de Cataluña.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Unidad del espacio audiovisual y acceso universal a la información.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Formación en comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Libertad de recepción y principios de integración normativa.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Neutralidad tecnológica.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Consideración audiovisual del uso del espacio radioeléctrico.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo, desde el 1 de agosto de 2006 para las partes del proceso y desde el 9 de octubre de 2006 para los terceros, por providencia de 26 de septiembre que admite a trámite el recurso de inconstitucionalidad 8112/2006. Ref. BOE-A-2006-17577.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Planificación del espacio radioeléctrico.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del apartado 2 y no son inconstitucionales los apartados 1 y 3 interpretados en los términos expuestos en el fundamento jurídico 6.B.b), por Sentencia del TC 78/2017, de 22 de junio. Ref. BOE-A-2017-8463",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Contenidos de los planes técnicos.",
+          "nota": "Se declaran inconstitucionales y nulas las letras a) y b) y no es inconstitucional la letra c) interpretada en los términos expuestos en el fundamento jurídico 6.B.c), por Sentencia del TC 78/2017, de 22 de junio. Ref. BOE-A-2017-8463",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Gestión de los planes técnicos.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo, desde el 1 de agosto de 2006 para las partes del proceso y desde el 9 de octubre de 2006 para los terceros, por providencia de 26 de septiembre que admite a trámite el recurso de inconstitucionalidad 8112/2006. Ref. BOE-A-2006-17577.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios de la planificación y la gestión.",
+          "nota": "Se declara que este artículo no es inconstitucional interpretado en los términos expuestos en el fundamento jurídico 6 B) e) por Sentencia del TC 78/2017, de 22 de junio de 2017. Ref. BOE-A-2017-8463",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de la Generalidad en la planificación estatal.",
+          "nota": "Se declara inconstitucional y nulo el apartado 2 y no es inconstitucional el apartado 1 interpretado en los términos expuestos en el fundamento jurídico 6.B.f), por Sentencia del TC 78/2017, de 22 de junio. Ref. BOE-A-2017-8463",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición general y alcance del servicio público de comunicación audiovisual.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Las misiones de servicio público.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Obligaciones de los prestadores públicos.",
+          "nota": "Ref. BOE-A-2006-2452 (vigencia 2006-01-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "22/2005"
+      ]
+    },
+    "BOE-A-2006-2675": {
+      "idBoe": "BOE-A-2006-2675",
+      "titulo": "Ley 6/2005, de 27 de diciembre, de medidas para la asistencia y atención de las víctimas del terrorismo y de creación del Centro Extremeño de Estudios para la Paz.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051227",
+      "fechaPublicacion": "20060216",
+      "fechaActualizacionBoe": "20251218T213442Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2005/12/27/6",
+      "indiceScript": "leyes/BOE-A-2006-2675/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2006-2675 (vigencia 2006-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2005"
+      ]
+    },
+    "BOE-A-2006-1770": {
+      "idBoe": "BOE-A-2006-1770",
+      "titulo": "Ley 14/2005, de 27 de diciembre, sobre la intervención del Parlamento de Cataluña en la designación de las autoridades y los cargos de designación parlamentaria y sobre los criterios y procedimientos para la evaluación de su idoneidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051227",
+      "fechaPublicacion": "20060204",
+      "fechaActualizacionBoe": "20251218T213435Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2005/12/27/14",
+      "indiceScript": "leyes/BOE-A-2006-1770/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Altos cargos de especial relieve institucional por razón de su designación parlamentaria.",
+          "nota": "Ref. BOE-A-2006-1770 (vigencia 2006-01-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Comparecencia ante las comisiones parlamentarias.",
+          "nota": "Ref. BOE-A-2006-1770 (vigencia 2006-01-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Revocación.",
+          "nota": "Se deja sin efecto con respecto al síndic o síndica de greuges por la disposición modificativa segunda de la Ley 24/2009, de 23 de diciembre. Ref. BOE-A-2010-735.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2005"
+      ]
+    },
+    "BOE-A-2006-1771": {
+      "idBoe": "BOE-A-2006-1771",
+      "titulo": "Ley 15/2005, de 27 de diciembre, de reforma parcial de varios preceptos legales en materias de agricultura, ganadería y pesca, de comercio, de salud y de trabajo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051227",
+      "fechaPublicacion": "20060204",
+      "fechaActualizacionBoe": "20251218T213435Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060103",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2005/12/27/15",
+      "indiceScript": "leyes/BOE-A-2006-1771/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificación de la Ley 15/2002.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 14/2003.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Potestad sancionadora del Departamento de Agricultura, Ganadería y Pesca en las materias de sanidad animal, de sanidad vegetal y de medicamentos veterinarios.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 1/1986.",
+          "nota": "Se deroga por el anexo.B) 7 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#an",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificaciones del Decreto legislativo 1/1993, relativo al comercio interior.",
+          "nota": "Se deroga por la disposición derogatoria h) de la Ley 18/2017, de 1 de agosto. Ref. BOE-A-2017-11320#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 1/1990.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 9/2000.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la Ley 31/1991.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Ley 27/2002.",
+          "nota": "Ref. BOE-A-2006-1771 (vigencia 2006-01-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2005"
+      ]
+    },
+    "BOE-A-2006-1183": {
+      "idBoe": "BOE-A-2006-1183",
+      "titulo": "Ley 13/2005, de 27 de diciembre, de medidas financieras.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051227",
+      "fechaPublicacion": "20060126",
+      "fechaActualizacionBoe": "20251218T213432Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2005/12/27/13",
+      "indiceScript": "leyes/BOE-A-2006-1183/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 2,
+      "articulosConHistorial": 34,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Escala autonómica.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de los importes de las deducciones.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Alquiler de vivienda habitual.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deducciones para el fomento del autoempleo de las mujeres y los jóvenes.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Exención de los patrimonios especialmente protegidos de contribuyentes con discapacidad.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Mejora de las reducciones en las adquisiciones «mortis causa» de descendientes y adoptados, cónyuges, ascendientes y adoptantes.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reducción en las adquisiciones lucrativas «inter vivos» de explotaciones agrarias.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reducción en las adquisiciones lucrativas «inter vivos» de empresas individuales, negocios profesionales y participaciones en entidades.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reducción por las donaciones realizadas al patrimonio especialmente protegido de contribuyentes con discapacidad.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reducción por la donación de dinero a descendientes para la constitución o adquisición de una empresa individual, negocio profesional o para la adquisición de participaciones en entidades.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de los artículos 13 y 14 de la Ley 13/2003, de 23 de diciembre, de Medidas Económicas, Fiscales y Administrativas.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Bonificación de la cuota en las adquisiciones realizadas por las Comunidades de Regantes.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Regulación de los tipos tributarios y cuotas fijas de la Tasa Fiscal sobre el Juego.",
+          "nota": "Se deroga por la disposición derogatoria.1 del Decreto Legislativo 1/2006, de 25 de mayo. Ref. BOCL-h-2006-90002",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación del artículo 23.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación del apartado 1 del artículo 31.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación del artículo 81.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación del artículo 92.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificación del artículo 93.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación del artículo 97.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 108.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación del artículo 138.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación del artículo 150.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificación del apartado 3 del artículo 166.",
+          "nota": "Ref. BOE-A-2006-1183 (vigencia 2006-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2005"
+      ]
+    },
+    "BOE-A-2006-844": {
+      "idBoe": "BOE-A-2006-844",
+      "titulo": "Ley Foral 17/2005, de 22 de diciembre, de Caza y Pesca de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051222",
+      "fechaPublicacion": "20060120",
+      "fechaActualizacionBoe": "20251218T213432Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/12/22/17",
+      "indiceScript": "leyes/BOE-A-2006-844/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 115,
+      "totalBloques": 5,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 115,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley Foral 21/2023, de 26 de diciembre. Ref. BOE-A-2024-1208#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ordenado aprovechamiento.",
+          "nota": "Se modifica por la disposición final 1.3 de la Ley Foral 21/2023, de 26 de diciembre. Ref. BOE-A-2024-1208#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Sostenibilidad del recurso.",
+          "nota": "Se modifica por la disposición final 1.4 de la Ley Foral 21/2023, de 26 de diciembre. Ref. BOE-A-2024-1208#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación social.",
+          "nota": "Se modifica por la disposición final 1.5 de la Ley Foral 21/2023, de 26 de diciembre. Ref. BOE-A-2024-1208#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acción de cazar.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a cazar.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Del ejercicio de la caza.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Especies cinegéticas.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Propiedad de las piezas de caza.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Licencia de caza.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Circunstancias impeditivas para la obtención de la licencia.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Suspensión de la licencia.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Examen del cazador.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Permisos.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cotos de caza.",
+          "nota": "Se modifica el apartado 3 por la disposición adicional 10 de la Ley Foral 21/2008, de 24 de diciembre. Ref. BOE-A-2009-3959.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clasificación de los cotos de caza.",
+          "nota": "Se añade el apartado 3 por el art. único.1 de la Ley Foral 23/2013, de 2 de julio. Ref. BOE-A-2013-8195.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gestión de los cotos de caza.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Superficie.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley Foral 23/2013, de 2 de julio. Ref. BOE-A-2013-8195.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vigencia.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deberes del titular del coto.",
+          "nota": "Se modifica el apartado 2.e) por el art. único.1 de la Ley Foral 4/2014, de 4 de abril. Ref. BOE-A-2014-4537.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deberes del titular del aprovechamiento.",
+          "nota": "Se modifica el apartado 1.b) por el art. único.2 de la Ley Foral 4/2014, de 4 de abril. Ref. BOE-A-2014-4537.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Medidas de control.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Zonas de seguridad en los cotos.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Constitución.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Aprovechamiento cinegético en los cotos locales.",
+          "nota": "Ref. BOE-A-2006-844 (vigencia 2005-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2005"
+      ]
+    },
+    "BOE-A-2006-759": {
+      "idBoe": "BOE-A-2006-759",
+      "titulo": "Ley 15/2005, de 22 de diciembre, de Artesanía de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051222",
+      "fechaPublicacion": "20060119",
+      "fechaActualizacionBoe": "20251218T213431Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060120",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2005/12/22/15",
+      "indiceScript": "leyes/BOE-A-2006-759/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 7,
+      "articulosConHistorial": 16,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y fines.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica por el art. 9 del Decreto-ley 2/2020, de 9 de marzo. Ref. BOJA-b-2020-90058",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición de artesanía.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Repertorio de Oficios Artesanos de la Comunidad Autónoma de Andalucía.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personas artesanas.",
+          "nota": "Se modifica por el art. 47.2 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deberes y obligaciones de las personas artesanas.",
+          "nota": "Se modifica por el art. 47.1 a 4 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Registro de Artesanía de Andalucía.",
+          "nota": "Se modifica por el art. 47.5 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización del Registro de Artesanía de Andalucía.",
+          "nota": "Se modifica por el art. 47.1 y 2 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Caducidad de la inscripción en el Registro de Artesanía de Andalucía.",
+          "nota": "Se modifica la denominación y el apartado 1 por el art. 47.1 y 6 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Carta de Artesano o Artesana.",
+          "nota": "Se modifica por el art. 47.1 y 3 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Distintivos de calidad.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Otorgamiento.",
+          "nota": "Se modifica por el art. 47.1 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Efectos.",
+          "nota": "Se modifica el apartado 1 por el art. 47.1 y 3 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Se modifica por el art. 47.7 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Declaraciones.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Efectos.",
+          "nota": "Se modifica el apartado 2 por el art. 47.1 y 3 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Definición.",
+          "nota": "Se modifica por el art. 47.2 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Solicitud y otorgamiento.",
+          "nota": "Se modifican los apartados 2.a) y 3.a) por el art. 47.1 y 8 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisión de Artesanía de Andalucía.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Planes Integrales para el Fomento de la Artesanía en Andalucía.",
+          "nota": "Se modifica por el art. 47.9 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infracciones administrativas.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones leves.",
+          "nota": "Se modifica la letra d) por el art. 47.3 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a4-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Infracciones graves.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2006-759 (vigencia 2006-01-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2005"
+      ]
+    },
+    "BOE-A-2006-569": {
+      "idBoe": "BOE-A-2006-569",
+      "titulo": "Ley 12/2005, de 27 de diciembre, reguladora del Estatuto de los ex Presidentes de la Junta de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051227",
+      "fechaPublicacion": "20060116",
+      "fechaActualizacionBoe": "20251218T213429Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2005/12/27/12",
+      "indiceScript": "leyes/BOE-A-2006-569/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2006-569 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2006-569 (vigencia 2005-12-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2006-569 (vigencia 2005-12-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2005"
+      ]
+    },
+    "BOE-A-2006-2": {
+      "idBoe": "BOE-A-2006-2",
+      "titulo": "Ley Foral 16/2005, de 5 de diciembre, de ordenación vitivinícola.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051205",
+      "fechaPublicacion": "20060102",
+      "fechaActualizacionBoe": "20251218T213426Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/12/05/16",
+      "indiceScript": "leyes/BOE-A-2006-2/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Indicaciones relativas a las características de los vinos.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Promoción.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plantaciones y derechos de replantación.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transferencia de derechos de replantación.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Variedades.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Arranque de viñedos.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Riego de la vid.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro vitícola.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Declaración de cosecha.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aumento artificial de la graduación alcohólica natural.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Principios generales del sistema.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Niveles de protección.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normativa específica para cada nivel.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Caracterización de cada nivel de protección.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Superposición de niveles.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Titularidad, uso y gestión de los nombres geográficos protegidos.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Vinos de mesa con derecho a la denominación tradicional «vino de la tierra».",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Vinos con denominación de origen «Navarra».",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Vinos de pagos.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Control.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Solicitud del reconocimiento y documentación aneja.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tramitación.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Resolución.",
+          "nota": "Ref. BOE-A-2006-2 (vigencia 2005-12-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2005"
+      ]
+    },
+    "BOE-A-2005-21317": {
+      "idBoe": "BOE-A-2005-21317",
+      "titulo": "Ley 8/2005, de 18 de noviembre, de creación del Colegio Profesional de Higienistas Dentales de la Comunidad Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051118",
+      "fechaPublicacion": "20051228",
+      "fechaActualizacionBoe": "20251218T210621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/11/18/8",
+      "indiceScript": "leyes/BOE-A-2005-21317/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2005-21317 (vigencia 2005-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2005-21317 (vigencia 2005-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2005-21317 (vigencia 2005-11-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2005"
+      ]
+    },
+    "BOE-A-2005-21318": {
+      "idBoe": "BOE-A-2005-21318",
+      "titulo": "Ley 9/2005, de 18 de noviembre, de creación del Colegio Oficial de Ingenieros Químicos de la Comunidad Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051118",
+      "fechaPublicacion": "20051228",
+      "fechaActualizacionBoe": "20251218T210621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051125",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/11/18/9",
+      "indiceScript": "leyes/BOE-A-2005-21318/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2005-21318 (vigencia 2005-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2005-21318 (vigencia 2005-11-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2005-21318 (vigencia 2005-11-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2005"
+      ]
+    },
+    "BOE-A-2005-21319": {
+      "idBoe": "BOE-A-2005-21319",
+      "titulo": "Ley 11/2005, de 7 de diciembre, de medidas específicas y tributarias para las islas de Ibiza y Formentera, en materia de ordenación territorial, urbanismo y turismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051207",
+      "fechaPublicacion": "20051228",
+      "fechaActualizacionBoe": "20251218T210621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051216",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2005/12/07/11",
+      "indiceScript": "leyes/BOE-A-2005-21319/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan los arts. 1 a 4 por la disposición derogatoria única.1 de la Ley 12/2017, de 29 de diciembre. Ref. BOE-A-2018-806#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan los arts. 1 a 4 por la disposición derogatoria única.1 de la Ley 12/2017, de 29 de diciembre. Ref. BOE-A-2018-806#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan los arts. 1 a 4 por la disposición derogatoria única.1 de la Ley 12/2017, de 29 de diciembre. Ref. BOE-A-2018-806#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan los arts. 1 a 4 por la disposición derogatoria única.1 de la Ley 12/2017, de 29 de diciembre. Ref. BOE-A-2018-806#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan los arts. 5 a 11 por la disposición derogatoria.5.d) de la Ley 4/2008, de 14 de mayo. Ref. BOE-A-2008-9686.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Revisión de los planes generales de ordenación urbana mediante normas subsidiarias y complementarias.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 12/2017, de 29 de diciembre. Ref. BOE-A-2018-806#dd",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2005"
+      ]
+    },
+    "BOE-A-2005-20979": {
+      "idBoe": "BOE-A-2005-20979",
+      "titulo": "Ley Foral 12/2005, de 22 de noviembre, de construcción y explotación de las infraestructuras de interés general de la zona regable del Canal de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051122",
+      "fechaPublicacion": "20051221",
+      "fechaActualizacionBoe": "20251218T210618Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/11/22/12",
+      "indiceScript": "leyes/BOE-A-2005-20979/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-20979 (vigencia 2005-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2005-20979 (vigencia 2005-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones entre la Administración de la Comunidad Foral de Navarra y Riegos del Canal de Navarra, S. A.",
+          "nota": "Ref. BOE-A-2005-20979 (vigencia 2005-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contrato de concesión de obras públicas.",
+          "nota": "Ref. BOE-A-2005-20979 (vigencia 2005-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Entrega de infraestructuras.",
+          "nota": "Se modifica el apartado 2 por la disposición adicional 16 de la Ley Foral 24/2016, de 28 de diciembre. Ref. BOE-A-2017-2354",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ocupaciones y servidumbres.",
+          "nota": "Ref. BOE-A-2005-20979 (vigencia 2005-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2005"
+      ]
+    },
+    "BOE-A-2005-20235": {
+      "idBoe": "BOE-A-2005-20235",
+      "titulo": "Ley 10/2005, de 11 de noviembre, de vías pecuarias de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051111",
+      "fechaPublicacion": "20051209",
+      "fechaActualizacionBoe": "20251218T210614Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2005/11/11/10",
+      "indiceScript": "leyes/BOE-A-2005-20235/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 57,
+      "totalBloques": 5,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 57,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto de vía pecuaria y destino.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de vías pecuarias por su anchura.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipos de vías pecuarias por su itinerario.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Fondo Documental.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Red de Vías Pecuarias de Aragón.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Vías Pecuarias de Especial Interés.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Declaración de Vías Pecuarias de Especial Interés.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Potestades administrativas.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Estudio e investigación.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación y ampliación.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recuperación y restablecimiento.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Clasificación.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deslinde.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos del deslinde.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deslinde abreviado.",
+          "nota": "Téngase en cuenta que la modificación del apartado 1, efectuada por el art. 23.1 de la Ley 2/2022, de 19 de mayo. Ref. BOE-A-2022-9438#a2-5, entra en vigor el 27 de agosto de 2022, según establece su disposición final 4.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Amojonamiento.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Señalización.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Aplicaciones generales y fomento de la cooperación.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Desafectación.",
+          "nota": "Ref. BOE-A-2005-20235 (vigencia 2005-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Modificaciones generales del trazado.",
+          "nota": "Se añade el apartado 1 bis, con efectos de 27 de agosto de 2022, por el art. 23.2 de la Ley 2/2022, de 19 de mayo. Ref. BOE-A-2022-9438#a2-5",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2005"
+      ]
+    },
+    "BOE-A-2005-20122": {
+      "idBoe": "BOE-A-2005-20122",
+      "titulo": "Ley 5/2005, de 11 de noviembre, de integración del Cabildo Insular de La Palma en el régimen previsto en la Ley 57/2003, de 16 de diciembre, de medidas para la modernización del gobierno local.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051111",
+      "fechaPublicacion": "20051207",
+      "fechaActualizacionBoe": "20251218T210613Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051122",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2005/11/11/5",
+      "indiceScript": "leyes/BOE-A-2005-20122/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2005-20122 (vigencia 2005-11-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2005-20122 (vigencia 2005-11-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2005",
+        "57/2003"
+      ]
+    },
+    "BOE-A-2005-18452": {
+      "idBoe": "BOE-A-2005-18452",
+      "titulo": "Ley 3/2005, de 23 de mayo, por la que se regula el ejercicio del derecho a formular instrucciones previas en el ámbito sanitario y se crea el registro correspondiente.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050523",
+      "fechaPublicacion": "20051110",
+      "fechaActualizacionBoe": "20251218T210607Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050914",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2005/05/23/3",
+      "indiceScript": "leyes/BOE-A-2005-18452/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Documento de instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Respeto a las instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de capacidad.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos para la formalización del documento.",
+          "nota": "Se deroga la letra a) y se modifican las letras b) y d) del apartado 2 por la diposición derogatoria única y la disposición final 1.1 de la Ley 4/2017, de 9 de marzo. Ref. BOE-A-2017-7178#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido del documento.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación, sustitución y revocación de las instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Destinatario del documento de instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Deber de guardar secreto.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Designación de representantes.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Límites de las instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-18452 (vigencia 2005-09-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Registro de Instrucciones Previas.",
+          "nota": "Se modifica por la diposición final 1.2 de la Ley 4/2017, de 9 de marzo. Ref. BOE-A-2017-7178#df",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2005"
+      ]
+    },
+    "BOE-A-2005-18359": {
+      "idBoe": "BOE-A-2005-18359",
+      "titulo": "Ley 4/2005, de 5 de octubre, de estadística de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051005",
+      "fechaPublicacion": "20051108",
+      "fechaActualizacionBoe": "20251218T210606Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2005/10/05/4",
+      "indiceScript": "leyes/BOE-A-2005-18359/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actividades estadísticas.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad estadística de interés de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Exclusiones.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Sistema Estadístico de Cantabria.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Instituciones y órganos del Sistema Estadístico de Cantabria.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Recursos técnicos, personales y económicos.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Creación y competencias.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Composición.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Recursos.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De los órganos con atribuciones estadísticas de las Consejerías del Gobierno de Cantabria.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De las entidades que integran la Administración Local de Cantabria, las Universidades, las Cámaras de Comercio, Industria y Navegación y otras entidades de derecho público.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Las relaciones con la Administración Local en materia de estadística.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Principios rectores de la actividad estadística de interés de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la transparencia.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De la proporcionalidad y especialidad.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De la homogeneización y comparabilidad.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. De la objetividad y corrección técnica.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Del respeto a la intimidad.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Fuentes prioritarias de información de las estadísticas de interés.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De la cooperación entre las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Tipos de resultados.",
+          "nota": "Ref. BOE-A-2005-18359 (vigencia 2005-11-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2005"
+      ]
+    },
+    "BOE-A-2005-18451": {
+      "idBoe": "BOE-A-2005-18451",
+      "titulo": "Ley 9/2005, de 10 de octubre, de creación del Colegio Profesional de Educadoras y Educadores Sociales de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051010",
+      "fechaPublicacion": "20051110",
+      "fechaActualizacionBoe": "20251218T210606Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051027",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2005/10/10/9",
+      "indiceScript": "leyes/BOE-A-2005-18451/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2005-18451 (vigencia 2005-10-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2005"
+      ]
+    },
+    "BOE-A-2005-18493": {
+      "idBoe": "BOE-A-2005-18493",
+      "titulo": "Ley 11/2005, de 19 de octubre, de Patrimonio de la Comunidad Autónoma de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051019",
+      "fechaPublicacion": "20051111",
+      "fechaActualizacionBoe": "20251218T210606Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2005/10/19/11",
+      "indiceScript": "leyes/BOE-A-2005-18493/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 153,
+      "totalBloques": 7,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 153,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Patrimonio de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dominio público.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dominio privado.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autonomía patrimonial de las Universidades.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Capacidad de obrar de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autonomía patrimonial del Parlamento de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autonomía patrimonial de los demás órganos estatutarios.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Capacidad para celebrar contratos privados con la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Competencias.",
+          "nota": "Se añaden las letras f) y g) al apartado 4 por el art. 35.1 de la Ley 7/2011, de 22 de diciembre. Ref. BOE-A-2012-1142.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deber de administración, conservación e información.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Deber general de cooperación y obligación de comparecer.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Régimen jurídico de los negocios jurídicos patrimoniales.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15-bis",
+          "titulo": "Artículo 15 bis. Convenios patrimoniales y urbanís­ticos.",
+          "nota": "Se añade por el art. 30.1 de la Ley 5/2008, de 23 de diciembre. Ref. BOE-A-2009-1262.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Expediente patrimonial.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formalización.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Seguros.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Rendimientos del patrimonio y custodia de valores.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Valoración.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contratos de obras en inmuebles de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Adscripción y desadscripción de bienes y derechos a las Consejerías del Gobierno de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Adscripción y desadscripción de bienes y derechos a Organismos Públicos integrantes del Sector Público de la Comunidad Autónoma de La Rioja.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Subrogación.",
+          "nota": "Ref. BOE-A-2005-18493 (vigencia 2005-12-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2005"
+      ]
+    },
+    "BOE-A-2005-18179": {
+      "idBoe": "BOE-A-2005-18179",
+      "titulo": "Ley 7/2005, de 4 de octubre, de horarios comerciales y apertura de festivos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051004",
+      "fechaPublicacion": "20051104",
+      "fechaActualizacionBoe": "20251218T210603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051021",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2005/10/04/7",
+      "indiceScript": "leyes/BOE-A-2005-18179/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Horario global.",
+          "nota": "Se modifica el apartado 4 por el art. único.1 de la Ley 3/2017, de 4 de mayo. Ref. BOE-A-2017-6859",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Domingos y festivos.",
+          "nota": "Se modifica el apartado 1 por el art. 26 de la Ley 2/2016, de 28 de enero. Ref. BOE-A-2016-2408.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Establecimientos con régimen especial de horarios.",
+          "nota": "Se modifica el apartado1.b) por el art. único.2 de la Ley 3/2017, de 4 de mayo. Ref. BOE-A-2017-6859",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2005-18179 (vigencia 2005-11-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2005"
+      ]
+    },
+    "BOE-A-2005-18180": {
+      "idBoe": "BOE-A-2005-18180",
+      "titulo": "Ley 10/2005, de 11 de octubre, de creación del Consejo de Colegios Profesionales de Administradores de Fincas de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20051011",
+      "fechaPublicacion": "20051104",
+      "fechaActualizacionBoe": "20251218T210603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051019",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2005/10/11/10",
+      "indiceScript": "leyes/BOE-A-2005-18180/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2005-18180 (vigencia 2005-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2005-18180 (vigencia 2005-10-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2005-18180 (vigencia 2005-10-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2005"
+      ]
+    },
+    "BOE-A-2005-17346": {
+      "idBoe": "BOE-A-2005-17346",
+      "titulo": "Ley 9/2005, de 30 de septiembre, reguladora del documento de instrucciones previas en el ámbito de la sanidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050930",
+      "fechaPublicacion": "20051021",
+      "fechaActualizacionBoe": "20251218T210559Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051007",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2005/09/30/9",
+      "indiceScript": "leyes/BOE-A-2005-17346/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Documento de instrucciones previas: concepto y carácter.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos del otorgante.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido y límites.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Forma.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Eficacia del documento de instrucciones previas.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Interpretación.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Variaciones del documento.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de Instrucciones Previas.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deber de secreto.",
+          "nota": "Ref. BOE-A-2005-17346 (vigencia 2005-10-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2005"
+      ]
+    },
+    "BOE-A-2005-14924": {
+      "idBoe": "BOE-A-2005-14924",
+      "titulo": "Ley 2/2005, de 16 de junio, de creación del Colegio Profesional de Joyeros, Orfebres, Relojeros y Gemólogos de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050616",
+      "fechaPublicacion": "20050907",
+      "fechaActualizacionBoe": "20251218T210547Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2005/06/16/2",
+      "indiceScript": "leyes/BOE-A-2005-14924/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2005-14924 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2005-14924 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Colegiación.",
+          "nota": "Ref. BOE-A-2005-14924 (vigencia 2005-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2005"
+      ]
+    },
+    "BOE-A-2005-14495": {
+      "idBoe": "BOE-A-2005-14495",
+      "titulo": "Ley 6/2005, de 7 de julio, sobre la Declaración de Voluntades Anticipadas en materia de la propia salud.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050707",
+      "fechaPublicacion": "20050825",
+      "fechaActualizacionBoe": "20251218T210546Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050815",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2005/07/07/6",
+      "indiceScript": "leyes/BOE-A-2005-14495/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de declaración de voluntades anticipadas.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Capacidad para otorgar la declaración.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Contenido de la declaración.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Formalización del documento.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de la declaración.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación, sustitución o revocación de la declaración.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Eficacia de la declaración.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Registro de Voluntades Anticipadas.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicación de las voluntades anticipadas al médico o al centro sanitario.",
+          "nota": "Ref. BOE-A-2005-14495 (vigencia 2005-08-15)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2005"
+      ]
+    },
+    "BOE-A-2005-14261": {
+      "idBoe": "BOE-A-2005-14261",
+      "titulo": "Ley 4/2005, de 13 de julio, de ordenación farmacéutica de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050713",
+      "fechaPublicacion": "20050819",
+      "fechaActualizacionBoe": "20251218T210545Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050723",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2005/07/13/4",
+      "indiceScript": "leyes/BOE-A-2005-14261/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 89,
+      "totalBloques": 9,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 89,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La atención farmacéutica.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Establecimientos y servicios farmacéuticos.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones de dispensación.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órgano competente.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación y control.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos de los usuarios.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Definición y funciones.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Publicidad de oficinas de farmacia.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Titularidad de las oficinas de farmacia.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Obligaciones de los titulares.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Farmacéutico regente.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Farmacéutico sustituto.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Farmacéutico adjunto.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Personal auxiliar.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Deber de identificación.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autorización.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Principios de la planificación farmacéutica.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planificación territorial.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Delimitación de las zonas farmacéuticas.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Módulo de población.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Distancias.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Mapa Farmacéutico de Canarias.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Revisión y modificación del Mapa Farmacéutico.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Localización.",
+          "nota": "Ref. BOE-A-2005-14261 (vigencia 2005-07-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2005"
+      ]
+    },
+    "BOE-A-2005-13892": {
+      "idBoe": "BOE-A-2005-13892",
+      "titulo": "Ley Foral 9/2005, de 6 de julio, del Taxi.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050706",
+      "fechaPublicacion": "20050812",
+      "fechaActualizacionBoe": "20251218T210543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050716",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/07/06/9",
+      "indiceScript": "leyes/BOE-A-2005-13892/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 67,
+      "totalBloques": 10,
+      "articulosConHistorial": 33,
+      "modificadosUltimaPasada": 67,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Se modifica la letra h) por el art. único.1 de la Ley Foral 8/2025, de 30 de junio. Ref. BOE-A-2025-14459",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Títulos habilitantes.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen de otorgamiento de las licencias.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Titularidad de las licencias de taxi.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adscripción de los vehículos.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Índice General de Referencia de licencias de taxi.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación del Índice General.",
+          "nota": "Se modifica el apartado 2 por el art. único.1 de la Ley Foral 21/2018, de 30 de octubre. Ref. BOE-A-2018-15969",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consecución del Índice General de licencias de taxi.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Municipios de menos de 4.000 habitantes.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Transmisión de licencias.",
+          "nota": "Se modifican los apartados 1, 2, 4 y 8 por el art. único.2 de la Ley Foral 21/2018, de 30 de octubre. Ref. BOE-A-2018-15969",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Vigencia, visado y suspensión de las licencias.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único.3 y 4 de la Ley Foral 22/2013, de 6 de julio. Ref. BOE-A-2013-8194",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Extinción de las licencias de taxi.",
+          "nota": "Se añade la letra e) al apartado 1 por el art. único.3 de la Ley Foral 21/2018, de 30 de octubre. Ref. BOE-A-2018-15969",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro de licencias de taxi.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones y determinación del número de las autorizaciones.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vinculación de licencias y autorizaciones.",
+          "nota": "Ref. BOE-A-2005-13892 (vigencia 2005-07-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento para el otorgamiento de licencias y autorizaciones.",
+          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley Foral 8/2025, de 30 de junio. Ref. BOE-A-2025-14459",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ejercicio de la actividad.",
+          "nota": "Se sustituye la palabra \"asalariado\" por la de \"contratado\", por el art. único.1 de la Ley Foral 22/2013, de 6 de julio. Ref. BOE-A-2013-8194",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Prestación del servicio con personal contratado.",
+          "nota": "Se modifica los apartados 1 a 4 por el art. único.3 de la Ley Foral 8/2025, de 30 de junio. Ref. BOE-A-2025-14459",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Conductores.",
+          "nota": "Se modifica el apartado 3 por el art. único.4 de la Ley Foral 8/2025, de 30 de junio. Ref. BOE-A-2025-14459",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Características de los vehículos.",
+          "nota": "Se modifica el apartado 2 por el art. único.5 de la Ley Foral 8/2025, de 30 de junio. Ref. BOE-A-2025-14459",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vehículos adaptados para transportar usuarios en sillas de ruedas.",
+          "nota": "Se añade el apartado 4 por el art. único.9 de la Ley Foral 22/2013, de 6 de julio. Ref. BOE-A-2013-8194",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Distintivos.",
+          "nota": "Se modifica el apartado 3 por el art. único.6 de la Ley Foral 21/2018, de 30 de octubre. Ref. BOE-A-2018-15969",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Publicidad.",
+          "nota": "Se añade el apartado 4 por el art. único.7 de la Ley Foral 21/2018, de 30 de octubre. Ref. BOE-A-2018-15969",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2005"
+      ]
+    },
+    "BOE-A-2005-12880": {
+      "idBoe": "BOE-A-2005-12880",
+      "titulo": "Ley 8/2005, de 30 de junio, reguladora del Transporte Urbano por Carretera de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050630",
+      "fechaPublicacion": "20050727",
+      "fechaActualizacionBoe": "20251218T210540Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060112",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2005/06/30/8",
+      "indiceScript": "leyes/BOE-A-2005-12880/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios básicos.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias municipales.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Cooperación entre Administraciones.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Financiación.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Títulos habilitantes.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reserva a los Ayuntamientos. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Establecimiento del servicio.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Formas de gestión.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Coincidencias entre servicios urbanos e interurbanos.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de adjudicación. Pliego de condiciones.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Criterios de adjudicación.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Las condiciones de prestación y su modificación.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Unificación de concesiones.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Extinción de las concesiones.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Transportes regulares temporales.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Transportes regulares de uso especial.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Autorizaciones de transporte discrecional en vehículos de más de nueve plazas.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Exigencia de licencia municipal y competencia para su otorgamiento.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Carácter discrecional del servicio y cobro por asiento.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Otorgamiento de las licencias de autotaxi.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Número mínimo de conductores.",
+          "nota": "Ref. BOE-A-2005-12880 (vigencia 2006-01-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2005"
+      ]
+    },
+    "BOE-A-2005-14445": {
+      "idBoe": "BOE-A-2005-14445",
+      "titulo": "Ley 9/2004, de 29 de diciembre, sobre creación de la Empresa Pública Regional Radio Televisión de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041229",
+      "fechaPublicacion": "20050824",
+      "fechaActualizacionBoe": "20251218T210533Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2004/12/29/9",
+      "indiceScript": "leyes/BOE-A-2005-14445/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. único.1 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza jurídica.",
+          "nota": "Se modifica por el art. único.2 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Estructura.",
+          "nota": "Se modifica por el art. único.3 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Consejo de Administración.",
+          "nota": "Se modifica el apartado 1 por el art. único de la Ley 4/2024, de 21 de noviembre. Ref. BOE-A-2024-25870",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Retribuciones.",
+          "nota": "Se modifica por el art. único.5 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se modifica la letra e) del apartado 1 por el art. único.6 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias del Consejo de Administración.",
+          "nota": "Se modifica por el art. único.7 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica el apartado 4 por el art. 9.2 del Decreto-ley 7/2020, de 18 de junio. Ref. BORM-s-2020-90236#a9",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se suprime por el art. único.8 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se modifica el apartado 1 por el artículo único.1 de la Ley 15/2015, de 29 de octubre. Ref. BOE-A-2015-12821",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones del Director General, Competencias del Consejo de Administración.",
+          "nota": "Se modifica por el art. único.9 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se modifica por el artículo único.2 de la Ley 15/2015, de 29 de octubre. Ref. BOE-A-2015-12821",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modo de Gestión.",
+          "nota": "Se modifica por el art. único.10 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Mandato marco.",
+          "nota": "Se modifica por el art. único.11 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contrato programa.",
+          "nota": "Se modifica por el art. único.12 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se suprime por el art. único.13 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2005-14445 (vigencia 2004-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se modifican los apartados 1, 4 y 5 y se suprime el apartado 3 por el art. único.14 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Financiación.",
+          "nota": "Se modifica por el art. único.15 de la Ley 10/2012, de 29 de diciembre. Ref. BOE-A-2013-1873",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2004"
+      ]
+    },
+    "BOE-A-2005-14406": {
+      "idBoe": "BOE-A-2005-14406",
+      "titulo": "Ley 5/2005, de 14 de junio, de Ordenación del Sistema Universitario de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050614",
+      "fechaPublicacion": "20050823",
+      "fechaActualizacionBoe": "20251218T210532Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2005/06/14/5",
+      "indiceScript": "leyes/BOE-A-2005-14406/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 113,
+      "totalBloques": 8,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 113,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sistema universitario de Aragón.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Universidad de Zaragoza.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios y objetivos del sistema universitario de Aragón.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Programación universitaria, su formación y efectos.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nulo el último inciso indicado del apartado 1, en en la redacción dada por el art. 49.1 de la Ley 2/2016, de 28 de enero, por Sentencia del TC 74/2019, de 22 de mayo. Ref. BOE-A-2019-9546",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación y reconocimiento de universidades.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Requisitos para las universidades privadas.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de creación o reconocimiento.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización del comienzo de actividades.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Aprobación de los Estatutos de la universidad pública.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aprobación de las normas de organización y funcionamiento de las universidades privadas y de otros aspectos de su funcionamiento.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Creación, modificación y supresión de centros y enseñanzas en la universidad pública.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Adscripción de centros a la universidad pública.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Autorización de adscripción de centros universitarios.",
+          "nota": "Se añade, con efectos desde el 27 de agosto de 2022, por el art. 20.1 de la Ley 2/2022, de 19 de mayo. Ref. BOE-A-2022-9438#a2-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Creación de centros y enseñanzas en las universidades privadas.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. Autorización de inicio de actividades de centros adscritos de universidades públicas y privadas.",
+          "nota": "Se añade, con efectos desde el 27 de agosto de 2022, por el art. 20.2 de la Ley 2/2022, de 19 de mayo. Ref. BOE-A-2022-9438#a2-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Creación, supresión y adscripción de Institutos Universitarios de Investigación.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Centros en el extranjero.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Centros en la Comunidad Autónoma que impartan enseñanzas con arreglo a sistemas educativos extranjeros.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionalidad del Registro.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Composición de la comunidad universitaria.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Defensa de los derechos de los miembros de la comunidad universitaria.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Acceso.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Movilidad en el espacio europeo de educación superior.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Derechos.",
+          "nota": "Ref. BOE-A-2005-14406 (vigencia 2005-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2005"
+      ]
+    },
+    "BOE-A-2005-14442": {
+      "idBoe": "BOE-A-2005-14442",
+      "titulo": "Ley 6/2004, de 28 de diciembre, del Estatuto del Presidente y del Consejo de Gobierno de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041228",
+      "fechaPublicacion": "20050824",
+      "fechaActualizacionBoe": "20251218T210532Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2004/12/28/6",
+      "indiceScript": "leyes/BOE-A-2005-14442/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 54,
+      "totalBloques": 6,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 54,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. El Presidente.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Atribuciones como representante supremo de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Atribuciones como representante ordinario del Estado en la Comunidad Autónoma.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Atribuciones como Presidente del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De la delegación de atribuciones del Presidente.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la elección.",
+          "nota": "Téngase en cuenta que esta derogación del apartado 2, establecida por el art. único de la Ley 2/2021, de 1 de julio. Ref. BOE-A-2021-21314, entra en vigor el 1 de mayo de 2022, según determina su disposición final.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del nombramiento.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos del cargo.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la incompatibilidad.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De los derechos del cargo.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la Secretaría General de la Presidencia.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Del Gabinete de la Presidencia.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De la suplencia.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De la situación de suspensión temporal de funciones del Presidente.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Del Presidente interino.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la duración de la situación de suspensión provisional de funciones.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la rehabilitación del Presidente.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Del cese del Presidente.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Efectos del cese.",
+          "nota": "Se suprime el término destacado del apartado 1 por el art. único.2 de la Ley 7/2014, de 21 de noviembre. Ref. BOE-A-2014-13368.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. De su naturaleza y composición.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De las atribuciones del Consejo de Gobierno.",
+          "nota": "Se modifica el apartado 25 por la disposición adicional 1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#da.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Reuniones del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De la Secretaría del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Del régimen de adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2005-14442 (vigencia 2005-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2004"
+      ]
+    },
+    "BOE-A-2005-14443": {
+      "idBoe": "BOE-A-2005-14443",
+      "titulo": "Ley 7/2004, de 28 de diciembre, de organización y régimen jurídico de la Administración Pública de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041228",
+      "fechaPublicacion": "20050824",
+      "fechaActualizacionBoe": "20251218T210532Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2004/12/28/7",
+      "indiceScript": "leyes/BOE-A-2005-14443/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 4,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personalidad jurídica y competencia.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio de servicio a los ciudadanos.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instrumentos de colaboración y cooperación.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico de los convenios.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Suscripción de los convenios.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del seguimiento de los convenios.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De los consorcios.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos administrativos.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos superiores y órganos directivos.",
+          "nota": "Se modifica el apartado 6 por la disposición adicional 48.1 de la Ley 1/2016, de 5 de febrero. Ref. BOE-A-2016-3540",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Las Consejerías.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización interna de las Consejerías.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Potestad de organización.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ordenación jerárquica de las consejerías.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones de los consejeros.",
+          "nota": "Se añade el apartado 4 por la disposición adicional 2 de la el art. 16, por Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Las secretarías generales.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Las secretarías autonómicas.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Las direcciones generales.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Las vicesecretarías.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Las subdirecciones generales y órganos asimilados.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De los demás órganos de la Administración General.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos para constituir órganos colegiados.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Creación, modificación y supresión de órganos colegiados.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Forma de las disposiciones y actos.",
+          "nota": "Ref. BOE-A-2005-14443 (vigencia 2005-01-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2004"
+      ]
+    },
+    "BOE-A-2005-13470": {
+      "idBoe": "BOE-A-2005-13470",
+      "titulo": "Ley 3/2005, de 8 de julio, de información sanitaria y autonomía del paciente.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050708",
+      "fechaPublicacion": "20050805",
+      "fechaActualizacionBoe": "20251218T210531Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050805",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2005/07/08/3",
+      "indiceScript": "leyes/BOE-A-2005-13470/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 8,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objeto.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho a la información asistencial.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titulares del derecho a la información asistencial.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Garantía de la información asistencial.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estado de necesidad terapéutica de no informar.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho a la información epidemiológica.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información sanitaria en el ámbito del Sistema Sanitario Público y de la Sanidad Privada de Extremadura.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Intimidad y confidencialidad de la información relacionada con la salud.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Confidencialidad de los datos genéticos.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Confidencialidad de otros datos personales.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho al acompañamiento.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de protección.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derechos relacionados con el respeto a la autonomía del paciente.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Límites.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La expresión anticipada de voluntades.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Documento de expresión anticipada de voluntades.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Modificación, sustitución y revocación de la expresión anticipada de voluntades.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Obligaciones de los profesionales sanitarios.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Eficacia del documento de expresión anticipada de voluntades.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Registro de Expresión Anticipada de Voluntades.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición de consentimiento informado.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prestación del consentimiento.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otorgamiento del consentimiento por representación.",
+          "nota": "Ref. BOE-A-2005-13470 (vigencia 2005-08-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2005"
+      ]
+    },
+    "BOE-A-2005-13471": {
+      "idBoe": "BOE-A-2005-13471",
+      "titulo": "Ley 4/2005, de 8 de julio, de reordenación del sector público empresarial de la Comunidad Autónoma de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050708",
+      "fechaPublicacion": "20050805",
+      "fechaActualizacionBoe": "20251218T210531Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2005/07/08/4",
+      "indiceScript": "leyes/BOE-A-2005-13471/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Constitución de la empresa pública Sociedad de Gestión Pública de Extremadura.",
+          "nota": "Ref. BOE-A-2005-13471 (vigencia 2005-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Operaciones de constitución de la nueva Sociedad.",
+          "nota": "Ref. BOE-A-2005-13471 (vigencia 2005-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objeto social de la empresa pública Sociedad de Gestión Pública de Extremadura. Sociedad de cartera.",
+          "nota": "Se modifica el apartado 1 por la disposición adicional 8.1 de la Ley 5/2008, de 26 de diciembre. Ref. BOE-A-2009-872",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Subrogación.",
+          "nota": "Ref. BOE-A-2005-13471 (vigencia 2005-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos de gestión de la Sociedad de Gestión Pública de Extremadura.",
+          "nota": "Se deroga el apartado 2 y se modifica el 1 por las disposiciones derogatoria única.2 y final 1.1 de la Ley 20/2010, de 28 de diciembre. Ref. BOE-A-2011-1145",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Colaboración.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 20/2010, de 28 de diciembre. Ref. BOE-A-2011-1145",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Recursos económicos de la Sociedad de Gestión Pública de Extremadura.",
+          "nota": "Ref. BOE-A-2005-13471 (vigencia 2005-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomiendas de gestión a las empresas públicas y sociedades mercantiles autonómicas.",
+          "nota": "Se modifica el apartado 1 por el art. 1 de la Ley 2/2014, de 18 de febrero. Ref. BOE-A-2014-2384",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2005"
+      ]
+    },
+    "BOE-A-2005-14343": {
+      "idBoe": "BOE-A-2005-14343",
+      "titulo": "Ley 4/2004, de 22 de octubre, de asistencia jurídica de la Comunidad Autónoma de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041022",
+      "fechaPublicacion": "20050820",
+      "fechaActualizacionBoe": "20251218T210531Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20041111",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2004/10/22/4",
+      "indiceScript": "leyes/BOE-A-2005-14343/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Asesoramiento jurídico y representación y defensa en juicio de la Administración Regional.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Otras funciones.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 de la Ley 7/2022, de 3 de noviembre. Ref. BOE-A-2022-20276",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Asesoramiento jurídico-administrativo departamental.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La Dirección de los Servicios Jurídicos.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Los letrados.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El Consejo de Letrados.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ejercicio de la función consultiva.",
+          "nota": "Se modifica el apartado 1.d) por la disposición adicional 3.1 de la Ley 2/2017, de 13 de febrero. Ref. BOE-A-2017-2468#da-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Características de los dictámenes.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de la función contenciosa.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Unidad de doctrina y jerarquía. Instrucciones y autorizaciones.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejercicio de acciones.",
+          "nota": "Se modifica el apartado 1 por el art. único.2 de la Ley 7/2022, de 3 de noviembre. Ref. BOE-A-2022-20276",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración interorgánica.",
+          "nota": "Ref. BOE-A-2005-14343 (vigencia 2004-11-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2004"
+      ]
+    },
+    "BOE-A-2005-14344": {
+      "idBoe": "BOE-A-2005-14344",
+      "titulo": "Ley 5/2004, de 22 de octubre, del voluntariado en la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20041022",
+      "fechaPublicacion": "20050820",
+      "fechaActualizacionBoe": "20251218T210531Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050210",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2004/10/22/5",
+      "indiceScript": "leyes/BOE-A-2005-14344/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de voluntariado.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Áreas de interés general.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto de voluntario.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Deberes.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reconocimiento social del voluntario.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incorporación de las personas voluntarias en las entidades de voluntariado.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de las entidades de voluntariado.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos de las entidades de voluntariado.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Responsabilidad extracontractual frente a terceros.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Resolución de conflictos.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Concepto de destinatario de la acción voluntaria.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derechos.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deberes.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias de la Administración de la Comunidad Autónoma de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencias de las Entidades Locales.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Del Registro General de Entidades de Voluntariado de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Declaración de utilidad pública.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El Derecho a la participación.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El Consejo Asesor del Voluntariado de la Región de Murcia.",
+          "nota": "Ref. BOE-A-2005-14344 (vigencia 2005-02-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2004"
+      ]
+    },
+    "BOE-A-2005-14405": {
+      "idBoe": "BOE-A-2005-14405",
+      "titulo": "Ley 4/2005, de 14 de junio, sobre la casación foral Aragonesa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050614",
+      "fechaPublicacion": "20050823",
+      "fechaActualizacionBoe": "20251218T210531Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2005/06/14/4",
+      "indiceScript": "leyes/BOE-A-2005-14405/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Competencia.",
+          "nota": "Ref. BOE-A-2005-14405 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Resoluciones recurribles en casación.",
+          "nota": "Ref. BOE-A-2005-14405 (vigencia 2005-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El interés casacional.",
+          "nota": "Ref. BOE-A-2005-14405 (vigencia 2005-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2005"
+      ]
+    },
+    "BOE-A-2005-13023": {
+      "idBoe": "BOE-A-2005-13023",
+      "titulo": "Ley 2/2005, de 24 de junio, de creación del Jurado de Defensa de la Competencia de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050624",
+      "fechaPublicacion": "20050729",
+      "fechaActualizacionBoe": "20251218T210530Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050727",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2005/06/24/2",
+      "indiceScript": "leyes/BOE-A-2005-13023/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación de Jurado de Defensa de la Competencia de Extremadura.",
+          "nota": "Se modifica el apartado 1 por el art. 22.2 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Composición y funcionamiento del Jurado de Defensa de la Competencia de Extremadura.",
+          "nota": "Se modifica por el art. 22.3 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del Jurado de Defensa de la Competencia de Extremadura.",
+          "nota": "Se modifica por el art. 22.4 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Servicio instructor de los procedimientos.",
+          "nota": "Se modifican las letras d) y f) del apartado 2 por el art. 22.5 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tramitación de los expedientes.",
+          "nota": "Se modifica por el art. 22.6 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Recursos administrativos.",
+          "nota": "Se modifica por el art. 22.7 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Deberes de colaboración e información con el Servicio instructor.",
+          "nota": "Se modifica el apartado 1 por el art. 22.8 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones de investigación e inspección.",
+          "nota": "Se modifica el apartado 1 por el art. 22.9 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Investigación domiciliaria.",
+          "nota": "Se modifica el apartado 6 por el art. 22.10 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del Registro de Defensa de la Competencia de Extremadura.",
+          "nota": "Ref. BOE-A-2005-13023 (vigencia 2005-07-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2005"
+      ]
+    },
+    "BOE-A-2005-12753": {
+      "idBoe": "BOE-A-2005-12753",
+      "titulo": "Ley 6/2005, de 15 de junio, de la Comunidad Riojana en el Exterior.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050615",
+      "fechaPublicacion": "20050725",
+      "fechaActualizacionBoe": "20251218T210529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050722",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2005/06/15/6",
+      "indiceScript": "leyes/BOE-A-2005-12753/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos del Gobierno de La Rioja en relación con la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El Foro Virtual de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Los riojanos residentes en el extranjero.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otras prestaciones de los riojanos residentes en el extranjero.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derechos reconocidos a las personas físicas miembros de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prestaciones a favor de las personas físicas miembros de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Reconocimiento de los Centros Riojanos.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derechos derivados del reconocimiento como Centro Riojano.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Obligaciones derivadas del reconocimiento como Centro Riojano.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Medidas de apoyo y fomento a los Centros Riojanos.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Las federaciones de Centros Riojanos.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Las asociaciones riojanas que tengan como objeto mantener la relación con la Comunidad Riojana en el exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Registro de Centros Riojanos.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Consejo de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones del Consejo de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Composición del Consejo de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funcionamiento del Consejo de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Congreso de la Comunidad Riojana en el Exterior.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Convenios y acuerdos de cooperación.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tratados internacionales.",
+          "nota": "Ref. BOE-A-2005-12753 (vigencia 2005-07-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2005"
+      ]
+    },
+    "BOE-A-2005-11752": {
+      "idBoe": "BOE-A-2005-11752",
+      "titulo": "Ley 7/2005, de 8 de junio, del Consejo de Trabajo, Económico y Social de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050608",
+      "fechaPublicacion": "20050708",
+      "fechaActualizacionBoe": "20251218T210525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2005/06/08/7",
+      "indiceScript": "leyes/BOE-A-2005-11752/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Composición.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Nombramiento, mandato y cese de miembros.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos del Consejo.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Pleno.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Comisión Ejecutiva.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Las comisiones de trabajo.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones de la Presidencia.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones de las vicepresidencias.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Secretaría Ejecutiva.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen económico-financiero y contratación de bienes y servicios.",
+          "nota": "Se modifica el apartado 2 por el art. 69 de la Ley 5/2012, de 20 de marzo. Ref. BOE-A-2012-4730.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de selección y contratación de personal.",
+          "nota": "Ref. BOE-A-2005-11752 (vigencia 2005-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2005"
+      ]
+    },
+    "BOE-A-2005-11757": {
+      "idBoe": "BOE-A-2005-11757",
+      "titulo": "Ley 7/2005, de 24 de mayo, de la Función Pública de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050524",
+      "fechaPublicacion": "20050708",
+      "fechaActualizacionBoe": "20251218T210525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050630",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2005/05/24/7",
+      "indiceScript": "leyes/BOE-A-2005-11757/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 115,
+      "totalBloques": 6,
+      "articulosConHistorial": 35,
+      "modificadosUltimaPasada": 115,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se modifica el apartado 2 por la disposición final 11.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Valores éticos.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos superiores en materia de función pública.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Junta de Castilla y León.",
+          "nota": "Se modifica la letra l) del apartado 2 por la disposición final 11.2 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Consejero competente en materia de Función Pública.",
+          "nota": "Se modifica la letra k) del apartado 2 por la disposición final 11.3 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Delegación de competencias.",
+          "nota": "Se modifica el apartado 1 por la disposición final 11.4 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comunicación e Información.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Consejero competente en materia de política presupuestaria y de gasto público.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consejo de la Función Pública.",
+          "nota": "Se modifica el apartado 4 por el art. 2.1 de la Ley 5/2014, de 11 de septiembre. Ref. BOE-A-2014-9959",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Comisión Regional de la Función Pública.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Personal al servicio de la Administración de Castilla y León.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Personal funcionario.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Personal interino.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Personal eventual.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Personal laboral.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Objeto de la planificación de recursos humanos.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Planes de Empleo.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Oferta de Empleo Público.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estructura de la organización.",
+          "nota": "Se modifica por el art. único.1 del Decreto-ley 3/2020, de 18 de junio. Ref. BOCL-h-2020-90233",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Plantilla.",
+          "nota": "Se modifica por la disposición final 11.6 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Relaciones de puestos de trabajo",
+          "nota": "Se modifica por el art. único.2 del Decreto-ley 3/2020, de 18 de junio. Ref. BOCL-h-2020-90233",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Tramitación y aprobación de las relaciones de puestos de trabajo.",
+          "nota": "Se modifica por el art. único.3 del Decreto-ley 3/2020, de 18 de junio. Ref. BOCL-h-2020-90233",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Puestos de carácter directivo.",
+          "nota": "Ref. BOE-A-2005-11757 (vigencia 2005-06-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2005"
+      ]
+    },
+    "BOE-A-2005-11758": {
+      "idBoe": "BOE-A-2005-11758",
+      "titulo": "Ley 8/2005, de 10 de junio, de la Viña y del Vino de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050610",
+      "fechaPublicacion": "20050708",
+      "fechaActualizacionBoe": "20251218T210525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050706",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2005/06/10/8",
+      "indiceScript": "leyes/BOE-A-2005-11758/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 56,
+      "totalBloques": 6,
+      "articulosConHistorial": 31,
+      "modificadosUltimaPasada": 56,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Promoción.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Regulación del potencial vitícola.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Registro Vitícola de Castilla y León.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Riego del viñedo en los v.c.p.r.d.",
+          "nota": "Se deroga por la disposición derogatoria única.a) de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Arranque de viñedos.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reserva Regional de Castilla y León.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Variedades de vid en Castilla y León.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Declaraciones de cosecha.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Principios generales.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Niveles del sistema.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Superposición de niveles.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Protección de nombres geográficos y uso de nombres y marcas comerciales.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Vinos de la Tierra de Castilla y León.",
+          "nota": "Se modifica la letra b) por la disposición final 1.3 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vinos de calidad con indicación geográfica.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vinos con denominación de origen.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Vinos con denominación de origen calificada.",
+          "nota": "Ref. BOE-A-2005-11758 (vigencia 2005-07-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vinos de pagos.",
+          "nota": "Se modifican los apartados 5 y 8 se añade el 9 por la disposición final 12.1 a 3 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Solicitudes de reconocimiento y procedimiento de oposición.",
+          "nota": "Se modifica por la disposición final 1.5 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Extinción del reconocimiento de una Denominación de Origen Protegida.",
+          "nota": "Se modifica por la disposición final 1.5 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tramitación.",
+          "nota": "Se deja sin contenido por la disposición final 1.5 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Resolución.",
+          "nota": "Se deja sin contenido por la disposición final 1.5 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Extinción del reconocimiento del nivel de protección.",
+          "nota": "Se deja sin contenido por la disposición final 1.5 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Denominación y ámbito.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.6 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Naturaleza y régimen jurídico.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1.7 de la Ley 1/2014, de 19 de marzo. Ref. BOE-A-2014-3562#dfprimera.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2005"
+      ]
+    },
+    "BOE-A-2005-11281": {
+      "idBoe": "BOE-A-2005-11281",
+      "titulo": "Ley 10/2005, de 31 de mayo, de Fundaciones de la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050531",
+      "fechaPublicacion": "20050701",
+      "fechaActualizacionBoe": "20251218T210523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050917",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2005/05/31/10",
+      "indiceScript": "leyes/BOE-A-2005-11281/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 57,
+      "totalBloques": 10,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 57,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico de las fundaciones.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines y beneficiarios.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Denominación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Domicilio.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Fundaciones extranjeras.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Capacidad para fundar.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modalidades de constitución.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Acto fundacional mortis causa.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Escritura pública de constitución.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Estatutos de la fundación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fundaciones en proceso de formación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Dotación de la fundación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Patronato de la fundación.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición del Patronato.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cargos.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Aceptación del cargo de patrono.",
+          "nota": "Se modifica el apartado 1 por el art. 268.1 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Gratuidad del cargo de patrono.",
+          "nota": "Se modifica el apartado 2 por el art. 10.1 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a1-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Delegación de facultades y apoderamientos.",
+          "nota": "Se añade el apartado 4 por el art. 268.2 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Gerencia.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Adopción de acuerdos.",
+          "nota": "Se modifica por el art. 10.3 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a1-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actas.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Obligaciones de los patronos.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Responsabilidad de los patronos.",
+          "nota": "Ref. BOE-A-2005-11281 (vigencia 2005-09-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2005"
+      ]
+    },
+    "BOE-A-2005-11039": {
+      "idBoe": "BOE-A-2005-11039",
+      "titulo": "Ley 1/2005, de 27 de mayo, por la que se establece la aplicación al municipio de Elche del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050527",
+      "fechaPublicacion": "20050629",
+      "fechaActualizacionBoe": "20251218T210521Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/05/27/1",
+      "indiceScript": "leyes/BOE-A-2005-11039/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2005-11039 (vigencia 2005-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2005"
+      ]
+    },
+    "BOE-A-2005-11040": {
+      "idBoe": "BOE-A-2005-11040",
+      "titulo": "Ley 2/2005, de 27 de mayo, de Ordenación del sector vitivinícola de la Comunidad Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050527",
+      "fechaPublicacion": "20050629",
+      "fechaActualizacionBoe": "20251218T210521Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050603",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2005/05/27/2",
+      "indiceScript": "leyes/BOE-A-2005-11040/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 69,
+      "totalBloques": 5,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 69,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de la actuación pública en la ordenación vitivinícola.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Objetivos de la ordenación vitícola.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Superficie vitícola y potencial de producción.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plantaciones de vides.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derechos de nueva plantación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Autorización de la plantación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de replantación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Transferencia de derechos de replantación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Autorización de la replantación.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La reposición de marras.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Reserva autonómica de derechos de plantación de viñedo.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Plantaciones ilegales y obligación de arranque.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Regularización de superficies de viñedo y destino de sus producciones.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reestructuración y reconversión de viñedos.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de las variedades de vid y competencia.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Las plantas de vid.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Cultivo de la vid.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Declaración de origen y destino de la uva.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Registro vitícola.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Registro de Derechos de Replantación de Viñedo.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivos de la ordenación vinícola.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Elaboración.",
+          "nota": "Ref. BOE-A-2005-11040 (vigencia 2005-06-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2005"
+      ]
+    },
+    "BOE-A-2005-10459": {
+      "idBoe": "BOE-A-2005-10459",
+      "titulo": "Ley 5/2005, de 1 de junio, de los sistemas de protección de la calidad agroalimentaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20050601",
+      "fechaPublicacion": "20050621",
+      "fechaActualizacionBoe": "20251218T210515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050608",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2005/06/01/5",
+      "indiceScript": "leyes/BOE-A-2005-10459/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 5,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifican los apartados c) y d) por el art. 50.1 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Los sistemas de protección de la calidad agroalimentaria en La Rioja.",
+          "nota": "Se modifican los apartados 1 y 2 por el art. 50.2 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios rectores.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Estructuración y funcionamiento de los sistemas.",
+          "nota": "Se modifican los apartados 1.h) y 2.a) por el art. 50.3 y 4 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Órganos de gestión: fines y funciones.",
+          "nota": "Se añade el apartado 5, por el art. 41 de la Ley 6/2007, de 21 de diciembre. Ref. BOE-A-2008-906",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Entidades de Control y/o Certificación.",
+          "nota": "Se modifica el apartado 2 por el art. 50.5 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Atribución de competencias.",
+          "nota": "Se modifica el apartado 1 por el art. 50.6 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Consejo Riojano de Calidad Agroalimentaria.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Registro de órganos de gestión de figuras de calidad agroalimentaria.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los Registros de marcas colectivas.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Registro de entidades externas de control y/o certificación.",
+          "nota": "Se modifica por el art. 50.7 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Superior Inspección.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control por las Entidades Externas.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Obligaciones de los operadores.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El Autocontrol.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones administrativas.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tipificación de infracciones.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Concurrencia de infracciones.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Efectos de las sanciones.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prescripción.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Actas de control y toma de muestras.",
+          "nota": "Ref. BOE-A-2005-10459 (vigencia 2005-06-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2005"
       ]
     }
   }

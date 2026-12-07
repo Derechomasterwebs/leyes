@@ -9367,6 +9367,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-28",
       "Artículo 28. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisiones de la Junta Rectora."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de Representaciones."
     ]
   ],
   "naviero": [
@@ -17623,6 +17635,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
     ]
   ],
   "natividad": [
@@ -28611,6 +28629,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-100",
       "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "narraran": [
@@ -30245,6 +30275,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "naranja": [
@@ -31789,6 +31831,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-67",
       "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "naturalezas": [
@@ -32997,6 +33051,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios relativos a los bienes y derecho"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-127",
+      "Artículo 127. Gestión patrimonial de los edificios admi"
     ]
   ],
   "nal": [
@@ -34157,6 +34217,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-60",
       "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "naturalesoalaexistencia": [
@@ -34543,6 +34615,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-49",
       "Artículo 49. Actividades y usos prohibidos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-148",
+      "Artículo 148. Medidas cautelares."
     ]
   ],
   "nale": [

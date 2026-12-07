@@ -16945,6 +16945,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Funcionamiento."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "gratificaciones": [
@@ -19883,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-87",
       "Artículo 87. Importe de las multas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-131",
+      "Artículo 131. Tipificación y clasificación."
     ]
   ],
   "gravedad": [
@@ -21405,6 +21417,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-139",
       "Artículo 139. Sanciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-104",
+      "Artículo 104. Reincidencia."
     ]
   ],
   "graduaran": [
@@ -22289,6 +22307,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-49",
+      "Artículo 49. Cuantía de las sanciones."
     ]
   ],
   "grandes": [
@@ -25419,6 +25443,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición y objetivo de su reconocimiento"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "granel": [
@@ -28777,6 +28807,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-35",
+      "Artículo 35. Titularidad y uso de los niveles de calida"
     ]
   ],
   "gratuitos": [
@@ -30269,6 +30305,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "gratuitamente": [
@@ -31509,6 +31551,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores públicos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-54",
+      "Artículo 54. Obligaciones de los titulares de la licenc"
     ]
   ],
   "gravados": [
@@ -37691,6 +37745,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-52",
       "Artículo 52. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "grabado": [
@@ -37975,6 +38041,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "graduandose": [
@@ -38759,6 +38831,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Límites a la disposición de los derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-47",
+      "Artículo 47. Régimen de disponibilidad de los bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "gravimetrica": [
@@ -40361,6 +40445,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-76",
       "Artículo 76. Cuantía de las sanciones de caza e inhabil"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-16",
+      "Artículo 16. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-43",
+      "Artículo 43. Transporte."
     ]
   ],
   "gravan": [
@@ -41843,6 +41945,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Del sector de las artes gráficas y reproduc"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal funcionario."
     ]
   ],
   "grande": [
@@ -42707,6 +42815,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-27",
       "Artículo 27. Finalidad del depósito legal."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "granada": [
@@ -49565,6 +49679,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-58",
       "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "gross": [
@@ -49941,6 +50067,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
     ]
   ],
   "graduable": [
@@ -56313,6 +56445,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-142",
+      "Artículo 142. Prescripción de infracciones."
     ]
   ],
   "granulosus": [

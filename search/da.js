@@ -16335,6 +16335,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
     ]
   ],
   "dacion": [
@@ -16895,6 +16901,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-65",
       "Artículo 65. Procedimiento para la desafectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "danosa": [
@@ -17291,6 +17303,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "danar": [
@@ -18079,6 +18097,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "danando": [
@@ -21481,6 +21505,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "daten": [
@@ -22753,6 +22783,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-134",
       "Artículo 134. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "dakar": [
@@ -23809,6 +23845,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "datacion": [
@@ -24087,6 +24135,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-16",
       "Artículo 16. Licencias municipales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-39",
+      "Artículo 39. Naturaleza."
     ]
   ],
   "davinci": [
@@ -24331,6 +24385,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "dardos": [

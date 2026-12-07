@@ -5631,6 +5631,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios aplicables a las universidades p"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-49",
+      "Artículo 49. Fomento del conocimiento y de la investiga"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización del comienzo de actividades."
     ]
   ],
   "ignorancia": [
@@ -6595,6 +6619,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title3",
+      "art-35",
+      "Artículo 35. Órgano unipersonal."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-80",
+      "Artículo 80. Plan de inspección."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios básicos de actuación."
     ]
   ],
   "igc": [

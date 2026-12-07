@@ -4841,6 +4841,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-131",
       "Artículo 131. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
     ]
   ],
   "erupciones": [
@@ -5779,6 +5785,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-51",
       "Artículo 51. Responsabilidad por la comisión de infracc"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "eruptivos": [

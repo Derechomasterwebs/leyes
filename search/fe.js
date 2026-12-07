@@ -583,6 +583,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-18",
       "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-16",
+      "Artículo 16. Efectos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-31",
+      "Artículo 31. Inspección en materia de artesanía."
     ]
   ],
   "ferroviarias": [
@@ -4925,6 +4943,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Juego responsable."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title3",
+      "art-35",
+      "Artículo 35. Órgano unipersonal."
     ]
   ],
   "fermentacion": [
@@ -5317,6 +5341,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "febrero": [
@@ -18489,6 +18531,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fedatario": [
@@ -24509,6 +24557,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-57",
       "Artículo 57. Celadores privados de caza y celadores fed"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del artículo 92."
     ]
   ],
   "federada": [
@@ -28017,6 +28071,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "ferreas": [
@@ -28355,6 +28421,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-23",
+      "Artículo 23. Zonas de seguridad en los cotos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-29",
+      "Artículo 29. Cruce de las vías pecuarias por una vía pú"
     ]
   ],
   "ferrea": [
@@ -38669,6 +38747,134 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "festa": [
+    [
+      "BOE-A-2006-2783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Patronato del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la Junta Rectora del Patronato"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones del presidente o presidenta e"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-19",
+      "Artículo 19. Portaestandarte y personalidades electas."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-25",
+      "Artículo 25. Maestro de ceremonias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-27",
+      "Artículo 27. Organista."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-42",
+      "Artículo 42. Régimen general."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-44",
+      "Artículo 44. Apoyo presupuestario."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-45",
+      "Artículo 45. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-49",
+      "Artículo 49. Fomento del conocimiento y de la investiga"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-52",
+      "Artículo 52. Salvaguarda y promoción de la lengua."
     ]
   ]
 };

@@ -5941,6 +5941,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
     ]
   ],
   "libremente": [
@@ -21945,6 +21957,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación de los servicios."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-29",
+      "Artículo 29. Cruce de las vías pecuarias por una vía pú"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-36",
+      "Artículo 36. Plantaciones lineales."
     ]
   ],
   "liderazgo": [
@@ -31923,6 +31947,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-22",
       "Artículo 22. Letrados habilitados."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-4",
+      "Artículo 4. La Dirección de los Servicios Jurídicos."
     ]
   ],
   "limiten": [
@@ -36707,6 +36737,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-71",
       "Artículo 71. Retirada, devolución de armas y prohibició"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "liquidar": [
@@ -48223,6 +48259,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-29",
+      "Artículo 29. Cese del Consejo de Gobierno y sus efectos"
     ]
   ],
   "licitacion": [
@@ -53239,6 +53281,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Fin y funciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-88",
+      "Artículo 88. Consejo Rector: Funciones."
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-8",
+      "Artículo 8. Encomiendas de gestión a las empresas públi"
     ]
   ],
   "licitadores": [
@@ -55081,6 +55135,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-110",
       "Artículo 110. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "licitadoras": [
@@ -55515,6 +55575,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación de los servicios."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de adjudicación. Pliego de c"
     ]
   ],
   "licite": [
@@ -56863,6 +56929,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusulas sociales en la contratación públi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "liberatorios": [
@@ -64587,6 +64659,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "literatura": [
@@ -65727,6 +65805,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-36",
+      "Artículo 36. Aprobación y presentación de cuentas."
     ]
   ],
   "limitrofe": [
@@ -68011,6 +68095,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-68",
       "Artículo 68. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-27",
+      "Artículo 27. De la asistencia a las sesiones."
     ]
   ],
   "litigar": [
@@ -68133,6 +68223,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-26",
+      "Artículo 26. Derecho a la asistencia jurídica gratuita."
     ]
   ],
   "litigioso": [
@@ -68267,6 +68363,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-66",
       "Artículo 66. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "litispendencia": [
@@ -70101,6 +70203,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
     ]
   ],
   "librara": [
@@ -70589,6 +70697,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-38",
       "Artículo 38. Del Presidente y el Secretario."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-28",
+      "Artículo 28. De las actas del Consejo de Gobierno y la "
     ]
   ],
   "liquidas": [
@@ -76175,6 +76289,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "licenciatura": [
@@ -76861,6 +76987,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-48",
+      "Artículo 48. Reserva de titularidad."
     ]
   ],
   "liquidan": [
@@ -79295,6 +79427,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-66",
       "Artículo 66. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "librador": [
@@ -80747,6 +80885,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-77",
       "Artículo 77. Régimen de presupuesto anual."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "liberalizadoras": [
@@ -82403,6 +82547,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-23",
+      "Artículo 23. Relaciones de puestos de trabajo"
     ]
   ],
   "limito": [
@@ -89667,6 +89817,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución y fines."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos de la fundación."
     ]
   ],
   "libranza": [
@@ -94851,6 +95007,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-156",
       "Artículo 156. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento sancionador y competencia."
     ]
   ],
   "licenciatarios": [
@@ -94961,6 +95123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-9-5",
       "Artículo 9.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-14",
+      "Artículo 14. Modo de Gestión."
     ]
   ],
   "lineamientos": [
@@ -95595,6 +95763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-31",
+      "Artículo 31. La financiación de la prestación del servi"
     ]
   ],
   "liberarlos": [
@@ -96461,6 +96635,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-30",
       "Artículo 30. Derechos públicos de adquisición preferent"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "lisimetricas": [
@@ -99947,6 +100127,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
     ]
   ],
   "lietor": [
@@ -100499,6 +100691,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "liturgico": [
@@ -100519,6 +100717,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Colaboración con la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-32",
+      "Artículo 32. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
     ]
   ],
   "lios": [
@@ -100535,6 +100745,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25. Titulares."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "licas": [
@@ -101183,6 +101399,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "liquidasen": [
@@ -101509,6 +101731,46 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "liturgicas": [
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ]
+  ],
+  "liturgica": [
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ]
+  ],
+  "limi": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ]
+  ],
+  "lizado": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-93",
+      "Artículo 93. Condiciones de la concesión."
+    ]
+  ],
+  "lizadas": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ]
 };

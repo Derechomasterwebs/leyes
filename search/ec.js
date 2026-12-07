@@ -8947,6 +8947,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-28",
+      "Artículo 28. Antigüedad y renovación de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-31",
+      "Artículo 31. Combustibles menos contaminantes. Eco-taxi"
     ]
   ],
   "ecologicas": [

@@ -6031,6 +6031,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-172",
       "Artículo 172. Sanciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-143",
+      "Artículo 143. Sanciones."
     ]
   ],
   "bellas": [
@@ -7963,6 +7969,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
     ]
   ],
   "becas": [
@@ -12643,6 +12655,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-156",
       "Artículo 156. Reglas comunes para la clasificación de i"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "beneficencia": [
@@ -13767,6 +13785,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Concepto de especialidad tradicional garan"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-70",
+      "Artículo 70. Reserva de espacio público de comunicación"
     ]
   ],
   "becada": [
@@ -13805,6 +13829,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "beneficiar": [
@@ -14371,6 +14401,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "benefician": [
@@ -14935,6 +14977,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "beneficiados": [
@@ -17985,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-52",
       "Artículo 52. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -19843,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-135",
+      "Artículo 135. Subordinación de los actos de adquisición"
     ]
   ],
   "benageber": [
@@ -22599,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "berdintasunerako": [

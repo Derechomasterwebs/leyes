@@ -9517,6 +9517,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "anteriormente": [
@@ -14719,6 +14725,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Registro de Personal."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-23",
+      "Artículo 23. Vehículos adaptados para transportar usuar"
     ]
   ],
   "anulacion": [
@@ -26553,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-222",
       "Artículo 222. Llevanza de la contabilidad."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "anotadas": [
@@ -27011,6 +27029,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-96",
       "Artículo 96. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites de las instrucciones previas."
     ]
   ],
   "anuncio": [
@@ -37127,6 +37151,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "analogica": [
@@ -39957,6 +39993,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-31",
       "Artículo 31. Propuesta del comité técnico."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "analogas": [
@@ -51685,6 +51727,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-65",
       "Artículo 65. Régimen de vacaciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-58",
+      "Artículo 58. Vacaciones retribuidas."
     ]
   ],
   "anonimas": [
@@ -52931,6 +52979,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-110",
       "Artículo 110. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal interino."
     ]
   ],
   "anticipo": [
@@ -55151,6 +55205,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Expropiación, autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-17",
+      "Artículo 17. Clasificación."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción de infracciones y sanciones."
     ]
   ],
   "anotaciones": [
@@ -58029,6 +58107,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimientos especiales de revisión."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-33",
+      "Artículo 33. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
     ]
   ],
   "anormalmente": [
@@ -60613,6 +60715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
     ]
   ],
   "anormales": [
@@ -63891,6 +63999,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de los ciudadanos y autoridad"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-25",
+      "Artículo 25. Información y orientación jurídica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-33",
+      "Artículo 33. Utilización de la historia clínica."
     ]
   ],
   "anualizado": [
@@ -67495,6 +67615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "anadidos": [
@@ -68835,6 +68961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "anadira": [
@@ -72315,6 +72447,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-77",
       "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "antiguos": [
@@ -73133,6 +73271,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-33",
+      "Artículo 33. Antiguos cantores."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "andalucia": [
@@ -78225,6 +78375,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuación pública en materia de gestión de "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "ancianidad": [
@@ -79569,6 +79725,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-30",
       "Artículo 30. Plan general de ordenación piscícola de La"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas en el ámbito sanitario."
     ]
   ],
   "anticipen": [
@@ -82431,6 +82593,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-105",
       "Artículo 105. Cobertura de riesgos para personas física"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ],
   "anatomica": [
@@ -84981,6 +85149,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenidos de los planes técnicos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-111",
+      "Artículo 111. Competencias del Gobierno."
     ]
   ],
   "andamios": [
@@ -87947,6 +88127,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
     ]
   ],
   "anteceden": [
@@ -89231,6 +89417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-57",
       "Artículo 57. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "anexas": [
@@ -89605,6 +89797,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "antivertido": [
@@ -90627,6 +90825,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-41",
       "Artículo 41. Anillado de aves y marcado de animales sil"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "anadidas": [
@@ -91615,6 +91819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones y medidas provisionales."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "anestesia": [
@@ -91779,6 +91989,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "analizandolos": [
@@ -92465,6 +92681,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "antropologico": [
@@ -93081,6 +93303,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-37",
+      "Artículo 37. Subvenciones en materia de telecomunicacio"
     ]
   ],
   "anilla": [
@@ -93419,6 +93647,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "antidiscriminatorio": [
@@ -98055,6 +98289,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-40",
       "Artículo 40. Hojas de reclamaciones y denuncias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "anada": [
@@ -98177,6 +98417,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-35",
       "Artículo 35. Finalidad y funciones de los consejos regu"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-26",
+      "Artículo 26. Fines y funciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalidad y funciones del órgano de gestió"
     ]
   ],
   "anonimos": [
@@ -98779,6 +99031,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
     ]
   ],
   "anuncian": [
@@ -99209,6 +99467,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "anticiclicos": [
@@ -102531,6 +102795,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "anfibios": [
@@ -103787,6 +104057,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-41",
       "Artículo 41. Anillamiento y marcado de especies cinegét"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "anualizada": [
@@ -107143,6 +107419,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "analgesicos": [
@@ -109325,6 +109607,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-11",
       "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "anisette": [
@@ -110535,6 +110823,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-16",
+      "Artículo 16. Caracterización de cada nivel de protecció"
     ]
   ],
   "antenupciales": [
@@ -113089,6 +113383,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. El pleno."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Ejecutiva."
     ]
   ],
   "antivibratorios": [

@@ -12609,6 +12609,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-161",
       "Artículo 161. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title1",
+      "art-5",
+      "Artículo 5. Exclusiones."
     ]
   ],
   "efectuara": [
@@ -26529,6 +26535,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-22",
       "Artículo 22. Clasificación de las aguas por su régimen "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
     ]
   ],
   "efectuarlas": [
@@ -29187,6 +29199,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "articulo-decimoseptimo-beneficios-fiscales-aplicables-a-gali",
       "Artículo decimoséptimo. Beneficios fiscales aplicables "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
     ]
   ],
   "efigie": [

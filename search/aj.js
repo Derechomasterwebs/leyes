@@ -17337,6 +17337,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal laboral temporal."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral."
     ]
   ],
   "ajustamiento": [

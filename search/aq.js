@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-137",
+      "Artículo 137. Actuaciones de Colaboración."
     ]
   ],
   "aquitania": [

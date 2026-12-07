@@ -1613,6 +1613,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-36",
+      "Artículo 36. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-48",
+      "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-128",
+      "Artículo 128. Órganos de Coordinación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento sancionador y competencia."
     ]
   ],
   "rios": [
@@ -6001,6 +6049,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-128",
       "Artículo 128. El reglamento de organización y funcionam"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title3",
+      "art-20",
+      "Artículo 20. Competencias de la Administración de la Co"
     ]
   ],
   "ritmo": [
@@ -6591,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-29",
       "Artículo 29. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "rigen": [
@@ -11791,6 +11851,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones entre la Administración de la Co"
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato de concesión de obras públicas."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-5",
+      "Artículo 5. Entrega de infraestructuras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "rigiendo": [
@@ -16607,6 +16703,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-35",
       "Artículo 35. Efectos."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "rinv": [
@@ -20881,6 +20983,120 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-17",
       "Artículo 17. Control de eficacia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-114",
+      "Artículo 114. Cesiones gratuitas de derechos de superfi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Gobierno de La Rioja en relac"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-5",
+      "Artículo 5. Los riojanos residentes en el extranjero."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras prestaciones de los riojanos resident"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones a favor de las personas física"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-11",
+      "Artículo 11. Reconocimiento de los Centros Riojanos."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos derivados del reconocimiento como"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas del reconocimiento "
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas de apoyo y fomento a los Centros R"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-15",
+      "Artículo 15. Las federaciones de Centros Riojanos."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-17",
+      "Artículo 17. El Registro de Centros Riojanos."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo de la Comunidad Rioj"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-20",
+      "Artículo 20. Composición del Consejo de la Comunidad Ri"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-22",
+      "Artículo 22. Congreso de la Comunidad Riojana en el Ext"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title5",
+      "art-24",
+      "Artículo 24. Tratados internacionales."
     ]
   ],
   "riojanas": [
@@ -21525,6 +21741,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos derivados del reconocimiento como"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas del reconocimiento "
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-16",
+      "Artículo 16. Las asociaciones riojanas que tengan como "
     ]
   ],
   "riojana": [
@@ -22175,6 +22409,138 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-73",
       "Artículo 73. Sociedades de pescadores."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-114",
+      "Artículo 114. Cesiones gratuitas de derechos de superfi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Gobierno de La Rioja en relac"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-3",
+      "Artículo 3. El Foro Virtual de la Comunidad Riojana en "
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-5",
+      "Artículo 5. Los riojanos residentes en el extranjero."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras prestaciones de los riojanos resident"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos reconocidos a las personas físicas"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones a favor de las personas física"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos derivados del reconocimiento como"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones derivadas del reconocimiento "
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-16",
+      "Artículo 16. Las asociaciones riojanas que tengan como "
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-18",
+      "Artículo 18. El Consejo de la Comunidad Riojana en el E"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-19",
+      "Artículo 19. Funciones del Consejo de la Comunidad Rioj"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-20",
+      "Artículo 20. Composición del Consejo de la Comunidad Ri"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-21",
+      "Artículo 21. Funcionamiento del Consejo de la Comunidad"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title4",
+      "art-22",
+      "Artículo 22. Congreso de la Comunidad Riojana en el Ext"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title5",
+      "art-23",
+      "Artículo 23. Convenios y acuerdos de cooperación."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title5",
+      "art-24",
+      "Artículo 24. Tratados internacionales."
     ]
   ],
   "riojano": [
@@ -23409,6 +23775,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-19",
       "Artículo 19. Atribuciones."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "rigidizadas": [
@@ -23581,6 +23953,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-47",
       "Artículo 47. Deberes y derechos en suelo no urbanizable"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-2",
+      "Artículo 2. Operaciones de constitución de la nueva Soc"
     ]
   ],
   "rior": [
@@ -23601,6 +23979,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-37",
       "Artículo 37. Remisión al Parlamento de Cantabria."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "ribamontan": [
@@ -23867,6 +24251,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
     ]
   ],
   "rizacion": [
@@ -24483,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "riubregos": [
@@ -24539,6 +24935,52 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ]
+  ],
+  "risdiccion": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-35",
+      "Artículo 35. Normas generales aplicables a las potestad"
+    ]
+  ],
+  "riormente": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
+    ]
+  ],
+  "rianuales": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-64",
+      "Artículo 64. Contratos mixtos."
+    ]
+  ],
+  "rimentado": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ]
+  ],
+  "rial": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ]
 };

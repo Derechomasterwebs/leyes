@@ -8861,6 +8861,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-180",
       "Artículo 180."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-17",
+      "Artículo 17. La expresión anticipada de voluntades."
     ]
   ],
   "donaciones": [
@@ -24671,6 +24683,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-24",
       "Artículo 24. Declaración de los sábados como días inháb"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
     ]
   ],
   "domingo": [
@@ -29587,6 +29605,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "domestico": [
@@ -31223,6 +31247,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title4",
+      "art-10",
+      "Artículo 10. Unidad de doctrina y jerarquía. Instruccio"
+    ],
+    [
+      "BOE-A-2005-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. El interés casacional."
     ]
   ],
   "documentales": [
@@ -36201,6 +36237,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-45",
       "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-9",
+      "Artículo 9. Investigación domiciliaria."
     ]
   ],
   "domiciliada": [
@@ -41947,6 +41989,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
     ]
   ],
   "documentada": [
@@ -44249,6 +44297,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "donativos": [
@@ -44953,6 +45007,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-33",
+      "Artículo 33. Recursos económicos de los órganos de gest"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-14",
+      "Artículo 14. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-38",
+      "Artículo 38. Destino de ingresos."
     ]
   ],
   "documenten": [
@@ -50395,6 +50467,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
     ]
   ],
   "dopaje": [
@@ -54513,6 +54591,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-180",
       "Artículo 180."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-9",
+      "Artículo 9. Reducción en las adquisiciones lucrativas «"
     ]
   ],
   "donativo": [
@@ -55743,6 +55827,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-95",
       "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "dominicales": [
@@ -56027,6 +56117,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias de las entidades instituciona"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-75",
+      "Artículo 75. Mutación demanial interna."
     ]
   ],
   "documentes": [
@@ -62853,6 +62955,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title8",
+      "art-52",
+      "Artículo 52. Régimen jurídico de los actos del Registro"
     ]
   ],
   "dorado": [
@@ -63173,6 +63281,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Redes públicas de distribución."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-68",
+      "Artículo 68. Medicamentos veterinarios no sujetos a pre"
     ]
   ],
   "docup": [
@@ -64427,6 +64541,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-28",
       "Artículo 28. Plazo de conservación de las muestras."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "domain": [
@@ -65365,6 +65485,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-33",
       "Artículo 33. Los órganos de gestión."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-33",
+      "Artículo 33. Recursos económicos de los órganos de gest"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones del órgano de control de natural"
     ]
   ],
   "doctorales": [
@@ -65771,6 +65903,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "dorso": [
@@ -67931,6 +68069,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-26",
       "Artículo 26. Servicio de atención psicológica a hombres"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-8",
+      "Artículo 8. Prestaciones a favor de las personas física"
     ]
   ],
   "domesticadas": [
@@ -69497,6 +69641,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-8",
+      "Artículo 8. Especies cinegéticas."
     ]
   ],
   "donar": [
@@ -69889,6 +70039,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "donarse": [
@@ -70177,6 +70333,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-192",
       "Artículo 192. Actos sujetos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-101",
+      "Artículo 101. Reserva demanial."
     ]
   ],
   "dodro": [
@@ -71927,6 +72089,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Titulares."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "doppler": [
@@ -72027,6 +72195,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-139",
       "Artículo 139. Protección de documentos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "dous": [

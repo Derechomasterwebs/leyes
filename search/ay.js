@@ -3019,6 +3019,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-48",
       "Artículo 48. El cazador y el personal auxiliar."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-34",
+      "Artículo 34. Clases."
     ]
   ],
   "ayudar": [
@@ -5461,6 +5467,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-42",
       "Artículo 42. Régimen de funcionamiento del botiquín far"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayudantes del maestro de Capella."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos y Escalas de Administración Especi"
     ]
   ],
   "ayudarse": [
@@ -5563,6 +5593,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-49",
       "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-4",
+      "Artículo 4. Derecho a la información asistencial."
     ]
   ],
   "ayuden": [
@@ -6625,6 +6661,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "ayudarles": [

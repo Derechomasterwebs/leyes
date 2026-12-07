@@ -13337,6 +13337,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "salido": [
@@ -22327,6 +22339,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-140",
+      "Artículo 140. Calificación de las infracciones."
     ]
   ],
   "sala": [
@@ -25305,6 +25329,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-8",
+      "Artículo 8. Especies cinegéticas."
     ]
   ],
   "sanitaria": [
@@ -48211,6 +48241,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-52",
       "Artículo 52. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación de los Estatutos."
     ]
   ],
   "satisface": [
@@ -51501,6 +51537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "sake": [
@@ -53827,6 +53869,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-247",
       "Artículo 247."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-41",
+      "Artículo 41. De la forma de suministrar la información."
     ]
   ],
   "sano": [
@@ -53937,6 +53985,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "santa": [
@@ -54767,6 +54821,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios aplicables a las universidades p"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-32",
+      "Artículo 32. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
     ]
   ],
   "salvoconductos": [
@@ -57019,6 +57097,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Declaración de los sábados como días inháb"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-49",
+      "Artículo 49. Horario mínimo."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-58",
+      "Artículo 58. Vacaciones retribuidas."
     ]
   ],
   "sancione": [
@@ -58009,6 +58099,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-17",
       "Artículo 17. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-89",
+      "Artículo 89. Pluralismo e información ciudadana."
     ]
   ],
   "salvaguardia": [
@@ -60417,6 +60513,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-81",
+      "Artículo 81. El personal de inspección."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-58",
+      "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-51",
+      "Artículo 51. Infracciones y sanciones específicas de la"
     ]
   ],
   "salvado": [
@@ -63797,6 +63917,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-64",
       "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "sad": [
@@ -65317,6 +65443,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title2",
+      "art-12",
+      "Artículo 12. Composición."
     ]
   ],
   "santidad": [
@@ -66239,6 +66371,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -66451,6 +66589,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "sanciona": [
@@ -66621,6 +66765,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-49",
       "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-131",
+      "Artículo 131. Tipificación y clasificación."
     ]
   ],
   "sabe": [
@@ -68451,6 +68601,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50",
       "Artículo 50. Sanciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2000."
     ]
   ],
   "sanos": [
@@ -68789,6 +68945,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-70",
       "Artículo 70. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "sanas": [
@@ -71855,6 +72017,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24",
       "Artículo 24. Convenios de colaboración con entidades de"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-41",
+      "Artículo 41. Subvenciones para la formalización del ava"
     ]
   ],
   "salut": [
@@ -72937,6 +73105,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -74697,6 +74871,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "salpicaduras": [
@@ -75189,6 +75369,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Constitución, Estatutos y personalidad jurí"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-106",
+      "Artículo 106. Sanciones."
     ]
   ],
   "saliquet": [
@@ -77529,6 +77715,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
     ]
   ],
   "saludo": [
@@ -79083,6 +79275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
     ]
   ],
   "sazonadores": [
@@ -80515,6 +80713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16",
       "Artículo 16. Extinción de deudas por compensación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "safe": [
@@ -82573,6 +82777,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "satinados": [
@@ -82880,6 +83090,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     ],
     [
       "BOE-A-2022-18151",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -83499,6 +83715,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de la Estrategia Territorial de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "sados": [
@@ -83529,6 +83751,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-209",
       "Artículo 209. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "santes": [
@@ -84683,6 +84911,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "sarrollen": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
     ]
   ]
 };

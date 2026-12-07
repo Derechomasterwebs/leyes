@@ -17835,6 +17835,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-20",
       "Artículo 20. Pisos tutelados."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-16",
+      "Artículo 16. Dispositivos de acogida temporal."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-31",
+      "Artículo 31. Subvenciones destinadas a favorecer la aut"
     ]
   ],
   "turistico": [
@@ -24351,6 +24363,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-16",
       "Artículo 16. Programas de Turismos Específicos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de los vehículos."
     ]
   ],
   "turba": [
@@ -29057,6 +29075,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-52",
+      "Artículo 52. Subvenciones en materia de comercio."
     ]
   ],
   "tundido": [
@@ -30809,6 +30833,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "tutorizar": [
@@ -30869,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-130",
       "Artículo 130. Clases de sistemas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
     ]
   ],
   "turquia": [
@@ -31179,6 +31215,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "tubular": [
@@ -31671,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-561-36",
       "Artículo 561-36. Derechos de los usufructuarios."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
     ]
   ],
   "turisimo": [
@@ -32005,6 +32053,38 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Los profesores de educación física."
+    ]
+  ],
+  "tuado": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ]
+  ],
+  "tuaran": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
+    ]
+  ],
+  "tuto": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
+    ]
+  ],
+  "tudes": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
     ]
   ]
 };

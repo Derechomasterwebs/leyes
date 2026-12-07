@@ -21943,6 +21943,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-38",
       "Artículo 38. Libre designación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "ocasionar": [
@@ -28095,6 +28101,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "occitano": [
@@ -28921,6 +28939,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-86",
       "Artículo 86. Arrendamiento de inmuebles por la Administ"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-16",
+      "Artículo 16. Recuperación y restablecimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-9",
+      "Artículo 9. Investigación domiciliaria."
     ]
   ],
   "ocde": [
@@ -32383,6 +32419,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. Provisión de puestos docentes."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-5",
+      "Artículo 5. Los letrados."
     ]
   ],
   "ocuparen": [
@@ -36123,6 +36165,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-39",
       "Artículo 39. Consecuencias de la resolución."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad de las licencias de taxi."
     ]
   ],
   "ocupaba": [
@@ -39823,6 +39871,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15. Determinación de la cuantía de Renta Garan"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-25",
+      "Artículo 25. Actas de control y toma de muestras."
     ]
   ],
   "ocupandose": [
@@ -41423,6 +41477,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-132",
       "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitudes de reconocimiento y procedimie"
     ]
   ],
   "oculto": [
@@ -41927,6 +41987,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejero competente en materia de Funci"
     ]
   ],
   "oca": [
@@ -42933,6 +42999,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "ocu": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-81",
+      "Artículo 81. Uso privativo."
     ]
   ]
 };

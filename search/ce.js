@@ -601,6 +601,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title3",
+      "art-7",
+      "Artículo 7. Modificación parcial de la Ley 3/2001, de 2"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "ceuta": [
@@ -19837,6 +19849,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-33",
+      "Artículo 33. Concurso de nueva adjudicación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-43",
+      "Artículo 43. Supuestos de cierre provisional."
     ]
   ],
   "certificara": [
@@ -20421,6 +20445,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Reglas de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-16",
+      "Artículo 16. Secretario o secretaria."
     ]
   ],
   "certificar": [
@@ -28161,6 +28191,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "celeridad": [
@@ -34297,6 +34333,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección, duración y separación del cargo."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-36",
+      "Artículo 36. Nombramiento, cese y régimen de suplencias"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-37",
+      "Artículo 37. Atribuciones como miembros del Consejo de "
     ]
   ],
   "cerradas": [
@@ -37725,6 +37773,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-64",
+      "Artículo 64. Definición y composición."
     ]
   ],
   "cesado": [
@@ -43349,6 +43403,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-20",
+      "Artículo 20. Efectos del cese."
     ]
   ],
   "cesa": [
@@ -48477,6 +48537,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
     ]
   ],
   "certificarse": [
@@ -51875,6 +51941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-169",
       "Artículo 169. Funciones del Tesoro."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "celebro": [
@@ -52581,6 +52653,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "cedulas": [
@@ -56835,6 +56913,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Reparación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de Representaciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-25",
+      "Artículo 25. Maestro de ceremonias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-26",
+      "Artículo 26. Maestro de ceremonias suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los cargos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-30",
+      "Artículo 30. Duración de los cargos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección de los derechos de los artistas"
     ]
   ],
   "cementerios": [
@@ -59119,6 +59239,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "cedan": [
@@ -68225,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición del Consejo, y nombramiento y c"
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-4",
+      "Artículo 4. Nombramiento, mandato y cese de miembros."
     ]
   ],
   "centralizara": [
@@ -69823,6 +69961,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Convenios de colaboración con entidades col"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico de los convenios."
     ]
   ],
   "cerebrales": [
@@ -73081,6 +73225,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "cervezas": [
@@ -74251,6 +74401,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-31",
+      "Artículo 31. Zonas de caza controlada."
     ]
   ],
   "centralizado": [
@@ -75929,6 +76085,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ],
   "cerramiento": [
@@ -76853,6 +77015,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Marcas de calidad diferenciada."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificat": [
@@ -79379,6 +79547,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Clasificación de las aguas por su régimen "
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-21",
+      "Artículo 21. Módulo de población."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
     ]
   ],
   "cederlas": [
@@ -79551,6 +79731,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-44",
       "Artículo 44. Transmisión ínter vivos del derecho del ar"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "centimos": [
@@ -80371,6 +80557,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
     ]
   ],
   "centra": [
@@ -80819,6 +81029,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "centralizadamente": [
@@ -83455,6 +83683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Control de las denominaciones de origen y "
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-37",
+      "Artículo 37. Verificación del cumplimiento del pliego d"
     ]
   ],
   "centrifugacion": [
@@ -83819,6 +84053,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-53",
       "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "cerraran": [
@@ -83983,6 +84223,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen de acceso y derechos económicos po"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-30",
+      "Artículo 30. Libros-registros."
     ]
   ],
   "cestas": [
@@ -85071,6 +85317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-44",
       "Artículo 44. Análisis."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "centralmente": [
@@ -85841,6 +86093,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-46",
+      "Artículo 46. Caza con arco y caza con aves de cetrería."
     ]
   ],
   "cer": [
@@ -85885,6 +86143,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "celebraciones": [
@@ -87539,6 +87803,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-53",
       "Artículo 53. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-37",
+      "Artículo 37. Usos complementarios."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
     ]
   ],
   "cenira": [
@@ -90077,6 +90353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "certificarlos": [
@@ -92449,6 +92731,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-57",
       "Artículo 57. Celadores privados de caza y celadores fed"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del artículo 93."
     ]
   ],
   "ceacog": [
@@ -92553,6 +92841,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "cesario": [
@@ -95123,6 +95423,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "cerealistas": [
@@ -96407,6 +96719,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación de los planes. Publicación y pu"
+    ]
+  ],
+  "cepillos": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ]
+  ],
+  "cegada": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
+    ]
+  ],
+  "cess": [
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ]
 };

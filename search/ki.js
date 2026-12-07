@@ -3513,6 +3513,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-9",
       "Artículo 9. Redes públicas de distribución."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "kilotoneladas": [

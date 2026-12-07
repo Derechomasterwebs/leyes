@@ -6043,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Las redes de carreteras municipales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
     ]
   ],
   "equidad": [
@@ -11319,6 +11325,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equipamiento": [
@@ -14195,6 +14219,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-69",
       "Artículo 69. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-94",
+      "Artículo 94. Expectativa de destino."
     ]
   ],
   "equipararan": [
@@ -20447,6 +20483,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "equipan": [
@@ -23697,6 +23751,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-62",
       "Artículo 62. Información, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "equidos": [

@@ -32567,6 +32567,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-36",
       "Artículo 36. Declaración."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-26",
+      "Artículo 26. Programas de actuación conjunta."
     ]
   ],
   "civica": [
@@ -32971,6 +32977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
     ]
   ],
   "cinegeticos": [
@@ -36741,6 +36753,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-60",
+      "Artículo 60. Depósitos de medicamentos en hospitales y "
     ]
   ],
   "circulares": [
@@ -42531,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-29",
       "Artículo 29. Publicidad en televisión y televenta prohi"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "cientificos": [
@@ -47909,6 +47933,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-122",
       "Artículo 122. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-51",
+      "Artículo 51. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
     ]
   ],
   "civicos": [
@@ -48337,6 +48373,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "circuito": [
@@ -49893,6 +49935,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-30",
+      "Artículo 30. Personación de la Comunidad de Madrid en l"
     ]
   ],
   "cia": [
@@ -49967,6 +50015,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de aprobación de una Zona de"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
     ]
   ],
   "citarlos": [
@@ -51789,6 +51855,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-121",
+      "Artículo 121. Obligaciones de los prestadores de servic"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones graves."
     ]
   ],
   "circunscriban": [
@@ -51917,6 +51995,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-34",
       "Artículo 34. Ponencias de Valoración."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Jurado de Defensa de la Compe"
     ]
   ],
   "ciclista": [
@@ -53535,6 +53619,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circenses": [
@@ -57691,6 +57781,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Cooperación y colaboración entre las admini"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "circulada": [
@@ -58217,6 +58313,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title6",
+      "art-46",
+      "Artículo 46. Inicio de los servicios interurbanos de ta"
     ]
   ],
   "circunscriba": [
@@ -59563,6 +59671,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-31",
       "Artículo 31. Profesionales técnicos en los centros."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de Jurado de Defensa de la Compete"
     ]
   ],
   "cic": [
@@ -60511,6 +60625,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Los directores deportivos."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-49",
+      "Artículo 49. Leyes de bases y textos refundidos."
     ]
   ],
   "cierres": [
@@ -62221,6 +62347,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "cibelina": [
@@ -64547,6 +64679,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-24",
       "Artículo 24. Obligación de financiación de películas y "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "circunscritos": [
@@ -65427,6 +65565,66 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones de las unidades estadísticas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-62",
+      "Artículo 62. Adquisición de bienes por extinción de Org"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-91",
+      "Artículo 91. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-94",
+      "Artículo 94. Derechos reales sobre obras en dominio púb"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-120",
+      "Artículo 120. Explotación por medio de Organismo Públic"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-125",
+      "Artículo 125. Verificación de las condiciones de explot"
     ]
   ],
   "circunstancialmente": [
@@ -65555,6 +65753,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-17",
       "Artículo 17. Ejercicio del derecho a pedir una segunda "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-27",
+      "Artículo 27. De la asistencia a las sesiones."
     ]
   ],
   "ciprian": [
@@ -65977,6 +66181,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
     ]
   ],
   "circulara": [
@@ -69563,6 +69773,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-66",
       "Artículo 66. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-107",
+      "Artículo 107. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "ciclicos": [
@@ -69673,6 +69901,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-19",
       "Artículo 19. Predetracción del ajuar doméstico al falle"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-31",
+      "Artículo 31. Del secreto estadístico."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "ciberdefensa": [
@@ -70557,6 +70803,108 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-232",
       "Artículo 232. Tramitación de la declaración."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-55",
+      "Artículo 55. Afectación, adscripción y conservación de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-72",
+      "Artículo 72. Afectación presunta."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-73",
+      "Artículo 73. Desafectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-95",
+      "Artículo 95. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-122",
+      "Artículo 122. Duración de los contratos de explotación "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-123",
+      "Artículo 123. Contraprestación económica."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-130",
+      "Artículo 130. Coordinación y Colaboración."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-132",
+      "Artículo 132. Planes de Actuación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-149",
+      "Artículo 149. Ejecución subsidiaria."
     ]
   ],
   "circunscribirse": [
@@ -72155,6 +72503,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-37",
+      "Artículo 37. Usos complementarios."
     ]
   ],
   "ciervo": [
@@ -72211,6 +72565,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "cibernetica": [
@@ -73415,6 +73775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "ciante": [
@@ -73431,6 +73797,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-149",
+      "Artículo 149. Ejecución subsidiaria."
     ]
   ],
   "circunstan": [
@@ -73447,6 +73819,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "citrico": [
@@ -73891,6 +74269,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-68",
       "Artículo 68. Sistema de objetivos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
     ]
   ],
   "cieros": [
@@ -73955,6 +74339,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-117",
       "Artículo 117. Aprobación, publicación y registro de los"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "ciera": [
@@ -74027,6 +74417,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas de acción positiva en la edificaci"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-151",
+      "Artículo 151. Hechos constitutivos de delito o falta."
     ]
   ],
   "ciso": [
@@ -74635,6 +75031,46 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "cidas": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
+    ]
+  ],
+  "cienda": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-70",
+      "Artículo 70. Afectación expresa."
+    ]
+  ],
+  "ciaciones": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-115",
+      "Artículo 115. Cesiones en precario de bienes inmuebles "
+    ]
+  ],
+  "cionales": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
+    ]
+  ],
+  "ciadas": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-135",
+      "Artículo 135. Subordinación de los actos de adquisición"
     ]
   ]
 };

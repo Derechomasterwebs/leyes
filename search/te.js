@@ -38825,6 +38825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "terminales": [
@@ -47617,6 +47623,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos derivados del reconocimiento como"
     ]
   ],
   "tenido": [
@@ -54587,6 +54605,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-34",
       "Artículo 34. Prescripción."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title1",
+      "art-2",
+      "Artículo 2. Otras funciones."
     ]
   ],
   "temas": [
@@ -56837,6 +56861,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-141",
       "Artículo 141. Descalificación de la sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title6",
+      "art-110",
+      "Artículo 110. Situaciones administrativas."
     ]
   ],
   "testigo": [
@@ -72711,6 +72741,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
     ]
   ],
   "tendranla": [
@@ -76011,6 +76047,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Condiciones para el acceso a subvenciones "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento."
     ]
   ],
   "telefono": [
@@ -79887,6 +79929,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-56",
       "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-43",
+      "Artículo 43. Liquidación."
     ]
   ],
   "tenedores": [
@@ -93183,6 +93231,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-142",
       "Artículo 142."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "templo": [
@@ -101185,6 +101251,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-74",
       "Artículo 74. Órganos administrativos competentes."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-52",
+      "Artículo 52. Financiación básica."
     ]
   ],
   "tendente": [
@@ -104059,6 +104137,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
     ]
   ],
   "tensiones": [
@@ -105831,6 +105915,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-155",
       "Artículo 155. Reestructuración del sector público empre"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-52",
+      "Artículo 52. Reasignación de efectivos."
     ]
   ],
   "tenderse": [
@@ -121043,6 +121133,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-24",
       "Artículo 24. Deberes de los servicios asistenciales."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas en el ámbito sanitario."
     ]
   ],
   "teoricamente": [
@@ -121877,6 +121973,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-274",
       "Artículo 274."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-10",
+      "Artículo 10. Acto fundacional mortis causa."
     ]
   ],
   "testamentariamente": [
@@ -121915,6 +122017,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas especiales para las adquisiciones h"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-10",
+      "Artículo 10. Acto fundacional mortis causa."
     ]
   ],
   "testamentarios": [
@@ -121989,6 +122097,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Modalidades de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-10",
+      "Artículo 10. Acto fundacional mortis causa."
     ]
   ],
   "tecnicismos": [
@@ -122433,6 +122547,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-49",
       "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los sujetos que "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
     ]
   ],
   "terapias": [
@@ -123461,6 +123599,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-63",
       "Artículo 63. Organización."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisiones de la Junta Rectora."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Económica."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-17",
+      "Artículo 17. Tesorero o tesorera."
     ]
   ],
   "tentativas": [
@@ -124695,6 +124857,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-14",
+      "Artículo 14. Modo de Gestión."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
     ]
   ],
   "telegraficas": [
@@ -124905,6 +125103,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "teneduria": [
@@ -126607,6 +126823,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "techos": [
@@ -128743,6 +128965,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "tenadas": [
@@ -129297,6 +129525,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-43",
       "Artículo 43. Deberes."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "telecopia": [
@@ -129447,6 +129681,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-28",
       "Artículo 28. Principios de programación y de producción"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
     ]
   ],
   "televenta": [
@@ -129629,6 +129869,84 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas de radio y televisión."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-91",
+      "Artículo 91. Finalidades de la regulación de la publici"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-95",
+      "Artículo 95. Principio de separación entre el contenido"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-97",
+      "Artículo 97. Difusión de publicidad y televenta en bloq"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-100",
+      "Artículo 100. Limitaciones a la presencia de contenidos"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones graves."
     ]
   ],
   "telepromocion": [
@@ -130365,6 +130683,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-34",
       "Artículo 34. Emisiones y espacio radioeléctrico."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "tender": [
@@ -130589,6 +130919,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-32",
       "Artículo 32. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
     ]
   ],
   "temporeros": [
@@ -132239,6 +132575,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-68",
+      "Artículo 68. Medicamentos veterinarios no sujetos a pre"
     ]
   ],
   "terneros": [
@@ -132491,6 +132833,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "telepeajes": [
@@ -133747,6 +134095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
     ]
   ],
   "telecinco": [
@@ -136043,6 +136397,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "telespectadores": [
@@ -137407,6 +137767,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-162",
       "Artículo 162. Auditoría operativa."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de derechos de propiedad incor"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-95",
+      "Artículo 95. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "teccion": [
@@ -137435,6 +137831,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-59",
       "Artículo 59. Competencias de quien sea titular de la Co"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
     ]
   ],
   "termoresistentes": [
@@ -139169,6 +139577,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "teologica": [
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ]
+  ],
+  "teras": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ]
+  ],
+  "testativa": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
+    ]
+  ],
+  "terialmente": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
+    ]
+  ],
+  "teria": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-82",
+      "Artículo 82. Competencia para otorgar autorizaciones y "
+    ]
+  ],
+  "telares": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-148",
+      "Artículo 148. Medidas cautelares."
     ]
   ]
 };

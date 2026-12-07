@@ -1281,6 +1281,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-19",
       "Artículo 19. Matrículas de embarcaciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-16",
+      "Artículo 16. Condiciones y determinación del número de "
     ]
   ],
   "fletes": [
@@ -6525,6 +6531,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Inviolabilidad y fuero judicial."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-81",
+      "Artículo 81. El personal de inspección."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "fluvial": [
@@ -13875,6 +13893,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-196",
       "Artículo 196. Gestión e instrumentos de cobertura de ri"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-123",
+      "Artículo 123. Contraprestación económica."
     ]
   ],
   "fluctuacion": [
@@ -14349,6 +14373,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-23",
       "Artículo 23. Explotación."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-33",
+      "Artículo 33. Concertación del servicio en vía pública."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "flamenco": [
@@ -17093,6 +17129,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "flamencas": [

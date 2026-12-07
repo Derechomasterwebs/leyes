@@ -8833,6 +8833,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "billetes": [
@@ -17653,6 +17659,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "bic": [
@@ -27783,6 +27795,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-12",
+      "Artículo 12. Estadísticas de ámbito autonómico."
     ]
   ],
   "bioetica": [
@@ -27965,6 +27983,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-47",
       "Artículo 47. Participación equilibrada de hombres y muj"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-8",
+      "Artículo 8. Destinatario del documento de instrucciones"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title2",
+      "art-2",
+      "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-40",
+      "Artículo 40. Consejo Asesor de Bioética y comités de bi"
     ]
   ],
   "bioliquido": [
@@ -32695,6 +32731,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "bia": [
@@ -35321,6 +35363,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-154",
       "Artículo 154. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "bio": [
@@ -38005,6 +38053,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-51",
       "Artículo 51. Caudal ecológico mínimo."
+    ]
+  ],
+  "bierno": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
+    ]
+  ],
+  "bicolor": [
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
     ]
   ]
 };

@@ -5647,6 +5647,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-17",
       "Artículo 17. Vivienda."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "usados": [
@@ -9223,6 +9229,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-63",
+      "Artículo 63. Planes específicos de innovación universit"
     ]
   ],
   "usarlos": [
@@ -10959,6 +10971,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-53",
       "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-22",
+      "Artículo 22. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "usufructuario": [
@@ -12087,6 +12111,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-22",
       "Artículo 22. Tratamiento de datos de carácter personal "
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
     ]
   ],
   "usado": [
@@ -12707,6 +12737,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes y derechos del titular de la licen"
     ]
   ],
   "usual": [
@@ -13123,6 +13165,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-60",
       "Artículo 60. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "usura": [
@@ -15585,6 +15633,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-138",
       "Artículo 138. Infracciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-39",
+      "Artículo 39. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-43",
+      "Artículo 43. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-143",
+      "Artículo 143. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "usurpados": [
@@ -15653,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-28",
       "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "usucapion": [
@@ -15931,6 +16015,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-95",
       "Artículo 95. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-59",
+      "Artículo 59. Adquisición por usucapión, accesión u ocup"
     ]
   ],
   "usuj": [

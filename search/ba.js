@@ -38275,6 +38275,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-106",
       "Artículo 106. Pruebas para la obtención de titulaciones"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-28",
+      "Artículo 28. Ordenación del personal funcionario."
     ]
   ],
   "bachillerato": [
@@ -41255,6 +41261,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-15",
       "Artículo 15. Ejecución de los proyectos financiados."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
     ]
   ],
   "balear": [
@@ -42673,6 +42685,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "baste": [
@@ -45101,6 +45119,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-30",
       "Artículo 30. Barracas y atracciones de feria."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "batida": [
@@ -45705,6 +45735,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-40",
       "Artículo 40. Documentación a acompañar a las solicitude"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-8",
+      "Artículo 8. Del nombramiento."
     ]
   ],
   "baterias": [
@@ -46453,6 +46489,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "bajados": [
@@ -47421,6 +47463,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "barata": [
@@ -47623,6 +47677,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-4",
       "Artículo 4. De los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "basando": [
@@ -47885,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-21",
       "Artículo 21. Programa de incentivos."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "barrera": [
@@ -52535,6 +52613,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "bajeles": [
@@ -54189,6 +54273,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-64",
       "Artículo 64. Centros de acuicultura."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de vía pecuaria y destino."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
     ]
   ],
   "banistas": [
@@ -54617,6 +54713,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza y Régimen Jurídico de la Obra Pí"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-32",
+      "Artículo 32. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
     ]
   ],
   "ballico": [
@@ -55379,6 +55499,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "baronesa": [
@@ -57707,6 +57839,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "balmis": [
@@ -57825,6 +57963,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "balling": [
@@ -58903,6 +59047,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenidos y publicidad en relación con la"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones muy graves."
     ]
   ],
   "baserca": [
@@ -59241,6 +59391,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-29",
       "Artículo 29. Licencias."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "bario": [
@@ -59583,6 +59745,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
     ]
   ],
   "bai": [
@@ -60535,6 +60703,22 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "balines": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ]
+  ],
+  "basi": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-132",
+      "Artículo 132. Planes de Actuación."
     ]
   ]
 };

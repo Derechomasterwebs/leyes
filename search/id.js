@@ -15267,6 +15267,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información y libertad de exp"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "identificarse": [
@@ -20963,6 +20975,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-16",
       "Artículo 16. Derechos de las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-22",
+      "Artículo 22. Del respeto a la intimidad."
     ]
   ],
   "idae": [
@@ -25373,6 +25391,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title13",
       "art-86",
       "Artículo 86. Plan estratégico de actuación en seguridad"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
     ]
   ],
   "identidades": [
@@ -26397,6 +26421,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-45",
+      "Artículo 45. Transparencia."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-38",
+      "Artículo 38. De las excepciones del secreto estadístico"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-15",
+      "Artículo 15. Registro de licencias de taxi."
     ]
   ],
   "identificador": [
@@ -27721,6 +27763,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-95",
+      "Artículo 95. Principio de separación entre el contenido"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
     ]
   ],
   "ida": [
@@ -32581,6 +32635,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "ideologia": [

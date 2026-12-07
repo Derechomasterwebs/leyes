@@ -4737,6 +4737,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title7",
       "art-81",
       "Artículo 81. Aceptación de herencias, legados y donacio"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "giemsa": [

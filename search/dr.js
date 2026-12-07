@@ -4117,6 +4117,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-62",
+      "Artículo 62. Servicios Farmacéuticos de los Centros de "
     ]
   ],
   "droga": [
@@ -5325,6 +5337,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-143",
+      "Artículo 143. Sanciones."
     ]
   ],
   "drop": [

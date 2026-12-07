@@ -21413,6 +21413,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-40",
       "Artículo 40. Preservación de la diversidad genética del"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-52",
+      "Artículo 52. Salvaguarda y promoción de la lengua."
     ]
   ],
   "puro": [
@@ -21865,6 +21877,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "publicitarias": [
@@ -30811,6 +30841,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-73",
       "Artículo 73. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "puntual": [
@@ -33495,6 +33531,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de declaración de los bienes"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-18",
+      "Artículo 18. Deslinde."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-64",
+      "Artículo 64. Definición y composición."
     ]
   ],
   "publicaciones": [
@@ -42459,6 +42507,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-59",
       "Artículo 59. Coordinación del transporte insular integr"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "puentes": [
@@ -43079,6 +43139,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de vía pecuaria y destino."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "publicitarios": [
@@ -44805,6 +44883,66 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas en el ámbito publicitario."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-31",
+      "Artículo 31. La financiación de la prestación del servi"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-95",
+      "Artículo 95. Principio de separación entre el contenido"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2000."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "puros": [
@@ -49657,6 +49795,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-16",
       "Artículo 16. Materias objeto de dictamen."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-16",
+      "Artículo 16. Efectos."
     ]
   ],
   "pudo": [
@@ -50115,6 +50259,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-128",
       "Artículo 128. Minoraciones de crédito."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "puso": [
@@ -52805,6 +52955,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
     ]
   ],
   "publicandolas": [
@@ -52845,6 +53001,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
     ]
   ],
   "puras": [
@@ -56081,6 +56243,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-185",
       "Artículo 185. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-87",
+      "Artículo 87. Extinción."
     ]
   ],
   "purgar": [
@@ -58523,6 +58697,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-97",
       "Artículo 97. Convocatorias de los procedimientos de pro"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-23",
+      "Artículo 23. Vehículos adaptados para transportar usuar"
     ]
   ],
   "publicitaren": [
@@ -59761,6 +59941,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "pubiicos": [

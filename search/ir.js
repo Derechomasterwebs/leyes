@@ -709,6 +709,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-42",
       "Artículo 42. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-106",
+      "Artículo 106. Sanciones."
     ]
   ],
   "iran": [
@@ -3967,6 +3973,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento disciplinario."
     ]
   ],
   "irregulares": [
@@ -4581,6 +4593,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "irregularidades": [
@@ -7909,6 +7927,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-84",
       "Artículo 84. Condiciones de prestación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-116",
+      "Artículo 116. Potestades."
     ]
   ],
   "irrelevante": [
@@ -8381,6 +8405,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-30",
       "Artículo 30. Principio general."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-18",
+      "Artículo 18. Extinción de las concesiones."
     ]
   ],
   "irregularmente": [
@@ -11341,6 +11377,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ],
   "irrecuperable": [

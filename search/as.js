@@ -7119,6 +7119,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-56",
       "Artículo 56. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-6",
+      "Artículo 6. Garantía de la información asistencial."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-76",
+      "Artículo 76. Conceptos retributivos."
     ]
   ],
   "asistencia": [
@@ -14817,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos."
     ]
   ],
   "asimilables": [
@@ -42061,6 +42079,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-52",
       "Artículo 52. Aplicación de los excedentes netos disponi"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-25",
+      "Artículo 25. Número mínimo de conductores."
     ]
   ],
   "asumiendo": [
@@ -86871,6 +86895,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-56",
       "Artículo 56. Aprovechamientos maderables y leñosos en m"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificaciones del trazado como consecuenc"
     ]
   ],
   "ascendera": [
@@ -96519,6 +96549,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85",
+      "Artículo 85. Funciones."
     ]
   ],
   "asignarle": [
@@ -97941,6 +97977,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-101",
       "Artículo 101. Criterios para la promoción de la adopció"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro de Instrucciones Previas."
     ]
   ],
   "asequible": [
@@ -101741,6 +101783,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificaciones del trazado por la realizac"
     ]
   ],
   "aseis": [
@@ -103135,6 +103183,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-78",
       "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligaciones de las entidades de voluntari"
     ]
   ],
   "aseguraba": [
@@ -105715,6 +105769,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-148",
       "Artículo 148. Edificios administrativos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-126",
+      "Artículo 126. Concepto de edificios administrativos."
     ]
   ],
   "asistent": [
@@ -106011,6 +106071,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-24",
+      "Artículo 24. Constitución."
     ]
   ],
   "asociase": [
@@ -107187,6 +107253,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
     ]
   ],
   "asemeja": [
@@ -107219,6 +107291,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura pública de constitución."
     ]
   ],
   "asistiere": [
@@ -111397,6 +111481,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
     ]
   ],
   "aspiradoras": [
@@ -112737,6 +112827,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-33",
       "Artículo 33. Fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-112",
+      "Artículo 112. Competencias de los municipios."
     ]
   ],
   "aspiracion": [
@@ -118339,6 +118435,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-88",
+      "Artículo 88. Consejo Rector: Funciones."
     ]
   ],
   "asegurarle": [
@@ -119579,6 +119681,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-8",
+      "Artículo 8. Especies cinegéticas."
     ]
   ],
   "associacio": [
@@ -120205,6 +120313,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-71",
+      "Artículo 71. De la promoción interna."
     ]
   ],
   "asumirlo": [
@@ -121579,6 +121693,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "astacicolas": [
@@ -122231,6 +122357,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-90",
       "Artículo 90. Funciones respecto a la comunidad universi"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-76",
+      "Artículo 76. Funciones en relación con la comunidad uni"
     ]
   ],
   "asesina": [
@@ -122473,6 +122605,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Montes de Utilidad Pública."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-115",
+      "Artículo 115. Cesiones en precario de bienes inmuebles "
     ]
   ],
   "asesinadas": [
@@ -123325,6 +123463,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la educación."
+    ]
+  ],
+  "asesorandole": [
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ]
 };

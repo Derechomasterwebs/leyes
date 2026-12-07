@@ -14059,6 +14059,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-11",
       "Artículo 11. Causas de abstención."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "ampliables": [
@@ -15467,6 +15473,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "ampliaciones": [
@@ -22323,6 +22341,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-14",
+      "Artículo 14. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-51",
+      "Artículo 51. Guardias."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "amortizaciones": [
@@ -27269,6 +27311,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-60",
+      "Artículo 60. Depósitos de medicamentos en hospitales y "
     ]
   ],
   "amparado": [
@@ -30853,6 +30901,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-24",
       "Artículo 24. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-13",
+      "Artículo 13. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos del deslinde."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-22",
+      "Artículo 22. Señalización."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "amarres": [
@@ -32933,6 +33023,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-23",
+      "Artículo 23. Relaciones de puestos de trabajo"
     ]
   ],
   "amateur": [
@@ -36395,6 +36491,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-73",
       "Artículo 73. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "ambulatorio": [
@@ -37959,6 +38067,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-6",
+      "Artículo 6. Titularidad de las licencias de taxi."
     ]
   ],
   "amenace": [
@@ -41383,6 +41497,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title1",
+      "art-3",
+      "Artículo 3. Sostenibilidad del recurso."
     ]
   ],
   "amistosas": [
@@ -45285,6 +45411,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-9",
+      "Artículo 9. Prevención en el ámbito laboral."
     ]
   ],
   "ambientacion": [
@@ -48485,6 +48617,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Portainjertos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "amorebieta": [
@@ -48693,6 +48831,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificaciones del trazado como consecuenc"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-30",
+      "Artículo 30. Concentraciones parcelarias."
     ]
   ],
   "amojonamientos": [

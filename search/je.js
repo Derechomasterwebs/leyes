@@ -7077,6 +7077,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-84",
       "Artículo 84. Concurrencia y jerarquía de planes y progr"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes."
     ]
   ],
   "jefa": [
@@ -9287,6 +9293,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-85",
       "Artículo 85. Relación con entidades de crédito."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99-bis",
+      "Artículo 99 bis. Autorizaciones especiales de uso sobre"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-109",
+      "Artículo 109. Enajenación de derechos de propiedad inco"
     ]
   ],
   "jerarquizandolas": [

@@ -10327,6 +10327,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "muestreo": [
@@ -11849,6 +11855,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-92",
       "Artículo 92. Reducción de la cuantía de la sanción por "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-113",
+      "Artículo 113. Reducción de la multa."
     ]
   ],
   "multidisciplinar": [
@@ -36227,6 +36239,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-7",
+      "Artículo 7. Detección de situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-29",
+      "Artículo 29. Acción popular."
     ]
   ],
   "mutualismo": [
@@ -36871,6 +36901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Complemento a la prestación económica por i"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "multisectoriales": [
@@ -38425,6 +38461,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "municipalizacion": [
@@ -41145,6 +41187,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-52",
       "Artículo 52. Adquisición onerosa de derechos de propied"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-137",
+      "Artículo 137. Actuaciones de Colaboración."
     ]
   ],
   "mutualista": [
@@ -46567,6 +46615,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "multiplicados": [
@@ -51173,6 +51233,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "mutatis": [
@@ -52561,6 +52633,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-43",
+      "Artículo 43. Transporte."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "multidivisa": [
@@ -56003,6 +56087,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-111",
       "Artículo 111. Constancia en el inventario."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-26",
+      "Artículo 26. Afectación y desafectación de los terrenos"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-28",
+      "Artículo 28. Modificaciones del trazado por la realizac"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-74",
+      "Artículo 74. Mutaciones demaniales. Concepto y clases."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-75",
+      "Artículo 75. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
     ]
   ],
   "mutilado": [
@@ -57371,6 +57491,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-19",
       "Artículo 19. Extinción."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos del cargo."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-33",
+      "Artículo 33. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title1",
+      "art-2",
+      "Artículo 2. Otras funciones."
     ]
   ],
   "multipantalla": [
@@ -58583,6 +58721,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-43",
+      "Artículo 43. Transporte."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "muda": [
@@ -58907,6 +59069,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-145",
       "Artículo 145. Iniciativa de la Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-74",
+      "Artículo 74. Mutaciones demaniales. Concepto y clases."
     ]
   ],
   "musicas": [
@@ -59693,6 +59861,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-62",
       "Artículo 62. Carácter de la intervención de los profesi"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "muestreado": [
@@ -63787,6 +63961,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-76",
       "Artículo 76. Prevención de la ablación o la mutilación "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "multidisciplinarios": [
@@ -63933,6 +64113,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-28",
       "Artículo 28. Efectos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "munici": [
@@ -64371,6 +64557,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-37",
       "Artículo 37. La comunidad universitaria."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-15",
+      "Artículo 15. Mandato marco."
     ]
   ],
   "multicanales": [
@@ -64575,6 +64773,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-28",
+      "Artículo 28. Inventario de los Organismos Públicos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-36",
+      "Artículo 36. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "mutilarlos": [
@@ -65233,6 +65467,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "mugantes": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-24",
+      "Artículo 24. Constitución."
+    ]
+  ],
+  "mulen": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
+    ]
+  ],
+  "multicentricos": [
+    [
+      "BOE-A-2005-14261",
+      "title6",
+      "art-75",
+      "Artículo 75. Comités Éticos de Investigación Clínica."
     ]
   ]
 };

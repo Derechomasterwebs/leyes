@@ -19407,6 +19407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuación pública en materia de gestión de "
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "solidos": [
@@ -39125,6 +39131,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación de facultades y apoderamientos."
     ]
   ],
   "solidez": [
@@ -40931,6 +40949,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-21",
+      "Artículo 21. Módulo de población."
     ]
   ],
   "solicitaran": [
@@ -47179,6 +47203,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-46",
       "Artículo 46. Adquisiciones derivadas del ejercicio de l"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-26",
+      "Artículo 26. Afectación y desafectación de los terrenos"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-32",
+      "Artículo 32. Aprovechamientos sobrantes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title4",
+      "art-42",
+      "Artículo 42. Extinción y liquidación de organismos públ"
     ]
   ],
   "sola": [
@@ -64573,6 +64633,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-136",
+      "Artículo 136. Sanciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "someterla": [
@@ -68109,6 +68181,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "soportada": [
@@ -72199,6 +72277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-65",
       "Artículo 65. Competencia."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
     ]
   ],
   "sobrepasara": [
@@ -75063,6 +75147,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-29",
       "Artículo 29. De los asociados."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
     ]
   ],
   "societarios": [
@@ -79675,6 +79765,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title1",
+      "art-5",
+      "Artículo 5. Exclusiones."
     ]
   ],
   "solicitase": [
@@ -80169,6 +80265,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido de las peticiones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 150."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Letrados."
     ]
   ],
   "solicitarla": [
@@ -80603,6 +80711,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-35",
+      "Artículo 35. Bajas temporales."
     ]
   ],
   "solar": [
@@ -84561,6 +84675,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Áreas de reserva de sonidos de origen natu"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "solidarios": [
@@ -86533,6 +86653,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. La Red de Carreteras del Principado de Astu"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-23",
+      "Artículo 23. Relaciones de puestos de trabajo"
     ]
   ],
   "sobraron": [
@@ -90247,6 +90373,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "sobrevengan": [
@@ -91741,6 +91873,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de títulos representativos de"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución de la empresa pública Sociedad"
     ]
   ],
   "soberana": [
@@ -92457,6 +92595,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "socioambiental": [
@@ -93313,6 +93457,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "sod": [
@@ -95435,6 +95585,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
     ]
   ],
   "socioeconomicos": [
@@ -96331,6 +96487,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-32",
       "Artículo 32. El Presidente."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85",
+      "Artículo 85. Funciones."
     ]
   ],
   "sobreexplotados": [
@@ -96689,6 +96851,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-58",
       "Artículo 58. Conservación y explotación de los sistemas"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación."
     ]
   ],
   "sostenidas": [
@@ -98271,6 +98439,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "solemnidades": [
@@ -98655,6 +98829,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "sobrepresion": [
@@ -99563,6 +99743,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-42",
       "Artículo 42. Extinción y disolución de la germanía."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
     ]
   ],
   "sordociegas": [
@@ -102751,6 +102937,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-67",
       "Artículo 67. Cesión de carreteras a los Concejos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-31",
+      "Artículo 31. Ocupaciones temporales."
     ]
   ],
   "sospechas": [
@@ -103413,6 +103611,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-26",
       "Artículo 26. Farmacovigilancia."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-7",
+      "Artículo 7. Detección de situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title6",
+      "art-76",
+      "Artículo 76. Notificación de reacciones adversas y debe"
     ]
   ],
   "someterlo": [
@@ -103763,6 +103973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-95",
       "Artículo 95. Supuestos."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "sobresaliente": [
@@ -111997,6 +112213,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-30",
+      "Artículo 30. Incorporación de nuevas tecnologías."
     ]
   ],
   "soportarlos": [
@@ -112433,6 +112655,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "socioculturales": [
@@ -113179,6 +113407,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "solados": [
@@ -114697,6 +114931,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "solventes": [
@@ -116239,6 +116479,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -117227,6 +117473,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "sobreimpresion": [
@@ -118691,6 +118943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
     ]
   ],
   "sobrepeso": [
@@ -122009,6 +122267,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-123",
       "Artículo 123. Creación y adquisición de participaciones"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes."
     ]
   ],
   "sostenga": [
@@ -123275,6 +123539,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-39",
+      "Artículo 39. Naturaleza."
     ]
   ],
   "socorristas": [
@@ -123797,6 +124067,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "sostuvieran": [
@@ -124273,6 +124567,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "sobreviniesen": [
@@ -128349,6 +128649,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "sobremadurada": [
@@ -129825,6 +130131,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-109",
       "Artículo 109. De las operaciones de endeudamiento de la"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
     ]
   ],
   "socie": [
@@ -130819,6 +131137,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ]
+  ],
+  "sorcios": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
+    ]
+  ],
+  "solvera": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ]
+  ],
+  "socieconomicos": [
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución de la empresa pública Sociedad"
     ]
   ]
 };

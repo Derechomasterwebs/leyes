@@ -32579,6 +32579,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-45",
+      "Artículo 45. Junta Arbitral del Transporte de Navarra."
     ]
   ],
   "suspension": [
@@ -46599,6 +46605,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-93",
       "Artículo 93. De la presunción de existencia de delito o"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-53",
+      "Artículo 53. Responsabilidad penal."
     ]
   ],
   "superficies": [
@@ -49487,6 +49499,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-31",
+      "Artículo 31. Registros de instalaciones de embotellado "
     ]
   ],
   "subsanar": [
@@ -72451,6 +72469,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-30",
       "Artículo 30. Otros accesos."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-35",
+      "Artículo 35. Derechos del paciente relacionados con el "
     ]
   ],
   "superarse": [
@@ -75067,6 +75097,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-32",
       "Artículo 32. Vigencia."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-43",
+      "Artículo 43. Selección de personal temporal."
     ]
   ],
   "supervisada": [
@@ -77929,6 +77965,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-47",
       "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-19",
+      "Artículo 19. Del cese del Presidente."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-36",
+      "Artículo 36. Nombramiento, cese y régimen de suplencias"
     ]
   ],
   "sustanciara": [
@@ -79265,6 +79313,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-38",
       "Artículo 38. Competencias específicas de la Administrac"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "sucesivos": [
@@ -91071,6 +91125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-70",
       "Artículo 70. Órganos competentes."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones entre la Administración de la Co"
     ]
   ],
   "subsidiario": [
@@ -94231,6 +94291,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-23",
       "Artículo 23. Sustitución en la dispensación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-23",
+      "Artículo 23. Maestro de Capella suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-26",
+      "Artículo 26. Maestro de ceremonias suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-28",
+      "Artículo 28. Organista suplente."
     ]
   ],
   "sufragio": [
@@ -103695,6 +103773,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Asociación de municipios para la prestación"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-9",
+      "Artículo 9. Títulos habilitantes."
     ]
   ],
   "sustituto": [
@@ -107185,6 +107269,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-39",
       "Artículo 39. Actas de inspección."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "sustituira": [
@@ -112305,6 +112395,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-240",
       "Artículo 240. Información mensual."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "subjetivo": [
@@ -117335,6 +117431,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-16",
       "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-14",
+      "Artículo 14. De la suplencia."
     ]
   ],
   "suplan": [
@@ -119971,6 +120073,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "sufran": [
@@ -122739,6 +122847,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-97",
       "Artículo 97. Aseguramiento de la firma electrónica."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
     ]
   ],
   "suscriptoras": [
@@ -124035,6 +124149,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-67",
       "Artículo 67. Dirección de la emergencia."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "subsecretarios": [
@@ -124835,6 +124955,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "subsecretario": [
@@ -126015,6 +126141,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Estatuto del Servicio Cán"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos superiores y órganos directivos."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-15",
+      "Artículo 15. Ordenación jerárquica de las consejerías."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-21",
+      "Artículo 21. Las subdirecciones generales y órganos asi"
     ]
   ],
   "subdirector": [
@@ -129733,6 +129877,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-18",
       "Artículo 18. Dictámenes vinculantes."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos administrativos."
     ]
   ],
   "supervisando": [
@@ -130209,6 +130359,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-15",
       "Artículo 15. Competencia de la Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-18",
+      "Artículo 18. Las secretarías autonómicas."
     ]
   ],
   "susciten": [
@@ -134753,6 +134909,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "suministrados": [
@@ -135849,6 +136011,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-20",
       "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title10",
+      "art-57",
+      "Artículo 57. Régimen jurídico."
     ]
   ],
   "subrogada": [
@@ -139313,6 +139481,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-25",
       "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "suspendido": [
@@ -144311,6 +144485,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
     ]
   ],
   "sustantivo": [
@@ -146979,6 +147159,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-41",
       "Artículo 41. Creación."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-2",
+      "Artículo 2. El Presidente."
     ]
   ],
   "superficiales": [
@@ -148303,6 +148489,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Administraciones competentes."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-14",
+      "Artículo 14. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "supramunicipales": [
@@ -149893,6 +150091,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "supervisa": [
@@ -151441,6 +151645,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de las vicepresidencias."
     ]
   ],
   "subrogatoria": [
@@ -154125,6 +154335,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-37",
       "Artículo 37. Vigilancia de la contaminación acústica."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "sustitutos": [
@@ -156383,6 +156599,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. La Comisión de Coordinación con los Ayunta"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-62",
+      "Artículo 62. Funcionamiento."
     ]
   ],
   "sustantiva": [
@@ -157165,6 +157387,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-32",
       "Artículo 32. Usos y actividades autorizables. Régimen d"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-31",
+      "Artículo 31. Ocupaciones temporales."
     ]
   ],
   "suplementarios": [
@@ -159665,6 +159893,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos de los miembros del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-24",
+      "Artículo 24. De la Secretaría del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-36",
+      "Artículo 36. Nombramiento, cese y régimen de suplencias"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-25",
+      "Artículo 25. Forma de las disposiciones y actos."
     ]
   ],
   "sustitutivas": [
@@ -164235,6 +164481,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-35",
       "Artículo 35. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-28",
+      "Artículo 28. Organista suplente."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-125",
+      "Artículo 125. Protección del patrimonio audiovisual cat"
     ]
   ],
   "sustitutiva": [
@@ -166919,6 +167177,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-87",
+      "Artículo 87. Obligaciones en materia de difusión de obr"
     ]
   ],
   "suministrarse": [
@@ -167997,6 +168261,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-122",
+      "Artículo 122. Garantía de integridad de las obras cinem"
     ]
   ],
   "subsanarla": [
@@ -174695,6 +174965,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-54",
       "Artículo 54. Adquisición onerosa de títulos representat"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-5",
+      "Artículo 5. Dominio privado."
     ]
   ],
   "subordinados": [
@@ -176265,6 +176541,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de actuación como medio propio pers"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-8",
+      "Artículo 8. Encomiendas de gestión a las empresas públi"
     ]
   ],
   "supusiesen": [
@@ -178443,6 +178725,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-31",
       "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-44",
+      "Artículo 44. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-105",
+      "Artículo 105. Multas económicas a menores."
     ]
   ],
   "sustituirlos": [
@@ -182379,6 +182673,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Representación equilibrada en los órganos "
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-48",
+      "Artículo 48. Subvenciones para fomentar la movilidad de"
     ]
   ],
   "subgrupos": [
@@ -187603,6 +187903,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimientos de solución extrajudicial "
     ]
   ],
   "sustanciacion": [
@@ -188397,6 +188709,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
     ]
   ],
   "subseccion": [
@@ -193579,6 +193897,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-33",
       "Artículo 33. Control subsidiario de la Administración."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-22",
+      "Artículo 22. Control."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "sucedan": [
@@ -194249,6 +194579,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-20",
       "Artículo 20. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas cautelares."
     ]
   ],
   "subsistan": [
@@ -198041,6 +198383,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "subcontratos": [
@@ -203977,6 +204325,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-24",
       "Artículo 24. Sustitución, cese y suspensión del cargo d"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-27",
+      "Artículo 27. Sustitución y suspensión de los patronos."
     ]
   ],
   "suministrado": [
@@ -207481,6 +207835,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de adjudicación. Pliego de c"
     ]
   ],
   "suscriptores": [
@@ -212743,6 +213103,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-100",
       "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-63",
+      "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "sucesiones": [
@@ -222493,6 +222865,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-130",
       "Artículo 130. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
     ]
   ],
   "surja": [
@@ -222705,6 +223083,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-15",
+      "Artículo 15. Creación, supresión y adscripción de Insti"
     ]
   ],
   "suspenderan": [
@@ -228519,6 +228909,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-229",
       "Artículo 229."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-26",
+      "Artículo 26. Afectación y desafectación de los terrenos"
     ]
   ],
   "sustanciadas": [
@@ -229505,6 +229901,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-88",
       "Artículo 88. Racionalización de los contratos de transp"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-48",
+      "Artículo 48. Procedimientos de provisión."
     ]
   ],
   "subsidio": [
@@ -234491,6 +234893,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-80",
       "Artículo 80. Supuestos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-105",
+      "Artículo 105. Multas económicas a menores."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-107",
+      "Artículo 107. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-29",
+      "Artículo 29. Vehículos-taxi para sustituciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "suprainsular": [
@@ -234929,6 +235355,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-31",
+      "Artículo 31. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-32",
+      "Artículo 32. Aprovechamientos sobrantes."
     ]
   ],
   "sustantividad": [
@@ -235353,6 +235791,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-47",
       "Artículo 47. Reclamaciones y sugerencias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-38",
+      "Artículo 38. Sugerencias y peticiones."
     ]
   ],
   "suspende": [
@@ -238035,6 +238479,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title13",
       "art-153",
       "Artículo 153. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
     ]
   ],
   "sumando": [
@@ -238517,6 +238967,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "subvencionable": [
@@ -239807,6 +240263,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Planificación de la actividad subvencional."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "supeditandose": [
@@ -240561,6 +241023,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-20",
+      "Artículo 20. Obligaciones de los profesionales sanitari"
     ]
   ],
   "sustitutivos": [
@@ -244107,6 +244575,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-59",
+      "Artículo 59. Permisos de carácter general."
     ]
   ],
   "suyas": [
@@ -244409,6 +244883,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-34",
       "Artículo 34. Cese o separación del cargo de Presidente "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-41",
+      "Artículo 41. De las comparecencias del Presidente y de "
     ]
   ],
   "supervisados": [
@@ -247567,6 +248047,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Fórmulas de conciliación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-109",
+      "Artículo 109. Publicidad institucional."
     ]
   ],
   "subestimados": [
@@ -249077,6 +249563,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-41",
       "Artículo 41. El consentimiento judicial supletorio."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-14",
+      "Artículo 14. De la suplencia."
     ]
   ],
   "subarriendo": [
@@ -249361,6 +249853,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. Aprovechamientos resineros."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title6",
+      "art-17",
+      "Artículo 17. Modificación parcial de la Ley 9/2003, de "
     ]
   ],
   "sujetan": [
@@ -249579,6 +250077,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Plan de ordenación urbanística metropolita"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "subida": [
@@ -250203,6 +250707,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-32",
       "Artículo 32. Exigencia de instrumentos de gestión fores"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sustentaran": [
@@ -256371,6 +256881,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-96",
       "Artículo 96. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-20",
+      "Artículo 20. Deslinde abreviado."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "subrogasen": [
@@ -259539,6 +260061,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-52",
       "Artículo 52. Competencia."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "subalterno": [
@@ -259883,6 +260411,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-71",
+      "Artículo 71. De la promoción interna."
     ]
   ],
   "sufragarse": [
@@ -260733,6 +261267,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-40",
       "Artículo 40. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-62",
+      "Artículo 62. Licencias."
     ]
   ],
   "sustanciarse": [
@@ -261783,6 +262323,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-52",
       "Artículo 52. Inicio e instrucción del procedimiento san"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-23",
+      "Artículo 23. Medidas respecto al personal funcionario, "
     ]
   ],
   "sustrato": [
@@ -262545,6 +263091,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicaciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "sucesorio": [
@@ -266019,6 +266571,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 31/1991."
     ]
   ],
   "supuesta": [
@@ -267753,6 +268311,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-10",
+      "Artículo 10. Designación de representantes."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-84",
+      "Artículo 84. Fines."
     ]
   ],
   "superfluo": [
@@ -276119,6 +276689,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-4",
       "Artículo 4. De los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-44",
+      "Artículo 44. Personas usuarias con discapacidad o con m"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "substituidos": [
@@ -277795,6 +278383,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Integración del personal laboral procedent"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
     ]
   ],
   "subacuaticos": [
@@ -280087,6 +280681,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "subperiodos": [
@@ -283373,6 +283973,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones muy graves."
     ]
   ],
   "subastador": [
@@ -283455,6 +284067,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-50",
+      "Artículo 50. Principios generales y objetivo de financi"
     ]
   ],
   "supeditar": [
@@ -284065,6 +284683,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-109",
       "Artículo 109. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "suspensivas": [
@@ -285225,6 +285849,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-155",
       "Artículo 155. Reestructuración del sector público empre"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-4",
+      "Artículo 4. Subrogación."
     ]
   ],
   "sujete": [
@@ -285761,6 +286391,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-17",
       "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
     ]
   ],
   "subarrendador": [
@@ -287543,6 +288179,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-19",
       "Artículo 19. Criterios de cálculo de la revisión excepc"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "subfederales": [
@@ -290813,6 +291455,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "sujeciones": [
@@ -295937,6 +296585,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Refugios de pesca."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-8",
+      "Artículo 8. Especies cinegéticas."
     ]
   ],
   "subalternos": [
@@ -296647,6 +297301,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "substituiran": [
@@ -297529,6 +298189,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
     ]
   ],
   "subalterna": [
@@ -297945,6 +298611,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-34",
       "Artículo 34. Perros."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del artículo 23."
     ]
   ],
   "subdito": [
@@ -298521,6 +299193,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "sucia": [
@@ -301421,6 +302105,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-26",
+      "Artículo 26. Adjudicación del aprovechamiento."
     ]
   ],
   "subarrendo": [
@@ -303439,6 +304129,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "susceptibilidad": [
@@ -303903,6 +304599,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Superposición de categorías jurídicas de p"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-12",
+      "Artículo 12. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-38",
+      "Artículo 38. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
     ]
   ],
   "subapartados": [
@@ -305143,6 +305863,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-132",
       "Artículo 132. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
     ]
   ],
   "sustantivamente": [
@@ -309117,6 +309843,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "superaron": [
@@ -310867,6 +311599,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. Atribuciones, estatuto personal y cese."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-32",
+      "Artículo 32. Nombramiento y atribuciones."
     ]
   ],
   "suplirlo": [
@@ -311831,6 +312569,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
     ]
   ],
   "suspenderlo": [
@@ -313919,6 +314669,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Mesa de ordenación de los sectores ganader"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "sustraiga": [
@@ -314243,6 +314999,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-152",
       "Artículo 152. Suspensión y revocación del reconocimient"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-35",
+      "Artículo 35. Incumplimiento de las obligaciones de los "
     ]
   ],
   "suplicatorio": [
@@ -314739,6 +315501,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-69",
+      "Artículo 69. Tecnologías de limitación de acceso."
     ]
   ],
   "subgerencia": [
@@ -318357,6 +319125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Informes de situación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "subconsolidadamente": [
@@ -320103,6 +320877,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-98",
       "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "suncion": [
@@ -320609,6 +321389,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "superarlas": [
@@ -321565,6 +322351,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipos de vías pecuarias por su itinerario."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "suplementadas": [
@@ -321829,6 +322627,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-31",
       "Artículo 31. Definición del uso no sexista del lenguaje"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
     ]
   ],
   "subofertas": [
@@ -322855,6 +323659,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "subliminales": [
@@ -322863,6 +323673,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "sugiriendole": [
@@ -322877,6 +323693,52 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-31",
       "Artículo 31. Actos de Entidades Locales."
+    ]
+  ],
+  "subexplotadas": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-52",
+      "Artículo 52. Medidas de fomento de la actividad cinegét"
+    ]
+  ],
+  "supleto": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-145",
+      "Artículo 145. Procedimiento sancionador y competencia."
+    ]
+  ],
+  "suscepti": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-126",
+      "Artículo 126. Concepto de edificios administrativos."
+    ]
+  ],
+  "sufijos": [
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
+    ]
+  ],
+  "subordinan": [
+    [
+      "BOE-A-2005-11757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

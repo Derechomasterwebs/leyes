@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2005-20979 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2005-20979"] = {
+  "idBoe": "BOE-A-2005-20979",
+  "titulo": "Ley Foral 12/2005, de 22 de noviembre, de construcción y explotación de las infraestructuras de interés general de la zona regable del Canal de Navarra.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20051122",
+  "fechaPublicacion": "20051221",
+  "fechaVigencia": "20051126",
+  "fechaActualizacionBoe": "20251218T210618Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/2005/11/22/12",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Relaciones entre la Administración de la Comunidad Foral de Navarra y Riegos del Canal de Navarra, S. A.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Contrato de concesión de obras públicas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Entrega de infraestructuras.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Ocupaciones y servidumbres.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2005-20979/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

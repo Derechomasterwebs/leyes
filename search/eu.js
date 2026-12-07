@@ -7827,6 +7827,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-48",
       "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-28",
+      "Artículo 28. Antigüedad y renovación de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-31",
+      "Artículo 31. Combustibles menos contaminantes. Eco-taxi"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-34",
+      "Artículo 34. Concertación del servicio a través de emis"
     ]
   ],
   "eurotaxis": [

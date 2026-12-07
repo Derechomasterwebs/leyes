@@ -355,6 +355,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 81."
     ]
   ],
   "ovino": [
@@ -933,6 +939,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title8",
       "art-89",
       "Artículo 89. Asociaciones de productores de Euskadi."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 81."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-42",
+      "Artículo 42. Subvenciones para la compra de ganado que "
     ]
   ],
   "ovalos": [

@@ -6615,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-44",
       "Artículo 44. Dispensa de garantías de los pagos aplazad"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "quedara": [
@@ -9151,6 +9157,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Contenido mínimo de los proyectos."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-18",
+      "Artículo 18. Documento de expresión anticipada de volun"
     ]
   ],
   "quality": [
@@ -9725,6 +9743,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-24",
+      "Artículo 24. Prestación del consentimiento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "quinientos": [
@@ -15669,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-15",
+      "Artículo 15. De la situación de suspensión temporal de "
     ]
   ],
   "queja": [
@@ -19977,6 +20013,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. La Comisión Académica: composición y funcio"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "quedado": [
@@ -21383,6 +21425,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ],
   "quimicamente": [
@@ -29367,6 +29415,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-29",
       "Artículo 29. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-18",
+      "Artículo 18. Extinción de las concesiones."
     ]
   ],
   "quieres": [
@@ -30033,6 +30093,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-80",
       "Artículo 80. Sanciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-87",
+      "Artículo 87. Graduación."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "quincena": [
@@ -32307,6 +32397,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. De las clases de centros."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-18",
+      "Artículo 18. Extinción de las concesiones."
     ]
   ],
   "quebrantare": [
@@ -33159,6 +33255,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-4",
+      "Artículo 4. Libre elección."
     ]
   ],
   "quemador": [
@@ -33321,6 +33423,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Reglamento de participación de expositores."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "quirurgico": [
@@ -34879,6 +34993,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "quedasen": [
@@ -35485,6 +35611,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-41",
       "Artículo 41. Forma de convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-23",
+      "Artículo 23. Reuniones del Consejo de Gobierno."
     ]
   ],
   "quedarian": [
@@ -37189,6 +37321,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-3",
+      "Artículo 3. Documento de instrucciones previas: concept"
     ]
   ],
   "querellada": [
@@ -38455,6 +38593,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-82",
       "Artículo 82. Suspensión de la tramitación del planeamie"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "quisitos": [
@@ -38581,6 +38725,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Obligaciones con respecto a las personas q"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "queriendola": [
@@ -38683,6 +38833,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "quisicion": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
+    ]
+  ],
+  "querimiento": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ]
+  ],
+  "quidacion": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ]
 };

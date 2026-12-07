@@ -6551,6 +6551,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title4",
+      "art-70",
+      "Artículo 70. Disposiciones generales."
     ]
   ],
   "zoosanitario": [
@@ -7743,6 +7755,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-7",
       "Artículo 7. Especies cinegéticas de atención preferente"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-65",
+      "Artículo 65. Establecimientos de dispensación de medica"
     ]
   ],
   "zone": [

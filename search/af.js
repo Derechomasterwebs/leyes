@@ -16491,6 +16491,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "afiliadas": [
@@ -17497,6 +17503,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-16",
       "Artículo 16. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-137",
+      "Artículo 137. Actuaciones de Colaboración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Consejo de Administración."
     ]
   ],
   "afectarse": [
@@ -18587,6 +18605,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-42",
       "Artículo 42. Normas electorales."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-38",
+      "Artículo 38. Usos especiales."
     ]
   ],
   "afectarles": [
@@ -21933,6 +21957,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-145",
       "Artículo 145. Iniciativa de la Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-69",
+      "Artículo 69. Afectación. Concepto y clases."
     ]
   ],
   "afectarlo": [
@@ -24295,6 +24325,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios del Sistema Público de Protecció"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "afirmada": [
@@ -33449,6 +33491,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-14",
       "Artículo 14. La servidumbre de paso."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "aforaran": [
@@ -35749,6 +35797,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-162",
       "Artículo 162. Retribución del agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
     ]
   ],
   "afinar": [

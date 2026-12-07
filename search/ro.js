@@ -595,6 +595,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho y deber de colaboración."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "rol": [
@@ -1637,6 +1643,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
     ]
   ],
   "rotacion": [
@@ -3281,6 +3293,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
     ]
   ],
   "rojas": [
@@ -3355,6 +3373,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "rotatoria": [
@@ -3633,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-63",
       "Artículo 63. Organización."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "robos": [
@@ -5661,6 +5691,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-49",
       "Artículo 49. Movilidad voluntaria en los centros e inst"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "rotulacion": [
@@ -6059,6 +6095,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "roca": [
@@ -8211,6 +8259,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rodante": [
@@ -10741,6 +10795,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-18",
       "Artículo 18. Declaración de montes protectores."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "roj": [
@@ -11649,6 +11715,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Planes y programas."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los inspeccionados."
     ]
   ],
   "rombica": [
@@ -12537,6 +12609,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8",
       "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-68",
+      "Artículo 68. Medicamentos veterinarios no sujetos a pre"
     ]
   ],
   "rodenticida": [
@@ -12885,6 +12963,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "romfea": [
@@ -15783,6 +15873,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-48",
       "Artículo 48. Roturaciones agrícolas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-39",
+      "Artículo 39. Actividades prohibidas."
     ]
   ],
   "romafobia": [

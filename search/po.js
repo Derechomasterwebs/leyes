@@ -33691,6 +33691,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-41",
+      "Artículo 41. Comité Ético de Investigación Clínica Auto"
     ]
   ],
   "porciones": [
@@ -48795,6 +48801,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-297",
       "Artículo 297. Diligencias previas."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title4",
+      "art-11",
+      "Artículo 11. Ejercicio de acciones."
     ]
   ],
   "portavoces": [
@@ -49619,6 +49637,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Mantenimiento de la iniciativa en caso de "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones como Presidente del Consejo de"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-43",
+      "Artículo 43. De la relación ordinaria entre la Asamblea"
     ]
   ],
   "ponderandose": [
@@ -50403,6 +50433,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Información necesaria en la oferta com"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-47",
+      "Artículo 47. Obligaciones de los órganos de gestión."
     ]
   ],
   "polizas": [
@@ -51901,6 +51943,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-43",
       "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-24",
+      "Artículo 24. Prestación del consentimiento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-41",
+      "Artículo 41. Comité Ético de Investigación Clínica Auto"
     ]
   ],
   "portados": [
@@ -57493,6 +57547,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Organización."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-44",
+      "Artículo 44. De la responsabilidad política del Preside"
     ]
   ],
   "policias": [
@@ -64773,6 +64833,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-33",
       "Artículo 33. Obligatoriedad de la inscripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
     ]
   ],
   "ponderara": [
@@ -65429,6 +65495,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-60",
       "Artículo 60. Jornada ordinaria de trabajo."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-28",
+      "Artículo 28. De la difusión de los resultados específic"
     ]
   ],
   "ponerse": [
@@ -80109,6 +80181,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-15",
+      "Artículo 15. Criterios de adjudicación."
     ]
   ],
   "potestativas": [
@@ -80785,6 +80863,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-93",
       "Artículo 93. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-50",
+      "Artículo 50. Principios generales y objetivo de financi"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title5",
+      "art-28",
+      "Artículo 28. Plan regional para la promoción y fomento "
     ]
   ],
   "porcentuales": [
@@ -85609,6 +85711,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "potencia": [
@@ -95823,6 +95931,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-22",
       "Artículo 22. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
     ]
   ],
   "poblado": [
@@ -102425,6 +102539,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "potencialidades": [
@@ -103997,6 +104117,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-144",
       "Artículo 144. Principios de las relaciones entre las Ad"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-8",
+      "Artículo 8. Capacidad de obrar de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "potenciados": [
@@ -105597,6 +105729,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-48",
       "Artículo 48. Categorías jurídicas de protección."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ],
   "portamerica": [
@@ -106335,6 +106473,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-23",
       "Artículo 23. Módulos poblacionales."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-24",
+      "Artículo 24. Constitución."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-27",
+      "Artículo 27. Constitución."
     ]
   ],
   "pondere": [
@@ -110697,6 +110847,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-48",
       "Artículo 48. Adjudicaciones de bienes y derechos en pro"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "poseyera": [
@@ -115161,6 +115329,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-5",
+      "Artículo 5. Atribuciones como Presidente del Consejo de"
     ]
   ],
   "potencialidad": [
@@ -116861,6 +117035,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad de la Ley."
     ]
   ],
   "portatil": [
@@ -118569,6 +118749,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Libro de Ruta."
     ]
   ],
   "posei": [
@@ -120259,6 +120445,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-496",
       "Artículo 496. Contenido del plan de pagos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-69",
+      "Artículo 69. Garantías derivadas del puesto de trabajo."
     ]
   ],
   "porcentualmente": [
@@ -122679,6 +122871,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "portainjertos": [
@@ -122789,6 +122987,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "povolny": [
@@ -127001,6 +127217,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "pobre": [
@@ -127267,6 +127489,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-89",
       "Artículo 89. Custodia del territorio y fomento de la pr"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-43",
+      "Artículo 43. Subvenciones a la polinización para los ti"
     ]
   ],
   "polideportivos": [
@@ -128331,6 +128559,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-59",
       "Artículo 59. Funciones de las Escalas y Subescalas del "
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal funcionario."
     ]
   ],
   "ponderarlas": [
@@ -129285,6 +129519,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
     ]
   ],
   "posparto": [
@@ -130873,6 +131113,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización del Registro de Artesanía de A"
     ]
   ],
   "pompas": [
@@ -131285,6 +131531,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades prohibidas a los menores."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-81",
+      "Artículo 81. Protección de la infancia y la juventud."
     ]
   ],
   "podcast": [
@@ -135065,6 +135317,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "politecnicas": [
@@ -135115,6 +135373,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación, modificación y supresión de cent"
     ]
   ],
   "ponderandolas": [
@@ -135903,6 +136167,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "pornogafico": [
@@ -136687,6 +136963,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-101",
       "Artículo 101. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "potenciarlas": [
@@ -137847,6 +138129,22 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ]
+  ],
+  "portaestandarte": [
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-19",
+      "Artículo 19. Portaestandarte y personalidades electas."
+    ]
+  ],
+  "portamaletas": [
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
     ]
   ]
 };

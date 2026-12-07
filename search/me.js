@@ -3073,6 +3073,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-31",
+      "Artículo 31. Registros de instalaciones de embotellado "
     ]
   ],
   "media": [
@@ -43417,6 +43423,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title8",
+      "art-52",
+      "Artículo 52. Asociaciones profesionales y representativ"
     ]
   ],
   "metodologicas": [
@@ -56141,6 +56153,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
     ]
   ],
   "mesas": [
@@ -65491,6 +65515,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-102",
+      "Artículo 102. Emisiones y sujetos excluidos de la activ"
     ]
   ],
   "meteorologicas": [
@@ -66291,6 +66321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
     ]
   ],
   "meteorologia": [
@@ -72007,6 +72043,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-118",
       "Artículo 118. Ocupación de espacios en edificios admini"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99",
+      "Artículo 99. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ],
   "meramente": [
@@ -75101,6 +75155,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión, recaudación e inspección del impu"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "mediciones": [
@@ -78013,6 +78073,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-56",
+      "Artículo 56. Ejercicio de la función inspectora."
     ]
   ],
   "mencionar": [
@@ -83369,6 +83435,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-15",
+      "Artículo 15. De la situación de suspensión temporal de "
     ]
   ],
   "medallas": [
@@ -86167,6 +86239,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-114",
+      "Artículo 114. Cesiones gratuitas de derechos de superfi"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ],
   "mezclados": [
@@ -89003,6 +89099,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 9/2000."
     ]
   ],
   "mencione": [
@@ -93881,6 +93989,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-20",
       "Artículo 20. Potestad sancionadora y órganos competente"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-73",
+      "Artículo 73. Incompatibilidades."
     ]
   ],
   "merman": [
@@ -95495,6 +95609,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "medioambiente": [
@@ -98281,6 +98401,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-42",
       "Artículo 42. Medidas de protección en situaciones de ri"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "mejoraran": [
@@ -101503,6 +101635,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-143",
       "Artículo 143. Suspensión de actividades y otras medidas"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "mecanizacion": [
@@ -102181,6 +102319,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-53",
       "Artículo 53. Las lenguas extranjeras."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-41",
+      "Artículo 41. Comité Ético de Investigación Clínica Auto"
     ]
   ],
   "medicas": [
@@ -107021,6 +107165,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "megavatio": [
@@ -109257,6 +109407,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title1",
+      "art-2",
+      "Artículo 2. Actividades estadísticas."
     ]
   ],
   "mentol": [
@@ -112809,6 +112965,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "metrologica": [
@@ -114039,6 +114201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. La Construcción."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "mediateca": [
@@ -116245,6 +116413,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
     ]
   ],
   "medallones": [
@@ -118737,6 +118923,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Sede."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de Jurado de Defensa de la Compete"
     ]
   ],
   "medina": [
@@ -122507,6 +122705,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-30",
       "Artículo 30. Actos parlamentarios."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-126",
+      "Artículo 126. Concepto de edificios administrativos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-129",
+      "Artículo 129. Comisión Coordinadora de Edificios Admini"
     ]
   ],
   "meteoritos": [
@@ -123617,6 +123833,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-31",
+      "Artículo 31. Cuerpos de Administración General."
     ]
   ],
   "mega": [
@@ -125687,6 +125909,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-38",
       "Artículo 38. Requisitos específicos de la persona benef"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "membresia": [
@@ -126901,6 +127129,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía."
     ]
   ],
   "metafilaxis": [
@@ -126961,6 +127195,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-106",
       "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "measures": [
@@ -127763,6 +128003,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-155",
       "Artículo 155. El sistema de agente urbanizador."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
     ]
   ],
   "mellilla": [
@@ -128367,6 +128613,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85-bis",
+      "Artículo 85 bis. Rendición de cuentas y transparencia e"
     ]
   ],
   "metaloides": [
@@ -128705,6 +128957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "memoristica": [
@@ -129455,6 +129713,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-137",
       "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-40",
+      "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "mentos": [
@@ -130247,6 +130517,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "mendada": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-81",
+      "Artículo 81. Uso privativo."
+    ]
+  ],
+  "metaevaluaciones": [
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85-bis",
+      "Artículo 85 bis. Rendición de cuentas y transparencia e"
     ]
   ]
 };

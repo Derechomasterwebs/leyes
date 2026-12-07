@@ -745,6 +745,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales del sistema."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
     ]
   ],
   "lecho": [
@@ -14679,6 +14697,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Resultado de las consultas previas."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-36",
+      "Artículo 36. Apertura y funcionamiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-57",
+      "Artículo 57. Depósito de las muestras."
     ]
   ],
   "lenguaje": [
@@ -16545,6 +16575,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-50",
       "Artículo 50. Servicios complementarios de la enseñanza."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
     ]
   ],
   "legitimada": [
@@ -17823,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Los entrenadores profesionales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "legitimados": [
@@ -26519,6 +26561,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Evaluación de impacto de género."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-4",
+      "Artículo 4. Atribuciones como representante ordinario d"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-47",
+      "Artículo 47. De los decretos legislativos."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "legislador": [
@@ -32103,6 +32175,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-15",
       "Artículo 15. Mantenimiento de la iniciativa en caso de "
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-3",
+      "Artículo 3. Atribuciones como representante supremo de "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-8",
+      "Artículo 8. Del nombramiento."
     ]
   ],
   "legitimos": [
@@ -36325,6 +36433,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-28",
+      "Artículo 28. Medidas cautelares."
     ]
   ],
   "levantarse": [
@@ -36915,6 +37029,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-30",
       "Artículo 30. Retención de pagos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-140",
+      "Artículo 140. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-87",
+      "Artículo 87. Extinción."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -39827,6 +39959,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-106-bis",
       "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "lectora": [
@@ -40511,6 +40649,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-29",
       "Artículo 29. Actas."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-25",
+      "Artículo 25. Actas de control y toma de muestras."
     ]
   ],
   "letrada": [
@@ -41817,6 +41961,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. De la educación y la formación no presenci"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-65",
+      "Artículo 65. Establecimientos de dispensación de medica"
     ]
   ],
   "lesa": [
@@ -53537,6 +53693,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-134",
       "Artículo 134. Colaboración del personal al servicio de "
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title4",
+      "art-29",
+      "Artículo 29. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title4",
+      "art-30",
+      "Artículo 30. Enajenación y gravamen."
     ]
   ],
   "lento": [
@@ -54379,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de autorización previa."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ],
   "lesbianas": [
@@ -56357,6 +56537,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-14",
       "Artículo 14. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
     ]
   ],
   "ler": [
@@ -57405,6 +57591,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-89",
       "Artículo 89. Documentos de control."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "lenguajes": [
@@ -57833,6 +58031,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
     ]
   ],
   "lecto": [
@@ -58101,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "lecciones": [
@@ -58589,6 +58811,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites de las instrucciones previas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "leidos": [
@@ -59221,6 +59461,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "leader": [
@@ -59503,6 +59749,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-13",
       "Artículo 13. Proyectos ejecutables."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-149",
+      "Artículo 149. Ejecución subsidiaria."
     ]
   ],
   "levantase": [
@@ -59771,6 +60023,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-98",
+      "Artículo 98. Principios generales."
     ]
   ],
   "leyendo": [
@@ -62063,6 +62321,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "lema": [
@@ -64633,6 +64897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-59",
       "Artículo 59. Clasificación de ilícitos urbanísticos."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas en el ámbito de los medios de comun"
     ]
   ],
   "legitimador": [
@@ -67373,6 +67643,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
     ]
   ],
   "leg": [
@@ -70927,6 +71209,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la iniciativa legislativa popular"
+    ]
+  ],
+  "letin": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-101",
+      "Artículo 101. Reserva demanial."
     ]
   ]
 };

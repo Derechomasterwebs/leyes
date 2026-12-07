@@ -4501,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title4",
       "art-78",
       "Artículo 78. Cese y modificación del acogimiento."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-38",
+      "Artículo 38. Alta voluntaria y alta forzosa del pacient"
     ]
   ],
   "oiran": [

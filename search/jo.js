@@ -3905,6 +3905,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "josep": [
@@ -4305,6 +4311,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-87",
+      "Artículo 87. Consejo Rector: Composición."
     ]
   ],
   "joyerias": [
@@ -4893,6 +4905,18 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ]
 };

@@ -32771,6 +32771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-19",
+      "Artículo 19. Planes de Empleo."
     ]
   ],
   "juntas": [
@@ -36773,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-68",
+      "Artículo 68. Garantías de acceso universal de los usuar"
     ]
   ],
   "justificando": [
@@ -44789,6 +44801,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-77",
       "Artículo 77. Vigilantes de pesca."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-36",
+      "Artículo 36. Adquisición de la condición de funcionario"
     ]
   ],
   "juventud": [
@@ -46185,6 +46203,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. El Director General: nombramiento y funcion"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-4",
+      "Artículo 4. La Dirección de los Servicios Jurídicos."
     ]
   ],
   "jurisdiccionalmente": [
@@ -58323,6 +58347,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2005-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. El interés casacional."
     ]
   ],
   "juicios": [
@@ -60789,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Del concepto."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatorias."
     ]
   ],
   "jurisprudencial": [
@@ -60863,6 +60899,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Interés casacional."
+    ],
+    [
+      "BOE-A-2005-14405",
+      "title1",
+      "art-3",
+      "Artículo 3. El interés casacional."
     ]
   ],
   "juntamente": [
@@ -64177,6 +64219,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. Protección de los menores."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "justos": [
@@ -68093,6 +68147,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Legalización de libros por parte del Regis"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "justiciables": [
@@ -68283,6 +68343,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "justicables": [
@@ -68663,6 +68729,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Convenios patrimoniales y urbanís­tico"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-49",
+      "Artículo 49. Adquisición de bienes y derechos."
     ]
   ],
   "justificarselo": [
@@ -68815,6 +68893,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "judi": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-151",
+      "Artículo 151. Hechos constitutivos de delito o falta."
     ]
   ]
 };

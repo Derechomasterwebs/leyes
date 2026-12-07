@@ -841,6 +841,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "clasificacion": [
@@ -28685,6 +28691,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Industrias y edificios industriales."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-33-bis",
+      "Artículo 33 bis. Subvenciones vinculadas al Pacto para "
     ]
   ],
   "clinicas": [
@@ -34909,6 +34921,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-13",
+      "Artículo 13. Personal al servicio de la Administración "
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral."
     ]
   ],
   "clasifiquen": [
@@ -35271,6 +35295,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-28",
       "Artículo 28. Zona de pesca controlada."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-77",
+      "Artículo 77. Determinación de las cuantías de los conce"
     ]
   ],
   "clasifique": [
@@ -38503,6 +38533,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clausurar": [
@@ -39323,6 +39359,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-44",
       "Artículo 44. Los servicios meteorológicos, climatológic"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-41",
+      "Artículo 41. Prohibiciones espaciales o temporales."
     ]
   ],
   "clorocianogeno": [
@@ -40799,6 +40841,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "cl2006m": [
@@ -41917,6 +41965,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-57",
       "Artículo 57. Sanciones accesorias."
+    ]
+  ],
+  "climatologicamente": [
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-46",
+      "Artículo 46. Subvenciones destinadas a recuperar el pot"
+    ]
+  ],
+  "clararlo": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
+    ]
+  ],
+  "climatizador": [
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ]
 };

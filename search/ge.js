@@ -11443,6 +11443,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-39",
       "Artículo 39. Del director."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-31",
+      "Artículo 31. Órganos competentes para la formalización "
     ]
   ],
   "geograficos": [
@@ -19129,6 +19135,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-29",
       "Artículo 29. Principios de actuación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-26",
+      "Artículo 26. Adjudicación del aprovechamiento."
     ]
   ],
   "gestionan": [
@@ -24797,6 +24809,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "generalista": [
@@ -24919,6 +24937,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-60",
       "Artículo 60. Otros servicios de información y atención "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "genericas": [
@@ -25647,6 +25671,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "gestionado": [
@@ -30451,6 +30481,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-19",
       "Artículo 19. Supuestos de adopción."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-62",
+      "Artículo 62. Licencias."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios de actuación."
     ]
   ],
   "generalizado": [
@@ -32905,6 +32947,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Igualdad entre géneros."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
     ]
   ],
   "geotermicos": [
@@ -37175,6 +37247,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-52",
       "Artículo 52. Fines del Consejo Asesor y Consultivo de J"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-11",
+      "Artículo 11. Reconocimiento de los Centros Riojanos."
     ]
   ],
   "generado": [
@@ -49485,6 +49563,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Descripción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
     ]
   ],
   "genital": [
@@ -50027,6 +50117,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-7",
+      "Artículo 7. Detección de situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-29",
+      "Artículo 29. Acción popular."
     ]
   ],
   "genocidio": [
@@ -51611,6 +51719,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-74",
       "Artículo 74. La Comisión de Uso Racional del Medicament"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
     ]
   ],
   "gestionaran": [
@@ -52465,6 +52579,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-188",
       "Artículo 188. Gestión de las entidades del sector públi"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-12",
+      "Artículo 12. Formas de gestión."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title5",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "gestoria": [
@@ -58203,6 +58335,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-125",
       "Artículo 125. Adjudicación."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title4",
+      "art-41",
+      "Artículo 41. Colaboración con las entidades locales, or"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración con entidades privadas."
     ]
   ],
   "generarse": [
@@ -61467,6 +61611,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "generalizacion": [
@@ -62039,6 +62195,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Vigilancia, control e inspección."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-42",
+      "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-21",
+      "Artículo 21. Graduación de las sanciones."
     ]
   ],
   "generalizaran": [
@@ -71857,6 +72025,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-104",
       "Artículo 104. Obligación de facilitar datos por parte d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-80",
+      "Artículo 80. Uso común especial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "geotecnia": [
@@ -72625,6 +72811,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-113",
       "Artículo 113. Fines de la contabilidad del sector públi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "generacionalmente": [
@@ -73259,6 +73457,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "gemologia": [
@@ -73285,6 +73495,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "genenar": [

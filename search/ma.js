@@ -19637,6 +19637,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-286",
       "Artículo 286."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-101",
+      "Artículo 101. Facultades de los órganos de representaci"
     ]
   ],
   "maniobras": [
@@ -59315,6 +59321,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-49",
       "Artículo 49. Movilidad voluntaria en los centros e inst"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-49",
+      "Artículo 49. Horario mínimo."
     ]
   ],
   "matrimonio": [
@@ -61989,6 +62001,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios de organización y funcionamient"
     ]
   ],
   "mandatarios": [
@@ -73907,6 +73925,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-9",
+      "Artículo 9. El Registro de Voluntades Anticipadas."
     ]
   ],
   "magistrados": [
@@ -78535,6 +78559,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-102",
       "Artículo 102. Menores con características, circunstanci"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "madres": [
@@ -82367,6 +82403,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-18",
       "Artículo 18. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación de facultades y apoderamientos."
     ]
   ],
   "manteniendose": [
@@ -92421,6 +92463,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-6",
+      "Artículo 6. Forma."
     ]
   ],
   "maestranzas": [
@@ -96331,6 +96379,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "manuales": [
@@ -100065,6 +100119,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-72",
       "Artículo 72. Información, promoción y publicidad de los"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del apartado 3 del artículo 1"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
     ]
   ],
   "mapas": [
@@ -101077,6 +101155,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía."
     ]
   ],
   "manufacturados": [
@@ -103931,6 +104015,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Fernando "
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-32",
+      "Artículo 32. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
     ]
   ],
   "manutencion": [
@@ -105081,6 +105189,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Cumplimiento de las instrucciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-48",
+      "Artículo 48. Reserva de titularidad."
     ]
   ],
   "materna": [
@@ -112247,6 +112367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-18",
+      "Artículo 18. Aceptación del cargo de patrono."
     ]
   ],
   "mallorca": [
@@ -117087,6 +117213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-61",
       "Artículo 61. Infracciones cometidas por personas ajenas"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
     ]
   ],
   "manuel": [
@@ -120193,6 +120325,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-21",
       "Artículo 21. Planes territoriales."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "materializaciones": [
@@ -121215,6 +121353,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Matrículas de embarcaciones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del artículo 92."
     ]
   ],
   "marquesinas": [
@@ -123181,6 +123325,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
     ]
   ],
   "marcador": [
@@ -123371,6 +123521,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-115-bis",
       "Artículo 115 bis. Coordinación de las actuaciones de in"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "matriculadas": [
@@ -128121,6 +128277,150 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-44",
       "Artículo 44. Consejo de la artesanía alimentaria de Ara"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-14",
+      "Artículo 14. Comisión de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de Representaciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-23",
+      "Artículo 23. Maestro de Capella suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-24",
+      "Artículo 24. Ayudantes del maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-25",
+      "Artículo 25. Maestro de ceremonias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-26",
+      "Artículo 26. Maestro de ceremonias suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-27",
+      "Artículo 27. Organista."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-29",
+      "Artículo 29. Designación de los cargos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-30",
+      "Artículo 30. Duración de los cargos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-31",
+      "Artículo 31. Participación en la representación del Mis"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-37",
+      "Artículo 37. Comisión de Cantores."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-40",
+      "Artículo 40. Participación en la representación del Mis"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección de los derechos de los artistas"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-27",
+      "Artículo 27. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "maestros": [
@@ -128609,6 +128909,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-138",
       "Artículo 138. Equipos de ciclo y de orientación."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización del Registro de Artesanía de A"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
     ]
   ],
   "mamparas": [
@@ -128641,6 +128953,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-28",
       "Artículo 28. Incorporación de innovaciones tecnológicas"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes y derechos del titular de la licen"
     ]
   ],
   "main": [
@@ -130275,6 +130593,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "manipular": [
@@ -131063,6 +131387,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "marquista": [
@@ -131119,6 +131449,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-57",
+      "Artículo 57. Depósito de las muestras."
     ]
   ],
   "marquistas": [
@@ -131193,6 +131529,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-57",
+      "Artículo 57. Depósito de las muestras."
     ]
   ],
   "mantenedoras": [
@@ -133219,6 +133561,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-33",
       "Artículo 33. Financiación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-33",
+      "Artículo 33. Actividades económicas."
     ]
   ],
   "mantenerlas": [
@@ -137403,6 +137751,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-21",
       "Artículo 21. Garantía de cumplimiento de las instruccio"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites de las instrucciones previas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-8",
+      "Artículo 8. Eficacia de la declaración."
     ]
   ],
   "mama": [
@@ -139477,6 +139843,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización del Registro de Artesanía de A"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
     ]
   ],
   "masivos": [
@@ -139785,6 +140163,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "macroeconomicos": [
@@ -143027,6 +143411,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-25",
       "Artículo 25. Operadores de la inspección en materia de "
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinculación de licencias y autorizaciones."
     ]
   ],
   "marea": [
@@ -143701,6 +144091,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "maerl": [
@@ -146753,6 +147161,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
     ]
   ],
   "manila": [
@@ -148545,6 +148959,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "machista": [
@@ -151891,6 +152311,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-23",
+      "Artículo 23. Maestro de Capella suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-26",
+      "Artículo 26. Maestro de ceremonias suplente."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento para el otorgamiento de lice"
     ]
   ],
   "matricularan": [
@@ -152309,6 +152747,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-73",
       "Artículo 73. Suspensión."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-57",
+      "Artículo 57. Depósito de las muestras."
     ]
   ],
   "manuscrito": [
@@ -156307,6 +156751,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-70",
       "Artículo 70. Papeletas y actas de una consulta ciudadan"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
     ]
   ],
   "materializada": [
@@ -157053,6 +157503,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-100",
       "Artículo 100. Régimen de transmisión de la Deuda."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-36",
+      "Artículo 36. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-48",
+      "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
     ]
   ],
   "mastiques": [
@@ -160143,6 +160611,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "mandare": [
@@ -160367,6 +160841,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "maestres": [
@@ -160501,6 +161023,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "market": [
@@ -161829,6 +162357,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
     ]
   ],
   "maximizandose": [
@@ -162287,6 +162821,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
     ]
   ],
   "matallana": [
@@ -164743,6 +165289,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-87",
       "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "mainstreaming": [
@@ -166523,6 +167075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-17",
       "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "manaria": [
@@ -166663,6 +167221,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-24",
+      "Artículo 24. Sistemas especiales de protección."
     ]
   ],
   "manzanos": [
@@ -166719,6 +167283,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
     ]
   ],
   "mancomun": [
@@ -167921,6 +168491,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "matxitxako": [
@@ -168153,6 +168729,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "malviz": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ]
+  ],
+  "malvices": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
+    ]
+  ],
+  "matiza": [
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-21",
+      "Artículo 21. Eficacia del documento de expresión antici"
     ]
   ]
 };

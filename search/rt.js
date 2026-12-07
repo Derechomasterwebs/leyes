@@ -842,5 +842,43 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "art-40",
       "Artículo 40. Contratación."
     ]
+  ],
+  "rtrm": [
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-12",
+      "Artículo 12. Funciones del Director General, Competenci"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-14",
+      "Artículo 14. Modo de Gestión."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
+    ]
   ]
 };

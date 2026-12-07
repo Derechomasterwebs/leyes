@@ -21389,6 +21389,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-223",
       "Artículo 223. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
     ]
   ],
   "urbani": [
@@ -21633,6 +21639,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ]
+  ],
+  "urbanis": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Convenios patrimoniales y urbanís­tico"
     ]
   ]
 };

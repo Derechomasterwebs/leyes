@@ -3753,6 +3753,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-113",
       "Artículo 113. Objeto."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-3",
+      "Artículo 3. Relaciones entre la Administración de la Co"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-24",
+      "Artículo 24. Otorgamiento de las licencias de autotaxi."
     ]
   ],
   "pierdan": [
@@ -4289,6 +4301,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Clases de académicos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-26",
+      "Artículo 26. De las deliberaciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "piden": [
@@ -5981,6 +6011,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-20",
       "Artículo 20. Pisos tutelados."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-16",
+      "Artículo 16. Dispositivos de acogida temporal."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-31",
+      "Artículo 31. Subvenciones destinadas a favorecer la aut"
     ]
   ],
   "pignoraticios": [
@@ -7145,6 +7187,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-37",
+      "Artículo 37. Pérdida de la condición de funcionario."
     ]
   ],
   "pignoracion": [
@@ -7757,6 +7805,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-31",
       "Artículo 31. Reducción de la base imponible del Impuest"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "pinturas": [
@@ -15729,6 +15783,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
     ]
   ],
   "pidiera": [
@@ -27237,6 +27297,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-428-3",
       "Artículo 428-3. Disposiciones por sufragios y obras pía"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-77",
+      "Artículo 77. Destino de los bienes demaniales y su expl"
     ]
   ],
   "piadosos": [
@@ -27911,6 +27977,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-111",
       "Artículo 111. Información a suministrar por organismos "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-8",
+      "Artículo 8. Capacidad de obrar de la Comunidad Autónoma"
     ]
   ],
   "pios": [

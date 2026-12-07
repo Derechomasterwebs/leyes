@@ -15857,6 +15857,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-30",
       "Artículo 30. Constitución y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85",
+      "Artículo 85. Funciones."
     ]
   ],
   "tipificacion": [
@@ -17163,6 +17169,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-86",
+      "Artículo 86. Procedimiento disciplinario."
     ]
   ],
   "tipificar": [
@@ -17573,6 +17585,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen disciplinario colegial."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-52",
+      "Artículo 52. De la potestad reglamentaria."
     ]
   ],
   "tir": [
@@ -18989,6 +19013,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-18",
       "Artículo 18. Apoyo a redes e iniciativas del denominado"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "tiendan": [
@@ -19831,6 +19861,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-18",
+      "Artículo 18. Seguros."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-127",
+      "Artículo 127. Gestión patrimonial de los edificios admi"
     ]
   ],
   "ticu": [
@@ -22329,6 +22377,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-49",
       "Artículo 49. Adquisiciones onerosas de inmuebles y dere"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido del documento específico de Cons"
     ]
   ],
   "tic": [
@@ -23005,6 +23059,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-67",
       "Artículo 67. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "titulizar": [
@@ -25769,6 +25829,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5-ter",
       "Artículo 5 ter."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-66",
+      "Artículo 66. Constitución de sociedades mercantiles y a"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-80",
+      "Artículo 80. Uso común especial."
     ]
   ],
   "tinta": [
@@ -29329,6 +29401,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
     ]
   ],
   "tipologicas": [
@@ -30245,6 +30323,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-58",
       "Artículo 58. Principios."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ],
   "titularidades": [
@@ -30967,6 +31069,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de control judicial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "tireostatico": [
@@ -32083,6 +32197,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "titeres": [
@@ -32535,6 +32661,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-15",
       "Artículo 15. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-15-bis",
+      "Artículo 15 bis. Convenios patrimoniales y urbanís­tico"
     ]
   ],
   "titularse": [
@@ -34393,6 +34525,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-131",
+      "Artículo 131. Tipificación y clasificación."
     ]
   ],
   "tirfaa": [
@@ -35051,6 +35189,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias municipales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-72",
+      "Artículo 72. Afectación presunta."
     ]
   ],
   "ticulares": [
@@ -35231,6 +35375,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-113",
       "Artículo 113. Fines de la contabilidad del sector públi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "tidades": [
@@ -35281,6 +35437,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-134",
       "Artículo 134. Objetivos del control."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
     ]
   ],
   "tinguiendo": [
@@ -35303,6 +35465,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-130",
       "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
     ]
   ],
   "tia": [
@@ -35569,6 +35743,70 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-82",
       "Artículo 82. Titularización de derechos de cobro."
+    ]
+  ],
+  "titularida": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-35",
+      "Artículo 35. Normas generales aplicables a las potestad"
+    ]
+  ],
+  "tificadas": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ]
+  ],
+  "tificaciones": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
+    ]
+  ],
+  "tiendo": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ]
+  ],
+  "ticipe": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
+    ]
+  ],
+  "tibles": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-69",
+      "Artículo 69. Afectación. Concepto y clases."
+    ]
+  ],
+  "tivado": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
+    ]
+  ],
+  "tividad": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-148",
+      "Artículo 148. Medidas cautelares."
     ]
   ]
 };

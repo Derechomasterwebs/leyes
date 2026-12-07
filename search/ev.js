@@ -14255,6 +14255,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-49",
+      "Artículo 49. Cuantía de las sanciones."
     ]
   ],
   "evidencia": [
@@ -19281,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-140",
+      "Artículo 140. Calificación de las infracciones."
     ]
   ],
   "evaluarse": [
@@ -22207,6 +22219,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-61",
       "Artículo 61. Aprobación definitiva."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación y competencias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-39",
+      "Artículo 39. Vinos de mesa con derecho a la mención tra"
     ]
   ],
   "evacuara": [
@@ -23285,6 +23309,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-33",
+      "Artículo 33. Concertación del servicio en vía pública."
     ]
   ],
   "evaporada": [
@@ -29985,6 +30015,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85-bis",
+      "Artículo 85 bis. Rendición de cuentas y transparencia e"
     ]
   ],
   "evaluarlos": [
@@ -30823,6 +30859,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-142",
       "Artículo 142. Gestión de edificios administrativos."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title4",
+      "art-25",
+      "Artículo 25. El Consejo Asesor del Voluntariado de la R"
     ]
   ],
   "evacue": [
@@ -31621,6 +31663,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-183",
       "Artículo 183. Presupuesto monetario."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-114",
+      "Artículo 114. Composición."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "evaluadoras": [
@@ -31755,6 +31809,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Agentes colaboradores."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-70",
+      "Artículo 70. Evaluación del desempeño."
     ]
   ],
   "evocaciones": [
@@ -33861,6 +33921,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "evalua": [
@@ -34567,6 +34633,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "evitables": [
@@ -35915,6 +35987,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "evaporaciones": [
@@ -36327,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-18",
+      "Artículo 18. Documento de expresión anticipada de volun"
     ]
   ],
   "evacua": [

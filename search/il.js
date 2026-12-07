@@ -1551,6 +1551,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "ilegal": [
@@ -4681,6 +4687,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-296",
       "Artículo 296. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-10",
+      "Artículo 10. Aprobación de los Estatutos de la universi"
     ]
   ],
   "ilimitada": [
@@ -8465,6 +8477,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos sociales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes."
     ]
   ],
   "ilicitud": [
@@ -8767,6 +8785,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "ilegitimos": [
@@ -9449,6 +9473,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-77",
       "Artículo 77. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-83",
+      "Artículo 83. Tipificación y calificación."
     ]
   ],
   "ilustrada": [
@@ -10267,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos al honor, a la intimidad y a la p"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "ilmo": [
@@ -11151,6 +11187,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-5",
       "Artículo 5. Tratamiento legal."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos superiores y órganos directivos."
     ]
   ],
   "ilusoria": [
@@ -11359,6 +11401,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "iluminarlos": [
@@ -11669,6 +11717,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-226",
       "Artículo 226. Organización contable."
+    ]
+  ],
+  "ilicitano": [
+    [
+      "BOE-A-2006-2783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ]
 };

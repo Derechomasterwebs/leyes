@@ -5755,6 +5755,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-43",
       "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-36",
+      "Artículo 36. Ámbito de protección."
     ]
   ],
   "utiles": [
@@ -12723,6 +12729,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "utilizadas": [
@@ -16271,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-35",
       "Artículo 35. Finalidad y funciones de los consejos regu"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "utensilios": [
@@ -16879,6 +16897,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "utilizo": [
@@ -17651,6 +17675,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-113",
       "Artículo 113. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-10",
+      "Artículo 10. Reserva a los Ayuntamientos. Régimen juríd"
     ]
   ],
   "utiliza": [
@@ -19563,6 +19593,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "utilizaciones": [
@@ -20003,6 +20039,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-77",
+      "Artículo 77. Destino de los bienes demaniales y su expl"
     ]
   ],
   "uti": [
@@ -20011,6 +20053,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-98",
       "Artículo 98. Cánones por la utilización de instalacione"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-93",
+      "Artículo 93. Condiciones de la concesión."
     ]
   ],
   "utero": [

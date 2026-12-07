@@ -6431,6 +6431,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-91",
+      "Artículo 91. Finalidades de la regulación de la publici"
     ]
   ],
   "lugano": [
@@ -9361,6 +9367,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-9",
+      "Artículo 9. Reducción en las adquisiciones lucrativas «"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-43",
+      "Artículo 43. Liquidación."
     ]
   ],
   "luminica": [
@@ -10435,6 +10453,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "lucernarios": [
@@ -11235,6 +11259,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-26",
       "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación del Índice General."
     ]
   ],
   "lujo": [
@@ -11833,6 +11863,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Acceso a los servicios de carácter social,"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos reconocidos a las personas físicas"
     ]
   ],
   "lusitania": [
@@ -12305,6 +12341,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "luna": [

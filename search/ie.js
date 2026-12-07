@@ -511,6 +511,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title3",
       "art-47",
       "Artículo 47. Control y certificación de la producción e"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-37",
+      "Artículo 37. Verificación del cumplimiento del pliego d"
     ]
   ],
   "iet": [

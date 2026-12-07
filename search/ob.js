@@ -21077,6 +21077,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "obtendra": [
@@ -37431,6 +37437,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
     ]
   ],
   "objetividad": [
@@ -48955,6 +48967,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Cumplimiento de las instrucciones."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-3",
+      "Artículo 3. Respeto a las instrucciones previas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-7",
+      "Artículo 7. Eficacia del documento de instrucciones pre"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-20",
+      "Artículo 20. Obligaciones de los profesionales sanitari"
     ]
   ],
   "obligarse": [
@@ -56791,6 +56821,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-57",
       "Artículo 57. Celadores privados de caza y celadores fed"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "obre": [
@@ -60379,6 +60415,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 31/1991."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-13",
+      "Artículo 13. Derecho al acompañamiento."
     ]
   ],
   "obrase": [
@@ -60757,6 +60805,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Pérdida del régimen tributario especial."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "obligara": [
@@ -61455,6 +61509,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-11",
+      "Artículo 11. Vías Pecuarias de Especial Interés."
     ]
   ],
   "obstaculizada": [
@@ -62419,6 +62479,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title12",
       "art-87",
       "Artículo 87. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico de los convenios."
     ]
   ],
   "observaren": [
@@ -69195,6 +69261,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-13",
       "Artículo 13. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-8",
+      "Artículo 8. Eficacia de la declaración."
     ]
   ],
   "obtienen": [
@@ -70759,6 +70831,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-64",
       "Artículo 64. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-34",
+      "Artículo 34. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-35",
+      "Artículo 35. Derechos del paciente relacionados con el "
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-58",
+      "Artículo 58. Pruebas analíticas."
     ]
   ],
   "objetivadas": [
@@ -71997,6 +72093,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-264",
       "Artículo 264. Informes favorables condicionados."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
     ]
   ],
   "obtendria": [
@@ -72485,6 +72587,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-31",
       "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para la formalización del docume"
     ]
   ],
   "obviar": [
@@ -72781,6 +72889,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "obligarle": [
@@ -75269,6 +75383,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-41",
+      "Artículo 41. Comité Ético de Investigación Clínica Auto"
     ]
   ],
   "observadoras": [
@@ -76225,6 +76345,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-109",
       "Artículo 109. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "obligacionista": [
@@ -76647,6 +76773,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-8",
       "Artículo 8. Acreditación del tiempo de desempeño de la "
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "obligaren": [
@@ -79419,6 +79557,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "obedeciendole": [
@@ -80311,6 +80461,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Principios y reglas de gestión presupuesta"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-143",
+      "Artículo 143. Sanciones."
     ]
   ],
   "objeti": [

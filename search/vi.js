@@ -44549,6 +44549,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-13",
+      "Artículo 13. Derecho al acompañamiento."
     ]
   ],
   "vinieran": [
@@ -51139,6 +51145,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-65",
       "Artículo 65. Otras responsabilidades."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-116",
+      "Artículo 116. Potestades."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatorias."
     ]
   ],
   "viviendas": [
@@ -56557,6 +56575,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-104",
       "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-57",
+      "Artículo 57. Derechos."
     ]
   ],
   "vital": [
@@ -61057,6 +61081,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "violentamente": [
@@ -65507,6 +65537,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-43",
+      "Artículo 43. Transporte."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "viaductos": [
@@ -71813,6 +71867,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "videojuegos": [
@@ -76287,6 +76347,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title3",
+      "art-35",
+      "Artículo 35. Órgano unipersonal."
     ]
   ],
   "viven": [
@@ -82155,6 +82221,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos al honor, a la intimidad y a la p"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-11",
+      "Artículo 11. Confidencialidad de los datos genéticos."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "vive": [
@@ -83341,6 +83419,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades prohibidas a los menores."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "virus": [
@@ -87307,6 +87397,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-37",
       "Artículo 37. Adecuación de la estructura a las obligaci"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización interna de las Consejerías."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-20",
+      "Artículo 20. Las vicesecretarías."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-36",
+      "Artículo 36. Mesa de Contratación."
     ]
   ],
   "vitales": [
@@ -88895,6 +89015,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-74",
       "Artículo 74. Extensión, policía y custodia forestal."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-10",
+      "Artículo 10. Intimidad y confidencialidad de la informa"
     ]
   ],
   "victimizacion": [
@@ -90475,6 +90607,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-56",
       "Artículo 56. Cuentas anuales e informe de gestión."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "vieran": [
@@ -92639,6 +92777,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-254",
       "Artículo 254."
+    ],
+    [
+      "BOE-A-2006-569",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-20",
+      "Artículo 20. Efectos del cese."
     ]
   ],
   "videollamada": [
@@ -92677,6 +92827,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-28",
       "Artículo 28. Otros sistemas de asistencia."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-34",
+      "Artículo 34. Concertación del servicio a través de emis"
     ]
   ],
   "videoidentificacion": [
@@ -93999,6 +94155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-130",
       "Artículo 130. Destino de las obras a la extinción del t"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
     ]
   ],
   "viudo": [
@@ -97933,6 +98095,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "virgen": [
@@ -98975,6 +99143,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-69",
       "Artículo 69. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "vid": [
@@ -99505,6 +99679,144 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto de órgano de gestión."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-16",
+      "Artículo 16. Caracterización de cada nivel de protecció"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-20",
+      "Artículo 20. Vinos con denominación de origen «Navarra»"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de la Tierra de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-33",
+      "Artículo 33. Designación, denominación, presentación y "
     ]
   ],
   "visitados": [
@@ -100465,6 +100777,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-99",
       "Artículo 99. Establecimientos de acuicultura fluvial."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
     ]
   ],
   "visitan": [
@@ -100503,6 +100827,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-66",
       "Artículo 66. Buenas prácticas empresariales en Espacios"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99",
+      "Artículo 99. Ocupación de espacios en edificios adminis"
     ]
   ],
   "videojuego": [
@@ -101133,6 +101463,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "visualizador": [
@@ -102837,6 +103179,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-151",
       "Artículo 151. Compromiso de gasto."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-26",
+      "Artículo 26. De las deliberaciones."
     ]
   ],
   "violento": [
@@ -103109,6 +103457,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-23",
       "Artículo 23. Emisión de obras cinematográficas pornográ"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "visitara": [
@@ -103717,6 +104071,198 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-5",
+      "Artículo 5. Plantaciones y derechos de replantación."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-6",
+      "Artículo 6. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-8",
+      "Artículo 8. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro vitícola."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Vitícola de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva Regional de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-12",
+      "Artículo 12. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-16",
+      "Artículo 16. Regularización de superficies de viñedo y "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-17",
+      "Artículo 17. Reestructuración y reconversión de viñedos"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-38",
+      "Artículo 38. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "vitivinicola": [
@@ -104511,6 +105057,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-39",
       "Artículo 39. Sistemas de control."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 15/2002."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-45",
+      "Artículo 45. Incoación e instrucción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-46",
+      "Artículo 46. Resolución."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-6",
+      "Artículo 6. Superficie vitícola y potencial de producci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-29",
+      "Artículo 29. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-32",
+      "Artículo 32. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
     ]
   ],
   "vinedos": [
@@ -104819,6 +105473,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. Inspección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-8",
+      "Artículo 8. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-25",
+      "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-27",
+      "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-54",
+      "Artículo 54. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-6",
+      "Artículo 6. Superficie vitícola y potencial de producci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-17",
+      "Artículo 17. Reestructuración y reconversión de viñedos"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "viticola": [
@@ -105307,6 +106069,168 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto de vino de calidad producido en r"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-10",
+      "Artículo 10. Registro vitícola."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-19",
+      "Artículo 19. Vinos de mesa con derecho a la denominació"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Vitícola de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-7",
+      "Artículo 7. Reserva Regional de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de la Tierra de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-26",
+      "Artículo 26. Fines y funciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-46",
+      "Artículo 46. Resolución."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-6",
+      "Artículo 6. Superficie vitícola y potencial de producci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización de la replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "viticolas": [
@@ -105495,6 +106419,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Vitícola de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaraciones de cosecha."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
     ]
   ],
   "vides": [
@@ -105635,6 +106589,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-7",
+      "Artículo 7. Plantaciones de vides."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los inspeccionados."
     ]
   ],
   "vitivinicolas": [
@@ -106153,6 +107155,108 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-21",
       "Artículo 21. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-36",
+      "Artículo 36. Autoridad competente y organismos de contr"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-37",
+      "Artículo 37. Verificación del cumplimiento del pliego d"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-25",
+      "Artículo 25. Elaboración."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-27",
+      "Artículo 27. Almacenamiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-29",
+      "Artículo 29. Documentos de acompañamiento."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-30",
+      "Artículo 30. Libros-registros."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-33",
+      "Artículo 33. Designación, denominación, presentación y "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-36",
+      "Artículo 36. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-37",
+      "Artículo 37. Niveles del sistema de protección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-55",
+      "Artículo 55. Acceso a instalaciones."
     ]
   ],
   "vigiladas": [
@@ -107929,6 +109033,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-118",
       "Artículo 118. Ocupación de espacios en edificios admini"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-34",
+      "Artículo 34. Clases."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-35",
+      "Artículo 35. Selección."
     ]
   ],
   "viceconsejeria": [
@@ -108351,6 +109467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "visceras": [
@@ -109049,6 +110171,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas de producción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-6",
+      "Artículo 6. Superficie vitícola y potencial de producci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de origen y destino de la uva."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "viticultora": [
@@ -109063,6 +110245,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Expropiaciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "viticultor": [
@@ -109263,6 +110469,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-12",
+      "Artículo 12. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "vinicola": [
@@ -109325,6 +110561,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-49",
       "Artículo 49. Definición."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-46",
+      "Artículo 46. Resolución."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivos de la ordenación vinícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
     ]
   ],
   "vinas": [
@@ -109537,6 +110803,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 15/2002."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "vinilos": [
@@ -110193,6 +111507,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-32",
       "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitudes de reconocimiento y procedimie"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-25",
+      "Artículo 25. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de la ordenación vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-14",
+      "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "vitivinicultura": [
@@ -110441,6 +111803,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. Inspección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-27",
+      "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-29",
+      "Artículo 29. Órganos competentes."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-26",
+      "Artículo 26. Fines y funciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-43",
+      "Artículo 43. Facultades de los inspectores y veedores."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspectores."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-4",
+      "Artículo 4. Los sistemas de protección de la calidad ag"
     ]
   ],
   "viejas": [
@@ -110553,6 +111957,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-63",
       "Artículo 63. Concepto."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-35",
+      "Artículo 35. Titularidad y uso de los niveles de calida"
     ]
   ],
   "vinico": [
@@ -110725,6 +112135,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "videollamadas": [
@@ -111003,6 +112419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "vigilados": [
@@ -111489,6 +112911,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicaciones relativas a las característica"
     ]
   ],
   "vigilada": [
@@ -114849,6 +116277,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "viviere": [
@@ -115469,6 +116903,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
     ]
   ],
   "villamartin": [
@@ -116105,6 +117551,114 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-31",
       "Artículo 31. Pliego de condiciones y reglamento de func"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-14",
+      "Artículo 14. Niveles de protección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-11",
+      "Artículo 11. Niveles del sistema."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de la Tierra de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-41",
+      "Artículo 41. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalidad y funciones del órgano de gestió"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-50",
+      "Artículo 50. Órgano de control y certificación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia vitivinícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuración y funcionamiento de los sist"
     ]
   ],
   "victorias": [
@@ -116243,6 +117797,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "vigilantes": [
@@ -117963,6 +119529,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-11",
+      "Artículo 11. El Consejo de la Función Pública."
     ]
   ],
   "viroides": [
@@ -118423,6 +119995,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-20",
       "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "viniferas": [
@@ -118437,6 +120015,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "vigesimasegunda": [
@@ -119255,6 +120839,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-529-octies",
       "Artículo 529 octies. Secretario del consejo de administ"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos superiores y órganos directivos."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-15",
+      "Artículo 15. Ordenación jerárquica de las consejerías."
     ]
   ],
   "vigilante": [
@@ -119479,6 +121075,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-77",
       "Artículo 77. Vigilantes de pesca."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "visiten": [
@@ -119733,6 +121335,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. La Comisión Académica: composición y funcio"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-87",
+      "Artículo 87. Consejo Rector: Composición."
     ]
   ],
   "vicedecanos": [
@@ -120565,6 +122173,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Vicesecretarías generales."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-20",
+      "Artículo 20. Las vicesecretarías."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-22",
+      "Artículo 22. De los demás órganos de la Administración "
     ]
   ],
   "virulenta": [
@@ -120701,6 +122321,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
     ]
   ],
   "virajes": [
@@ -121821,6 +123453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidad del proveedor de servicios"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "viceinterventor": [
@@ -122203,6 +123841,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-113",
       "Artículo 113. Consejo de Integridad."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-87",
+      "Artículo 87. Consejo Rector: Composición."
     ]
   ],
   "vicecancilleria": [
@@ -122397,6 +124041,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivos de la ordenación vinícola."
     ]
   ],
   "viticultura": [
@@ -122573,6 +124223,60 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-24",
+      "Artículo 24. Tramitación."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title5",
+      "art-41",
+      "Artículo 41. Funciones del Instituto Tecnológico Agrari"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "visbreaking": [
@@ -122715,6 +124419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "viciadas": [
@@ -123427,6 +125137,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-33",
       "Artículo 33. Los órganos de gestión."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
     ]
   ],
   "violines": [
@@ -124287,6 +126003,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-31",
       "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "videoatencion": [
@@ -126145,6 +127867,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ]
+  ],
+  "violentado": [
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes y derechos del titular de la licen"
     ]
   ]
 };

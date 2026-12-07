@@ -9495,6 +9495,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-51",
       "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "importe": [
@@ -33733,6 +33739,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-88",
       "Artículo 88. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-121",
+      "Artículo 121. Explotación por particulares de bienes in"
     ]
   ],
   "implementados": [
@@ -35705,6 +35717,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. De las enseñanzas no formales y del aprend"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-24",
+      "Artículo 24. Sistemas especiales de protección."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-70",
+      "Artículo 70. Evaluación del desempeño."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "impidan": [
@@ -44971,6 +45001,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-77",
       "Artículo 77. Coordinación y colaboración interadministr"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-87",
+      "Artículo 87. Graduación."
     ]
   ],
   "impulsado": [
@@ -52677,6 +52713,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Permisos de pesca para cotos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
     ]
   ],
   "impugnarla": [
@@ -56427,6 +56469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-16",
       "Artículo 16. Impugnación de la titularidad asignada por"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-54",
+      "Artículo 54. Control de los actos del Gobierno regional"
     ]
   ],
   "impugnar": [
@@ -61197,6 +61245,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-39",
       "Artículo 39. Impugnabilidad."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-54",
+      "Artículo 54. Control de los actos del Gobierno regional"
     ]
   ],
   "imparcialidad": [
@@ -67103,6 +67157,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-111",
       "Artículo 111. Autorizaciones y compromisos de gastos co"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación del artículo 108 de la Ley de"
     ]
   ],
   "imparta": [
@@ -71983,6 +72043,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los inspeccionados."
     ]
   ],
   "impusiere": [
@@ -73189,6 +73255,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-16",
       "Artículo 16. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-48",
+      "Artículo 48. Recursos jurisdiccionales."
     ]
   ],
   "imperativo": [
@@ -75139,6 +75211,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-75",
+      "Artículo 75. Principios retributivos."
     ]
   ],
   "implicacion": [
@@ -89295,6 +89373,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-51",
       "Artículo 51. Recursos jurisdiccionales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-48",
+      "Artículo 48. Recursos jurisdiccionales."
     ]
   ],
   "impugnaran": [
@@ -90883,6 +90967,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-33",
       "Artículo 33. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-89",
+      "Artículo 89. Prescripción de las infracciones y sancion"
     ]
   ],
   "imposibilitada": [
@@ -95317,6 +95407,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-76",
       "Artículo 76. Cuantía de las sanciones de caza e inhabil"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "impresa": [
@@ -107121,6 +107217,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenidos y publicidad en relación con la"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "implantadas": [
@@ -111299,6 +111401,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-33",
       "Artículo 33. Acceso a la categoría de subinspector."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención en el ámbito educativo."
     ]
   ],
   "implicado": [
@@ -113921,6 +114029,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-35",
       "Artículo 35. Régimen de disponibilidad de los bienes y "
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-47",
+      "Artículo 47. Régimen de disponibilidad de los bienes y "
     ]
   ],
   "imputan": [
@@ -116407,6 +116527,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-41",
       "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "impulsados": [
@@ -117645,6 +117771,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "impulsadas": [
@@ -118121,6 +118253,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
     ]
   ],
   "imdg": [
@@ -119429,6 +119567,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del director general o directora "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
     ]
   ],
   "imperativas": [
@@ -121709,6 +121853,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-83",
       "Artículo 83. Actuaciones sometidas a inspección."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-24",
+      "Artículo 24. Sistemas especiales de protección."
     ]
   ],
   "impositora": [
@@ -124921,6 +125071,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio general."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-48",
+      "Artículo 48. Finalidad de la licencia."
     ]
   ],
   "impidieren": [
@@ -126441,6 +126597,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Recursos económicos."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-9",
+      "Artículo 9. Información sanitaria en el ámbito del Sist"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "implementaran": [
@@ -128031,6 +128199,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-132",
       "Artículo 132. Ejecución."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-11",
+      "Artículo 11. Circunstancias impeditivas para la obtenci"
     ]
   ],
   "importadoras": [
@@ -128985,6 +129159,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
     ]
   ],
   "imposibilidades": [
@@ -130401,6 +130581,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "importo": [
@@ -130717,6 +130903,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "impositiva": [
@@ -133025,6 +133223,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso por el paciente."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "imperativa": [
@@ -134295,6 +134499,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "imprejuzgado": [
@@ -136629,6 +136839,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
     ]
   ],
   "improductivo": [
@@ -136833,6 +137055,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-46",
       "Artículo 46. Funcionamiento, personal, señalización y l"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-80",
+      "Artículo 80. Plan de inspección."
     ]
   ],
   "improvisar": [
@@ -139943,6 +140171,22 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ]
+  ],
+  "improce": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
+    ]
+  ],
+  "impo": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ]
 };

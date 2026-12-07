@@ -18029,6 +18029,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-17",
+      "Artículo 17. Personal laboral."
     ]
   ],
   "volado": [
@@ -23537,6 +23543,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-38",
       "Artículo 38. Ciencia, tecnología e innovación con y par"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
     ]
   ],
   "voladizas": [
@@ -25933,6 +25945,114 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Registro de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-9",
+      "Artículo 9. Variaciones del documento."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de declaración de voluntades antic"
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-4",
+      "Artículo 4. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-5",
+      "Artículo 5. Formalización del documento."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de la declaración."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación, sustitución o revocación de l"
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-8",
+      "Artículo 8. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-9",
+      "Artículo 9. El Registro de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-10",
+      "Artículo 10. Comunicación de las voluntades anticipadas"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-15",
+      "Artículo 15. Derechos relacionados con el respeto a la "
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-17",
+      "Artículo 17. La expresión anticipada de voluntades."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-18",
+      "Artículo 18. Documento de expresión anticipada de volun"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-19",
+      "Artículo 19. Modificación, sustitución y revocación de "
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-20",
+      "Artículo 20. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-21",
+      "Artículo 21. Eficacia del documento de expresión antici"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-22",
+      "Artículo 22. Registro de Expresión Anticipada de Volunt"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "volviesen": [
@@ -28291,6 +28411,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ],
   "voltreg": [
@@ -28541,6 +28667,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "vocabulary": [

@@ -463,6 +463,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "frecuencias": [
@@ -8891,6 +8903,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-94",
       "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "francas": [
@@ -9543,6 +9561,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "fraudulentas": [
@@ -10195,6 +10219,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-32",
       "Artículo 32. Campañas específicas de información en mat"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title4",
+      "art-15",
+      "Artículo 15. Control por las Entidades Externas."
     ]
   ],
   "frecuencia": [
@@ -12605,6 +12641,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido del documento específico de Cons"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "francesa": [
@@ -13603,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-48",
       "Artículo 48. Espacios informativos en los medios de com"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "frio": [
@@ -14289,6 +14349,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-57",
       "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "fronteriza": [
@@ -17681,6 +17747,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "frances": [
@@ -19653,6 +19725,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-57",
       "Artículo 57. Planificación turística."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "fraudulenta": [
@@ -23245,6 +23323,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen horario del alumbrado."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-121",
+      "Artículo 121. Obligaciones de los prestadores de servic"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
     ]
   ],
   "frustrar": [
@@ -25433,6 +25535,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "fracaso": [
@@ -25627,6 +25735,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Las competencias básicas."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-63",
+      "Artículo 63. Planes específicos de innovación universit"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-85",
+      "Artículo 85. Funciones."
     ]
   ],
   "framework": [

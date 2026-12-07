@@ -16321,6 +16321,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-21",
       "Artículo 21. Representación y defensa."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-5",
+      "Artículo 5. Los letrados."
     ]
   ],
   "aprecie": [
@@ -21469,6 +21475,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-16",
       "Artículo 16. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
     ]
   ],
   "aprobara": [
@@ -28125,6 +28137,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-112",
       "Artículo 112. Sanciones de pesca fluvial."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-106",
+      "Artículo 106. Sanciones."
     ]
   ],
   "apoyen": [
@@ -41357,6 +41375,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title8",
+      "art-19",
+      "Artículo 19. Modificación parcial de la Ley 3/2000, de "
     ]
   ],
   "apreciara": [
@@ -44665,6 +44689,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "aparejada": [
@@ -49025,6 +49055,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-290",
       "Artículo 290. Efectos de los informes de control financ"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-40",
+      "Artículo 40. Caducidad."
     ]
   ],
   "aprendizajes": [
@@ -51443,6 +51479,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title12",
       "art-93",
       "Artículo 93. De la presunción de existencia de delito o"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-27",
+      "Artículo 27. Sustitución y suspensión de los patronos."
     ]
   ],
   "aprecien": [
@@ -60841,6 +60883,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Acción de cesación o rectificación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-42",
+      "Artículo 42. Medidas correctoras."
     ]
   ],
   "aplicarse": [
@@ -62513,6 +62561,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Gobierno de La Rioja en relac"
     ]
   ],
   "aprobatorio": [
@@ -63049,6 +63103,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación de los planes. Publicación y pu"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-43",
+      "Artículo 43. Liquidación."
     ]
   ],
   "aparta": [
@@ -63189,6 +63249,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-621-19",
       "Artículo 621-20. Criterios para determinar la conformid"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "apellidos": [
@@ -65351,6 +65423,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación del planeamiento."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-35",
+      "Artículo 35. Elaboración y tramitación."
     ]
   ],
   "aportadas": [
@@ -72959,6 +73037,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "apoderados": [
@@ -81317,6 +81401,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-60",
       "Artículo 60. Aplazamiento de pago."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "apreciaran": [
@@ -86087,6 +86177,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-73",
       "Artículo 73. Objeto del registro de colegios profesio­n"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación de facultades y apoderamientos."
     ]
   ],
   "aparejador": [
@@ -87595,6 +87691,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-37",
       "Artículo 37. Paradas preferentes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "aprovisionamiento": [
@@ -93001,6 +93115,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-41",
       "Artículo 41. Tasaciones periciales e informes técnicos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-20",
+      "Artículo 20. Valoración."
     ]
   ],
   "aparentemente": [
@@ -98561,6 +98681,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Información necesaria en la oferta com"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 3/1999, de 3"
     ]
   ],
   "apareciere": [
@@ -102919,6 +103045,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-81",
+      "Artículo 81. Protección de la infancia y la juventud."
     ]
   ],
   "aportarlos": [
@@ -103811,6 +103943,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-89",
       "Artículo 89. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-15",
+      "Artículo 15. Derechos relacionados con el respeto a la "
     ]
   ],
   "aproxime": [
@@ -104739,6 +104877,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "aporofobia": [
@@ -106991,6 +107135,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-50",
       "Artículo 50. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ],
   "aplicabilidad": [
@@ -109701,6 +109851,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "aprobandola": [
@@ -111221,6 +111377,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-34",
+      "Artículo 34. Facultades de la inspección."
     ]
   ],
   "apremiado": [
@@ -112605,6 +112767,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-17",
       "Artículo 17. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-16",
+      "Artículo 16. Recuperación y restablecimiento."
     ]
   ],
   "apuntes": [
@@ -113925,6 +114093,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Efectos de la inscripción registral."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-21318",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "aprehendidos": [
@@ -114091,6 +114271,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo primero. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-39",
+      "Artículo 39. Naturaleza."
     ]
   ],
   "apercibir": [
@@ -114177,6 +114363,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-62",
       "Artículo 62. Apercibimiento."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-35",
+      "Artículo 35. Incumplimiento de las obligaciones de los "
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title4",
+      "art-40",
+      "Artículo 40. Incumplimiento de las obligaciones de los "
     ]
   ],
   "apremie": [
@@ -118019,6 +118217,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-35",
+      "Artículo 35. Titularidad y uso de los niveles de calida"
     ]
   ],
   "aprovecharan": [
@@ -119385,6 +119589,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-43",
+      "Artículo 43. Subvenciones a la polinización para los ti"
     ]
   ],
   "apicultoras": [
@@ -120227,6 +120437,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-25",
       "Artículo 25. Inscripción."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-19",
+      "Artículo 19. Efectos del deslinde."
     ]
   ],
   "aparecidos": [
@@ -122223,6 +122439,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-39",
       "Artículo 39. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-16",
+      "Artículo 16. Expediente patrimonial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
     ]
   ],
   "aprobatorias": [
@@ -122261,6 +122489,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title4",
+      "art-40",
+      "Artículo 40. Red Nacional de Vías Pecuarias."
     ]
   ],
   "apele": [
@@ -125179,6 +125413,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "aperos": [
@@ -125569,6 +125809,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-68",
+      "Artículo 68. Garantías de acceso universal de los usuar"
     ]
   ],
   "aplazarla": [
@@ -126737,6 +126983,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-6",
       "Artículo 6. Concesión y efectos de la moratoria."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "apropien": [
@@ -128839,6 +129091,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-25",
       "Artículo 25. Composición."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos y Escalas de Administración Especi"
     ]
   ],
   "apunte": [
@@ -128903,6 +129161,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "aportare": [
@@ -129369,6 +129633,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-12",
       "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
     ]
   ],
   "apologia": [
@@ -133753,6 +134023,38 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ]
+  ],
+  "apelan": [
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
+    ]
+  ],
+  "apostados": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ]
+  ],
+  "aprue": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-135",
+      "Artículo 135. Subordinación de los actos de adquisición"
+    ]
+  ],
+  "apre": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-135",
+      "Artículo 135. Subordinación de los actos de adquisición"
     ]
   ]
 };

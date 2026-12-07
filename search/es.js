@@ -6711,6 +6711,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-119",
       "Artículo 119. Autorizaciones especiales de uso sobre bi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99-bis",
+      "Artículo 99 bis. Autorizaciones especiales de uso sobre"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-14",
+      "Artículo 14. Farmacéutico adjunto."
     ]
   ],
   "esten": [
@@ -76347,6 +76359,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "especie": [
@@ -83307,6 +83325,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-213",
       "Artículo 213. Período contable."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
     ]
   ],
   "escalamiento": [
@@ -89173,6 +89197,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-23",
+      "Artículo 23. Maestro de Capella suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-26",
+      "Artículo 26. Maestro de ceremonias suplente."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-28",
+      "Artículo 28. Organista suplente."
     ]
   ],
   "estudiantil": [
@@ -89547,6 +89589,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Educación."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-63",
+      "Artículo 63. Planes específicos de innovación universit"
     ]
   ],
   "especificar": [
@@ -90589,6 +90643,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-29",
       "Artículo 29. Servicio social de base."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-22",
+      "Artículo 22. De los demás órganos de la Administración "
     ]
   ],
   "estructuradas": [
@@ -130057,6 +130117,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-69",
       "Artículo 69. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-52",
+      "Artículo 52. Reasignación de efectivos."
     ]
   ],
   "estimasen": [
@@ -131329,6 +131395,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-47",
       "Artículo 47. Adquisiciones mediante herencia, legado o "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-4",
+      "Artículo 4. Los sistemas de protección de la calidad ag"
     ]
   ],
   "estella": [
@@ -133647,6 +133725,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuración y funcionamiento de los sist"
     ]
   ],
   "escolares": [
@@ -137515,6 +137599,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Consejo de dirección."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-83",
+      "Artículo 83. Señalización de los contenidos audiovisual"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-53",
+      "Artículo 53. Del procedimiento de elaboración de los re"
     ]
   ],
   "especificidad": [
@@ -142187,6 +142283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
     ]
   ],
   "establecieron": [
@@ -143007,6 +143109,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-50",
       "Artículo 50. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-45",
+      "Artículo 45. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-125",
+      "Artículo 125. Verificación de las condiciones de explot"
     ]
   ],
   "estipulados": [
@@ -149273,6 +149393,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-7",
+      "Artículo 7. Recursos económicos de la Sociedad de Gesti"
     ]
   ],
   "estipule": [
@@ -158561,6 +158687,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-286",
       "Artículo 286."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "esteticas": [
@@ -160729,6 +160867,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Energías renovables en edificios e instala"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
     ]
   ],
   "estacionamientos": [
@@ -164039,6 +164183,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-46",
       "Artículo 46. Liquidación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-94",
+      "Artículo 94. Expectativa de destino."
     ]
   ],
   "estimable": [
@@ -166699,6 +166849,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
     ]
   ],
   "esencias": [
@@ -169989,6 +170145,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-81",
+      "Artículo 81. El personal de inspección."
     ]
   ],
   "estampacion": [
@@ -171529,6 +171691,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-47",
+      "Artículo 47. Subvenciones en materia de educación."
     ]
   ],
   "especificidades": [
@@ -179381,6 +179549,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones de los Consejos Escolares de Loc"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-28",
+      "Artículo 28. Ordenación del personal funcionario."
     ]
   ],
   "esperas": [
@@ -179695,6 +179869,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "escasez": [
@@ -180375,6 +180561,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-114",
       "Artículo 114. Tipos de uso de los bienes de dominio púb"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-97",
+      "Artículo 97. Difusión de publicidad y televenta en bloq"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-80",
+      "Artículo 80. Uso común especial."
     ]
   ],
   "estimulen": [
@@ -183007,6 +183211,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title7",
+      "art-40",
+      "Artículo 40. Consejo Asesor de Bioética y comités de bi"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title4",
+      "art-25",
+      "Artículo 25. El Consejo Asesor del Voluntariado de la R"
     ]
   ],
   "estamental": [
@@ -184725,6 +184941,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "estudien": [
@@ -187757,6 +187979,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "espontanea": [
@@ -188368,6 +188596,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2005-14344",
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
@@ -189161,6 +189395,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-57",
       "Artículo 57. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-27",
+      "Artículo 27. El servicio público audiovisual y el uso d"
     ]
   ],
   "esimo": [
@@ -189667,6 +189907,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenidos y publicidad en relación con la"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección de los derechos de los artistas"
     ]
   ],
   "especifican": [
@@ -190993,6 +191245,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-35",
+      "Artículo 35. Selección de vehículos por los usuarios."
     ]
   ],
   "estabulado": [
@@ -191311,6 +191569,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "espumosas": [
@@ -191369,6 +191633,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de reconocimiento de la util"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "estacionarios": [
@@ -193959,6 +194229,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición del Consejo de Gobierno y elecc"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
     ]
   ],
   "estimo": [
@@ -195247,6 +195523,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. El Consejo Asesor de Contenidos y de Progr"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-4",
+      "Artículo 4. Libre elección."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
     ]
   ],
   "escojan": [
@@ -195755,6 +196043,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-61",
       "Artículo 61. Frezaderos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
     ]
   ],
   "estilos": [
@@ -197885,6 +198185,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-36",
+      "Artículo 36. Ámbito de protección."
     ]
   ],
   "escapes": [
@@ -199791,6 +200109,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-53",
       "Artículo 53. Organización de la asistencia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-130",
+      "Artículo 130. Coordinación y Colaboración."
     ]
   ],
   "escolarizadas": [
@@ -201355,6 +201679,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-47",
       "Artículo 47. Árboles singulares de Cantabria."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-3",
+      "Artículo 3. Definición de artesanía."
     ]
   ],
   "escolarizarse": [
@@ -205325,6 +205655,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-31",
       "Artículo 31. Funciones propias."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Presidencia."
     ]
   ],
   "escucha": [
@@ -205947,6 +206283,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "esencia": [
@@ -207531,6 +207873,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "escayola": [
@@ -207921,6 +208269,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26-ter",
       "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-63",
+      "Artículo 63. Planes específicos de innovación universit"
     ]
   ],
   "escalona": [
@@ -208391,6 +208745,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido del documento específico de Cons"
     ]
   ],
   "espere": [
@@ -209291,6 +209651,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-64",
       "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-29",
+      "Artículo 29. Vehículos-taxi para sustituciones."
     ]
   ],
   "especulativo": [
@@ -210793,6 +211159,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-27",
+      "Artículo 27. Contenido del documento específico de Cons"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-28",
+      "Artículo 28. Características de la información previa a"
     ]
   ],
   "estimarlo": [
@@ -211675,6 +212053,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-34",
       "Artículo 34. Optimización de recursos, sostenibilidad y"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "espinas": [
@@ -212913,6 +213297,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Atención a las demandas de la ciudadanía."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-25",
+      "Artículo 25. Maestro de ceremonias."
     ]
   ],
   "escenografos": [
@@ -214811,6 +215201,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-18",
       "Artículo 18. Gestión de derechos de naturaleza pública "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-109",
+      "Artículo 109. Enajenación de derechos de propiedad inco"
     ]
   ],
   "estopa": [
@@ -216169,6 +216571,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "especuladores": [
@@ -218525,6 +218933,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "esoterismo": [
@@ -218643,6 +219057,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "estiercoles": [
@@ -220077,6 +220497,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-31",
       "Artículo 31. El compromiso educativo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-16",
+      "Artículo 16. Las asociaciones riojanas que tengan como "
     ]
   ],
   "estimulan": [
@@ -220127,6 +220559,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "espirado": [
@@ -225189,6 +225627,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-42",
+      "Artículo 42. Subvenciones para la compra de ganado que "
     ]
   ],
   "establo": [
@@ -225357,6 +225801,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "estriadas": [
@@ -226973,6 +227423,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
     ]
   ],
   "estableciesen": [
@@ -229507,6 +229963,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-101",
       "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-139",
+      "Artículo 139. Tipificación de las infracciones."
     ]
   ],
   "esgrimido": [
@@ -231173,6 +231641,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-32",
+      "Artículo 32. Paradas."
     ]
   ],
   "esima": [
@@ -233093,6 +233567,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-142",
       "Artículo 142. Del procedimiento para el ejercicio de la"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
     ]
   ],
   "estroma": [
@@ -233673,6 +234153,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "esqueje": [
@@ -236081,6 +236573,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "espantadas": [
@@ -237579,6 +238077,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "estandarizando": [
@@ -239259,6 +239763,38 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ]
+  ],
+  "escolania": [
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-40",
+      "Artículo 40. Participación en la representación del Mis"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-52",
+      "Artículo 52. Salvaguarda y promoción de la lengua."
     ]
   ]
 };

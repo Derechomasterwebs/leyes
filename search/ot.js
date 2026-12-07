@@ -7279,6 +7279,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-15",
       "Artículo 15. Cotos sociales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-4",
+      "Artículo 4. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-50",
+      "Artículo 50. Principios generales y objetivo de financi"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-77",
+      "Artículo 77. Presidente o Presidenta."
     ]
   ],
   "otorgue": [
@@ -16589,6 +16607,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-43",
       "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-18",
+      "Artículo 18. Procedimiento para el otorgamiento de lice"
     ]
   ],
   "otorgandose": [
@@ -17039,6 +17063,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-20",
       "Artículo 20. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
     ]
   ],
   "otorgarsele": [
@@ -17575,6 +17605,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-31",
       "Artículo 31. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "otor": [
@@ -17651,6 +17687,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-35",
       "Artículo 35. Objeto, requisitos y cuantía de la ayuda."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "otorrinolaringologia": [

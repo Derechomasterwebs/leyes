@@ -14169,6 +14169,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title8",
+      "art-106",
+      "Artículo 106. Sanciones."
     ]
   ],
   "normalidad": [
@@ -26071,6 +26077,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-297",
       "Artículo 297. Diligencias previas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "notaria": [
@@ -47403,6 +47415,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-104",
       "Artículo 104. Aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-18",
+      "Artículo 18. Deberes."
     ]
   ],
   "normalizados": [
@@ -48823,6 +48847,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Equipos de medida."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "nominados": [
@@ -49293,6 +49323,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Declaración oficial de la existencia de un"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-18",
+      "Artículo 18. Deslinde."
     ]
   ],
   "notoriamente": [
@@ -50063,6 +50099,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-57",
+      "Artículo 57. Derechos."
     ]
   ],
   "notifican": [
@@ -55731,6 +55779,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-36",
       "Artículo 36. Difusión."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
     ]
   ],
   "notorias": [
@@ -56101,6 +56155,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Fomento y financiación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "notoria": [
@@ -57437,6 +57497,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-73",
       "Artículo 73. Gestión de los espacios protegidos y espec"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-10",
+      "Artículo 10. Designación de representantes."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-15",
+      "Artículo 15. Personal interino."
     ]
   ],
   "nombradas": [
@@ -59255,6 +59327,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-16",
+      "Artículo 16. Personal eventual."
     ]
   ],
   "nombrada": [
@@ -60685,6 +60769,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-53",
       "Artículo 53. Declaración de la situación de desamparo e"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -61021,6 +61111,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. El director o directora."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-21",
+      "Artículo 21. De su naturaleza y composición."
     ]
   ],
   "nominas": [
@@ -63039,6 +63135,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-27",
       "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title6",
+      "art-76",
+      "Artículo 76. Notificación de reacciones adversas y debe"
     ]
   ],
   "notificarla": [
@@ -66033,6 +66135,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-87",
       "Artículo 87. Arrendamiento de inmuebles por organismos "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-24",
+      "Artículo 24. Subrogación."
     ]
   ],
   "notoriedad": [
@@ -67397,6 +67505,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-111",
       "Artículo 111. Autorizaciones y compromisos de gastos co"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-26",
+      "Artículo 26. Registro General de Personal."
     ]
   ],
   "notifico": [
@@ -68091,6 +68205,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-18",
+      "Artículo 18. Aceptación del cargo de patrono."
     ]
   ],
   "notificase": [
@@ -68621,6 +68741,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "novedosos": [
@@ -70299,6 +70431,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-21",
+      "Artículo 21. Conductores."
     ]
   ],
   "normalizar": [
@@ -71579,6 +71717,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-20",
+      "Artículo 20. De la homogeneización y comparabilidad."
     ]
   ],
   "nodo": [
@@ -72193,6 +72337,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-55",
       "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
     ]
   ],
   "novedosa": [
@@ -73347,6 +73497,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-15",
       "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "notificadores": [
@@ -74427,6 +74589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Concepto de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicaciones relativas a las característica"
     ]
   ],
   "nominado": [
@@ -75957,6 +76125,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-127",
       "Artículo 127. Remisión de información al Parlamento de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99-bis",
+      "Artículo 99 bis. Autorizaciones especiales de uso sobre"
     ]
   ],
   "nodesagregacion": [
@@ -76083,6 +76257,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades de ejecución que conserva la Adm"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-35",
+      "Artículo 35. Normas generales aplicables a las potestad"
     ]
   ],
   "noe": [
@@ -76299,6 +76497,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-8",
       "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "noventina": [
@@ -76419,6 +76623,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ]
+  ],
+  "noce": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ]
 };

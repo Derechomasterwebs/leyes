@@ -3295,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-48",
+      "Artículo 48. Subvenciones para fomentar la movilidad de"
     ]
   ],
   "aislada": [

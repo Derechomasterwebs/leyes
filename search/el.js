@@ -6621,6 +6621,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. La Asamblea."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-13",
+      "Artículo 13. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "elaborando": [
@@ -7367,6 +7379,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-40",
       "Artículo 40. Autoprotección en los centros educativos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-129",
+      "Artículo 129. Comisión Coordinadora de Edificios Admini"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de protección."
     ]
   ],
   "elaboracion": [
@@ -29607,6 +29631,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Modalidades del procedimiento."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-100",
+      "Artículo 100. Órganos de representación."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "electorales": [
@@ -38629,6 +38665,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-46",
+      "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title4",
+      "art-40",
+      "Artículo 40. Creación de organismos públicos."
     ]
   ],
   "eluda": [
@@ -39735,6 +39783,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title2",
+      "art-18",
+      "Artículo 18. Planificación del espacio radioeléctrico."
     ]
   ],
   "elevada": [
@@ -44179,6 +44233,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. El Director General: nombramiento y funcion"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-31",
+      "Artículo 31. Título habilitante."
     ]
   ],
   "elegible": [
@@ -48379,6 +48439,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Sujetos legitimados."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "elaborarlo": [
@@ -48569,6 +48641,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-162",
       "Artículo 162. Intervención temporal de las cooperativas"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "elementales": [
@@ -54073,6 +54151,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-50",
       "Artículo 50. Funcionamiento."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-19",
+      "Artículo 19. Portaestandarte y personalidades electas."
     ]
   ],
   "electo": [
@@ -54657,6 +54741,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-5",
+      "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-29",
+      "Artículo 29. Presidente y Vicepresidente."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ],
   "eliminatorias": [
@@ -60657,6 +60765,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "electroliticos": [
@@ -63239,6 +63365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-28",
       "Artículo 28. Convocatorias."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-45",
+      "Artículo 45. Cursos de formación."
     ]
   ],
   "elaborandose": [
@@ -64511,6 +64643,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-34",
       "Artículo 34. Composición, estructura y funcionamiento d"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-69",
+      "Artículo 69. Establecimientos elaboradores de autovacun"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitudes de reconocimiento y procedimie"
     ]
   ],
   "elprimer": [
@@ -66329,6 +66479,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "elevo": [
@@ -66699,6 +66861,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-3",
+      "Artículo 3. Atribuciones como representante supremo de "
     ]
   ],
   "elche": [
@@ -66905,6 +67073,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-27",
       "Artículo 27. Expropiación."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Patronato del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-32",
+      "Artículo 32. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-41",
+      "Artículo 41. Participación en otros actos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-49",
+      "Artículo 49. Fomento del conocimiento y de la investiga"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-51",
+      "Artículo 51. Salvaguarda y promoción de tradiciones art"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-52",
+      "Artículo 52. Salvaguarda y promoción de la lengua."
+    ],
+    [
+      "BOE-A-2005-11039",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "elx": [
@@ -66949,6 +67171,120 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Patronato del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la Junta Rectora del Patronato"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones del presidente o presidenta e"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Económica."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-17",
+      "Artículo 17. Tesorero o tesorera."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-42",
+      "Artículo 42. Régimen general."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-44",
+      "Artículo 44. Apoyo presupuestario."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-45",
+      "Artículo 45. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
     ]
   ],
   "eligiendolo": [
@@ -68007,6 +68343,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7-bis",
       "Artículo 7 bis."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-69",
+      "Artículo 69. Mandato de los miembros."
     ]
   ],
   "electrogenos": [
@@ -68879,6 +69221,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-122",
+      "Artículo 122. Duración de los contratos de explotación "
     ]
   ],
   "elevador": [
@@ -70823,6 +71171,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "elec": [

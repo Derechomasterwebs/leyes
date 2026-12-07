@@ -4039,6 +4039,36 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-60",
       "Artículo 60. Deberes de los propietarios en suelo urban"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-83",
+      "Artículo 83. Condiciones generales para otorgar determi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
     ]
   ],
   "chino": [
@@ -4087,6 +4117,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-188",
       "Artículo 188. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "churreria": [
@@ -4643,6 +4679,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "chillon": [
@@ -5467,6 +5509,28 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ]
+  ],
+  "choza": [
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ]
+  ],
+  "cha": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
     ]
   ]
 };

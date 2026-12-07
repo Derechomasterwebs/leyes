@@ -15021,6 +15021,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 81."
     ]
   ],
   "rumiantes": [

@@ -3483,6 +3483,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2006-569",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "brevedad": [
@@ -10665,6 +10671,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "brenes": [

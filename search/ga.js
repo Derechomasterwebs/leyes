@@ -22481,6 +22481,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11",
       "Artículo 11. Infraestructuras de telecomunicaciones en "
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-50",
+      "Artículo 50. Subvenciones en materia de servicios socia"
     ]
   ],
   "gases": [
@@ -35635,6 +35641,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title4",
+      "art-39",
+      "Artículo 39. De los Gabinetes."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "garantista": [
@@ -38023,6 +38041,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-36",
+      "Artículo 36. Plantaciones lineales."
     ]
   ],
   "garantizarlo": [
@@ -44869,6 +44905,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "galleteria": [
@@ -47983,6 +48025,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-19",
+      "Artículo 19. Modificación del artículo 92."
     ]
   ],
   "garra": [
@@ -49153,6 +49201,20 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ]
+  ],
+  "ganismos": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-54",
+      "Artículo 54. Adquisición de edificios en construcción a"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ]
 };

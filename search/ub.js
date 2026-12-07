@@ -10418,5 +10418,13 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "art-13",
       "Artículo 13. Instrumentos de planificación y gestión."
     ]
+  ],
+  "ubicaba": [
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ]
   ]
 };

@@ -763,6 +763,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-127",
       "Artículo 127. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-95",
+      "Artículo 95. Transmisión de derechos reales."
     ]
   ],
   "historico": [
@@ -22349,6 +22355,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
     ]
   ],
   "hipotecaria": [
@@ -25579,6 +25591,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-127",
       "Artículo 127. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-95",
+      "Artículo 95. Transmisión de derechos reales."
     ]
   ],
   "historial": [
@@ -28297,6 +28315,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-128",
       "Artículo 128. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-96",
+      "Artículo 96. Titulización de derechos de cobro."
     ]
   ],
   "hipotecado": [
@@ -30115,6 +30139,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "hitos": [
@@ -32785,6 +32821,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-70",
+      "Artículo 70. Pérdida de la condición de miembro."
     ]
   ],
   "higienicas": [
@@ -42129,6 +42171,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-32",
       "Artículo 32. Custodia y gestión."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-33",
+      "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-36",
+      "Artículo 36. Derechos en relación con la custodia de la"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ],
   "hincapie": [
@@ -44325,6 +44391,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato de concesión de obras públicas."
     ]
   ],
   "hilados": [
@@ -44551,6 +44623,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-13",
       "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "hipodermicas": [
@@ -47257,6 +47335,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "hidroalcoholica": [
@@ -49467,6 +49551,48 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica y ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "hirio": [
@@ -49546,6 +49672,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2006-8942",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2006-844",
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."

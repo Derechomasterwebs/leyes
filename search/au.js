@@ -19831,6 +19831,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Recursos económicos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title4",
+      "art-43",
+      "Artículo 43. Colaboración con entidades privadas."
     ]
   ],
   "autonomo": [
@@ -39601,6 +39607,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "auxiliar": [
@@ -41659,6 +41677,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-67",
       "Artículo 67. Permisos por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "automatizados": [
@@ -49609,6 +49633,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "autentican": [
@@ -49709,6 +49739,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "autenticara": [
@@ -52883,6 +52919,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-10",
+      "Artículo 10. Designación de representantes."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-14",
+      "Artículo 14. Dotación de la fundación."
     ]
   ],
   "auditados": [
@@ -62039,6 +62093,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-25",
+      "Artículo 25. Número mínimo de conductores."
     ]
   ],
   "audio": [
@@ -63519,6 +63579,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Especificidades del ejercicio del derecho "
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias municipales."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-25",
+      "Artículo 25. Número mínimo de conductores."
     ]
   ],
   "auditorios": [
@@ -66319,6 +66391,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-175",
       "Artículo 175. Régimen de las cuentas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-139",
+      "Artículo 139. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-33",
+      "Artículo 33. Concurso de nueva adjudicación."
     ]
   ],
   "ausentado": [
@@ -67767,6 +67851,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-37",
       "Artículo 37. El Adjunto al Defensor del Pueblo Riojano."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-87",
+      "Artículo 87. Consejo Rector: Composición."
     ]
   ],
   "auditiva": [
@@ -70095,6 +70191,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-149",
       "Artículo 149. Principios de la gestión de los edificios"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "autoctona": [
@@ -70799,6 +70901,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "autorizan": [
@@ -71695,6 +71803,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos."
     ]
   ],
   "auditada": [
@@ -75587,6 +75701,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Ámbito temporal del deber de secreto estad"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-35",
+      "Artículo 35. Autorización de instalación."
     ]
   ],
   "autocartera": [
@@ -77463,6 +77583,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. Otros recursos materiales."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "automaticidad": [
@@ -78003,6 +78129,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-48",
       "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-12",
+      "Artículo 12. La Secretaría Ejecutiva."
     ]
   ],
   "auditado": [
@@ -80547,6 +80679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos sociales."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
     ]
   ],
   "autoproductores": [
@@ -81103,6 +81241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Convenios de adscripción."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-31",
+      "Artículo 31. La financiación de la prestación del servi"
     ]
   ],
   "autoseguimiento": [
@@ -84821,6 +84965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Centro de Elaboración y Proceso de Datos p"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-12",
+      "Artículo 12. Registro de Instrucciones Previas."
     ]
   ],
   "autocontratacion": [
@@ -84889,6 +85039,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-40",
       "Artículo 40. Autocontratación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-19",
+      "Artículo 19. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-39",
+      "Artículo 39. Autocontratación."
     ]
   ],
   "autorregula": [
@@ -85709,6 +85871,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-32",
       "Artículo 32. Vigilancia, control e inspección."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas en el ámbito de los medios de comun"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-79",
+      "Artículo 79. Fomento de la autorregulación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-81",
+      "Artículo 81. Protección de la infancia y la juventud."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
     ]
   ],
   "autoctonos": [
@@ -86209,6 +86401,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "automocion": [
@@ -87799,6 +87997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Entrega de las firmas."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-23",
+      "Artículo 23. Actas."
     ]
   ],
   "autoliquidado": [
@@ -88885,6 +89089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditación de la situación de violencia d"
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title3",
+      "art-11",
+      "Artículo 11. Reconocimiento de los Centros Riojanos."
     ]
   ],
   "autocamiones": [
@@ -89045,6 +89255,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-34",
       "Artículo 34. Organización integrada del sistema."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title2",
+      "art-5",
+      "Artículo 5. Los letrados."
     ]
   ],
   "autocontroles": [
@@ -90759,6 +90975,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-27",
       "Artículo 27. Canales de televenta y autopromoción."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-100",
+      "Artículo 100. Limitaciones a la presencia de contenidos"
     ]
   ],
   "audiodescripcion": [
@@ -90989,6 +91217,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas para la accesibilidad de personas "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-84",
+      "Artículo 84. Acceso de las personas con discapacidad a "
     ]
   ],
   "audiodescritos": [
@@ -94825,6 +95059,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-22",
       "Artículo 22. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-69",
+      "Artículo 69. Establecimientos elaboradores de autovacun"
     ]
   ],
   "autologas": [
@@ -96327,6 +96567,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-22",
+      "Artículo 22. Exigencia de licencia municipal y competen"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-24",
+      "Artículo 24. Otorgamiento de las licencias de autotaxi."
     ]
   ],
   "aurata": [
@@ -99577,6 +99829,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento de autorización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
     ]
   ],
   "autogamas": [
@@ -100099,6 +100357,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-66",
+      "Artículo 66. Constitución de sociedades mercantiles y a"
     ]
   ],
   "autoasistencia": [
@@ -100175,6 +100451,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "autorizarapara": [

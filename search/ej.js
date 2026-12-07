@@ -4631,6 +4631,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-62",
       "Artículo 62. Asociaciones no inscritas."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-51",
+      "Artículo 51. Competencia."
     ]
   ],
   "ejecucion": [
@@ -11765,6 +11771,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-124",
       "Artículo 124. Obligación de restauración del monte daña"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "ejecuta": [
@@ -26369,6 +26381,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-51",
       "Artículo 51. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-31",
+      "Artículo 31. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos administrativos."
     ]
   ],
   "ejecutarse": [
@@ -38185,6 +38209,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. La Consejería competente en materia de coo"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title4",
+      "art-17",
+      "Artículo 17. El Autocontrol."
     ]
   ],
   "ejecutase": [
@@ -39451,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-44",
       "Artículo 44. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-4",
+      "Artículo 4. El Servicio instructor de los procedimiento"
     ]
   ],
   "ejecute": [
@@ -43269,6 +43311,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Reducción de jornada."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-34",
+      "Artículo 34. Facultades de la inspección."
     ]
   ],
   "ejercerlo": [
@@ -43875,6 +43923,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-48",
       "Artículo 48. Asesoramiento y asistencia jurídica gratui"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
     ]
   ],
   "ejecutorias": [
@@ -44517,6 +44571,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-13",
       "Artículo 13. Ejercicio de los derechos de socio en empr"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-3",
+      "Artículo 3. Regulación del potencial vitícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "ejemplaridad": [
@@ -46637,6 +46703,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-67",
       "Artículo 67. Cooperativas de trabajo asociado."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-60",
+      "Artículo 60. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-39",
+      "Artículo 39. Sanciones."
     ]
   ],
   "ejercitasen": [
@@ -47441,6 +47519,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-139",
       "Artículo 139. Sanciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-115",
+      "Artículo 115. Indemnizaciones."
     ]
   ],
   "ejecutaba": [
@@ -48737,6 +48821,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "ejecutare": [
@@ -49545,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-48",
+      "Artículo 48. Protección de los derechos de los artistas"
     ]
   ],
   "ejecutorio": [
@@ -54145,6 +54241,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-159",
       "Artículo 159. Selección del Programa de Actuación Urban"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
     ]
   ],
   "ejercitacion": [
@@ -54177,6 +54279,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-109",
       "Artículo 109. De las operaciones de endeudamiento de la"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-107",
+      "Artículo 107. Enajenación de bienes muebles."
     ]
   ],
   "ejemplificador": [

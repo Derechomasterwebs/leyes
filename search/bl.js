@@ -2657,6 +2657,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-114",
       "Artículo 114. Auditoría de cuentas en las sociedades co"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-97",
+      "Artículo 97. Difusión de publicidad y televenta en bloq"
     ]
   ],
   "bloqueada": [
@@ -5915,6 +5921,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-25",
       "Artículo 25. Financiación de las cámaras."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-34",
+      "Artículo 34. Enumeración de potestades."
     ]
   ],
   "blecida": [
@@ -5931,6 +5943,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "articulo-decimocuarto-modificacion-de-la-ley-8-1989-de-13-de",
       "Artículo decimocuarto. Modificación de la Ley 8/1989, d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-84",
+      "Artículo 84. Procedimiento en régimen de concurrencia."
     ]
   ],
   "bles": [
@@ -5951,6 +5969,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-29",
       "Artículo 29. Programas plurianuales de las Consejerías."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-53",
+      "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-126",
+      "Artículo 126. Concepto de edificios administrativos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-136",
+      "Artículo 136. Programación de actuaciones de adquisició"
     ]
   ],
   "blason": [
@@ -6381,6 +6417,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-15",
       "Artículo 15. Intereses de demora."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-139",
+      "Artículo 139. Tipificación de las infracciones."
     ]
   ],
   "ble": [
@@ -6465,6 +6507,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-148",
       "Artículo 148. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ],
   "blicacion": [
@@ -6641,6 +6689,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
     ]
   ],
   "blythi": [

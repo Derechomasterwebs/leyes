@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-191",
       "Artículo 191. Definición de la Deuda de la Comunidad."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-12",
+      "Artículo 12. La Secretaría Ejecutiva."
     ]
   ],
   "totalidad": [
@@ -3217,6 +3223,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-63",
       "Artículo 63. Sanciones por infracciones del artículo 61"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-49",
+      "Artículo 49. Cuantía de las sanciones."
     ]
   ],
   "toxicas": [
@@ -9453,6 +9465,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-51",
       "Artículo 51. Pérdida de la condición de personal estatu"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title5",
+      "art-49",
+      "Artículo 49. Cuantía de las sanciones."
     ]
   ],
   "tomo": [
@@ -24271,6 +24289,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-7",
       "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
     ]
   ],
   "torneo": [
@@ -25387,6 +25411,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-23",
       "Artículo 23. Tabaco, alcohol y otras sustancias nocivas"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-33-ter",
+      "Artículo 33 ter. Subvenciones para la mejora de la segu"
     ]
   ],
   "totalizacion": [
@@ -34269,6 +34299,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-67",
       "Artículo 67."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "torrent": [
@@ -37547,6 +37589,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-47",
       "Artículo 47. Tipo de gravamen incrementado para las tra"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-39",
+      "Artículo 39. Actividades prohibidas."
     ]
   ],
   "tonal": [
@@ -37909,6 +37957,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de aprobación de una Zona de"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-4",
+      "Artículo 4. Dominio público."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión de la obligación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-120",
+      "Artículo 120. Explotación por medio de Organismo Públic"
     ]
   ],
   "torcal": [
@@ -38147,6 +38219,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ]
+  ],
+  "totaliza": [
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-43",
+      "Artículo 43. Operadores con posición de dominio o influ"
     ]
   ]
 };

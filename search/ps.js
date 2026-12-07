@@ -5613,6 +5613,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-27",
       "Artículo 27. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la información asis"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
     ]
   ],
   "psiquicamente": [
@@ -6193,6 +6205,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-8",
       "Artículo 8. Adopción nacional o internacional."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-10",
+      "Artículo 10. Formación del personal sanitario, docente,"
     ]
   ],
   "psiquicas": [
@@ -8663,6 +8681,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-144",
       "Artículo 144. Servicios de apoyo a la educación."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "psicofisica": [
@@ -14731,6 +14755,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "psitacidas": [

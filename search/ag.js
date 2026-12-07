@@ -3235,6 +3235,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-16",
       "Artículo 16. Bienes especiales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-81",
+      "Artículo 81. Régimen jurídico y recursos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-94",
+      "Artículo 94. Resoluciones y régimen de recursos."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-30",
+      "Artículo 30. Reclamaciones económico-administrativas."
     ]
   ],
   "agrupar": [
@@ -7055,6 +7073,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "agencias": [
@@ -12397,6 +12421,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-119",
       "Artículo 119."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-46",
+      "Artículo 46. Resolución."
     ]
   ],
   "agregados": [
@@ -13137,6 +13173,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-25",
+      "Artículo 25. Tipos de resultados."
     ]
   ],
   "agroalimentario": [
@@ -20337,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Viceconsejeros."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "agrupaciones": [
@@ -29443,6 +29491,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "agrupa": [
@@ -29907,6 +29961,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-21318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "agenda": [
@@ -38995,6 +39067,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación entre Administraciones."
     ]
   ],
   "agregar": [
@@ -44485,6 +44563,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-100",
       "Artículo 100. Clasificación económica de los ingresos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-28",
+      "Artículo 28. Ordenación del personal funcionario."
     ]
   ],
   "agilizara": [
@@ -48889,6 +48973,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Olivar tradicional."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-4",
+      "Artículo 4. Registro Vitícola de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorización de la plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-22",
+      "Artículo 22. Registro vitícola."
     ]
   ],
   "agronomica": [
@@ -54121,6 +54223,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-31",
+      "Artículo 31. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-52",
+      "Artículo 52. Medidas de fomento de la actividad cinegét"
     ]
   ],
   "agotando": [
@@ -57171,6 +57285,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. Contrato-programa."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
     ]
   ],
   "agresivas": [
@@ -57347,6 +57467,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "aglutine": [
@@ -61481,6 +61607,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-46",
       "Artículo 46. Aplicación de las agravaciones previstas."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-41",
+      "Artículo 41. Agravaciones."
     ]
   ],
   "agilizarlas": [
@@ -62670,6 +62802,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3667",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."

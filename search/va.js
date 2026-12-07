@@ -31123,6 +31123,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-31",
+      "Artículo 31. Título habilitante."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "valorado": [
@@ -43869,6 +43881,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "valencianidad": [
@@ -46647,6 +46665,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "vacacional": [
@@ -49033,6 +49057,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-93",
+      "Artículo 93. Condiciones de la concesión."
     ]
   ],
   "variado": [
@@ -49515,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-41",
       "Artículo 41. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación de los Estatutos."
     ]
   ],
   "variedades": [
@@ -52259,6 +52295,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-86",
+      "Artículo 86. Obligaciones con relación a la presencia d"
     ]
   ],
   "vallado": [
@@ -59963,6 +60005,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-19",
       "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "valoran": [
@@ -63757,6 +63805,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-67",
+      "Artículo 67. Reserva de espacio a programadores indepen"
     ]
   ],
   "vascos": [
@@ -65909,6 +65963,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-86",
       "Artículo 86. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
     ]
   ],
   "valiosa": [
@@ -66243,6 +66309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
     ]
   ],
   "vacas": [
@@ -67213,6 +67285,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-17",
       "Artículo 17. Competencias de los entes públicos de dere"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-5",
+      "Artículo 5. Dominio privado."
     ]
   ],
   "variarlas": [
@@ -68877,6 +68955,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "vaiven": [
@@ -70441,6 +70525,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "vandeadvokaat": [
@@ -71259,6 +71355,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title4",
+      "art-86",
+      "Artículo 86. Daños causados por la fauna cinegética."
     ]
   ],
   "varal": [
@@ -72007,6 +72115,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-29",
       "Artículo 29. Licencias."
+    ]
+  ],
+  "varse": [
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-138",
+      "Artículo 138. Infracciones."
     ]
   ]
 };

@@ -26515,6 +26515,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y áreas de actuación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-63",
+      "Artículo 63. Servicios Farmacéuticos de los Centros de "
     ]
   ],
   "mineros": [
@@ -35285,6 +35291,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "microfilmes": [
@@ -35293,6 +35305,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-52",
       "Artículo 52. Importaciones de documentos diversos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Documental."
     ]
   ],
   "microtarjetas": [
@@ -40901,6 +40919,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "minoria": [
@@ -44051,6 +44075,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Definición de competencia de las entidades"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
     ]
   ],
   "mis": [
@@ -44101,6 +44167,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-35",
       "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-48",
+      "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "mitigar": [
@@ -47463,6 +47541,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-79",
       "Artículo 79. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-26",
+      "Artículo 26. Fines y funciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
     ]
   ],
   "minorando": [
@@ -47645,6 +47735,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-133",
       "Artículo 133. Anticipos de tesorería."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-40",
+      "Artículo 40. Subvenciones a la suscripción de pólizas d"
     ]
   ],
   "milla": [
@@ -48071,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos."
     ]
   ],
   "minoren": [
@@ -48969,6 +49071,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-64",
       "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-55",
+      "Artículo 55. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -52201,6 +52309,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "minimice": [
@@ -52437,6 +52557,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
     ]
   ],
   "minuto": [
@@ -53245,6 +53371,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-61",
       "Artículo 61. Frezaderos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-46",
+      "Artículo 46. Caza con arco y caza con aves de cetrería."
     ]
   ],
   "minimizados": [
@@ -54371,6 +54509,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Financiación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-33",
+      "Artículo 33. Actividades económicas."
     ]
   ],
   "minimizaran": [
@@ -57999,6 +58143,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-150",
       "Artículo 150. Normalización de fincas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "minimis": [
@@ -59433,6 +59583,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-47",
+      "Artículo 47. Caza de especies migratorias."
     ]
   ],
   "minos": [
@@ -59471,6 +59627,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-164",
       "Artículo 164. Auditoría de los Planes iniciales de actu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "migajas": [
@@ -61903,6 +62065,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
     ]
   ],
   "miteco": [
@@ -63583,6 +63751,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "minimum": [
@@ -63811,6 +63991,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-348",
       "Artículo 348."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "mientos": [
@@ -65907,6 +66093,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-54",
       "Artículo 54. Infracciones penales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
     ]
   ],
   "microplaca": [
@@ -67359,6 +67551,192 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza del Patronato del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones de la Junta Rectora del Patronato"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones del presidente o presidenta e"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Económica."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de Representaciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-17",
+      "Artículo 17. Tesorero o tesorera."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-27",
+      "Artículo 27. Organista."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-31",
+      "Artículo 31. Participación en la representación del Mis"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de destitución."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-36",
+      "Artículo 36. Delegado de cantores."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-39",
+      "Artículo 39. Funciones y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title4",
+      "art-40",
+      "Artículo 40. Participación en la representación del Mis"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-42",
+      "Artículo 42. Régimen general."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-43",
+      "Artículo 43. Apoyo jurídico y técnico."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-44",
+      "Artículo 44. Apoyo presupuestario."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-45",
+      "Artículo 45. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-47",
+      "Artículo 47. Protección de los símbolos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-49",
+      "Artículo 49. Fomento del conocimiento y de la investiga"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-50",
+      "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-51",
+      "Artículo 51. Salvaguarda y promoción de tradiciones art"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-52",
+      "Artículo 52. Salvaguarda y promoción de la lengua."
     ]
   ],
   "microbioma": [
@@ -67761,6 +68139,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-23",
       "Artículo 23. Funciones de MINTRA, Madrid Infraestructur"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 22/1999, de"
     ]
   ],
   "micoplasmas": [
@@ -67785,6 +68169,38 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "microfichas": [
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-9",
+      "Artículo 9. Fondo Documental."
+    ]
+  ],
+  "ministrativas": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
+    ]
+  ],
+  "ministrativos": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-134",
+      "Artículo 134. Facultades del Órgano Superior de Gestión"
+    ]
+  ],
+  "ministrativo": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-135",
+      "Artículo 135. Subordinación de los actos de adquisición"
     ]
   ]
 };

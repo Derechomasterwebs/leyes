@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-21317",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "odio": [
@@ -1753,6 +1765,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen de incompatibilidades."
     ]
   ],
   "ods": [

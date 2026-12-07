@@ -10197,6 +10197,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Conciliación de la vida personal, familiar "
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-1",
+      "Artículo 1. Horario global."
     ]
   ],
   "laborable": [
@@ -15845,6 +15851,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "lamina": [
@@ -19157,6 +19175,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-89",
       "Artículo 89. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-106",
+      "Artículo 106. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -21749,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-25",
       "Artículo 25. Reglas especiales sobre la publicidad en t"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "lacustres": [
@@ -22061,6 +22097,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-52",
+      "Artículo 52. Medidas de fomento de la actividad cinegét"
     ]
   ],
   "lastres": [
@@ -23871,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "labios": [
@@ -27277,6 +27325,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-32",
+      "Artículo 32. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
     ]
   ],
   "laringe": [
@@ -29011,6 +29071,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "laridad": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ]
+  ],
+  "latinoamericanos": [
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-28",
+      "Artículo 28. Estudiantes de países en vías de desarroll"
+    ]
+  ],
+  "latinoamericano": [
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ]
 };

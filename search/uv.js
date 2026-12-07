@@ -331,6 +331,96 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-11",
+      "Artículo 11. Declaración de cosecha."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-12",
+      "Artículo 12. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de la Tierra de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-16",
+      "Artículo 16. Vinos con denominación de origen."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de origen y destino de la uva."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-38",
+      "Artículo 38. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-39",
+      "Artículo 39. Vinos de mesa con derecho a la mención tra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "uva": [
@@ -1071,6 +1161,168 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-7",
+      "Artículo 7. Variedades."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-17",
+      "Artículo 17. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-23",
+      "Artículo 23. Solicitud del reconocimiento y documentaci"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-8",
+      "Artículo 8. Variedades de vid en Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-9",
+      "Artículo 9. Declaraciones de cosecha."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-12",
+      "Artículo 12. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinos de calidad con indicación geográfica"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-6",
+      "Artículo 6. Superficie vitícola y potencial de producci"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de nueva plantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-16",
+      "Artículo 16. Regularización de superficies de viñedo y "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de origen y destino de la uva."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-24",
+      "Artículo 24. Objetivos de la ordenación vinícola."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-38",
+      "Artículo 38. Superposición de niveles."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-40",
+      "Artículo 40. Vinos de Calidad Producidos en una Región "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalidad y funciones del órgano de gestió"
     ]
   ],
   "uve": [

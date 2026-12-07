@@ -12209,6 +12209,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-55",
       "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-32",
+      "Artículo 32. Etiquetado."
     ]
   ],
   "etnica": [
@@ -14035,6 +14041,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los destinatarios de los servic"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos."
     ]
   ],
   "etnicos": [
@@ -14215,6 +14233,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-34",
       "Artículo 34. Obtención, manipulación y análisis de mues"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-25",
+      "Artículo 25. Actas de control y toma de muestras."
     ]
   ],
   "etsi": [
@@ -17327,6 +17351,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-13",
       "Artículo 13. Informe anual del instituto."
+    ]
+  ],
+  "eterno": [
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
     ]
   ]
 };

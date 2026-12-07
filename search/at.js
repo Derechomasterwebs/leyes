@@ -8017,6 +8017,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-46",
+      "Artículo 46. Protector o Protectora del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "ateniendose": [
@@ -18515,6 +18527,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-4",
+      "Artículo 4. El Servicio instructor de los procedimiento"
     ]
   ],
   "atribuira": [
@@ -24115,6 +24133,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. La Agencia Asturiana de Cooperación al Des"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "atendidas": [
@@ -25547,6 +25571,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-25",
+      "Artículo 25. Publicidad."
     ]
   ],
   "atmosferico": [
@@ -28585,6 +28615,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de los usuarios."
     ]
   ],
   "atribuibles": [
@@ -29253,6 +29301,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-52",
       "Artículo 52. Beneficios atribuibles a las asociaciones "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "atenuantes": [
@@ -42253,6 +42307,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración regional."
+    ],
+    [
+      "BOE-A-2006-3153",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "atraviesen": [
@@ -42483,6 +42543,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-11",
+      "Artículo 11. Vías Pecuarias de Especial Interés."
     ]
   ],
   "atlantic": [
@@ -44143,6 +44209,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-28",
       "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
     ]
   ],
   "atendiera": [
@@ -44313,6 +44385,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-31",
       "Artículo 31. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "atrasadas": [
@@ -45311,6 +45389,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-2",
+      "Artículo 2. Domingos y festivos."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "atraer": [
@@ -46039,6 +46129,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-5",
+      "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "atenuacion": [
@@ -47861,6 +47963,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "aterrizaje": [
@@ -49405,6 +49513,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-33",
       "Artículo 33. Identificación de las situaciones de viole"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-31",
+      "Artículo 31. Título habilitante."
     ]
   ],
   "atraso": [
@@ -51937,6 +52051,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-19",
       "Artículo 19. Incorporación de voluntarios y compromiso "
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-34",
+      "Artículo 34. Facultades de la inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-53",
+      "Artículo 53. Inspectores."
     ]
   ],
   "atractivos": [
@@ -52717,6 +52843,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
     ]
   ],
   "atraviesan": [
@@ -53047,6 +53179,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "atenderle": [
@@ -53467,6 +53605,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "atendibles": [
@@ -54129,6 +54273,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "atacable": [
@@ -54469,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de los particulares."
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gestión de la Sociedad de Gestió"
     ]
   ],
   "atestaciones": [
@@ -56189,6 +56345,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-33",
+      "Artículo 33. Subvenciones destinadas al mantenimiento d"
     ]
   ],
   "atentatorias": [
@@ -56947,6 +57109,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Defensa de los derechos del menor."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-91",
+      "Artículo 91. Finalidades de la regulación de la publici"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "atpc": [
@@ -57903,6 +58077,20 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ]
+  ],
+  "aten": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ]
 };

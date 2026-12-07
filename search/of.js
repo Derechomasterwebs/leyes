@@ -16619,6 +16619,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-38",
       "Artículo 38. Cierre forzoso de las oficinas de farmacia"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-30",
+      "Artículo 30. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "ofrecido": [
@@ -24961,6 +24967,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-72",
       "Artículo 72. Información, promoción y publicidad de los"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del apartado 3 del artículo 1"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
     ]
   ],
   "oferte": [
@@ -25185,6 +25215,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-102",
+      "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "ofendida": [
@@ -27159,6 +27201,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-17",
       "Artículo 17. Clasificación por la función desarrollada."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de Oficios Artesanos de la Comun"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title6",
+      "art-21",
+      "Artículo 21. Planes Integrales para el Fomento de la Ar"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-14",
+      "Artículo 14. Personal funcionario."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-30",
+      "Artículo 30. Cuerpos de Administración General y Especi"
     ]
   ],
   "ofimaticos": [
@@ -30113,6 +30191,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "off": [
@@ -31171,6 +31261,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los cuerpos generales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-31",
+      "Artículo 31. Cuerpos de Administración General."
     ]
   ],
   "ofico": [
@@ -32563,6 +32659,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ]
+  ],
+  "ofre": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ]
 };

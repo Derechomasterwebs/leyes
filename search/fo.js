@@ -36463,6 +36463,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "formada": [
@@ -51793,6 +51799,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title1",
+      "art-3",
+      "Artículo 3. Sostenibilidad del recurso."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
     ]
   ],
   "formalizados": [
@@ -55883,6 +55901,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
     ]
   ],
   "forense": [
@@ -64289,6 +64313,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "fortuitas": [
@@ -66925,6 +66955,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-8",
+      "Artículo 8. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-9",
+      "Artículo 9. El Registro de Voluntades Anticipadas."
     ]
   ],
   "forzoso": [
@@ -72449,6 +72491,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title10",
       "art-70",
       "Artículo 70. Excedencia forzosa."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-53",
+      "Artículo 53. Traslados forzosos del puesto de trabajo."
     ]
   ],
   "formalizando": [
@@ -72583,6 +72631,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-16",
       "Artículo 16. Riesgos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-18",
+      "Artículo 18. Seguros."
     ]
   ],
   "formentera": [
@@ -78569,6 +78623,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de las personas titulares y o"
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
     ]
   ],
   "formaliza": [
@@ -79033,6 +79093,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-195",
       "Artículo 195. Determinación de las operaciones a formal"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-18",
+      "Artículo 18. Documento de expresión anticipada de volun"
     ]
   ],
   "forestalmente": [
@@ -79577,6 +79643,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones esenciales de las concesiones,"
     ]
   ],
   "forjado": [
@@ -80281,6 +80353,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "foso": [
@@ -84197,6 +84281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -88319,6 +88409,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "formuladores": [
@@ -88543,6 +88645,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -89395,6 +89503,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
     ]
   ],
   "fortunas": [
@@ -93014,6 +93128,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2008-12529",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3667",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."

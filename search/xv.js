@@ -561,6 +561,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad extracontractual frente a "
     ]
   ],
   "xviii": [

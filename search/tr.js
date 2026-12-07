@@ -8751,6 +8751,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-36",
       "Artículo 36. Procedimiento de reintegro."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tramos": [
@@ -56547,6 +56553,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-106",
       "Artículo 106. Régimen de trabajo de los socios trabajad"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
     ]
   ],
   "transcurridos": [
@@ -57943,6 +57955,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Intervenciones públicas sobre personas."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-42",
+      "Artículo 42. Subvenciones para la compra de ganado que "
     ]
   ],
   "transmisibles": [
@@ -75221,6 +75239,54 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-2",
+      "Artículo 2. Finalidades del Patronato del Misteri d’Elx"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-15",
+      "Artículo 15. Comisión de Representaciones."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones, composición y dependencia."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-25",
+      "Artículo 25. Maestro de ceremonias."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-44",
+      "Artículo 44. Apoyo presupuestario."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-51",
+      "Artículo 51. Salvaguarda y promoción de tradiciones art"
     ]
   ],
   "transitar": [
@@ -75505,6 +75571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
     ]
   ],
   "trece": [
@@ -77243,6 +77315,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-90",
       "Artículo 90. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-53",
+      "Artículo 53. Sanciones."
     ]
   ],
   "transmisiones": [
@@ -87895,6 +87973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "transmitidos": [
@@ -96685,6 +96769,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-102",
       "Artículo 102. Menores con características, circunstanci"
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-3",
+      "Artículo 3. Objetivo y ámbitos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-56",
+      "Artículo 56. Adquisición de bienes muebles a título one"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "transborden": [
@@ -99323,6 +99425,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Reserva de ley."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "tradicional": [
@@ -120899,6 +121013,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-42",
       "Artículo 42. Transferencias al Archivo General de Extre"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisiones de la Junta Rectora."
     ]
   ],
   "trayectorias": [
@@ -125525,6 +125645,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-12",
       "Artículo 12. Planes de Ordenación de Recursos Humanos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-14",
+      "Artículo 14. Extinción de las licencias de taxi."
     ]
   ],
   "trazado": [
@@ -126921,6 +127047,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Límites a la disposición de los derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-48",
+      "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-22",
+      "Artículo 22. De las atribuciones del Consejo de Gobiern"
     ]
   ],
   "traspasa": [
@@ -128787,6 +128925,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-145",
       "Artículo 145. Utilización de medios electrónicos, infor"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-12",
+      "Artículo 12. Transmisión de licencias."
     ]
   ],
   "tributacion": [
@@ -130495,6 +130639,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-13",
       "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-12",
+      "Artículo 12. Formas de gestión."
     ]
   ],
   "transformados": [
@@ -134021,6 +134171,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Modos de adquirir bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-23",
+      "Artículo 23. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "trofeos": [
@@ -136599,6 +136761,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-95",
       "Artículo 95. Requisitos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "transmite": [
@@ -137351,6 +137519,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-28",
       "Artículo 28. Transmisión de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "trapos": [
@@ -144665,6 +144839,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-95",
       "Artículo 95. Número de solicitudes."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-45",
+      "Artículo 45. De la cuestión de confianza y la moción de"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización de la replantación."
     ]
   ],
   "transitos": [
@@ -149445,6 +149631,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-4",
+      "Artículo 4. Subrogación."
     ]
   ],
   "transcribirse": [
@@ -152547,6 +152739,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-55",
       "Artículo 55. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-59",
+      "Artículo 59. Permisos de carácter general."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-76",
+      "Artículo 76. Conceptos retributivos."
     ]
   ],
   "transcurrida": [
@@ -155475,6 +155679,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-95",
       "Artículo 95. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-13",
+      "Artículo 13. Efectos."
     ]
   ],
   "transmitiran": [
@@ -156089,6 +156299,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "trasladarlas": [
@@ -157851,6 +158067,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Transmisión y subrogación de las autorizac"
+    ],
+    [
+      "BOE-A-2005-13471",
+      "title1",
+      "art-4",
+      "Artículo 4. Subrogación."
     ]
   ],
   "trastornos": [
@@ -158881,6 +159103,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-19",
       "Artículo 19. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-48",
+      "Artículo 48. Coordinación intermunicipal. Áreas Territo"
     ]
   ],
   "transcendencia": [
@@ -159613,6 +159841,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "trimestrales": [
@@ -161123,6 +161357,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-159",
       "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-100",
+      "Artículo 100. Autorizaciones y concesiones vinculadas a"
     ]
   ],
   "traspasen": [
@@ -166331,6 +166571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-33",
+      "Artículo 33. Utilización de la historia clínica."
     ]
   ],
   "transcritas": [
@@ -168889,6 +169135,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicaciones relativas a las característica"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
     ]
   ],
   "tranquilas": [
@@ -170887,6 +171145,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-198",
       "Artículo 198. Prescripción."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tratare": [
@@ -171529,6 +171793,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones muy graves."
     ]
   ],
   "transcurriera": [
@@ -171947,6 +172217,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-9",
+      "Artículo 9. Comunicación e Información."
     ]
   ],
   "trabado": [
@@ -174869,6 +175145,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-27",
+      "Artículo 27. Modificaciones del trazado como consecuenc"
     ]
   ],
   "trenes": [
@@ -176623,6 +176911,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "troncal": [
@@ -177555,6 +177855,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de vía pecuaria y destino."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "transmitirlas": [
@@ -179917,6 +180229,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "trasladandose": [
@@ -181583,6 +181901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Reversión."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-37",
+      "Artículo 37. La prestación privada de servicios de comu"
     ]
   ],
   "traductor": [
@@ -182061,6 +182385,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2005-12753",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos del Gobierno de La Rioja en relac"
     ]
   ],
   "triplicado": [
@@ -182387,6 +182717,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-39",
       "Artículo 39. Actas de inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-56",
+      "Artículo 56. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-60",
+      "Artículo 60. Valor probatorio de las actas de inspecció"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-25",
+      "Artículo 25. Actas de control y toma de muestras."
     ]
   ],
   "transmitiera": [
@@ -182589,6 +182937,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-47",
+      "Artículo 47. Limitaciones al derecho de transmisión."
     ]
   ],
   "traducciones": [
@@ -186213,6 +186567,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "trasladan": [
@@ -186469,6 +186835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-29",
       "Artículo 29. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-36",
+      "Artículo 36. Ámbito de protección."
     ]
   ],
   "transcurriese": [
@@ -190259,6 +190631,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-42",
       "Artículo 42. Otras formas de comunicaciones comerciales"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
     ]
   ],
   "transporta": [
@@ -200641,6 +201019,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-56",
+      "Artículo 56. Toma de muestras."
     ]
   ],
   "tranjeros": [
@@ -201309,6 +201693,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-undecimo-modificacion-de-los-puntos-3-y-5-del-apart",
       "Artículo undécimo. Modificación de los puntos 3 y 5 del"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-85",
+      "Artículo 85. Contenido de las resoluciones."
     ]
   ],
   "trazos": [
@@ -201355,6 +201745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-170",
       "Artículo 170. Indemnización por ocupación temporal."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-119",
+      "Artículo 119. Obligación de explotación del dominio pri"
     ]
   ],
   "triculacion": [
@@ -202539,6 +202935,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo dos. De la aprobación de los Estados de gastos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "trabada": [
@@ -203291,6 +203693,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-40",
       "Artículo 40. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de derechos de propiedad incor"
     ]
   ],
   "trikitixa": [
@@ -204473,6 +204881,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-59",
       "Artículo 59. Coordinación del transporte insular integr"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
     ]
   ],
   "trasladandolas": [
@@ -205675,6 +206089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-21",
       "Artículo 21. Exigibilidad y cumplimiento de las obliga­"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "traspuesta": [
@@ -207857,6 +208277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "trasmitente": [
@@ -207937,6 +208363,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-186",
       "Artículo 186. Objeto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
     ]
   ],
   "trativas": [
@@ -208701,6 +209133,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-34",
       "Artículo 34. Devolución."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinculación de licencias y autorizaciones."
     ]
   ],
   "traslocacion": [
@@ -208817,6 +209255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibición de introducciones, repoblacion"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "trucheras": [
@@ -209523,6 +209967,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-177",
       "Artículo 177. Constitución."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "traccionar": [
@@ -210995,6 +211445,52 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Deducciones de la cuota y cuota líquida."
+    ]
+  ],
+  "transcu": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-38",
+      "Artículo 38. Procedimiento."
+    ]
+  ],
+  "transferen": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-58",
+      "Artículo 58. Adquisición como consecuencia de transfere"
+    ]
+  ],
+  "traciones": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de derechos de propiedad incor"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ]
+  ],
+  "trimoniales": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-73",
+      "Artículo 73. Desafectación."
+    ]
+  ],
+  "transcienda": [
+    [
+      "BOE-A-2005-12880",
+      "title3",
+      "art-27",
+      "Artículo 27. Áreas Territoriales de Prestación Conjunta"
     ]
   ]
 };

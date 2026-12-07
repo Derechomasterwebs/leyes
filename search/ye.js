@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y catálogo."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-133",
+      "Artículo 133. Programas de Actuación."
     ]
   ],
   "yecla": [

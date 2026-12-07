@@ -6081,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-58",
       "Artículo 58. Competencia administrativa."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 31/1991."
     ]
   ],
   "ultimacion": [
@@ -6925,6 +6931,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-4",
       "Artículo 4. Procedimiento de declaración de incumplimie"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-97",
+      "Artículo 97. Infracciones cometidas por no residentes e"
     ]
   ],
   "ultraperiferica": [
@@ -8193,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
     ]
   ],
   "ultraligeros": [
@@ -8793,6 +8811,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-12",
       "Artículo 12. Sanciones."
+    ],
+    [
+      "BOE-A-2006-1771",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 14/2003."
     ]
   ],
   "ultracondensadores": [

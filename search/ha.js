@@ -27905,6 +27905,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-23",
+      "Artículo 23. Zonas de seguridad en los cotos."
     ]
   ],
   "habilitantes": [
@@ -29885,6 +29891,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "habilitados": [
@@ -31335,6 +31347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-25",
       "Artículo 25. Inscripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "habilidades": [
@@ -32941,6 +32959,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-18",
       "Artículo 18. El Registro."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-115",
+      "Artículo 115. Funciones."
     ]
   ],
   "habilita": [
@@ -34043,6 +34067,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-44",
+      "Artículo 44. Convocatorias."
     ]
   ],
   "haberla": [
@@ -40187,6 +40217,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-8",
+      "Artículo 8. Deberes."
     ]
   ],
   "habidas": [
@@ -40699,6 +40735,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-83",
       "Artículo 83. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-24",
+      "Artículo 24. Tramitación y aprobación de las relaciones"
     ]
   ],
   "haberle": [
@@ -51923,6 +51965,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones del Consejo Asesor de Contenidos"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos."
     ]
   ],
   "habersela": [
@@ -55451,6 +55499,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-19",
       "Artículo 19. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-21",
+      "Artículo 21. Contratos de obras en inmuebles de la Comu"
     ]
   ],
   "hayanse": [
@@ -58853,6 +58907,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-61",
       "Artículo 61. Adquisición mediante la ocupación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hallase": [
@@ -59837,6 +59897,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-52",
       "Artículo 52. Centros sociosanitarios."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-90",
+      "Artículo 90. Servicios especiales."
     ]
   ],
   "habitan": [
@@ -60289,6 +60355,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Naturaleza jurídica de los recursos piscíco"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-113",
+      "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
     ]
   ],
   "habilitando": [
@@ -64037,6 +64115,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title4",
+      "art-86",
+      "Artículo 86. Daños causados por la fauna cinegética."
     ]
   ],
   "habiten": [
@@ -65947,6 +66031,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-12",
       "Artículo 12. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores públicos."
     ]
   ],
   "haberlas": [
@@ -66927,6 +67017,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Provisión de vacantes en el Consejo."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-20",
+      "Artículo 20. Obligaciones de los profesionales sanitari"
     ]
   ],
   "habitacional": [
@@ -71187,6 +71283,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-17",
       "Artículo 17. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-42",
+      "Artículo 42. Resolución."
     ]
   ],
   "habilitarla": [
@@ -73885,6 +73987,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-160",
       "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "hazardous": [
@@ -74855,6 +74963,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
     ]
   ],
   "habtantes": [
@@ -76039,6 +76153,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-58",
       "Artículo 58. Beneficiarios."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-46",
+      "Artículo 46. Procedimiento."
     ]
   ],
   "hau": [
@@ -76259,6 +76379,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones de servicio público."
+    ]
+  ],
+  "hacien": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-117",
+      "Artículo 117. Cesiones gratuitas de derechos incorporal"
     ]
   ]
 };

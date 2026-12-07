@@ -10323,6 +10323,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-20",
+      "Artículo 20. Cultivo de la vid."
     ]
   ],
   "huida": [
@@ -11535,6 +11541,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-6",
+      "Artículo 6. La Junta de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title2",
+      "art-7",
+      "Artículo 7. El Consejero competente en materia de Funci"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-57",
+      "Artículo 57. Derechos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-63",
+      "Artículo 63. Deberes."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -12249,6 +12285,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-145",
       "Artículo 145. Otros supuestos de restablecimiento de la"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "humanitaria": [
@@ -13417,6 +13465,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -15115,6 +15169,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Naturaleza, denominación y fines."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "humanitarios": [
@@ -16357,6 +16417,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-39",
       "Artículo 39. Educación en valores."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "humillen": [
@@ -16631,6 +16697,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección del Parque."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-52",
+      "Artículo 52. Financiación básica."
     ]
   ],
   "humedales": [
@@ -19073,6 +19151,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "huerfano": [
@@ -22317,6 +22401,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "huertas": [
@@ -23067,6 +23157,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "huron": [

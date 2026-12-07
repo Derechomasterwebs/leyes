@@ -4179,6 +4179,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-12",
       "Artículo 12. Dirección General de la Marina Mercante."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-126",
+      "Artículo 126. Promoción del espacio audiovisual catalán"
     ]
   ],
   "radioelectronico": [
@@ -14243,6 +14249,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "racionalizacion": [
@@ -20425,6 +20437,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-44",
       "Artículo 44. Causas y formas de extinción."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-42",
+      "Artículo 42. Causas y formas de extinción."
     ]
   ],
   "ratificar": [
@@ -21249,6 +21267,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-83",
       "Artículo 83. Principios de la potestad y procedimiento "
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title7",
+      "art-50",
+      "Artículo 50. Competencias y régimen económico."
     ]
   ],
   "rastrojeras": [
@@ -26609,6 +26633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-52",
       "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title8",
+      "art-81",
+      "Artículo 81. El personal de inspección."
     ]
   ],
   "ratifican": [
@@ -28383,6 +28413,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento para el otorgamiento de la a"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "radiofonica": [
@@ -28499,6 +28535,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los sujetos que "
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
     ]
   ],
   "rama": [
@@ -33595,6 +33643,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-17",
+      "Artículo 17. Las secretarías generales."
     ]
   ],
   "ramos": [
@@ -38889,6 +38943,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-64",
       "Artículo 64. Principios generales."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-20",
+      "Artículo 20. Obligaciones de los profesionales sanitari"
     ]
   ],
   "razonados": [
@@ -40209,6 +40269,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-8",
+      "Artículo 8. Prevención en el ámbito educativo."
     ]
   ],
   "radiotelevision": [
@@ -44939,6 +45005,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-79",
       "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "ratificando": [
@@ -46919,6 +46991,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
     ]
   ],
   "radiactivos": [
@@ -52281,6 +52359,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-46",
       "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-14",
+      "Artículo 14. Modo de Gestión."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title3",
+      "art-16",
+      "Artículo 16. Contrato programa."
     ]
   ],
   "rasco": [
@@ -52441,6 +52549,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "radican": [
@@ -57665,6 +57785,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "ratificandola": [
@@ -61985,6 +62117,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-49",
       "Artículo 49. Farmacéutico especialista responsable."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-61",
+      "Artículo 61. Disposiciones generales."
     ]
   ],
   "radiofarmaco": [
@@ -62253,6 +62391,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-49",
       "Artículo 49. Farmacéutico especialista responsable."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-61",
+      "Artículo 61. Disposiciones generales."
     ]
   ],
   "rancio": [
@@ -63003,6 +63153,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-98",
       "Artículo 98. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-23",
+      "Artículo 23. Relaciones de puestos de trabajo"
     ]
   ],
   "ratificare": [
@@ -63839,6 +63995,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-104",
       "Artículo 104. Obligación de facilitar datos por parte d"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-80",
+      "Artículo 80. Uso común especial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "radicacion": [
@@ -64217,6 +64391,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-133",
       "Artículo 133. Bienes de dominio público."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-13",
+      "Artículo 13. Deber de administración, conservación e in"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
     ]
   ],
   "rasgadas": [
@@ -64251,6 +64443,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-80",
+      "Artículo 80. Principios básicos de la regulación de los"
     ]
   ],
   "radiodifundan": [
@@ -67357,6 +67555,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "razo": [

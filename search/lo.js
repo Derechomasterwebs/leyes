@@ -3133,6 +3133,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-16",
+      "Artículo 16. Dispositivos de acogida temporal."
     ]
   ],
   "localizada": [
@@ -8539,6 +8545,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-98",
+      "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-101",
+      "Artículo 101. Deberes y obligaciones principales de los"
     ]
   ],
   "localizara": [
@@ -8867,6 +8885,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "logicos": [
@@ -9085,6 +9109,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-24",
       "Artículo 24. Potestades de la Agencia."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "logico": [
@@ -9237,6 +9267,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "logicas": [
@@ -19003,6 +19039,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-16",
       "Artículo 16. Gastos del patronato y gratuidad de los ca"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "localizado": [
@@ -20837,6 +20885,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Permisos de pesca para cotos."
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "losas": [
@@ -23195,6 +23249,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-114",
       "Artículo 114. Causas de retirada."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-20",
+      "Artículo 20. Deslinde abreviado."
     ]
   ],
   "localiza": [
@@ -23299,6 +23359,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-42",
+      "Artículo 42. Limitaciones al cambio de ubicación."
     ]
   ],
   "lonja": [
@@ -24699,6 +24765,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-41",
+      "Artículo 41. Prohibiciones espaciales o temporales."
     ]
   ],
   "locomotores": [
@@ -28783,6 +28855,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ]
+  ],
+  "lores": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
     ]
   ]
 };

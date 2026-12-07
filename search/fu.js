@@ -23639,6 +23639,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-46",
       "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-116",
+      "Artículo 116. Potestades."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-33",
+      "Artículo 33. Subvenciones destinadas al mantenimiento d"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
     ]
   ],
   "fundamentada": [
@@ -31563,6 +31581,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-54",
       "Artículo 54. Fusión o segregación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "futuros": [
@@ -34005,6 +34029,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title10",
+      "art-57",
+      "Artículo 57. Régimen jurídico."
     ]
   ],
   "funcionalidades": [
@@ -39407,6 +39443,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-44",
       "Artículo 44. Zonas de emergencia cinegética temporal."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-20",
+      "Artículo 20. Valoración."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title5",
+      "art-50",
+      "Artículo 50. Principios generales y objetivo de financi"
     ]
   ],
   "funciona": [
@@ -41093,6 +41141,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-15",
       "Artículo 15. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-8",
+      "Artículo 8. Capacidad para fundar."
     ]
   ],
   "funcionaria": [
@@ -43765,6 +43819,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-30",
       "Artículo 30. Documentación de la inspección."
+    ],
+    [
+      "BOE-A-2005-14405",
+      "title1",
+      "art-1",
+      "Artículo 1. Competencia."
     ]
   ],
   "fundadamente": [
@@ -46083,6 +46143,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "fundados": [
@@ -48979,6 +49045,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-16",
       "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos de la fundación."
     ]
   ],
   "fundicion": [
@@ -49125,6 +49203,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "fumigacion": [
@@ -50411,6 +50495,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-48",
       "Artículo 48. Asesoramiento y asistencia jurídica gratui"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuración y funcionamiento de los sist"
     ]
   ],
   "fundamentaran": [
@@ -51015,6 +51105,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-15",
+      "Artículo 15. De la situación de suspensión temporal de "
     ]
   ],
   "fundamentadas": [
@@ -51395,6 +51491,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen disciplinario colegial."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fundamentarlo": [
@@ -56369,6 +56471,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. El Inventario General de Bienes y Derechos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-26",
+      "Artículo 26. Inventario General de Bienes y Derechos."
     ]
   ],
   "fusiones": [
@@ -57157,6 +57265,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-48",
       "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "funcionariado": [
@@ -59391,6 +59505,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-51",
+      "Artículo 51. Procedimiento de otorgamiento."
     ]
   ],
   "funerarios": [
@@ -62023,6 +62143,84 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-48",
       "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title1",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos de la fundación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title2",
+      "art-14",
+      "Artículo 14. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-19",
+      "Artículo 19. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title4",
+      "art-30",
+      "Artículo 30. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-40",
+      "Artículo 40. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-43",
+      "Artículo 43. Liquidación."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "fusione": [
@@ -62115,6 +62313,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-42",
       "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title6",
+      "art-41",
+      "Artículo 41. Fusión."
     ]
   ],
   "fuga": [
@@ -65615,6 +65819,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "fuensalida": [
@@ -66421,6 +66631,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-99",
+      "Artículo 99. Ocupación de espacios en edificios adminis"
     ]
   ],
   "fumigenas": [
@@ -66853,6 +67069,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-8",
+      "Artículo 8. Características de los dictámenes."
     ]
   ],
   "funicular": [
@@ -66949,6 +67171,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones de las unidades estadísticas."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-131",
+      "Artículo 131. Objeto y contenido de los Planes y Progra"
     ]
   ],
   "funcio": [

@@ -1969,6 +1969,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-50",
+      "Artículo 50. Subvenciones en materia de servicios socia"
     ]
   ],
   "yacijas": [

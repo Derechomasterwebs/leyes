@@ -25371,6 +25371,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-20",
       "Artículo 20. Permisos de pesca para cotos."
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato de concesión de obras públicas."
     ]
   ],
   "veinticinco": [
@@ -27633,6 +27639,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-61",
       "Artículo 61. Jornada complementaria."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-104",
+      "Artículo 104. Enajenación de bienes inmuebles y derecho"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-52",
+      "Artículo 52. Reasignación de efectivos."
     ]
   ],
   "versar": [
@@ -35127,6 +35145,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración entre Administraciones para e"
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de investigación e inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "veintiuno": [
@@ -38699,6 +38729,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-61",
+      "Artículo 61. Obligaciones de los inspeccionados."
     ]
   ],
   "veintisiete": [
@@ -50433,6 +50469,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-94",
+      "Artículo 94. Publicidad y televenta encubiertas."
     ]
   ],
   "vencimientos": [
@@ -53321,6 +53363,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29. De las reclamaciones económico-administrat"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones de investigación e inspección."
     ]
   ],
   "vendedores": [
@@ -54555,6 +54609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-63",
       "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-52",
+      "Artículo 52. Adquisiciones a título oneroso."
     ]
   ],
   "venga": [
@@ -58079,6 +58139,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-27",
       "Artículo 27. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-4",
+      "Artículo 4. Derecho a la información asistencial."
     ]
   ],
   "vencida": [
@@ -74749,6 +74815,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
     ]
   ],
   "verdad": [
@@ -75779,6 +75851,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-30",
       "Artículo 30. Pruebas de aptitud."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-107",
+      "Artículo 107. Pactos y acuerdos."
     ]
   ],
   "versado": [
@@ -78997,6 +79075,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-18",
+      "Artículo 18. Superficie."
     ]
   ],
   "ventanilla": [
@@ -82023,6 +82107,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "verificando": [
@@ -82403,6 +82493,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y sanción."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "veraces": [
@@ -86295,6 +86391,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-43",
+      "Artículo 43. Transporte."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -87497,6 +87611,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-122",
+      "Artículo 122. Duración de los contratos de explotación "
     ]
   ],
   "verazmente": [
@@ -92215,6 +92347,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-68",
       "Artículo 68. Lucha y control."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
     ]
   ],
   "vegetativa": [
@@ -92391,6 +92529,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-7",
+      "Artículo 7. Variedades."
     ]
   ],
   "vegetativos": [
@@ -92707,6 +92851,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-38",
       "Artículo 38. Estaciones."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
     ]
   ],
   "verificadas": [
@@ -93447,6 +93597,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "venideras": [
@@ -94087,6 +94255,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-68",
       "Artículo 68. Caracteres generales de desarrollo de los "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-39",
+      "Artículo 39. Definiciones."
     ]
   ],
   "vendidas": [
@@ -94643,6 +94817,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-49",
       "Artículo 49. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-41",
+      "Artículo 41. De la forma de suministrar la información."
     ]
   ],
   "verifican": [
@@ -96539,6 +96719,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-34",
       "Artículo 34. Orden anual de pesca."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-7",
+      "Artículo 7. Del ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-8",
+      "Artículo 8. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-33",
+      "Artículo 33. Disposiciones generales de vedas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-95",
+      "Artículo 95. Decomiso de artes y piezas capturadas."
     ]
   ],
   "vestigios": [
@@ -97171,6 +97393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-69",
       "Artículo 69. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-86",
+      "Artículo 86. Pérdida de la condición demanial de los bi"
     ]
   ],
   "venden": [
@@ -100089,6 +100317,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "velez": [
@@ -100761,6 +100995,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas en el ámbito publicitario."
     ]
   ],
   "vector": [
@@ -101443,6 +101683,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-35",
       "Artículo 35. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-67",
+      "Artículo 67. Hospitales y clínicas veterinarias."
     ]
   ],
   "vertebrado": [
@@ -102339,6 +102597,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-68",
       "Artículo 68. Acceso a los montes públicos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
     ]
   ],
   "vehiculada": [
@@ -102601,6 +102865,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-218",
       "Artículo 218."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title3",
+      "art-35",
+      "Artículo 35. Órgano unipersonal."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "vertebrar": [
@@ -105577,6 +105853,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "venturimetricos": [
@@ -106095,6 +106377,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
     ]
   ],
   "vehiculadas": [
@@ -106151,6 +106439,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40",
       "Artículo 40. Inspección."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-27",
+      "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-43",
+      "Artículo 43. Facultades de los inspectores y veedores."
     ]
   ],
   "vendibles": [
@@ -107317,6 +107617,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-16",
       "Artículo 16. Cotos de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas de control."
     ]
   ],
   "vedadas": [
@@ -107505,6 +107811,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-96",
       "Artículo 96. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title4",
+      "art-86",
+      "Artículo 86. Daños causados por la fauna cinegética."
     ]
   ],
   "vecindarios": [
@@ -107709,6 +108021,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "venciminto": [
@@ -108257,6 +108581,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-112",
       "Artículo 112. Principios generales."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-142",
+      "Artículo 142. Prescripción de infracciones."
     ]
   ],
   "vencion": [
@@ -108477,6 +108807,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-8",
+      "Artículo 8. Derecho a la información epidemiológica."
     ]
   ],
   "verificaria": [
@@ -109019,6 +109355,22 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "vencimien": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ]
+  ],
+  "versas": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-134",
+      "Artículo 134. Facultades del Órgano Superior de Gestión"
     ]
   ]
 };

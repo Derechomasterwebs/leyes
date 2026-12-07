@@ -19087,6 +19087,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-24",
       "Artículo 24. Expulsión."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "optara": [
@@ -19533,6 +19539,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-28",
+      "Artículo 28. Medidas cautelares."
     ]
   ],
   "optar": [
@@ -32707,6 +32719,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Explotación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-63",
+      "Artículo 63. Servicios Farmacéuticos de los Centros de "
     ]
   ],
   "opera": [
@@ -35891,6 +35909,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas de radio y televisión."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-99",
+      "Artículo 99. Duración por hora y día en la televisión."
     ]
   ],
   "optico": [
@@ -45035,6 +45059,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-25",
+      "Artículo 25. Responsabilidad de los patronos."
     ]
   ],
   "optasen": [
@@ -51161,6 +51191,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-59",
       "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "operatorias": [
@@ -51655,6 +51691,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-105",
+      "Artículo 105. Publicidad interactiva."
     ]
   ],
   "optimizarlas": [

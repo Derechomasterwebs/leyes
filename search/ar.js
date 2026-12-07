@@ -493,6 +493,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "artificiales": [
@@ -14047,6 +14059,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Modalidades."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-45",
+      "Artículo 45. Subvenciones a las organizaciones profesio"
     ]
   ],
   "articule": [
@@ -34755,6 +34773,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-25",
       "Artículo 25. La proyección exterior de la lengua occita"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-26",
+      "Artículo 26. Las misiones del servicio público audiovis"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-48",
+      "Artículo 48. Finalidad de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-52",
+      "Artículo 52. Criterios de adjudicación de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-53",
+      "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-86",
+      "Artículo 86. Obligaciones con relación a la presencia d"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones graves."
     ]
   ],
   "araneses": [
@@ -37349,6 +37403,72 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Consejo de la artesanía alimentaria de Ara"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de Oficios Artesanos de la Comun"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaraciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-16",
+      "Artículo 16. Efectos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencias."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-27",
+      "Artículo 27. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-28",
+      "Artículo 28. Sanciones."
     ]
   ],
   "archiveros": [
@@ -37615,6 +37735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Los archivos de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos y Escalas de Administración Especi"
     ]
   ],
   "arrendatario": [
@@ -38879,6 +39005,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-4",
+      "Artículo 4. Los sistemas de protección de la calidad ag"
     ]
   ],
   "aranceles": [
@@ -39669,6 +39801,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-73",
       "Artículo 73. Vinculación al fin."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "arbitrara": [
@@ -52553,6 +52691,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Titulación."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos superiores y órganos directivos."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-28",
+      "Artículo 28. Ordenación del personal funcionario."
     ]
   ],
   "arrendamientos": [
@@ -55989,6 +56139,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "argumento": [
@@ -57731,6 +57887,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Profesoras y profesores colaboradores."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-32",
+      "Artículo 32. Cuerpos y Escalas de Administración Especi"
     ]
   ],
   "arrendatarios": [
@@ -61205,6 +61367,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-46",
+      "Artículo 46. Caza con arco y caza con aves de cetrería."
     ]
   ],
   "arbitren": [
@@ -64109,6 +64277,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Consejo de la artesanía alimentaria de Ara"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-51",
+      "Artículo 51. Salvaguarda y promoción de tradiciones art"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
     ]
   ],
   "artesanas": [
@@ -64381,6 +64567,66 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-41",
       "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización del Registro de Artesanía de A"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Carta de Artesano o Artesana."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title5",
+      "art-19",
+      "Artículo 19. Comisión de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones leves."
     ]
   ],
   "archipielagos": [
@@ -71053,6 +71299,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Evaluación de las acciones de cooperación "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-97",
+      "Artículo 97. Destino de las obras a la extinción del tí"
     ]
   ],
   "armonizado": [
@@ -72193,6 +72445,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-5",
+      "Artículo 5. Cooperación entre Administraciones."
     ]
   ],
   "arroje": [
@@ -72983,6 +73241,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-15",
+      "Artículo 15. Cotos de caza."
     ]
   ],
   "arrastren": [
@@ -73725,6 +73989,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "arborea": [
@@ -80307,6 +80583,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-61",
       "Artículo 61. Acción pública."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-98",
+      "Artículo 98. Acción pública."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-31",
+      "Artículo 31. Definición y tratamiento de la historia cl"
     ]
   ],
   "argumentar": [
@@ -81023,6 +81311,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-91",
       "Artículo 91. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "arrendaticia": [
@@ -87355,6 +87649,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "arqueologica": [
@@ -88715,6 +89015,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-11",
+      "Artículo 11. Límites de las instrucciones previas."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
     ]
   ],
   "articulados": [
@@ -88939,6 +89257,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-25",
       "Artículo 25. Objetivos básicos."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-48",
+      "Artículo 48. De la delegación legislativa."
     ]
   ],
   "articulandose": [
@@ -90403,6 +90727,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Límites a la disposición de los derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "arrendando": [
@@ -94029,6 +94359,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "armazon": [
@@ -95375,6 +95711,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "arrancados": [
@@ -95643,6 +95997,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-18",
       "Artículo 18. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
     ]
   ],
   "arrancado": [
@@ -95663,6 +96035,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Autorizaciones para replantaciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-23",
+      "Artículo 23. Registro de Derechos de Replantación de Vi"
     ]
   ],
   "aromatizadas": [
@@ -96065,6 +96443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 150."
     ]
   ],
   "arribo": [
@@ -96995,6 +97379,96 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-43",
       "Artículo 43. Registro de la artesanía alimentaria de Ar"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-34",
+      "Artículo 34. Subvenciones competencia de la Agencia de "
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de Oficios Artesanos de la Comun"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización del Registro de Artesanía de A"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Carta de Artesano o Artesana."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-11",
+      "Artículo 11. Distintivos de calidad."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-14",
+      "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-15",
+      "Artículo 15. Declaraciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title5",
+      "art-19",
+      "Artículo 19. Comisión de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title6",
+      "art-21",
+      "Artículo 21. Planes Integrales para el Fomento de la Ar"
     ]
   ],
   "arreglistas": [
@@ -97881,6 +98355,102 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-56",
       "Artículo 56. Planes sectoriales de coordinación artesan"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-90",
+      "Artículo 90. Definiciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Carta de Artesano o Artesana."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-13",
+      "Artículo 13. Efectos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-16",
+      "Artículo 16. Efectos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-27",
+      "Artículo 27. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-28",
+      "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
     ]
   ],
   "arredramiento": [
@@ -104059,6 +104629,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
     ]
   ],
   "arts": [
@@ -104949,6 +105525,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Regularización de superficies de viñedo."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-6",
+      "Artículo 6. Arranque de viñedos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-16",
+      "Artículo 16. Regularización de superficies de viñedo y "
     ]
   ],
   "arcen": [
@@ -106201,6 +106801,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-31",
       "Artículo 31. Utilización del bien arrendado."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
     ]
   ],
   "arinaga": [
@@ -107381,6 +107987,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas generales de promoción de las energ"
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "arpa": [
@@ -107551,6 +108163,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
     ]
   ],
   "arriesgados": [
@@ -108975,6 +109599,102 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Consejo de la artesanía alimentaria de Ara"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-5",
+      "Artículo 5. Personas artesanas."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes y obligaciones de las personas arte"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-9",
+      "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2006-759",
+      "title2",
+      "art-10",
+      "Artículo 10. Carta de Artesano o Artesana."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-11",
+      "Artículo 11. Distintivos de calidad."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title3",
+      "art-13",
+      "Artículo 13. Efectos."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title4",
+      "art-18",
+      "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-23",
+      "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-24",
+      "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-25",
+      "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-27",
+      "Artículo 27. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-28",
+      "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
     ]
   ],
   "aromatizado": [
@@ -111143,6 +111863,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-22",
       "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title5",
+      "art-86",
+      "Artículo 86. Obligaciones con relación a la presencia d"
     ]
   ],
   "arterial": [
@@ -111527,6 +112253,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
     ]
   ],
   "arvense": [
@@ -112413,6 +113151,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-45",
       "Artículo 45. Los archivos de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-18",
+      "Artículo 18. Archivero o archivera."
     ]
   ],
   "armonizable": [
@@ -112901,6 +113651,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-134",
       "Artículo 134. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-64",
+      "Artículo 64. Contratos mixtos."
     ]
   ],
   "arborizados": [
@@ -113825,6 +114581,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-90",
       "Artículo 90. Organización de los centros de acogimiento"
+    ]
+  ],
+  "araceli": [
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-22",
+      "Artículo 22. Maestro de Capella."
+    ]
+  ],
+  "arren": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-63",
+      "Artículo 63. Arrendamiento de bienes inmuebles."
+    ]
+  ],
+  "artisti": [
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-137",
+      "Artículo 137. Actuaciones de Colaboración."
     ]
   ]
 };

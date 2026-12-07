@@ -83,6 +83,12 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title1",
       "art-18",
       "Artículo 18. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-50",
+      "Artículo 50. Subvenciones en materia de servicios socia"
     ]
   ],
   "fss": [

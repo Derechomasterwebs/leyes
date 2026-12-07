@@ -12171,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-24",
+      "Artículo 24. Subrogación."
     ]
   ],
   "motivo": [
@@ -31181,6 +31187,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Información sobre subvenciones."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-9",
+      "Artículo 9. Investigación domiciliaria."
     ]
   ],
   "motivaron": [
@@ -33653,6 +33665,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-66",
       "Artículo 66. Mora del socio."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-107",
+      "Artículo 107. Prestación ambiental sustitutoria."
     ]
   ],
   "motivaran": [
@@ -37499,6 +37517,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones del presidente o presidenta e"
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-29",
+      "Artículo 29. Presidente y Vicepresidente."
     ]
   ],
   "motivar": [
@@ -40145,6 +40187,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title4",
+      "art-43",
+      "Artículo 43. Operadores con posición de dominio o influ"
+    ],
+    [
+      "BOE-A-2006-759",
+      "title7",
+      "art-29",
+      "Artículo 29. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-4",
+      "Artículo 4. Derecho a la información asistencial."
     ]
   ],
   "montante": [
@@ -53921,6 +53993,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-11",
       "Artículo 11. Del Inventario General de Bienes y Derecho"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-67",
+      "Artículo 67. Adquisición de acciones, participaciones y"
     ]
   ],
   "motivados": [
@@ -65125,6 +65203,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-37",
+      "Artículo 37. Usos complementarios."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-39",
+      "Artículo 39. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "moldes": [
@@ -66165,6 +66273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Valores límite de emisión sonora de vehícu"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-39",
+      "Artículo 39. Actividades prohibidas."
     ]
   ],
   "modificase": [
@@ -70443,6 +70557,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-81",
       "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-21",
+      "Artículo 21. Amojonamiento."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-22",
+      "Artículo 22. Señalización."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
     ]
   ],
   "morado": [
@@ -74133,6 +74265,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Límites a la disposición de los derechos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-41",
+      "Artículo 41. Prohibiciones espaciales o temporales."
     ]
   ],
   "mobiliarias": [
@@ -77605,6 +77743,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "molturados": [
@@ -82327,6 +82489,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-18",
       "Artículo 18. Patronato."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-42",
+      "Artículo 42. De los empleados públicos y agentes encarg"
     ]
   ],
   "montar": [
@@ -84141,6 +84309,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los planes hidrológicos y red "
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-42",
+      "Artículo 42. Informe de la Comunidad Autónoma en el pro"
     ]
   ],
   "modulados": [
@@ -86103,6 +86277,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-122",
       "Artículo 122. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-10",
+      "Artículo 10. Intimidad y confidencialidad de la informa"
     ]
   ],
   "modifico": [
@@ -88149,6 +88335,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-65",
       "Artículo 65. Informes Monográficos."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title5",
+      "art-40",
+      "Artículo 40. De los debates sobre la acción del Gobiern"
     ]
   ],
   "moruha": [
@@ -92011,6 +92203,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la calidad del vino."
     ]
   ],
   "motociclismo": [
@@ -93409,6 +93625,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-35",
+      "Artículo 35. Uso de vehículos motorizados."
     ]
   ],
   "monitorizado": [
@@ -93921,6 +94143,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Alquiler de embarcaciones."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-47",
+      "Artículo 47. Subvenciones en materia de educación."
     ]
   ],
   "montado": [
@@ -94825,6 +95053,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto y contenido."
     ]
   ],
   "molestarlos": [
@@ -98093,6 +98327,54 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-12",
+      "Artículo 12. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title1",
+      "art-2",
+      "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-48",
+      "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "monetizarse": [
@@ -99083,6 +99365,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
     ]
   ],
   "moverlos": [
@@ -99335,6 +99623,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "montarse": [
@@ -99773,6 +100067,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title15",
       "art-94",
       "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "monarca": [
@@ -101059,6 +101365,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-25",
       "Artículo 25. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-54",
+      "Artículo 54. La inspección."
     ]
   ],
   "modulos05": [
@@ -101593,6 +101905,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-49",
       "Artículo 49. Carga y descarga de mercancías."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "morsas": [
@@ -102007,6 +102325,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-48",
+      "Artículo 48. Transacción y arbitraje."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-106",
+      "Artículo 106. Aportación a Juntas de Compensación."
     ]
   ],
   "moana": [
@@ -103153,6 +103483,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "monteria": [
@@ -103227,6 +103575,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-45",
+      "Artículo 45. Modalidades de caza mayor."
     ]
   ],
   "mostrarlos": [
@@ -104217,6 +104571,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "montea": [
@@ -104673,6 +105033,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ]
+  ],
+  "moniales": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-124",
+      "Artículo 124. Efectos y extinción."
     ]
   ]
 };

@@ -2881,6 +2881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "facilitando": [
@@ -10495,6 +10501,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-35",
       "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-85",
+      "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-86",
+      "Artículo 86. Infracciones muy graves."
     ]
   ],
   "facultativo": [
@@ -35681,6 +35705,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-28",
       "Artículo 28. Facultades inspectoras."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-49",
+      "Artículo 49. Otros eventos relacionados con la caza."
     ]
   ],
   "fabricacion": [
@@ -45593,6 +45623,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-70",
       "Artículo 70. Disposición general sobre órganos facultat"
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "facilitarles": [
@@ -50005,6 +50041,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13023",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Jurado de Defensa de la Compe"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "falsee": [
@@ -55673,6 +55727,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-31",
       "Artículo 31. Patrocinio televisivo."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fabricado": [
@@ -59787,6 +59847,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-51",
+      "Artículo 51. Guardias."
     ]
   ],
   "facial": [
@@ -60739,6 +60811,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-136",
       "Artículo 136. Notificación de determinados actos y cont"
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-11",
+      "Artículo 11. Causas de destitución."
     ]
   ],
   "facture": [
@@ -62991,6 +63069,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -65979,6 +66063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-55",
       "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-52",
+      "Artículo 52. Responsabilidad por las infracciones."
     ]
   ],
   "falsas": [
@@ -68761,6 +68851,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-13",
+      "Artículo 13. La reposición de marras."
     ]
   ],
   "facilitados": [
@@ -71075,6 +71177,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. Sustitución y suspensión de los patronos."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-27",
+      "Artículo 27. Sustitución y suspensión de los patronos."
     ]
   ],
   "fallecidos": [
@@ -71647,6 +71755,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-116",
       "Artículo 116. Colaterales."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-35",
+      "Artículo 35. Derechos del paciente relacionados con el "
     ]
   ],
   "falsedades": [
@@ -72773,6 +72887,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-232",
       "Artículo 232."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-8",
+      "Artículo 8. Arranque de viñedos."
     ]
   ],
   "facilitan": [
@@ -73943,6 +74063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title8",
+      "art-43",
+      "Artículo 43. Tipificación de las infracciones."
     ]
   ],
   "facilitador": [
@@ -75223,6 +75349,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Definición."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
     ]
   ],
   "falseen": [
@@ -76759,6 +76891,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-71",
       "Artículo 71. Comisión de Farmacia de Extremadura."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-29",
+      "Artículo 29. Constitución de garantías."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-34",
+      "Artículo 34. Designación del local."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-38",
+      "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-40",
+      "Artículo 40. Cambios de ubicación."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-41",
+      "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-42",
+      "Artículo 42. Limitaciones al cambio de ubicación."
     ]
   ],
   "fallecimientos": [
@@ -80391,6 +80559,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29. Pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-18",
+      "Artículo 18. Extinción de las concesiones."
     ]
   ],
   "fallidos": [
@@ -81681,6 +81855,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-78",
       "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-70",
+      "Artículo 70. Pérdida de la condición de miembro."
     ]
   ],
   "favorecidos": [
@@ -83385,6 +83565,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-66",
       "Artículo 66. Condiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones."
     ]
   ],
   "faltan": [
@@ -86107,6 +86293,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-39",
       "Artículo 39. Aspectos generales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
     ]
   ],
   "fachhochschulen": [
@@ -88317,6 +88515,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-44",
       "Artículo 44. Funciones en relación con el patronato."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "facultan": [
@@ -89113,6 +89317,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-58",
       "Artículo 58. Otros órganos colegiados."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-49",
+      "Artículo 49. Leyes de bases y textos refundidos."
     ]
   ],
   "facturaran": [
@@ -90533,6 +90743,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-127",
       "Artículo 127. Conservación por omisión de la audiencia."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-48",
+      "Artículo 48. Reserva de titularidad."
     ]
   ],
   "factu": [
@@ -91831,6 +92047,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas tendentes a facilitar el retorno."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title4",
+      "art-26",
+      "Artículo 26. Obligaciones de los operadores."
     ]
   ],
   "facto": [
@@ -92251,6 +92473,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-26",
       "Artículo 26. Ámbito de la protección."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección de nombres geográficos y uso de"
     ]
   ],
   "falsificador": [
@@ -93141,6 +93369,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos del sistema universi"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-15",
+      "Artículo 15. Derechos relacionados con el respeto a la "
     ]
   ],
   "facultando": [
@@ -93349,6 +93595,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-28",
       "Artículo 28. Ludotecas."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas en el ámbito de los medios de comun"
     ]
   ],
   "fallecieran": [
@@ -94553,6 +94805,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-51",
       "Artículo 51. Tramitación."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-36",
+      "Artículo 36. Vigencia."
     ]
   ],
   "fallarlo": [
@@ -94879,6 +95137,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-9",
+      "Artículo 9. Reducción en las adquisiciones lucrativas «"
     ]
   ],
   "fallezcan": [
@@ -95129,6 +95393,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-159",
       "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
     ]
   ],
   "falleciese": [
@@ -95365,6 +95635,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-39",
       "Artículo 39. Actas de inspección."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "factica": [
@@ -95955,6 +96231,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Vinculación de los depósitos de medicament"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos de los usuarios."
     ]
   ],
   "farmacodinamicos": [
@@ -96611,6 +96893,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "facturae": [
@@ -96725,6 +97013,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-8",
+      "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "fabril": [
@@ -96903,6 +97203,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-119",
       "Artículo 119. Adopción con contacto."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-48",
+      "Artículo 48. Estructuras de investigación."
     ]
   ],
   "falleciere": [
@@ -99583,6 +99889,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-16",
+      "Artículo 16. Clasificación de los cotos de caza."
     ]
   ],
   "fabeo": [
@@ -99965,6 +100277,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ]
+  ],
+  "fatal": [
+    [
+      "BOE-A-2005-18452",
+      "title1",
+      "art-6",
+      "Artículo 6. Contenido del documento."
     ]
   ]
 };

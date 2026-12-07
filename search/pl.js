@@ -21837,6 +21837,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2005-14343",
+      "title3",
+      "art-7",
+      "Artículo 7. Ejercicio de la función consultiva."
     ]
   ],
   "plantearse": [
@@ -27577,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-51",
       "Artículo 51. Seguro obligatorio."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-60",
+      "Artículo 60. Permisos por maternidad y paternidad."
     ]
   ],
   "plenaria": [
@@ -33543,6 +33555,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
     ]
   ],
   "planos": [
@@ -35531,6 +35549,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
     ]
   ],
   "plasticos": [
@@ -43957,6 +43981,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-162",
       "Artículo 162."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-20",
+      "Artículo 20. Delegación de facultades y apoderamientos."
     ]
   ],
   "placa": [
@@ -47735,6 +47765,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios de organización y funcionamient"
     ]
   ],
   "plural": [
@@ -54233,6 +54269,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-17",
       "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de replantación."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-11",
+      "Artículo 11. Transferencia de derechos de replantación."
     ]
   ],
   "placenta": [
@@ -54433,6 +54487,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title2",
+      "art-9",
+      "Artículo 9. Riego de la vid."
     ]
   ],
   "planificaran": [
@@ -55431,6 +55491,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-117",
       "Artículo 117. Planificación de la formación permanente "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-132",
+      "Artículo 132. Planes de Actuación."
     ]
   ],
   "plenipotenciarios": [
@@ -56791,6 +56863,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición, alcance y forma de gestión del"
     ]
   ],
   "pleamar": [
@@ -56991,6 +57069,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-26",
+      "Artículo 26. Conflictos de competencias."
     ]
   ],
   "pliegue": [
@@ -57167,6 +57251,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-66",
       "Artículo 66. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ],
   "plantadas": [
@@ -57277,6 +57367,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Regularización de superficies de viñedo."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-15",
+      "Artículo 15. Plantaciones ilegales y obligación de arra"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-16",
+      "Artículo 16. Regularización de superficies de viñedo y "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-18",
+      "Artículo 18. Clasificación de las variedades de vid y c"
     ]
   ],
   "plantados": [
@@ -57351,6 +57459,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "plaga": [
@@ -57929,6 +58043,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-42",
       "Artículo 42. Medidas sin carácter de sanción."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "plasmen": [
@@ -57973,6 +58093,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-128",
       "Artículo 128. Actuaciones de control."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-109",
+      "Artículo 109. Actuaciones previas."
     ]
   ],
   "plurirregional": [
@@ -58511,6 +58637,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-2782",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "plumas": [
@@ -59789,6 +59921,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2005-18179",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos con régimen especial de ho"
     ]
   ],
   "pluridisciplinares": [
@@ -60793,6 +60931,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "plantare": [
@@ -62097,6 +62247,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2005-14924",
+      "title1",
+      "art-3",
+      "Artículo 3. Colegiación."
     ]
   ],
   "plastificada": [
@@ -62443,6 +62599,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-10",
       "Artículo 10. Tribunal Laboral de Cataluña."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title7",
+      "art-111",
+      "Artículo 111. Competencias del Gobierno."
     ]
   ],
   "planteasen": [
@@ -62697,6 +62859,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación territorial."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "plastificante": [
@@ -62943,6 +63117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-47",
+      "Artículo 47. Subvenciones en materia de educación."
     ]
   ],
   "planeaiento": [
@@ -63861,6 +64041,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades de la actividad en materia de o"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-125",
+      "Artículo 125. Verificación de las condiciones de explot"
     ]
   ],
   "planifi": [
@@ -64357,6 +64543,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-42",
       "Artículo 42. Consejería competente en materia de emerge"
+    ]
+  ],
+  "pliendo": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-47",
+      "Artículo 47. Régimen de disponibilidad de los bienes y "
+    ]
+  ],
+  "plu": [
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-64",
+      "Artículo 64. Contratos mixtos."
+    ]
+  ],
+  "plicita": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
     ]
   ]
 };

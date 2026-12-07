@@ -7447,6 +7447,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-113",
       "Artículo 113. Principios de equidad."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title3",
+      "art-22",
+      "Artículo 22. Plantilla."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-103",
+      "Artículo 103. Composición y funcionamiento."
     ]
   ],
   "nulo": [
@@ -17881,6 +17893,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "numericas": [
@@ -21095,6 +21119,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "nutricional": [
@@ -28851,6 +28881,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Propiedad de los ejemplares de especies obj"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "nutrido": [

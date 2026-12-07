@@ -3795,6 +3795,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-49",
       "Artículo 49. Régimen especial."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-36",
+      "Artículo 36. Contratación del servicio. Régimen general"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-38",
+      "Artículo 38. Condiciones esenciales de las concesiones,"
     ]
   ],
   "tarifario": [
@@ -7235,6 +7247,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-163",
       "Artículo 163."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la información asis"
     ]
   ],
   "tareas": [
@@ -14919,6 +14937,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-22-bis",
       "Artículo 22 bis. La Ponencia de Titulares de Taxis."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-24",
+      "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-28",
+      "Artículo 28. Antigüedad y renovación de los vehículos."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-31",
+      "Artículo 31. Combustibles menos contaminantes. Eco-taxi"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-33",
+      "Artículo 33. Concertación del servicio en vía pública."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title6",
+      "art-47",
+      "Artículo 47. Tráficos atendidos en origen por taxis de "
     ]
   ],
   "tabaquica": [
@@ -18293,6 +18341,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-20",
       "Artículo 20. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
     ]
   ],
   "tasadora": [
@@ -20567,6 +20621,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-26",
+      "Artículo 26. Documentación."
     ]
   ],
   "tanques": [
@@ -23737,6 +23797,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-42",
       "Artículo 42. Movimientos de tierras y explanaciones, de"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-50",
+      "Artículo 50. Infracciones graves."
     ]
   ],
   "tampones": [
@@ -30951,6 +31017,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-26",
+      "Artículo 26. Documentación."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-40",
+      "Artículo 40. Tarifas."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title4",
+      "art-41",
+      "Artículo 41. Inicio del servicio y puesta en marcha del"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-42",
+      "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title5",
+      "art-43",
+      "Artículo 43. Deberes y derechos del titular de la licen"
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-59",
+      "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-60",
+      "Artículo 60. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -39831,6 +39945,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-14",
       "Artículo 14. Pago del canon."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-37",
+      "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-68",
+      "Artículo 68. Adquisición de derechos de propiedad incor"
     ]
   ],
   "tanatopraxia": [
@@ -42785,6 +42911,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-148",
       "Artículo 148. Efectos del acuerdo aprobatorio de la rep"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-65",
+      "Artículo 65. Arrendamiento de bienes muebles."
     ]
   ],
   "tanatologicas": [
@@ -44365,6 +44497,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas sensibles."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-29",
+      "Artículo 29. Vehículos-taxi para sustituciones."
     ]
   ],
   "tados": [
@@ -44579,6 +44717,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-57",
       "Artículo 57. Registro de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "tartaricos": [
@@ -45001,6 +45145,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-124",
       "Artículo 124. Formación y remisión de la Cuenta General"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-57",
+      "Artículo 57. Adquisición por expropiación."
     ]
   ],
   "tada": [
@@ -45471,6 +45621,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ]
+  ],
+  "tarse": [
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-44",
+      "Artículo 44. Procedimiento."
+    ]
+  ],
+  "taciones": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
+    ]
+  ],
+  "tancia": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-103",
+      "Artículo 103. Enajenación de bienes litigiosos."
     ]
   ]
 };

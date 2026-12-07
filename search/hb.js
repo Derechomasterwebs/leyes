@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["hb"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title2",
+      "art-8",
+      "Artículo 8. Índice General de Referencia de licencias d"
     ]
   ],
   "hbe": [

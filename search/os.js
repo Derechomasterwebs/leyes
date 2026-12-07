@@ -3721,6 +3721,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-38",
+      "Artículo 38. Planes anuales de gestión."
     ]
   ],
   "ostentaran": [
@@ -8019,6 +8025,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso de la denominación de las academias."
+    ],
+    [
+      "BOE-A-2006-569",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "oscilara": [
@@ -8571,6 +8583,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-69",
+      "Artículo 69. Garantías derivadas del puesto de trabajo."
     ]
   ],
   "ostentados": [
@@ -8865,6 +8883,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-31",
       "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "oscura": [

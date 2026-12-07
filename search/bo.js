@@ -13507,6 +13507,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-69",
       "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-53",
+      "Artículo 53. Establecimientos y señalización."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-65",
+      "Artículo 65. Establecimientos de dispensación de medica"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title3",
+      "art-66",
+      "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title9",
+      "art-84",
+      "Artículo 84. Infracciones leves."
     ]
   ],
   "bocas": [
@@ -16763,6 +16799,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-79",
       "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-52",
+      "Artículo 52. Facultades de actuación pública."
     ]
   ],
   "bombeos": [
@@ -17637,6 +17679,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-42",
+      "Artículo 42. Subvenciones para la compra de ganado que "
     ]
   ],
   "bonn": [
@@ -18165,6 +18213,66 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-18",
       "Artículo 18. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-25",
+      "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-14",
+      "Artículo 14. Vinos de la Tierra de Castilla y León."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-25",
+      "Artículo 25. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-21",
+      "Artículo 21. Declaración de origen y destino de la uva."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-26",
+      "Artículo 26. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "bolsos": [
@@ -18507,6 +18615,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title3",
+      "art-30",
+      "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones de los operadores acogidos a "
     ]
   ],
   "boyas": [
@@ -19917,6 +20061,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title1",
+      "art-18",
+      "Artículo 18. Modificación del artículo 81."
     ]
   ],
   "bovinos": [
@@ -22619,6 +22769,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-43",
       "Artículo 43. Cierre del botiquín farmacéutico."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-52",
+      "Artículo 52. Autorización de instalación, de funcionami"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-53",
+      "Artículo 53. Establecimientos y señalización."
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-54",
+      "Artículo 54. Régimen de funcionamiento."
     ]
   ],
   "borrado": [
@@ -23957,6 +24125,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-41",
+      "Artículo 41. Subvenciones para la formalización del ava"
     ]
   ],
   "bombon": [

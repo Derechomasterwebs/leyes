@@ -2249,6 +2249,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-37",
       "Artículo 37. Homologaciones."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "homologacion": [
@@ -18909,6 +18915,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "hospitalaria": [
@@ -19921,6 +19933,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-126",
       "Artículo 126. La atención educativa hospitalaria y domi"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-60",
+      "Artículo 60. Permisos por maternidad y paternidad."
     ]
   ],
   "homogeneas": [
@@ -22231,6 +22249,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-20",
+      "Artículo 20. De la homogeneización y comparabilidad."
     ]
   ],
   "hoteles": [
@@ -31613,6 +31637,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2005-21318",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-34",
+      "Artículo 34. Concertación del servicio a través de emis"
     ]
   ],
   "hotelera": [
@@ -36369,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title3",
+      "art-33",
+      "Artículo 33. Antiguos cantores."
     ]
   ],
   "honradez": [
@@ -39553,6 +39595,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-29",
       "Artículo 29. De los asociados."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-73",
+      "Artículo 73. Incompatibilidades."
     ]
   ],
   "homologo": [
@@ -41459,6 +41507,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de incentivación."
+    ],
+    [
+      "BOE-A-2006-569",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-20",
+      "Artículo 20. Efectos del cese."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-57",
+      "Artículo 57. Derechos."
     ]
   ],
   "honorifico": [
@@ -42569,6 +42635,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Acción por responsabilidad."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-82",
+      "Artículo 82. Faltas graves."
     ]
   ],
   "hostiles": [
@@ -44515,6 +44587,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2005-14261",
+      "title2",
+      "art-59",
+      "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "homonimas": [
@@ -45031,6 +45115,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-19",
       "Artículo 19. Criterios de organización territorial."
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "hogareno": [
@@ -45199,6 +45289,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-95",
+      "Artículo 95. Personal."
     ]
   ],
   "hoy": [

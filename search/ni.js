@@ -5089,6 +5089,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-30",
+      "Artículo 30. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "ninos": [
@@ -12025,6 +12031,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "nicotina": [
@@ -12623,6 +12635,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-110",
       "Artículo 110. Gestión de la tesorería de los organismos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-81",
+      "Artículo 81. Uso privativo."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-105",
+      "Artículo 105. Formas de enajenación de bienes inmuebles"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-120",
+      "Artículo 120. Explotación por medio de Organismo Públic"
     ]
   ],
   "nima": [
@@ -14205,6 +14235,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
     ]
   ],
   "nitrico": [
@@ -14441,6 +14477,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "nieblas": [
@@ -15029,6 +15089,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-21",
       "Artículo 21. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-33",
+      "Artículo 33. Inembargabilidad de bienes y derechos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-62",
+      "Artículo 62. Adquisición de bienes por extinción de Org"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-93",
+      "Artículo 93. Condiciones de la concesión."
     ]
   ],
   "nio": [
@@ -15043,6 +15127,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-192",
       "Artículo 192. Actos sujetos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-10",
+      "Artículo 10. Autonomía patrimonial de los demás órganos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-101",
+      "Artículo 101. Reserva demanial."
     ]
   ],
   "nismos": [
@@ -15063,6 +15159,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-94",
       "Artículo 94. Planes de iniciativa particular."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen jurídico de los negocios jurídicos"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-34",
+      "Artículo 34. Enumeración de potestades."
     ]
   ],
   "nizadas": [
@@ -15677,6 +15785,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title7",
+      "art-143",
+      "Artículo 143. Sanciones."
     ]
   ],
   "nitarias": [
@@ -15845,6 +15959,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-231",
       "Artículo 231. Solicitud para la declaración de área de "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-56",
+      "Artículo 56. Adquisición de bienes muebles a título one"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-82",
+      "Artículo 82. Competencia para otorgar autorizaciones y "
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-116",
+      "Artículo 116. Cesiones gratuitas de bienes muebles."
     ]
   ],
   "ninera": [
@@ -16089,6 +16227,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ]
+  ],
+  "nial": [
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias."
+    ]
+  ],
+  "nistraciones": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-76",
+      "Artículo 76. Mutación demanial externa."
+    ]
+  ],
+  "nistica": [
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-110",
+      "Artículo 110. Permuta de bienes y derechos."
     ]
   ]
 };

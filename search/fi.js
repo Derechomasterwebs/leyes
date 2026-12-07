@@ -41299,6 +41299,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-166",
       "Artículo 166."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title6",
+      "art-46",
+      "Artículo 46. Inicio de los servicios interurbanos de ta"
     ]
   ],
   "firmeza": [
@@ -66827,6 +66833,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos y deberes de los miembros del pat"
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los patronos."
     ]
   ],
   "financieramente": [
@@ -67219,6 +67231,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title5",
+      "art-41",
+      "Artículo 41. Funciones del Instituto Tecnológico Agrari"
     ]
   ],
   "firmante": [
@@ -71197,6 +71215,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-16",
       "Artículo 16. Desarrollo del procedimiento."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title2",
+      "art-16",
+      "Artículo 16. Secretario o secretaria."
     ]
   ],
   "fiscalizador": [
@@ -72205,6 +72229,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-10",
+      "Artículo 10. Intimidad y confidencialidad de la informa"
     ]
   ],
   "fiscalidad": [
@@ -78939,6 +78969,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-70",
       "Artículo 70. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-10",
+      "Artículo 10. Aprobación de los Estatutos de la universi"
     ]
   ],
   "fiabilidad": [
@@ -84673,6 +84709,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title1",
+      "art-7",
+      "Artículo 7. Veracidad informativa."
     ]
   ],
   "fisicamente": [
@@ -85485,6 +85527,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-96",
+      "Artículo 96. Protección de menores."
     ]
   ],
   "financien": [
@@ -97777,6 +97825,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-81",
+      "Artículo 81. Faltas muy graves."
     ]
   ],
   "ficticios": [
@@ -101761,6 +101815,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-31",
+      "Artículo 31. La financiación de la prestación del servi"
     ]
   ],
   "finalizando": [
@@ -102203,6 +102263,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-55",
       "Artículo 55. Desadscripción."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title1",
+      "art-22",
+      "Artículo 22. Adscripción y desadscripción de bienes y d"
     ]
   ],
   "filas": [
@@ -114151,6 +114217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-59",
       "Artículo 59. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "fiscalizada": [
@@ -116751,6 +116823,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Plantaciones y replantaciones de viñedo de "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-19",
+      "Artículo 19. Las plantas de vid."
     ]
   ],
   "fitr": [
@@ -118901,6 +118979,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-163",
       "Artículo 163. Auditoría de contratos-programa y de segu"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title3",
+      "art-50",
+      "Artículo 50. Herencias, legados y donaciones."
     ]
   ],
   "ficios": [
@@ -119649,6 +119733,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-22",
       "Artículo 22. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-30",
+      "Artículo 30. Negativa a recibir un procedimiento sanita"
     ]
   ],
   "filmados": [
@@ -119681,6 +119771,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo de Administración."
     ]
   ],
   "fibromialgia": [
@@ -119961,6 +120057,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "finido": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-92",
+      "Artículo 92. Principios que rigen las concesiones de do"
+    ]
+  ],
+  "filosoficos": [
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-5",
+      "Artículo 5. Contenido y límites."
+    ]
+  ],
+  "fisioterapeutica": [
+    [
+      "BOE-A-2005-14261",
+      "title7",
+      "art-77",
+      "Artículo 77. Régimen de incompatibilidades."
     ]
   ]
 };

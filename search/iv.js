@@ -1760,5 +1760,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
+  ],
+  "ivca": [
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ]
   ]
 };

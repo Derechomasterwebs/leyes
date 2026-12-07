@@ -23189,6 +23189,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-33",
+      "Artículo 33. Subvenciones destinadas al mantenimiento d"
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title5",
+      "art-101",
+      "Artículo 101. Facultades de los órganos de representaci"
     ]
   ],
   "abarca": [
@@ -36187,6 +36199,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-22",
+      "Artículo 22. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-69",
+      "Artículo 69. Garantías derivadas del puesto de trabajo."
     ]
   ],
   "absorbidas": [
@@ -37639,6 +37663,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title2",
+      "art-17",
+      "Artículo 17. Reestructuración y reconversión de viñedos"
     ]
   ],
   "abarcara": [
@@ -44673,6 +44709,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title3",
+      "art-27",
+      "Artículo 27. Taxímetro, módulo y piloto."
     ]
   ],
   "absolucion": [
@@ -46101,6 +46143,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2006-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-92",
+      "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title4",
+      "art-12",
+      "Artículo 12. Confidencialidad de otros datos personales"
     ]
   ],
   "abstendra": [
@@ -47467,6 +47527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-71",
       "Artículo 71. Retirada, devolución de armas y prohibició"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-96",
+      "Artículo 96. Retirada de artes utilizadas en la comisió"
     ]
   ],
   "abstenga": [
@@ -49127,6 +49193,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-29",
+      "Artículo 29. Cese del Consejo de Gobierno y sus efectos"
     ]
   ],
   "abstracta": [
@@ -49311,6 +49383,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2006-1183",
+      "title2",
+      "art-52-ter",
+      "Artículo 52 ter. Subvenciones dirigidas al impulso de l"
     ]
   ],
   "abona": [
@@ -50865,6 +50943,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Programas y proyectos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-24",
+      "Artículo 24. Constitución."
     ]
   ],
   "abreviados": [
@@ -51053,6 +51137,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-36",
       "Artículo 36. Contabilidad."
+    ],
+    [
+      "BOE-A-2005-11281",
+      "title5",
+      "art-34",
+      "Artículo 34. Contabilidad."
     ]
   ],
   "absorbida": [
@@ -51693,6 +51783,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-145",
       "Artículo 145. Normas comunes a las Uniones y Federacion"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-32",
+      "Artículo 32. Contenido."
     ]
   ],
   "abrevadero": [
@@ -51811,6 +51907,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-26",
       "Artículo 26. Del uso general prioritario."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title3",
+      "art-33",
+      "Artículo 33. Uso propio."
     ]
   ],
   "absolutamente": [
@@ -52311,6 +52413,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Nulidad."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-19",
+      "Artículo 19. Tipificación de infracciones."
     ]
   ],
   "abastezca": [
@@ -55593,6 +55701,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-30",
       "Artículo 30. Publicidad en televisión y televenta de be"
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title6",
+      "art-93",
+      "Artículo 93. Publicidad y televenta prohibidas."
     ]
   ],
   "abertura": [
@@ -59723,6 +59837,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-59",
       "Artículo 59. Medidas de promoción y fomento."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title3",
+      "art-33",
+      "Artículo 33. Principios de organización y funcionamient"
     ]
   ],
   "abonaron": [
@@ -60673,6 +60793,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-14",
       "Artículo 14. Tramitación de la proposición de Ley."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title2",
+      "art-5",
+      "Artículo 5. Programación universitaria, su formación y "
     ]
   ],
   "abogacias": [
@@ -60953,6 +61079,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-23",
+      "Artículo 23. Aplicaciones generales y fomento de la coo"
     ]
   ],
   "abriendo": [
@@ -61205,6 +61337,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento de declaración de los bienes"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificaciones generales del trazado."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-8",
+      "Artículo 8. Del nombramiento."
     ]
   ],
   "abastecidos": [
@@ -61621,6 +61765,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de vía pecuaria y destino."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias por su anchura."
     ]
   ],
   "abonarlo": [
@@ -64709,6 +64865,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-37",
+      "Artículo 37. Modificación."
     ]
   ],
   "abordase": [
@@ -65053,6 +65215,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Funcionamiento de los almacenes mayoristas "
+    ],
+    [
+      "BOE-A-2005-20979",
+      "title1",
+      "art-4",
+      "Artículo 4. Contrato de concesión de obras públicas."
     ]
   ],
   "abiotico": [
@@ -67921,6 +68089,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-39",
+      "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-42",
+      "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "abrupta": [
@@ -68257,6 +68443,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "abundar": [
@@ -68547,6 +68739,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ],
+    [
+      "BOE-A-2005-14445",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias del Consejo de Administración."
     ]
   ],
   "abedulares": [

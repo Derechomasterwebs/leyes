@@ -7439,6 +7439,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-40",
       "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-52",
+      "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-9",
+      "Artículo 9. El Registro de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title6",
+      "art-33",
+      "Artículo 33. Utilización de la historia clínica."
     ]
   ],
   "guardar": [
@@ -13043,6 +13061,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Obras audiovisuales y cinematográficas val"
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title2",
+      "art-11",
+      "Artículo 11. De los derechos del cargo."
     ]
   ],
   "guarderia": [
@@ -17355,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-42",
       "Artículo 42. Medidas de protección en situaciones de ri"
+    ],
+    [
+      "BOE-A-2005-20235",
+      "title5",
+      "art-56",
+      "Artículo 56. Funciones de policía, vigilancia e inspecc"
     ]
   ],
   "guarismos": [
@@ -20921,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "articulo-decimoctavo-beneficios-fiscales-aplicables-al-iv-ce",
       "Artículo decimoctavo. Beneficios fiscales aplica­bles a"
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-112",
+      "Artículo 112. Cesiones gratuitas de propiedad de bienes"
     ]
   ],
   "guren": [
@@ -21079,6 +21115,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Personal del Guarderío Forestal. Incremento"
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-20",
+      "Artículo 20. Deberes del titular del coto."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-51",
+      "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-52",
+      "Artículo 52. Medidas de fomento de la actividad cinegét"
     ]
   ],
   "gules": [
@@ -21685,6 +21739,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-63",
       "Artículo 63. Materias."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-36",
+      "Artículo 36. Ámbito de protección."
     ]
   ],
   "guardamuelles": [

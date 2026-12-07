@@ -14377,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-94",
       "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "llegasen": [
@@ -15907,6 +15913,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "llegado": [
@@ -18329,6 +18341,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "llengua": [
@@ -18825,6 +18843,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Programas y proyectos."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title9",
+      "art-128",
+      "Artículo 128. Actividades de inspección."
     ]
   ],
   "llamada": [
@@ -21749,6 +21773,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title2",
+      "art-40",
+      "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2006-844",
+      "title5",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "llamando": [
@@ -22703,6 +22739,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-2452",
+      "title8",
+      "art-121",
+      "Artículo 121. Obligaciones de los prestadores de servic"
     ]
   ],
   "llamaran": [
@@ -23691,6 +23733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-79",
       "Artículo 79. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title5",
+      "art-111",
+      "Artículo 111. Permuta por cosa futura."
     ]
   ],
   "llevarlos": [
@@ -23987,6 +24035,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-13892",
+      "title10",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -26657,6 +26717,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title2",
+      "art-17",
+      "Artículo 17. Unificación de concesiones."
     ]
   ],
   "llegan": [
@@ -27703,6 +27769,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-12",
       "Artículo 12. Terminales, estaciones, apeaderos de los t"
+    ],
+    [
+      "BOE-A-2005-12880",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias municipales."
     ]
   ],
   "lleida": [
@@ -30231,6 +30303,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title6",
+      "art-137",
+      "Artículo 137. Actuaciones de Colaboración."
     ]
   ],
   "lloga": [

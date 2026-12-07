@@ -16545,6 +16545,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-2",
       "Artículo 2. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-54",
+      "Artículo 54. Control de los actos del Gobierno regional"
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de los consejeros."
+    ],
+    [
+      "BOE-A-2005-14443",
+      "title3",
+      "art-25",
+      "Artículo 25. Forma de las disposiciones y actos."
     ]
   ],
   "emanadas": [
@@ -29629,6 +29647,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title3",
+      "art-31",
+      "Artículo 31. Composición y funciones de la Comisión de "
     ]
   ],
   "empleen": [
@@ -35801,6 +35825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-141",
       "Artículo 141. Principios orientadores de la gestión eco"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title7",
+      "art-83",
+      "Artículo 83. Principios de funcionamiento de la Agencia"
     ]
   ],
   "empleara": [
@@ -43537,6 +43567,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29",
       "Artículo 29. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-61",
+      "Artículo 61. Permisos por motivos de conciliación de la"
     ]
   ],
   "embriaguez": [
@@ -49413,6 +49449,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Parques, jardines y espacios libres público"
+    ],
+    [
+      "BOE-A-2006-3668",
+      "title5",
+      "art-10",
+      "Artículo 10. Agencia para la Administración Digital de "
     ]
   ],
   "emitida": [
@@ -56361,6 +56403,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Inhabilitación profesional."
+    ],
+    [
+      "BOE-A-2005-11752",
+      "title2",
+      "art-4",
+      "Artículo 4. Nombramiento, mandato y cese de miembros."
     ]
   ],
   "emiten": [
@@ -64295,6 +64343,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14442",
+      "title6",
+      "art-52",
+      "Artículo 52. De la potestad reglamentaria."
     ]
   ],
   "eminentemente": [
@@ -70957,6 +71011,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Permisos de pesca para cotos."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "emanar": [
@@ -72561,6 +72621,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-2783",
+      "title5",
+      "art-47",
+      "Artículo 47. Protección de los símbolos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -73191,6 +73263,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Profesoras y profesores eméritos y visitan"
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title6",
+      "art-71",
+      "Artículo 71. Incompatibilidades."
     ]
   ],
   "embalses": [
@@ -75613,6 +75691,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title16",
       "art-97",
       "Artículo 97. Normas específicas."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-34",
+      "Artículo 34. Clases."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title3",
+      "art-35",
+      "Artículo 35. Selección."
     ]
   ],
   "embarazada": [
@@ -76149,6 +76239,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan integral de Apoyo a la Mujer embaraza"
+    ],
+    [
+      "BOE-A-2005-17346",
+      "title1",
+      "art-7",
+      "Artículo 7. Eficacia del documento de instrucciones pre"
     ]
   ],
   "empadronado": [
@@ -76591,6 +76687,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29",
       "Artículo 29. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-30",
+      "Artículo 30. Libros-registros."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-31",
+      "Artículo 31. Registros de instalaciones de embotellado "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-39",
+      "Artículo 39. Vinos de mesa con derecho a la mención tra"
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embotelladas": [
@@ -79141,6 +79267,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-61",
       "Artículo 61. Promoción de la tutela ordinaria de menore"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title3",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la información asis"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-15",
+      "Artículo 15. Derechos relacionados con el respeto a la "
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2005-14344",
+      "title2",
+      "art-6",
+      "Artículo 6. Concepto de voluntario."
     ]
   ],
   "emplazando": [
@@ -82647,6 +82797,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-2675",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "ema": [
@@ -83397,6 +83553,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Consentimiento informado por representación"
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-25",
+      "Artículo 25. Otorgamiento del consentimiento por repres"
     ]
   ],
   "empatica": [
@@ -88015,6 +88177,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2005-14406",
+      "title4",
+      "art-45",
+      "Artículo 45. Educación permanente."
     ]
   ],
   "embalen": [
@@ -88203,6 +88371,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-72",
       "Artículo 72. Porcentajes de pérdidas."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
     ]
   ],
   "embotelladoras": [
@@ -89309,6 +89483,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empleare": [
@@ -89455,6 +89635,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-39",
       "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-31",
+      "Artículo 31. Registros de instalaciones de embotellado "
     ]
   ],
   "embotellados": [
@@ -89517,6 +89703,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2006-2",
+      "title3",
+      "art-21",
+      "Artículo 21. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-18",
+      "Artículo 18. Vinos de pagos."
     ]
   ],
   "embotellador": [
@@ -89573,6 +89771,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-33",
+      "Artículo 33. Designación, denominación, presentación y "
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title5",
+      "art-66",
+      "Artículo 66. Responsabilidad por las infracciones"
     ]
   ],
   "eminente": [
@@ -90377,6 +90587,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Infraestructuras Ferroviarias de Andalucía"
+    ],
+    [
+      "BOE-A-2005-14495",
+      "title1",
+      "art-3",
+      "Artículo 3. Capacidad para otorgar la declaración."
     ]
   ],
   "emues": [
@@ -91715,6 +91931,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
+    ],
+    [
+      "BOE-A-2005-11040",
+      "title3",
+      "art-31",
+      "Artículo 31. Registros de instalaciones de embotellado "
     ]
   ],
   "empene": [
@@ -92987,6 +93209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2005-11758",
+      "title2",
+      "art-17",
+      "Artículo 17. Vinos con denominación de origen calificad"
     ]
   ],
   "embriagadas": [
@@ -93003,6 +93231,22 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-48",
       "Artículo 48. Menores emancipados y habilitados de edad."
+    ]
+  ],
+  "empadronen": [
+    [
+      "BOE-A-2006-2675",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "empataron": [
+    [
+      "BOE-A-2005-11040",
+      "title4",
+      "art-44",
+      "Artículo 44. Órganos de gestión y consejos reguladores:"
     ]
   ]
 };

@@ -9545,6 +9545,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Traslados provisionales."
+    ],
+    [
+      "BOE-A-2005-11757",
+      "title4",
+      "art-62",
+      "Artículo 62. Licencias."
     ]
   ],
   "dueno": [
@@ -14911,6 +14917,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title2",
+      "art-39",
+      "Artículo 39. Naturaleza."
     ]
   ],
   "duplicaran": [
@@ -15519,6 +15531,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimiento de utilización."
+    ],
+    [
+      "BOE-A-2005-13470",
+      "title5",
+      "art-24",
+      "Artículo 24. Prestación del consentimiento."
     ]
   ],
   "durar": [
@@ -15737,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2005-10459",
+      "title5",
+      "art-26",
+      "Artículo 26. Medidas cautelares."
     ]
   ],
   "dura": [
@@ -15949,6 +15973,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-26",
       "Artículo 26. Plazo de emisión de los dictámenes."
+    ],
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-95",
+      "Artículo 95. Transmisión de derechos reales."
     ]
   ],
   "durabilidad": [
@@ -18543,6 +18573,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title13",
       "art-96",
       "Artículo 96. Infracciones en materia de abastecimiento,"
+    ],
+    [
+      "BOE-A-2005-18359",
+      "title3",
+      "art-21",
+      "Artículo 21. De la objetividad y corrección técnica."
     ]
   ],
   "duraste": [

@@ -1351,6 +1351,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2005-18180",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "zafra": [
@@ -2131,6 +2137,22 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-97",
       "Artículo 97. Criterios para determinar los efectos sign"
+    ]
+  ],
+  "zada": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-71",
+      "Artículo 71. Afectación tácita."
+    ]
+  ],
+  "zaciones": [
+    [
+      "BOE-A-2005-18493",
+      "title4",
+      "art-98",
+      "Artículo 98. Derecho de adquisición preferente."
     ]
   ]
 };
