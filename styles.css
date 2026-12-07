@@ -575,3 +575,84 @@ mark { background: var(--highlight); color: inherit; padding: 0 2px; border-radi
     grid-template-columns: 1fr;
   }
 }
+
+/* Hoja de exportación PDF (solo visible al imprimir / Guardar como PDF) */
+@media screen {
+  #pdf-print-sheet {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm 16mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  #app-shell,
+  #btn-scroll-top,
+  #ui-backdrop {
+    display: none !important;
+  }
+  #pdf-print-sheet {
+    display: block !important;
+    font-family: "Georgia", "Cambria", "Times New Roman", serif;
+    color: #111827;
+    line-height: 1.55;
+    font-size: 10.5pt;
+  }
+  .pdf-header {
+    border-bottom: 2px solid #1e293b;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+  }
+  .pdf-header h1 {
+    margin: 0 0 6px;
+    font-size: 16pt;
+    line-height: 1.25;
+  }
+  .pdf-meta {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 9pt;
+    color: #475569;
+  }
+  .pdf-bloque-title {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 11.5pt;
+    margin: 18px 0 8px;
+    padding: 5px 8px;
+    background: #f1f5f9;
+    border-left: 3px solid #1d4ed8;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .pdf-art {
+    margin-bottom: 11px;
+    break-inside: avoid;
+  }
+  .pdf-art.pdf-derogado {
+    opacity: 0.65;
+  }
+  .pdf-art h1 {
+    font-size: 11pt;
+    margin: 0 0 4px;
+    color: #0f172a;
+  }
+  .pdf-art p {
+    margin: 0 0 6px;
+  }
+  .pdf-art table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.5pt;
+    margin: 8px 0;
+  }
+  .pdf-art th,
+  .pdf-art td {
+    border: 1px solid #cbd5e1;
+    padding: 4px 6px;
+  }
+}
