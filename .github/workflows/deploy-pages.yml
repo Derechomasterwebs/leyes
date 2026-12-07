@@ -24,7 +24,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Clonar último snapshot (depth=1, soporte SHA-256)
@@ -37,10 +37,23 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Subir artefacto estático
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "."
 
+      - name: Esperar propagación del artefacto
+        run: sleep 10
+
       - name: Publicar en GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar antes de reintentar publicación
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+
+      - name: Reintentar publicación en GitHub Pages
+        if: steps.deployment.outcome == 'failure'
+        id: deployment_retry
         uses: actions/deploy-pages@v4
