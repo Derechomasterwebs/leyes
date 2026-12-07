@@ -26503,6 +26503,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-59",
       "Artículo 59. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "mineros": [
@@ -30871,6 +30877,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "mitigacion": [
@@ -35231,6 +35243,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "microfilmes": [
@@ -47385,6 +47415,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-20",
       "Artículo 20. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-79",
+      "Artículo 79. Cooperativas mixtas."
     ]
   ],
   "minorando": [
@@ -48503,6 +48539,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-44",
       "Artículo 44. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "microbuses": [
@@ -48867,6 +48909,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-50",
       "Artículo 50. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -53327,6 +53375,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-35",
       "Artículo 35. Mujer y cultura."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-26",
+      "Artículo 26. Naturaleza de los bienes y derechos que fo"
     ]
   ],
   "mida": [
@@ -54221,6 +54275,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-160",
       "Artículo 160. Delimitación del sector público de la Com"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-31",
+      "Artículo 31. Actividades mercantiles e industriales."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-33",
+      "Artículo 33. Financiación."
     ]
   ],
   "minimizaran": [
@@ -57395,6 +57461,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Cooperación económica y financiera."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-14",
+      "Artículo 14. La cooperación financiera."
     ]
   ],
   "midan": [
@@ -59397,6 +59469,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-35",
       "Artículo 35. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "microorganismos": [
@@ -60183,6 +60261,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "minuciosidad": [
@@ -61427,6 +61511,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "microcredencial": [
@@ -61669,6 +61759,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "miteco": [
@@ -63163,6 +63259,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-54",
+      "Artículo 54. Digitalización y microfilmación."
     ]
   ],
   "mii": [
@@ -67511,6 +67619,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "miraveche": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

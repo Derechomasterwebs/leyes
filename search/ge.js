@@ -11431,6 +11431,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-43",
       "Artículo 43. Asistencia y representación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-84",
+      "Artículo 84. Infracciones y sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-39",
+      "Artículo 39. Del director."
     ]
   ],
   "geograficos": [
@@ -19111,6 +19123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-27",
       "Artículo 27. Principios presupuestarios."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-29",
+      "Artículo 29. Principios de actuación."
     ]
   ],
   "gestionan": [
@@ -25599,6 +25617,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones genéricas."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-16",
+      "Artículo 16. Potestades genéricas que se reservan el Go"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
     ]
   ],
   "gestionado": [
@@ -27809,6 +27839,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Mutación demanial a favor de otras adminis"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "gestora": [
@@ -30005,6 +30041,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8",
       "Artículo 8. De la información que se debe facilitar."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de consumidores especialmente pr"
     ]
   ],
   "generalizada": [
@@ -30367,6 +30409,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-53",
       "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-66",
+      "Artículo 66. Régimen de permisos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-19",
+      "Artículo 19. Supuestos de adopción."
     ]
   ],
   "generalizado": [
@@ -31101,6 +31161,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-137",
       "Artículo 137. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-30",
+      "Artículo 30. Datos a facilitar a las oficinas de inform"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-51",
+      "Artículo 51. Las Administraciones públicas y las asocia"
     ]
   ],
   "generada": [
@@ -32761,6 +32845,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-11",
+      "Artículo 11. Igualdad entre géneros."
     ]
   ],
   "geotermicos": [
@@ -38981,6 +39077,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "gestiones": [
@@ -47547,6 +47649,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-27",
       "Artículo 27. Sujetos legitimados."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
     ]
   ],
   "gestacion": [
@@ -51425,6 +51533,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-18",
       "Artículo 18. Auditoría interna, informe anual de activi"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-62",
+      "Artículo 62. Régimen de jornada especial."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-74",
+      "Artículo 74. La Comisión de Uso Racional del Medicament"
     ]
   ],
   "gestionaran": [
@@ -52261,6 +52381,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title4",
+      "art-11",
+      "Artículo 11. Censos de la Red de Instalaciones Juvenile"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title5",
+      "art-12",
+      "Artículo 12. Censos de los servicios de información jov"
     ]
   ],
   "gestoria": [
@@ -55165,6 +55297,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del presidente o presidenta."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-16",
+      "Artículo 16. Inhabilitados para la organización y explo"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "geologicas": [
@@ -56411,6 +56555,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-95",
       "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "geologico": [
@@ -57933,6 +58083,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico administrativo de la activ"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-125",
+      "Artículo 125. Adjudicación."
     ]
   ],
   "generarse": [
@@ -58343,6 +58499,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "generaron": [
@@ -60091,6 +60253,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyecto y construcción."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-11",
+      "Artículo 11. Estudios de carreteras."
     ]
   ],
   "gestionarlos": [
@@ -61697,6 +61871,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-19",
+      "Artículo 19. Mediación familiar."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-77",
+      "Artículo 77. Calificación de las infracciones."
     ]
   ],
   "generalizaran": [
@@ -65217,6 +65409,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-96",
       "Artículo 96. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "generalidades": [
@@ -66833,6 +67037,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "geoparques": [
@@ -67037,6 +67247,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "gerencial": [
@@ -67129,6 +67351,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-42",
       "Artículo 42. Criterios para el sistema de incentivación"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos del Instituto Murciano de Acción So"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección Gerencial."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-8",
+      "Artículo 8. Direcciones generales."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-10",
+      "Artículo 10. Subdirecciones generales."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-12",
+      "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal del Instituto Murciano de Acción "
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title4",
+      "art-15",
+      "Artículo 15. Contratación."
     ]
   ],
   "geotecnica": [
@@ -69501,6 +69777,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-25",
       "Artículo 25. Medio rural."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "genica": [
@@ -70467,6 +70749,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "generalizara": [
@@ -72739,6 +73027,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "genenar": [

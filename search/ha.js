@@ -13325,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-9",
+      "Artículo 9. Disponibilidad de los resultados."
     ]
   ],
   "halle": [
@@ -53677,6 +53683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-37",
       "Artículo 37. Extinción de las licencias y autorizacione"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "habida": [
@@ -55385,6 +55397,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-85",
       "Artículo 85. Protocolos para una intervención coordinad"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con la Administración."
     ]
   ],
   "hayanse": [
@@ -60579,6 +60597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-71",
       "Artículo 71. Principios de la financiación."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "habilitaran": [
@@ -62787,6 +62811,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-62",
       "Artículo 62. Decomisos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-15",
+      "Artículo 15. Coordinación."
     ]
   ],
   "habilitarlos": [
@@ -63819,6 +63849,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "habite": [
@@ -68729,6 +68765,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "hacerle": [
@@ -74493,6 +74535,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-38",
       "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "haciendolas": [

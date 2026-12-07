@@ -5749,6 +5749,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-23",
       "Artículo 23. Consentimiento para la realización de anál"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "utiles": [
@@ -8733,6 +8739,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-12",
       "Artículo 12. Protección de especialidad tradicional gar"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuación de la Administración de la Comun"
     ]
   ],
   "utilizan": [
@@ -16253,6 +16265,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los transportes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-35",
+      "Artículo 35. Finalidad y funciones de los consejos regu"
     ]
   ],
   "utensilios": [
@@ -17603,6 +17621,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio."
     ]
   ],
   "utiliza": [
@@ -20413,6 +20443,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "uterinos": [
@@ -21249,6 +21285,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-45",
       "Artículo 45. Deberes en relación con el adecuado uso de"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-127",
+      "Artículo 127. Competencia."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-141",
+      "Artículo 141. Competencia."
     ]
   ]
 };

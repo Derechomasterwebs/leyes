@@ -7113,6 +7113,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-56",
+      "Artículo 56. Retribuciones complementarias."
     ]
   ],
   "asistencia": [
@@ -14805,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones que corresponden a la Administr"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "asimilables": [
@@ -28373,6 +28385,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-21",
+      "Artículo 21. Valor de los bienes inmuebles inscritos en"
     ]
   ],
   "asociacion": [
@@ -30165,6 +30183,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-73",
       "Artículo 73. Puestos de trabajo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunidades de bienes y derechos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
     ]
   ],
   "aspecto": [
@@ -42007,6 +42037,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-131",
       "Artículo 131. Sociedades cooperativas de trabajo asocia"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-52",
+      "Artículo 52. Aplicación de los excedentes netos disponi"
     ]
   ],
   "asumiendo": [
@@ -57987,6 +58035,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Abstención y recusación del mediador famil"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "asistenciales": [
@@ -67035,6 +67089,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-45",
       "Artículo 45. Permuta."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-33",
+      "Artículo 33. Promoción interna."
     ]
   ],
   "asignen": [
@@ -76911,6 +76971,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Fines."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y adscripción."
     ]
   ],
   "asamblearios": [
@@ -84417,6 +84483,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-15",
+      "Artículo 15. Caracterización de los bienes inmuebles y "
     ]
   ],
   "asistidos": [
@@ -84977,6 +85049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Gobierno de la mancomunidad."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con la Administración."
     ]
   ],
   "asegurables": [
@@ -85527,6 +85605,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Preferencia en el acceso a redes de transpo"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "asimiladas": [
@@ -86491,6 +86575,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Supuestos de especial protección."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "asimilara": [
@@ -88877,6 +88967,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title6",
+      "art-52",
+      "Artículo 52. Convenios con otras Comunidades Autónomas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-28",
+      "Artículo 28. Comunidades castellanas y leonesas asentad"
     ]
   ],
   "asta": [
@@ -102913,6 +103027,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-132",
       "Artículo 132. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "aseguraba": [
@@ -103469,6 +103589,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Especialidades de la iniciación de la medi"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-80",
+      "Artículo 80. Capacidad para celebrar contratos privados"
     ]
   ],
   "asignandoseles": [
@@ -104207,6 +104333,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "asesoras": [
@@ -104809,6 +104947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Las comisiones y los grupos de trabajo."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title5",
+      "art-37",
+      "Artículo 37. El Consejo de Bibliotecas de las Illes Bal"
     ]
   ],
   "asumirse": [
@@ -105439,6 +105583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-141",
       "Artículo 141. Concepto de edificios administrativos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title6",
+      "art-148",
+      "Artículo 148. Edificios administrativos."
     ]
   ],
   "asistent": [
@@ -105723,6 +105873,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-144",
       "Artículo 144. Federaciones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asociase": [
@@ -105841,6 +105997,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-31",
+      "Artículo 31. Parámetros de biblioteca pública."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-32",
+      "Artículo 32. Parámetros de biblioteca de centros de ens"
     ]
   ],
   "asincronamente": [
@@ -106881,6 +107049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Denominación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "asemeja": [
@@ -106901,6 +107075,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-9",
+      "Artículo 9. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "asistiere": [
@@ -108015,6 +108201,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Sistema Público de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "asegurese": [
@@ -108701,6 +108899,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Del reconocimiento de los centros vascos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "ascensor": [
@@ -109051,6 +109261,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-20",
       "Artículo 20. Eficacia temporal de los Decretos 11/2001,"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "asalariada": [
@@ -110359,6 +110575,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-27",
       "Artículo 27. Producción integrada."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-49",
+      "Artículo 49. La producción integrada."
     ]
   ],
   "asas": [
@@ -111025,6 +111247,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-19",
+      "Artículo 19. Programas y Protocolos específicos para Ce"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
     ]
   ],
   "aspiradoras": [
@@ -112713,6 +112947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-144",
       "Artículo 144. Federaciones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-85",
+      "Artículo 85. Federaciones."
     ]
   ],
   "asilvestrado": [
@@ -113157,6 +113397,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-145",
       "Artículo 145. Normas comunes a las Uniones y Federacion"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-69",
+      "Artículo 69. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-72",
+      "Artículo 72. Cooperativas de enseñanza."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-84",
+      "Artículo 84. De las asociaciones y uniones."
     ]
   ],
   "asesoraran": [
@@ -113449,6 +113713,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-50",
       "Artículo 50. Constitución de los consorcios provinciale"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
     ]
   ],
   "asimilen": [
@@ -114345,6 +114615,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-57",
       "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-54",
+      "Artículo 54. Composición y organización."
     ]
   ],
   "asturianos": [
@@ -116057,6 +116339,78 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-36",
       "Artículo 36. La Escuela de Seguridad Pública del Princi"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-5",
+      "Artículo 5. Estadísticas amparadas por la obligatorieda"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-8",
+      "Artículo 8. Ficheros y registros administrativos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-28",
+      "Artículo 28. El Plan Asturiano de Estadística."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del Plan Asturiano de Estadístic"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-30",
+      "Artículo 30. Elaboración y aprobación del Plan Asturian"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-31",
+      "Artículo 31. Desarrollo del Plan Asturiano de Estadísti"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-32",
+      "Artículo 32. La actividad estadística no incluida en el"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-33",
+      "Artículo 33. Aprobación de los resultados estadísticos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-36",
+      "Artículo 36. Fines generales."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones de las unidades estadísticas."
     ]
   ],
   "asumiere": [
@@ -116513,6 +116867,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-41",
       "Artículo 41. Usos autorizables en la zona de servidumbr"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "asignaria": [
@@ -117455,6 +117815,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-123",
       "Artículo 123. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-67",
+      "Artículo 67. Cooperativas de trabajo asociado."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-71",
+      "Artículo 71. Cooperativas de servicios."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-74",
+      "Artículo 74. Cooperativas de transportes."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-76",
+      "Artículo 76. Cooperativas educacionales."
     ]
   ],
   "asesorias": [
@@ -118235,6 +118619,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-108",
       "Artículo 108. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-68",
+      "Artículo 68. Cooperativas de viviendas."
     ]
   ],
   "asesinato": [
@@ -118709,6 +119099,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-36",
       "Artículo 36. Acceso a la titularidad de las explotacion"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-18",
+      "Artículo 18. Las bibliotecas centrales insulares."
     ]
   ],
   "ascenciendo": [
@@ -119277,6 +119673,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-36",
       "Artículo 36. Compromiso de no repetición."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
     ]
   ],
   "aseverara": [
@@ -119467,6 +119869,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-65",
       "Artículo 65. Dispensa de curso."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "asumirlo": [
@@ -120265,6 +120673,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
     ]
   ],
   "asnos": [
@@ -120527,6 +120941,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-553-22",
       "Artículo 553-22. Asistencia."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-24",
+      "Artículo 24. Casinos."
     ]
   ],
   "asambleistas": [
@@ -121429,6 +121849,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "asistio": [
@@ -122489,6 +122915,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Participación de la juventud e infancia."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-10",
+      "Artículo 10. Juventud e infancia."
     ]
   ],
   "asimi": [

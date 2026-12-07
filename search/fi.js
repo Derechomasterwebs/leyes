@@ -41275,6 +41275,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-65",
+      "Artículo 65. Otras responsabilidades."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los voluntarios."
     ]
   ],
   "firmeza": [
@@ -53321,6 +53339,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-46",
       "Artículo 46. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title3",
+      "art-8",
+      "Artículo 8. Asamblea general."
     ]
   ],
   "fijo": [
@@ -61095,6 +61119,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-47",
       "Artículo 47. Prescripción."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-42",
+      "Artículo 42. Prescripción de infracciones y sanciones."
     ]
   ],
   "firmas": [
@@ -66743,6 +66773,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-42",
       "Artículo 42. Registros de los productos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-50",
+      "Artículo 50. Adquisición de la condición de personal es"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-20",
+      "Artículo 20. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-9",
+      "Artículo 9. Registros de alimentos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-21",
+      "Artículo 21. Derechos y deberes de los miembros del pat"
     ]
   ],
   "financieramente": [
@@ -67129,6 +67189,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-54",
       "Artículo 54. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "firmante": [
@@ -67953,6 +68019,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-135",
       "Artículo 135. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-81",
+      "Artículo 81. Cooperativas de segundo y ulterior grado. "
     ]
   ],
   "fiscalizacion": [
@@ -70289,6 +70361,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "firmara": [
@@ -82819,6 +82897,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbito material del deber de secreto estad"
     ]
   ],
   "fidelizacion": [
@@ -85311,6 +85395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "financien": [
@@ -87569,6 +87659,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-53",
       "Artículo 53. Composición."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "figurado": [
@@ -90709,6 +90805,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-26",
+      "Artículo 26. Canon por el uso del dominio público."
     ]
   ],
   "ficcion": [
@@ -90927,6 +91029,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. Contrato programa."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-16",
+      "Artículo 16. Cooperación en la edición."
     ]
   ],
   "fitosanitario": [
@@ -94313,6 +94421,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-53",
+      "Artículo 53. Autorizaciones."
     ]
   ],
   "finalizada": [
@@ -97945,6 +98071,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Financiación pública de proyectos de invest"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "fiscalice": [
@@ -98853,6 +98985,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Otro personal."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "finalizaran": [
@@ -99089,6 +99227,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-19",
       "Artículo 19. Final de la mediación familiar."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-26",
+      "Artículo 26. Modalidades del procedimiento."
     ]
   ],
   "fijase": [
@@ -104001,6 +104151,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "figurativos": [
@@ -116039,6 +116195,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Fines y principios del Fondo de Cooperación"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-33",
+      "Artículo 33. Financiación de la acción voluntaria."
     ]
   ],
   "finalizarla": [
@@ -118427,6 +118589,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Del presupuesto de las universidades públi"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-29",
+      "Artículo 29. Contenido del Plan Asturiano de Estadístic"
     ]
   ],
   "fiambreras": [

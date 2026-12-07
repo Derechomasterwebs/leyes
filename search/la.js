@@ -6099,6 +6099,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-36",
       "Artículo 36. Afección de los usos recreativos o domésti"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-5",
+      "Artículo 5. Industrias y edificios industriales."
     ]
   ],
   "laboratorios": [
@@ -10167,6 +10173,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-5",
+      "Artículo 5. Conciliación de la vida personal, familiar "
     ]
   ],
   "laborable": [
@@ -10367,6 +10379,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-39",
       "Artículo 39. Constitución del Consejo General de Arán."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "labores": [
@@ -11331,6 +11349,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "lacustre": [
@@ -15095,6 +15119,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-60",
       "Artículo 60. Oficina de Intermediación Hipotecaria y de"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "laterales": [
@@ -15725,6 +15755,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-15",
       "Artículo 15. Cooperación Internacional."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "lamina": [
@@ -18221,6 +18257,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-12",
       "Artículo 12. El trabajo para la casa y conceptos asimi­"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "lapso": [
@@ -18379,6 +18439,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-56",
       "Artículo 56. Reparación del daño e indemnizaciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-38",
+      "Artículo 38. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -18947,6 +19013,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-61",
       "Artículo 61. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-90",
+      "Artículo 90. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -19571,6 +19643,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "lacteos": [

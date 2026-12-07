@@ -3027,6 +3027,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto, contenido y competencia sobre la "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-50",
+      "Artículo 50. Objeto de la coordinación."
     ]
   ],
   "empresario": [
@@ -16521,6 +16539,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "emanadas": [
@@ -28995,6 +29019,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades de carga, descarga y reparto."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de análisis de la demanda y grado"
     ]
   ],
   "embutida": [
@@ -43743,6 +43773,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "empate": [
@@ -48233,6 +48269,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-44",
       "Artículo 44. Prestaciones y servicios a los extremeños "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-44",
+      "Artículo 44. Vocalías en representación de las comunida"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
     ]
   ],
   "emitan": [
@@ -56247,6 +56313,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-47",
       "Artículo 47. Prescripción de las infracciones y de las "
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-25",
+      "Artículo 25. Anuncio de comparecencia para notificación"
     ]
   ],
   "emiten": [
@@ -63385,6 +63457,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-141",
       "Artículo 141. Descalificación de la sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-11",
+      "Artículo 11. Infraestructuras Ferroviarias de Andalucía"
     ]
   ],
   "emano": [
@@ -64121,6 +64199,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "eminentemente": [
@@ -64399,6 +64483,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-51",
       "Artículo 51. Promoción del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
     ]
   ],
   "emprestitos": [
@@ -68895,6 +68985,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-27",
       "Artículo 27. Naturaleza de las prestaciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-17",
+      "Artículo 17. Embargo de bienes o derechos de reducido v"
     ]
   ],
   "empezando": [
@@ -70729,6 +70825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Titulares de los derechos a los servicios s"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de los servicios soc"
     ]
   ],
   "emanar": [
@@ -70913,6 +71015,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del consejero competente en ma"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title11",
+      "art-19",
+      "Articulo 19. Normativa reguladora."
     ]
   ],
   "emitiera": [
@@ -72303,6 +72417,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "emblema": [
@@ -75349,6 +75475,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Ordenación de la función pública docente."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title16",
+      "art-97",
+      "Artículo 97. Normas específicas."
     ]
   ],
   "embarazada": [
@@ -76315,6 +76447,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
     ]
   ],
   "embotelladas": [
@@ -77355,6 +77499,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
     ]
   ],
   "emplazados": [
@@ -77543,6 +77693,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-66",
       "Artículo 66. Objeto."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-34",
+      "Artículo 34. Ponencias de Valoración."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "emplazara": [
@@ -81033,6 +81201,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Acceso al empleo."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "empezaran": [
@@ -88455,6 +88635,90 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-10",
+      "Artículo 10. Formas de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-12",
+      "Artículo 12. La cooperación técnica."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-18",
+      "Artículo 18. Apoyo a redes e iniciativas del denominado"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-19",
+      "Artículo 19. Medios para hacer efectivas las modalidade"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-25",
+      "Artículo 25. Participación de las universidades y otras"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-26",
+      "Artículo 26. Participación de las empresas y organizaci"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-27",
+      "Artículo 27. Participación de los sindicatos y organiza"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación al desarrollo en"
     ]
   ],
   "emporda": [
@@ -89837,6 +90101,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-13",
       "Artículo 13. Particularidad de la evaluación ambiental "
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-11",
+      "Artículo 11. Infraestructuras Ferroviarias de Andalucía"
     ]
   ],
   "emues": [
@@ -90417,6 +90687,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-54",
       "Artículo 54. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "emsa": [
@@ -90503,6 +90779,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
     ]
   ],
   "embrionario": [
@@ -91303,6 +91585,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
     ]
   ],
   "embolado": [
@@ -92393,6 +92681,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Vinos con denominación de origen calificad"
+    ]
+  ],
+  "embriagadas": [
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ]
 };

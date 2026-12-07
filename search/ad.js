@@ -8185,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-154",
       "Artículo 154. Iniciativa de las administraciones para l"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title6",
+      "art-153",
+      "Artículo 153. Comisión Coordinadora de Edificios Admini"
     ]
   ],
   "administrativas": [
@@ -29631,6 +29637,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-13",
       "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-16",
+      "Artículo 16. Recursos económicos y patrimonio."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio."
     ]
   ],
   "adscritos": [
@@ -47339,6 +47357,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-74",
       "Artículo 74. Consecuencias derivadas del control de las"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-27",
+      "Artículo 27. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-30",
+      "Artículo 30. Supuestos especiales de transmisión de Ofi"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-36",
+      "Artículo 36. Causas de caducidad de la autorización."
     ]
   ],
   "adoptara": [
@@ -54021,6 +54057,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de montes."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-44",
+      "Artículo 44. Adscripción."
     ]
   ],
   "adquiridos": [
@@ -57571,6 +57613,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-21",
+      "Artículo 21. Valor de los bienes inmuebles inscritos en"
     ]
   ],
   "adscritas": [
@@ -60611,6 +60659,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-49",
+      "Artículo 49. Intervención temporal."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-50",
+      "Artículo 50. Intervención temporal."
     ]
   ],
   "adquirira": [
@@ -62187,6 +62247,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-38",
+      "Artículo 38. Desafectación de los bienes y derechos de "
     ]
   ],
   "adoptado": [
@@ -72307,6 +72373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-20",
       "Artículo 20. Ayudas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "adjudicara": [
@@ -73155,6 +73227,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-21",
       "Artículo 21. Derecho de preferente adjudicación del uso"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-41",
+      "Artículo 41. Vinculación y titularidad del botiquín."
     ]
   ],
   "adjudicacion": [
@@ -75483,6 +75567,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "adaptarlos": [
@@ -81029,6 +81119,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de actuación como medio propio pers"
     ]
   ],
   "adjudicadores": [
@@ -81859,6 +81955,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de actuación como medio propio pers"
     ]
   ],
   "adjudicados": [
@@ -83597,6 +83699,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-36",
       "Artículo 36. Gastos con alcance plurianual."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-102",
+      "Artículo 102. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title8",
+      "art-34",
+      "Artículo 34. Programas plurianuales."
     ]
   ],
   "adscribe": [
@@ -85005,6 +85125,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-13",
       "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "aduaneras": [
@@ -89001,6 +89127,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-19",
       "Artículo 19. Predetracción del ajuar doméstico al falle"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-32",
+      "Artículo 32. Adjudicación de destinos y nombramientos."
     ]
   ],
   "aduanero": [
@@ -91161,6 +91293,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-tercero-modificacion-parcial-de-la-ley-5-2002-de-27",
       "Artículo tercero. Modificación parcial de la Ley 5/2002"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "adquieren": [
@@ -94873,6 +95011,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación de los servicios."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "adjudicatario": [
@@ -97009,6 +97153,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-21",
+      "Artículo 21. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicación y carácter oficial de las esta"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio."
     ]
   ],
   "advirtiendole": [
@@ -110537,6 +110699,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Gabinete de Iniciativas Ciudadanas para la"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-52",
+      "Artículo 52. Aplicación de los excedentes netos disponi"
     ]
   ],
   "adaptan": [
@@ -111257,6 +111425,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-59",
       "Artículo 59. Multa coercitiva."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "adjudicatarias": [
@@ -116535,6 +116709,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-9",
       "Artículo 9. Fórmulas magistrales y autovacunas."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-22",
+      "Artículo 22. Entidad Administradora de las infraestruct"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-89",
+      "Artículo 89. Tasaciones periciales e informes técnicos."
     ]
   ],
   "admitira": [
@@ -122277,6 +122463,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-20",
       "Artículo 20. Control de las inscripciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-28",
+      "Artículo 28. Control de la inscripción en el Inventario"
     ]
   ],
   "admisibilidad": [
@@ -125339,6 +125531,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaraciones responsables."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-40",
+      "Artículo 40. Presunción de que los actos por los que se"
     ]
   ],
   "adjudicandose": [
@@ -125631,6 +125829,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-10",
       "Artículo 10. Flexibilidad."
+    ],
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-11",
+      "Artículo 11. Plan de Conservación."
     ]
   ],
   "adecuan": [
@@ -125933,6 +126149,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-62",
+      "Artículo 62. Deber general de control e inspección."
     ]
   ],
   "adjudicadoras": [
@@ -126657,6 +126879,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-63",
       "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
     ]
   ],
   "adyacentes": [
@@ -132913,6 +133141,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-18",
       "Artículo 18. Centros de emergencia."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-25",
+      "Artículo 25. Prestaciones y servicios."
     ]
   ],
   "adultas": [
@@ -135583,6 +135817,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-83",
       "Artículo 83. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-13",
+      "Artículo 13. Otorgamiento o concesión de autorizaciones"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-53",
+      "Artículo 53. Alcance de la coordinación."
     ]
   ],
   "adjuntado": [
@@ -141427,6 +141673,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-59",
       "Artículo 59. Dirección técnica."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-17",
+      "Artículo 17. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-20",
+      "Artículo 20. Presencia, actuación profesional e identif"
     ]
   ],
   "aducidos": [
@@ -142753,6 +143011,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-54",
       "Artículo 54. Asistencia básica."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-14",
+      "Artículo 14. Patrimonio."
     ]
   ],
   "adoptarla": [
@@ -143483,6 +143747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-20",
       "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-22",
+      "Artículo 22. Entidad Administradora de las infraestruct"
     ]
   ],
   "adoptarlo": [
@@ -144655,6 +144925,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "adaptabilidad": [
@@ -147971,6 +148247,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-72",
       "Artículo 72. Autorizaciones demaniales."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-14",
+      "Artículo 14. Fundaciones en proceso de formación."
     ]
   ],
   "administradas": [
@@ -148405,6 +148687,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-81",
+      "Artículo 81. Cooperativas de segundo y ulterior grado. "
     ]
   ],
   "adhiera": [
@@ -150271,6 +150559,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-83",
+      "Artículo 83. Características."
     ]
   ],
   "aditivos": [
@@ -152309,6 +152603,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-132",
+      "Artículo 132. Procedimiento de enajenación."
     ]
   ],
   "adeude": [
@@ -153511,6 +153811,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de regulación."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
     ]
   ],
   "adicionen": [
@@ -154975,6 +155281,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-22",
+      "Artículo 22. Valoración de los bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "adiccion": [
@@ -155487,6 +155811,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
     ]
   ],
   "adictivo": [
@@ -155983,6 +156325,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "adr": [
@@ -157327,6 +157675,84 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen jurídico de las empresas filiales "
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto y régimen jurídico general."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-11",
+      "Artículo 11. Infraestructuras Ferroviarias de Andalucía"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-12",
+      "Artículo 12. Zonas de servicio ferroviario."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-20",
+      "Artículo 20. Obras y actividades ilegales en zonas de d"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-21",
+      "Artículo 21. Contenido y alcance."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-22",
+      "Artículo 22. Entidad Administradora de las infraestruct"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-25",
+      "Artículo 25. Infraestructuras ferroviarias de titularid"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title5",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-31",
+      "Artículo 31. Alcance del régimen sancionador en materia"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "adjudicada": [
@@ -158019,6 +158445,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-27",
+      "Artículo 27. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-36",
+      "Artículo 36. Causas de caducidad de la autorización."
     ]
   ],
   "adjudicadora": [
@@ -158545,6 +158995,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-37",
       "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "aditividad": [
@@ -159903,6 +160359,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-48",
       "Artículo 48. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "adulta": [
@@ -160637,6 +161099,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-102",
       "Artículo 102. Oferta de enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adverbios": [
@@ -161183,6 +161651,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-44",
       "Artículo 44. Medidas obligatorias de protección."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
     ]
   ],
   "adictivas": [
@@ -162213,6 +162687,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-19",
+      "Artículo 19. Supuestos de adopción."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "adelantado": [
@@ -164325,6 +164829,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-108",
       "Artículo 108. Secciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-44",
+      "Artículo 44. Ayudas por nacimiento múltiple o adopción "
     ]
   ],
   "administrada": [
@@ -165063,6 +165573,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
     ]
   ],
   "adop": [
@@ -167177,6 +167693,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-201",
       "Artículo 201 (1). Puertos francos de las islas Canarias"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
     ]
   ],
   "adeudarlas": [
@@ -169587,6 +170109,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-69",
       "Artículo 69. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-61",
+      "Artículo 61. Sanciones accesorias."
     ]
   ],
   "admitirla": [
@@ -170563,6 +171091,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-46",
       "Artículo 46. De la afectación presunta."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-35",
+      "Artículo 35. Forma de la afectación."
     ]
   ],
   "adscribieron": [
@@ -170595,6 +171129,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-20",
       "Artículo 20. Desadscripción por incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-46",
+      "Artículo 46. Carácter finalista de la adscripción."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-47",
+      "Artículo 47. Desadscripción por incumplimiento del fin."
     ]
   ],
   "adverar": [
@@ -172845,6 +173391,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Ayudas para el gasto farmacéutico."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones de los depósitos de medicamentos"
     ]
   ],
   "adhesivas": [
@@ -173961,6 +174513,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-175",
       "Artículo 175. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-79",
+      "Artículo 79. Cooperativas mixtas."
     ]
   ],
   "adminis": [

@@ -26691,6 +26691,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-86",
       "Artículo 86. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
     ]
   ],
   "abonada": [
@@ -28983,6 +28989,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación social."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "absorbido": [
@@ -29833,6 +29857,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-92",
       "Artículo 92. Fusión de las sociedades cooperativas con "
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-13",
+      "Artículo 13. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "abiertas": [
@@ -32271,6 +32307,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-45",
       "Artículo 45. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "absolutos": [
@@ -39529,6 +39571,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-71",
       "Artículo 71. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
     ]
   ],
   "abstractas": [
@@ -39953,6 +40001,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Otras vías."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "abonarsele": [
@@ -42667,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-137",
       "Artículo 137. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "absorberan": [
@@ -50685,6 +50745,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-48",
       "Artículo 48. Red gallega de acogida."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-9",
+      "Artículo 9. Programas y proyectos."
     ]
   ],
   "abreviados": [
@@ -50861,6 +50927,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-80",
       "Artículo 80. Plazo máximo del procedimiento para la apr"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "absorbida": [
@@ -51235,6 +51313,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "abreviaturas": [
@@ -60415,6 +60499,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-96",
+      "Artículo 96. Normas especiales para las adquisiciones h"
     ]
   ],
   "abogacias": [
@@ -60979,6 +61069,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "abanderarse": [
@@ -62921,6 +63017,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen del personal."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-43",
+      "Artículo 43. Traslado por causa de salud."
     ]
   ],
   "abocadas": [
@@ -64865,6 +64967,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantía de la cantidad y de la calidad de"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "abraham": [
@@ -65773,6 +65881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales de aplicación e interp"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones de los Servicios Sociales especi"
     ]
   ],
   "abres": [

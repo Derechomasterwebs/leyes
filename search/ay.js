@@ -5455,6 +5455,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-120",
       "Artículo 120. De la vigilancia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-42",
+      "Artículo 42. Régimen de funcionamiento del botiquín far"
     ]
   ],
   "ayudarse": [
@@ -6521,6 +6527,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-58",
       "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
     ]
   ],
   "ayudara": [

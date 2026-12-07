@@ -6425,6 +6425,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "lugano": [
@@ -7299,6 +7305,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-69",
       "Artículo 69. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "lubricantes": [
@@ -9319,6 +9337,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-59",
       "Artículo 59. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-45",
+      "Artículo 45. Destino de los bienes en caso de extinción"
     ]
   ],
   "luminica": [
@@ -10315,6 +10345,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -10771,6 +10807,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-92",
       "Artículo 92. Modificación de la Ley 17/1990."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-29",
+      "Artículo 29. Centros infantiles de ocio."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "ludicas": [
@@ -11067,6 +11115,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-177",
       "Artículo 177. El voluntariado en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-23",
+      "Artículo 23. Servicios de atención infantil."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-28",
+      "Artículo 28. Ludotecas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
     ]
   ],
   "lujo": [
@@ -11647,6 +11713,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-16",
+      "Artículo 16. Acceso a los servicios de carácter social,"
     ]
   ],
   "lusitania": [
@@ -12813,6 +12885,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "luto": [
@@ -12985,6 +13063,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "luminosa": [
@@ -13671,6 +13779,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-9",
       "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
     ]
   ],
   "lumbares": [
@@ -14133,6 +14247,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los Centros de atención i"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-28",
+      "Artículo 28. Ludotecas."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-48",
+      "Artículo 48. Centros de apoyo a las familias."
     ]
   ],
   "luminicas": [

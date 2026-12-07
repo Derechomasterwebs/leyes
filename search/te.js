@@ -41297,6 +41297,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-42",
       "Artículo 42. Entorno de los monumentos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-37",
+      "Artículo 37. Datos inscribibles en el Registro Oficial "
     ]
   ],
   "telematico": [
@@ -47569,6 +47581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Número de mediadores y mediadoras."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "tenido": [
@@ -61199,6 +61217,78 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-4",
+      "Artículo 4. Equilibrio en la atención al teatro y la da"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-7",
+      "Artículo 7. Integración de las competencias en materia "
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y difusión de las actividades de"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
     ]
   ],
   "telefericos": [
@@ -67543,6 +67633,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
     ]
   ],
   "tecnificacion": [
@@ -69287,6 +69389,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Utilización de las nuevas tecnologías de la"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "tenerse": [
@@ -71159,6 +71267,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Utilización de tecnologías informáticas y "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-42",
+      "Artículo 42. Fomento del arbitraje de las empresas que "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-43",
+      "Artículo 43. Inmovilización o retirada de productos o s"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title5",
+      "art-35",
+      "Artículo 35. Procedimientos de control."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title2",
+      "art-6",
+      "Artículo 6. Agilización de la tramitación."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "telematicamente": [
@@ -75831,6 +75969,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-104",
       "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-53",
+      "Artículo 53. Control público del funcionamiento y activ"
     ]
   ],
   "telefono": [
@@ -79695,6 +79839,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Calificación de las viviendas libres como p"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
     ]
   ],
   "tenedores": [
@@ -81619,6 +81769,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratación eficiente y centralizada."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "termicas": [
@@ -83925,6 +84081,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "tema": [
@@ -90627,6 +90789,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "terminal": [
@@ -92925,6 +93093,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-41",
+      "Artículo 41. Vinculación y titularidad del botiquín."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "templo": [
@@ -97253,6 +97433,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title8",
+      "art-33",
+      "Artículo 33. Medios financieros."
     ]
   ],
   "terna": [
@@ -100203,6 +100389,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y difusión de las actividades de"
     ]
   ],
   "tenientes": [
@@ -100879,6 +101089,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director del Instituto."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-74",
+      "Artículo 74. Órganos administrativos competentes."
     ]
   ],
   "tendente": [
@@ -104857,6 +105073,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-71",
       "Artículo 71. Redes temáticas, parcelas de seguimiento y"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "tenian": [
@@ -105483,6 +105705,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-94",
       "Artículo 94. Transformación de sociedad cooperativa en "
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de instalaciones no permane"
     ]
   ],
   "tenderse": [
@@ -109701,6 +109929,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
     ]
   ],
   "terraplenes": [
@@ -110185,6 +110419,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "tendria": [
@@ -116967,6 +117213,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "telemandado": [
@@ -121421,6 +121685,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "testamentariamente": [
@@ -121441,6 +121711,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-20",
       "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades de constitución."
     ]
   ],
   "testamentarios": [
@@ -121503,6 +121785,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8. Constitución mediante testamento."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades de constitución."
     ]
   ],
   "tecnicismos": [
@@ -122477,6 +122771,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-47",
       "Artículo 47. Igualdad y perspectiva de género en la pro"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
     ]
   ],
   "tecnologos": [
@@ -123325,6 +123625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "teniendola": [
@@ -124267,6 +124573,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-45-bis",
       "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "tes": [
@@ -125681,6 +125993,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Características fotométricas de los pavime"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "tenazas": [
@@ -125717,6 +126035,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-25",
+      "Artículo 25. Acceso y uso de los servicios de biblio­te"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title6",
+      "art-42",
+      "Artículo 42. Contenido del expediente de reconocimiento"
     ]
   ],
   "tecnologicamente": [
@@ -127069,6 +127399,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-7",
       "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-19",
+      "Artículo 19. Programas y Protocolos específicos para Ce"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-18",
+      "Artículo 18. Terapia familiar."
     ]
   ],
   "terremoto": [
@@ -129143,6 +129485,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios a los miembros de las comunidade"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "tecleando": [
@@ -130675,6 +131023,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Contenido del testamento mancomunado."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "terrenas": [
@@ -137925,6 +138279,72 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la denominación y de los fi"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-3",
+      "Artículo 3. Participación."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-7",
+      "Artículo 7. Integración de las competencias en materia "
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y difusión de las actividades de"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
     ]
   ],
   "telesquis": [
@@ -138033,6 +138453,38 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ]
+  ],
+  "televentas": [
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
+    ]
+  ],
+  "telepedido": [
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
+    ]
+  ],
+  "teres": [
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-51",
+      "Artículo 51. Bibliotecas y colecciones de especial in­t"
+    ]
+  ],
+  "temporizadores": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ]
 };

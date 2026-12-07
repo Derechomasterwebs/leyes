@@ -24129,6 +24129,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title14",
       "art-157",
       "Artículo 157. Destino de los productos y bienes incauta"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-33",
+      "Artículo 33. Financiación."
     ]
   ],
   "limitada": [
@@ -31195,6 +31201,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
     ]
   ],
   "licenciados": [
@@ -31839,6 +31851,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación del Colegio Profesional"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación por el nivel del título exig"
     ]
   ],
   "limiten": [
@@ -36611,6 +36629,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto legal de sociedad cooperativa y pr"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "liquidar": [
@@ -44281,6 +44305,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "licuados": [
@@ -48103,6 +48139,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "licitacion": [
@@ -54551,6 +54593,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Compatibilidad del cargo público con activ"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
     ]
   ],
   "litigiosas": [
@@ -58447,6 +58507,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-11",
       "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "litro": [
@@ -58941,6 +59007,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "litros": [
@@ -64787,6 +64859,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-42",
       "Artículo 42. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones del Consejo Asesor del Li"
     ]
   ],
   "licitos": [
@@ -65493,6 +65589,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-53",
       "Artículo 53. Operaciones de liquidación."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-7",
+      "Artículo 7. La Administración Tributaria Canaria."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-8",
+      "Artículo 8. Encomienda de actividades administrativas."
     ]
   ],
   "limitrofe": [
@@ -68015,6 +68123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-78",
       "Artículo 78. Enajenación de bienes y derechos litigioso"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Enajenación de inmuebles litigiosos."
     ]
   ],
   "litispendencia": [
@@ -70295,6 +70409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-44",
       "Artículo 44. Financiación de los Servicios Sociales de "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-38",
+      "Artículo 38. Del Presidente y el Secretario."
     ]
   ],
   "liquidas": [
@@ -76537,6 +76657,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2007-493",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "liquidan": [
@@ -78941,6 +79067,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-41",
       "Artículo 41. Funciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Enajenación de inmuebles litigiosos."
     ]
   ],
   "librador": [
@@ -80121,6 +80259,42 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-50",
       "Artículo 50. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-8",
+      "Artículo 8. Ficheros de datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-12",
+      "Artículo 12. Ficheros y datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "limitativos": [
@@ -81977,6 +82151,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-106",
       "Artículo 106. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación de riesgo o ex"
     ]
   ],
   "limito": [
@@ -86017,6 +86197,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios a los miembros de las comunidade"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "liberalizadas": [
@@ -88853,6 +89045,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-11",
+      "Artículo 11. De las librerías."
     ]
   ],
   "librerias": [
@@ -88957,6 +89161,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios complementarios y otros usos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-11",
+      "Artículo 11. De las librerías."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-36",
+      "Artículo 36. Difusión."
     ]
   ],
   "licitas": [
@@ -89169,6 +89403,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos."
     ]
   ],
   "libranza": [
@@ -92565,6 +92811,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
     ]
   ],
   "licitud": [
@@ -93645,6 +93897,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-81",
       "Artículo 81. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimientos de actualización del Regist"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
     ]
   ],
   "liso": [
@@ -93689,6 +93965,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "limpiaran": [
@@ -97201,6 +97483,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "liechtenstein": [
@@ -97429,6 +97723,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. El Consejo de la Música."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
     ]
   ],
   "librero": [
@@ -97467,6 +97767,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-11",
+      "Artículo 11. De las librerías."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-17",
+      "Artículo 17. Participación de la Xunta de Galicia en fe"
     ]
   ],
   "licor": [
@@ -97613,6 +97925,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-11",
+      "Artículo 11. De las librerías."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
     ]
   ],
   "lidiados": [
@@ -99741,6 +100065,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-33",
       "Artículo 33. Centros e institutos de investigación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "limpiezas": [

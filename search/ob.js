@@ -29509,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-16",
       "Artículo 16. Registro de Bienes y Derechos Patrimoniale"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obstaculos": [
@@ -37413,6 +37419,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "objetividad": [
@@ -47307,6 +47319,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-35",
       "Artículo 35. Declaración de ruina de bienes inmuebles d"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones. Circunstancia"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Administración."
     ]
   ],
   "obren": [
@@ -52583,6 +52607,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-53",
       "Artículo 53. Descripción de sanciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-29",
+      "Artículo 29. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title9",
+      "art-81",
+      "Artículo 81. Disposiciones generales."
     ]
   ],
   "obtuviese": [
@@ -54915,6 +54951,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-35",
       "Artículo 35. Contenido."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y órganos de gobierno."
     ]
   ],
   "obligue": [
@@ -56665,6 +56707,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-64",
       "Artículo 64. Disposiciones específicas sobre el transpo"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
     ]
   ],
   "obre": [
@@ -61305,6 +61365,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-47",
       "Artículo 47. Del doble precio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-43",
+      "Artículo 43. Inmovilización o retirada de productos o s"
     ]
   ],
   "obstaculizada": [
@@ -64575,6 +64641,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines generales del voluntariado."
     ]
   ],
   "obtuvo": [
@@ -65467,6 +65539,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Experimentación en materia de sanidad veget"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas en viviendas existentes."
     ]
   ],
   "obedecieren": [
@@ -66163,6 +66241,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-81",
       "Artículo 81. Transmisión de las participaciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-12",
+      "Artículo 12. Asamblea constituyente."
     ]
   ],
   "obtuvieren": [
@@ -68113,6 +68197,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-83",
       "Artículo 83. Modalidades de financiación no integrantes"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-50",
+      "Artículo 50. Determinación de los resultados del ejerci"
     ]
   ],
   "obraran": [
@@ -70417,6 +70507,108 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación relativa al método de estimac"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuación de la Administración de la Comun"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-30",
+      "Artículo 30. Procedimiento de modificación de datos en "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-38",
+      "Artículo 38. Fijación e impugnación del valor individua"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-61",
+      "Artículo 61. Actuación del Registro de la Riqueza Terri"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "objetivadas": [
@@ -73281,6 +73473,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -74353,6 +74551,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes sectoriales de ámbito general."
     ]
   ],
   "obteniendose": [
@@ -74849,6 +75053,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-165",
       "Artículo 165. Exención."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "observadoras": [
@@ -75123,6 +75339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Renegociación."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "observandose": [
@@ -75515,6 +75737,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-142",
       "Artículo 142. Gestión de edificios administrativos."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-50",
+      "Artículo 50. Determinación de los resultados del ejerci"
     ]
   ],
   "obtenerlo": [
@@ -77303,6 +77531,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Aumento del rendimiento energético."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-22",
+      "Artículo 22. Los servicios de apoyo a la lectura públic"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-128",
+      "Artículo 128. Procedimiento."
     ]
   ],
   "obvio": [
@@ -80221,6 +80461,32 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenidos y publicidad con relación a la "
+    ]
+  ],
+  "obarenes": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

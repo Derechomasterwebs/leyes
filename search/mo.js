@@ -22723,6 +22723,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "modulos": [
@@ -34877,6 +34889,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-41",
       "Artículo 41. Políticas de salud."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-42",
+      "Artículo 42. Subvenciones, prestaciones y servicios."
     ]
   ],
   "movil": [
@@ -37427,6 +37445,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. La Presidencia y la Vicepresidencia."
+    ],
+    [
+      "BOE-A-2007-666",
+      "title2",
+      "art-7",
+      "Artículo 7. La Presidencia."
     ]
   ],
   "motivar": [
@@ -53795,6 +53819,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-74",
       "Artículo 74. Otros medios de financiación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-28",
+      "Artículo 28. Publicidad del patrimonio."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "motivados": [
@@ -57541,6 +57577,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-60",
       "Artículo 60. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-51",
+      "Artículo 51. Régimen jurídico del personal de la Inspec"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y acreditación del personal i"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "montadas": [
@@ -65263,6 +65317,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen jurídico y procedimiento."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-35",
+      "Artículo 35. Disposiciones generales."
     ]
   ],
   "motocicletas": [
@@ -66169,6 +66229,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación del juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-8",
+      "Artículo 8. Planificación."
     ]
   ],
   "monasterio": [
@@ -70015,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8-ter",
       "Artículo 8 ter. Investigación y debate público sobre la"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-22",
+      "Artículo 22. Valoración de los bienes inmuebles."
     ]
   ],
   "mojones": [
@@ -73543,6 +73615,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2007-3602",
+      "title1",
+      "art-5",
+      "Artículo 5. Prórroga de concesiones."
     ]
   ],
   "moratorias": [
@@ -78999,6 +79077,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Calendario de aplicación y revisión de los"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "mostrasen": [
@@ -85031,6 +85115,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16",
       "Artículo 16. Autorización previa."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "monitorizables": [
@@ -86897,6 +86987,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimientos para la adquisición de inmu"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones excepcionales."
     ]
   ],
   "montajes": [
@@ -91711,6 +91807,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Juego responsable."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "motociclismo": [
@@ -92627,6 +92735,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-5",
+      "Artículo 5. La Red de Carreteras del Principado de Astu"
     ]
   ],
   "monitorizada": [
@@ -94657,6 +94777,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-96",
+      "Artículo 96. Normas especiales para las adquisiciones h"
     ]
   ],
   "modelizando": [
@@ -96189,6 +96315,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento para la declaración de PIER."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "molienda": [
@@ -97149,6 +97281,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-72",
       "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "mome203": [
@@ -98639,6 +98777,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "moverlos": [
@@ -98879,6 +99023,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "montarse": [
@@ -99075,6 +99225,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-72",
       "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "montaran": [
@@ -99305,6 +99461,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "monarca": [
@@ -101995,6 +102157,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-6",
+      "Artículo 6. Consentimiento informado de los donantes."
     ]
   ],
   "monometildiclorodifenilmetano": [

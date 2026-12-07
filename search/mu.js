@@ -589,6 +589,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-56",
       "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "municipal": [
@@ -11807,6 +11813,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-27",
       "Artículo 27. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
     ]
   ],
   "multidisciplinar": [
@@ -13903,6 +13915,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-19",
       "Artículo 19. Casas de acogida."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
     ]
   ],
   "mundial": [
@@ -25727,6 +25745,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-61",
       "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "multilaterales": [
@@ -28349,6 +28379,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-78",
       "Artículo 78. Cesión de datos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
     ]
   ],
   "mutua": [
@@ -31667,6 +31703,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-22",
+      "Artículo 22. Comprobación de valores."
     ]
   ],
   "mutual": [
@@ -52493,6 +52535,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación al desarrollo en"
     ]
   ],
   "multidonantes": [
@@ -55703,6 +55751,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-99",
       "Artículo 99. Adquisición de bienes por ejercicio de la "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-22",
+      "Artículo 22. Datos que deben constar en el Inventario G"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-40",
+      "Artículo 40. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-41",
+      "Artículo 41. Mutación demanial por afectación a otras A"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-43",
+      "Artículo 43. Destino de los bienes en el caso de reestr"
     ]
   ],
   "mutilado": [
@@ -56945,6 +57023,102 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos del Instituto Murciano de Acción So"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-5",
+      "Artículo 5. Presidencia."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección Gerencial."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-8",
+      "Artículo 8. Direcciones generales."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-9",
+      "Artículo 9. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-11",
+      "Artículo 11. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-12",
+      "Artículo 12. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-13",
+      "Artículo 13. Control y régimen económico, financiero y "
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title4",
+      "art-14",
+      "Artículo 14. Personal del Instituto Murciano de Acción "
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title5",
+      "art-17",
+      "Artículo 17. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title5",
+      "art-18",
+      "Artículo 18. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title5",
+      "art-19",
+      "Artículo 19. Extinción."
     ]
   ],
   "multipantalla": [
@@ -57563,6 +57737,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "mucosas": [
@@ -58409,6 +58595,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-154",
       "Artículo 154. Iniciativa de las administraciones para l"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-40",
+      "Artículo 40. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento para la mutación demanial."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title6",
+      "art-153",
+      "Artículo 153. Comisión Coordinadora de Edificios Admini"
     ]
   ],
   "musicas": [
@@ -59183,6 +59387,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. Demarcación de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-29",
+      "Artículo 29. Los Servicios Sociales de base."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-62",
+      "Artículo 62. Carácter de la intervención de los profesi"
     ]
   ],
   "muestreado": [
@@ -64647,6 +64863,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-29",
       "Artículo 29. Comprobaciones acústicas."
+    ]
+  ],
+  "municipalidades": [
+    [
+      "BOE-A-2006-20185",
+      "title7",
+      "art-32",
+      "Artículo 32. La coordinación de la política de cooperac"
     ]
   ]
 };

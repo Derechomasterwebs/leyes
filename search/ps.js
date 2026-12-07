@@ -6169,6 +6169,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-29",
       "Artículo 29. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-8",
+      "Artículo 8. Adopción nacional o internacional."
     ]
   ],
   "psiquicas": [
@@ -7877,6 +7883,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-131",
       "Artículo 131. Sociedades cooperativas de trabajo asocia"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
     ]
   ],
   "psicotecnicas": [
@@ -13839,6 +13851,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title4",
+      "art-58",
+      "Artículo 58. Atención farmacéutica en los centros socio"
     ]
   ],
   "psiquiatria": [
@@ -14623,6 +14641,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-55",
       "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-53",
+      "Artículo 53. Funciones de los depósitos de medicamentos"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "psitacidas": [
@@ -15791,6 +15833,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-30",
       "Artículo 30. Garantía del derecho a la cultura, el ocio"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-28",
+      "Artículo 28. Ludotecas."
     ]
   ],
   "psaac": [

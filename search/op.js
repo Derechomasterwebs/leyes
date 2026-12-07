@@ -3573,6 +3573,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-56",
       "Artículo 56. Lugares de desembarque y descarga."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-54",
+      "Artículo 54. Digitalización y microfilmación."
     ]
   ],
   "optimizacion": [
@@ -19027,6 +19039,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Adaptación del planeamiento al texto refund"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-24",
+      "Artículo 24. Expulsión."
     ]
   ],
   "optara": [
@@ -32635,6 +32653,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-54",
       "Artículo 54. Sesiones electrónicas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-23",
+      "Artículo 23. Explotación."
     ]
   ],
   "opera": [
@@ -35777,6 +35801,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
     ]
   ],
   "optico": [
@@ -35929,6 +35971,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "opalo": [
@@ -42529,6 +42577,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-30",
       "Artículo 30. Elección del organismo independiente de co"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-28",
+      "Artículo 28. Censo de empresarios o profesionales."
     ]
   ],
   "optima": [
@@ -44885,6 +44939,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
     ]
   ],
   "optasen": [
@@ -45371,6 +45431,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-106",
       "Artículo 106. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "opuesto": [
@@ -45907,6 +45979,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-19",
       "Artículo 19. Eficacia."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-57",
+      "Artículo 57. Escritura de fusión."
     ]
   ],
   "opuestas": [
@@ -46379,6 +46457,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 84 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
     ]
   ],
   "optare": [
@@ -47063,6 +47147,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "opcionales": [
@@ -48035,6 +48131,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento para la mutación."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-43",
+      "Artículo 43. Destino de los bienes en el caso de reestr"
     ]
   ],
   "operantes": [
@@ -49489,6 +49591,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-53",
       "Artículo 53. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-125",
+      "Artículo 125. Adjudicación."
     ]
   ],
   "opusiesen": [
@@ -49847,6 +49955,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "optimistas": [
@@ -49936,6 +50050,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
     ],
     [
       "BOE-A-2023-495",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-6034",
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
@@ -50097,6 +50217,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
     ]
   ],
   "opp": [
@@ -50469,6 +50607,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-45",
       "Artículo 45. Concurrencia de utilidades o interés públi"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
     ]
   ],
   "optimacion": [
@@ -50749,6 +50893,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "opinan": [

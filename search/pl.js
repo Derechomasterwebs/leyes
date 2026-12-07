@@ -21807,6 +21807,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. La planificación."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title4",
+      "art-21",
+      "Artículo 21. Evaluación, seguimiento y control de las a"
     ]
   ],
   "plantearse": [
@@ -29021,6 +29027,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Organizaciones No Gubernamentales de Desar"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "pluralismo": [
@@ -32761,6 +32773,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-44",
       "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-67",
+      "Artículo 67. Cooperativas de trabajo asociado."
     ]
   ],
   "planteado": [
@@ -33465,6 +33483,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-11",
+      "Artículo 11. Estudios de carreteras."
     ]
   ],
   "planos": [
@@ -35911,6 +35935,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "plasma": [
@@ -36159,6 +36189,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Consejería competente en materia de cooper"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plasmaticas": [
@@ -38477,6 +38513,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "plantacion": [
@@ -43593,6 +43635,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-79",
+      "Artículo 79. Características de la formación."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "pluripatologias": [
@@ -46725,6 +46779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "plenario": [
@@ -50381,6 +50441,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-152",
       "Artículo 152. Calidad de los servicios educativos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "planificadas": [
@@ -50953,6 +51025,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32. Exigencia de instrumentos de gestión fores"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación de actividades."
     ]
   ],
   "pluviales": [
@@ -53975,6 +54053,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
     ]
   ],
   "placenta": [
@@ -54975,6 +55059,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-60",
       "Artículo 60. Servicios básicos y complementarios."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
     ]
   ],
   "placer": [
@@ -56509,6 +56599,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "pleamar": [
@@ -56873,6 +56969,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Enajenación de inmuebles litigiosos."
     ]
   ],
   "plantadas": [
@@ -58439,6 +58541,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "planificado": [
@@ -61749,6 +61863,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "plastificada": [
@@ -63913,6 +64045,34 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-36",
       "Artículo 36. Clasificación."
+    ]
+  ],
+  "pluripotenciales": [
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
+    ]
+  ],
+  "pluripotencial": [
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

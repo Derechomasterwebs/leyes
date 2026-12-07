@@ -1469,6 +1469,162 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación del Colegio Oficial."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias en materia de juventud y ocio "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones relativas a la educación en el oc"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones relativas a las actividades de oc"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones relativas a las instalaciones des"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones relativas al fomento del asociaci"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones relativas a la información para l"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones relativas a la movilidad geográfi"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones relativas a actividades juveniles"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones relativas a la potestad inspecto"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title4",
+      "art-11",
+      "Artículo 11. Censos de la Red de Instalaciones Juvenile"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title5",
+      "art-12",
+      "Artículo 12. Censos de los servicios de información jov"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title6",
+      "art-13",
+      "Artículo 13. Censos de entidades juveniles y de entidad"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title7",
+      "art-14",
+      "Artículo 14. Instalaciones destinadas a actividades de "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title8",
+      "art-15",
+      "Artículo 15. Centros y servicios de información joven c"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-16",
+      "Artículo 16. Potestades genéricas que se reservan el Go"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title10",
+      "art-18",
+      "Artículo 18. De la potestad reglamentaria normativa."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title11",
+      "art-19",
+      "Articulo 19. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title11",
+      "art-21",
+      "Artículo 21. Mecanismos de coordinación y control de la"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title12",
+      "art-22",
+      "Artículo 22. Delegación a los ayuntamientos y/o a las m"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title13",
+      "art-23",
+      "Artículo 23. Coste efectivo."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title14",
+      "art-24",
+      "Artículo 24. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title15",
+      "art-25",
+      "Artículo 25. Bienes inmuebles cuya titularidad se trasp"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title15",
+      "art-26",
+      "Artículo 26. Bienes muebles que se ponen a disposición "
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y estructura."
     ]
   ],
   "ibc": [
@@ -2251,6 +2407,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title8",
       "art-192",
       "Artículo 192. Portugal e Iberoamérica."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
     ]
   ],
   "iberoamericanas": [

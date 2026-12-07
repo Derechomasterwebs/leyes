@@ -11937,6 +11937,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-33",
       "Artículo 33. Franqueo de obstáculos. Rejillas y otros d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "director": [
@@ -32301,6 +32307,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. De los itinerarios peatonales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-67",
+      "Artículo 67. Cooperativas de trabajo asociado."
     ]
   ],
   "directivo": [
@@ -50283,6 +50295,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-12",
       "Artículo 12. El trabajo para la casa y conceptos asimi­"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "discriminacion": [
@@ -84795,6 +84825,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
     ]
   ],
   "diferenciando": [
@@ -85547,6 +85583,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Unidad de gestión del plan regional de cie"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "diploma": [
@@ -87905,6 +87947,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-30",
       "Artículo 30. Patrimonio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de consumidor y usuario."
     ]
   ],
   "disponga": [
@@ -104739,6 +104787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-87",
       "Artículo 87. Fomento de la iniciativa social sin ánimo "
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "distribuir": [
@@ -107591,6 +107645,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-48",
       "Artículo 48. Trabajos en la vía pública, obras públicas"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-11",
+      "Artículo 11. Prestaciones técnicas."
     ]
   ],
   "dividir": [
@@ -112063,6 +112123,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-71",
       "Artículo 71. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "disfrutadas": [
@@ -113773,6 +113851,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-74",
       "Artículo 74. Inspección."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-71",
+      "Artículo 71. Excedencia por cuidado de familiares."
     ]
   ],
   "disfrutarse": [
@@ -114021,6 +114105,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-65",
+      "Artículo 65. Régimen de vacaciones."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title4",
+      "art-14",
+      "Artículo 14. Ayudas a las Empresas de Inserción."
     ]
   ],
   "distribuirse": [
@@ -120137,6 +120233,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos individuales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "distribuira": [
@@ -126513,6 +126621,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-52",
       "Artículo 52. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-36",
+      "Artículo 36. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37",
+      "Artículo 37. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "dictamenes": [
@@ -135659,6 +135791,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones. Circunstancia"
     ]
   ],
   "dirige": [
@@ -137091,6 +137229,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-36",
       "Artículo 36. La sede virtual de la Red de Bibliotecas E"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-36",
+      "Artículo 36. Difusión."
     ]
   ],
   "directorios": [
@@ -137405,6 +137549,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-12",
+      "Artículo 12. Ámbito material del deber de secreto estad"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos no amparados por el secreto estadíst"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-49",
+      "Artículo 49. Unidades estadísticas."
     ]
   ],
   "diecinueve": [
@@ -145441,6 +145603,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-99",
       "Artículo 99. Liquidación."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-63",
+      "Artículo 63. Liquidación."
     ]
   ],
   "discurra": [
@@ -145929,6 +146103,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-16",
+      "Artículo 16. Reducción de distancias."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-25",
+      "Artículo 25. Infraestructuras ferroviarias de titularid"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-51",
+      "Artículo 51. Alteración de la funcionalidad y cambio de"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-52",
+      "Artículo 52. Conservación y explotación."
     ]
   ],
   "digna": [
@@ -149543,6 +149741,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-63",
       "Artículo 63. El Letrado Asesor."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title9",
+      "art-57",
+      "Artículo 57. Funciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-88",
+      "Artículo 88. El Consejo Cooperativo de Navarra."
     ]
   ],
   "dictaminadoras": [
@@ -152487,6 +152697,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. Desarrollo de infraestructuras y servicios"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-19",
+      "Artículo 19. Las bibliotecas centrales urbanas."
     ]
   ],
   "distrito": [
@@ -156427,6 +156643,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición y objetivo de su reconocimiento"
     ]
   ],
   "diligencias": [
@@ -163345,6 +163567,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-25",
       "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-132",
+      "Artículo 132. Procedimiento de enajenación."
     ]
   ],
   "dinerario": [
@@ -163539,6 +163767,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-100",
       "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-59",
+      "Artículo 59. Transformación."
     ]
   ],
   "dispersion": [
@@ -165049,6 +165283,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-10",
+      "Artículo 10. Publicaciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-136",
+      "Artículo 136. Procedimiento para la permuta de bienes y"
     ]
   ],
   "diferidas": [
@@ -166885,6 +167131,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "diferenciados": [
@@ -172825,6 +173077,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
     ]
   ],
   "diferenciable": [
@@ -172857,6 +173115,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "distorsione": [
@@ -175031,6 +175295,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-20",
       "Artículo 20. Planificación y reserva de frecuencias."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-29",
+      "Artículo 29. Empresas que adopten forma societaria."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital social."
     ]
   ],
   "dictarla": [
@@ -178171,6 +178447,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-26",
       "Artículo 26. Áreas de Acción Social."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "divergentes": [
@@ -183331,6 +183613,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios relativos a los bienes y derecho"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los voluntarios."
     ]
   ],
   "diere": [
@@ -184115,6 +184403,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-63",
       "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-16",
+      "Artículo 16. Actividades recreativas y espectáculos púb"
     ]
   ],
   "dispusiera": [
@@ -184789,6 +185089,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-23",
+      "Artículo 23. Gratuidad del cargo de patrono."
     ]
   ],
   "distinguiendo": [
@@ -189629,6 +189935,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-77",
       "Artículo 77. Observatorio Vasco de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-8",
+      "Artículo 8. Productos, bienes y servicios seguros y med"
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Patronato."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Patronato."
     ]
   ],
   "distincion": [
@@ -192147,6 +192471,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisiones de Evaluación."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación por el nivel del título exig"
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "diplomatico": [
@@ -194895,6 +195231,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-65",
+      "Artículo 65. Obligaciones ante la Inspección de Consumo"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-69",
+      "Artículo 69. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title6",
+      "art-66",
+      "Artículo 66. Distribución de medicamentos veterinarios."
     ]
   ],
   "disenos": [
@@ -196543,6 +196897,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-66",
       "Artículo 66. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "diapositivas": [
@@ -196859,6 +197219,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "dineraria": [
@@ -197737,6 +198103,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas a las reducciones "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-13",
+      "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-21",
+      "Artículo 21. Colaboración de los particulares."
     ]
   ],
   "diversa": [
@@ -202081,6 +202471,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-29",
+      "Artículo 29. Inspección."
     ]
   ],
   "digitalizados": [
@@ -203567,6 +203963,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-38",
       "Artículo 38. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "divisor": [
@@ -203799,6 +204201,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-96",
       "Artículo 96. Causas de disolución."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-14",
+      "Artículo 14. Causa especial de disolución."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-60",
+      "Artículo 60. Disolución."
     ]
   ],
   "diputadas": [
@@ -205907,6 +206321,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-46",
       "Artículo 46. Participación de los sindicatos en la coop"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-62",
+      "Artículo 62. Carácter de la intervención de los profesi"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "diagonal": [
@@ -208139,6 +208571,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Subsanación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-77",
+      "Artículo 77. Requisitos mínimos para la homologación."
     ]
   ],
   "dictaran": [
@@ -208873,6 +209311,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías y recambios."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-15",
+      "Artículo 15. Recaudación en período ejecutivo."
     ]
   ],
   "dispensaran": [
@@ -209031,6 +209481,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-48",
       "Artículo 48. Dispositivos de atención urgente, de acogi"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-13",
+      "Artículo 13. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-51",
+      "Artículo 51. Régimen de los servicios de farmacia de ce"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-54",
+      "Artículo 54. Ámbito de dispensación de los depósitos de"
     ]
   ],
   "disciplinariamente": [
@@ -210683,6 +211151,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-23",
       "Artículo 23. Evaluación del impacto de género."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-57",
+      "Artículo 57. Consejo Aragonés de Consumo."
     ]
   ],
   "disintiere": [
@@ -211411,6 +211885,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-73",
       "Artículo 73. Devolución de ingresos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-38",
+      "Artículo 38. Fijación e impugnación del valor individua"
     ]
   ],
   "divididas": [
@@ -212501,6 +212981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Exenciones y beneficios."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-27",
+      "Artículo 27. Administraciones competentes."
     ]
   ],
   "disciplinar": [
@@ -214357,6 +214843,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Servicios sociales comunitarios."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-21",
+      "Artículo 21. Dispensa de constitución de garantía en la"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title6",
+      "art-67",
+      "Artículo 67. Dispensación de medicamentos veterinarios."
     ]
   ],
   "disciplinarios": [
@@ -216285,6 +216789,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-71",
+      "Artículo 71. Excedencia por cuidado de familiares."
     ]
   ],
   "diferencian": [
@@ -219055,6 +219565,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-30",
       "Artículo 30. Reserva y protección de datos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-67",
+      "Artículo 67. Realización de las actuaciones inspectoras"
     ]
   ],
   "disfrutarla": [
@@ -220337,6 +220853,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación por el nivel del título exig"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ],
   "disponiendose": [
@@ -222673,6 +223201,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-144",
       "Artículo 144. Federaciones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-85",
+      "Artículo 85. Federaciones."
     ]
   ],
   "diputada": [
@@ -224783,6 +225317,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-82-documentacion-social",
       "Artículo. 82. Documentación social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-54",
+      "Artículo 54. Documentación de las cooperativas."
     ]
   ],
   "dificultado": [
@@ -227091,6 +227631,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-52",
+      "Artículo 52. Depósitos bibliográficos."
     ]
   ],
   "disenarse": [
@@ -229515,6 +230061,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
     ]
   ],
   "diferenciarse": [
@@ -229913,6 +230465,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Uniformidad y medios técnicos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-23",
+      "Artículo 23. Lugares, locales y establecimientos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
     ]
   ],
   "disolveran": [
@@ -231931,6 +232495,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-19",
       "Artículo 19. Premio al ahorro y eficiencia energética."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title6",
+      "art-26",
+      "Artículo 26. Premios de calidad."
     ]
   ],
   "disponente": [
@@ -232107,6 +232677,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-96",
+      "Artículo 96. Normas especiales para las adquisiciones h"
     ]
   ],
   "dividiendo": [
@@ -234689,6 +235265,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación y custodia de la información "
     ]
   ],
   "disuelve": [
@@ -237199,6 +237781,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-33",
       "Artículo 33. Definiciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto y régimen jurídico general."
     ]
   ],
   "dimensionamiento": [
@@ -237519,6 +238107,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-88-bis",
       "Artículo 88 bis. Operativo de prevención y extinción de"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-11",
+      "Artículo 11. Planificación de recursos humanos."
     ]
   ],
   "distinguiran": [
@@ -237797,6 +238391,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-85",
+      "Artículo 85. Modalidades de carrera profesional."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "dictaminado": [
@@ -242409,6 +243015,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-28",
       "Artículo 28. Condecoraciones, honores y distinciones."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-32",
+      "Artículo 32. Reconocimiento social de la contribución v"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title9",
+      "art-38",
+      "Artículo 38. Competencias específicas de la Administrac"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación al desarrollo en"
     ]
   ],
   "discrepara": [
@@ -244551,6 +245175,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "dispensarios": [
@@ -245217,6 +245847,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-54",
       "Artículo 54. Creación de oficinas de atención a las víc"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
     ]
   ],
   "diga": [
@@ -245991,6 +246627,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Deber de información económica entre los c"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "dirigiendose": [
@@ -246375,6 +247017,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-35",
+      "Artículo 35. Apoyo a la formación."
     ]
   ],
   "difiriera": [
@@ -248163,6 +248811,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-53",
       "Artículo 53. Permutas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
     ]
   ],
   "dispusiere": [
@@ -253079,6 +253733,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-96",
       "Artículo 96. Uniformidad."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-21",
+      "Artículo 21. Horario de atención al público."
     ]
   ],
   "discriminando": [
@@ -259221,6 +259881,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Detección de plagas."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los Servicios Sociales de bas"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones de los Servicios Sociales especi"
     ]
   ],
   "diplom": [
@@ -263863,6 +264535,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-491",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "diplomaturas": [
@@ -265243,6 +265921,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho a un medio ambiente saludable."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-33",
+      "Artículo 33. Promoción y difusión de espacios informati"
     ]
   ],
   "discurso": [
@@ -266973,6 +267657,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes del alumnado."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "disenadas": [
@@ -267713,6 +268403,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "difunden": [
@@ -267919,6 +268621,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto de archivo."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de centro de documentación."
     ]
   ],
   "disidentes": [
@@ -268155,6 +268869,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-32",
+      "Artículo 32. De la Asamblea General."
     ]
   ],
   "disminuyendose": [
@@ -270771,6 +271497,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "dinamizadoras": [
@@ -270815,6 +271547,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-31",
       "Artículo 31. Relaciones con las comunidades extremeñas "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-31",
+      "Artículo 31. Relaciones con las comunidades andaluzas, "
     ]
   ],
   "diseminacion": [
@@ -271923,6 +272661,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-57",
       "Artículo 57. Planificación turística."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-8",
+      "Artículo 8. Planificación."
     ]
   ],
   "discurrira": [
@@ -274043,6 +274787,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Consentimiento informado y decisión compar"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-36",
+      "Artículo 36. Elaboración, aprobación, publicación, efic"
     ]
   ],
   "disuadiendo": [
@@ -274585,6 +275335,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "diferimiento": [
@@ -275901,6 +276657,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "disfrutados": [
@@ -276219,6 +276981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen jurídico aplicable a la resolución"
     ]
   ],
   "digitalizado": [
@@ -277519,6 +278287,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-5",
+      "Artículo 5. La Red de Carreteras del Principado de Astu"
     ]
   ],
   "disa": [
@@ -277955,6 +278729,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "diabolos": [
@@ -279191,6 +279971,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y funciones del Consejo."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-13",
+      "Artículo 13. Control y régimen económico, financiero y "
     ]
   ],
   "dirimentes": [
@@ -279591,6 +280377,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-25",
       "Artículo 25. Cartera de servicios y prestaciones del Si"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-19",
+      "Artículo 19. La Cartera de servicios sociales de ámbito"
     ]
   ],
   "dividieren": [
@@ -283487,6 +284279,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
     ]
   ],
   "dietetica": [
@@ -283973,6 +284771,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-27",
       "Artículo 27. Los municipios."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-64",
+      "Artículo 64. Funciones de la Inspección de Consumo."
     ]
   ],
   "distracciones": [
@@ -284391,6 +285195,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-20",
       "Artículo 20. Vías pecuarias."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "dira": [
@@ -285031,6 +285841,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-22",
       "Artículo 22. Quórums y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "discrepantes": [
@@ -286369,6 +287185,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-43",
       "Artículo 43. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-32",
+      "Artículo 32. Estancias y atención diurnas."
     ]
   ],
   "diurna": [
@@ -286659,6 +287481,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-79",
       "Artículo 79. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-32",
+      "Artículo 32. Estancias y atención diurnas."
     ]
   ],
   "disipar": [
@@ -287777,6 +288605,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diurnos": [
@@ -288935,6 +289775,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title6",
+      "art-25",
+      "Artículo 25. Concepto de destinatario de la acción volu"
     ]
   ],
   "dietoterapicos": [
@@ -289145,6 +289991,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "die": [
@@ -289851,6 +290703,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-46",
       "Artículo 46. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "dilaten": [
@@ -291753,6 +292611,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-26",
       "Artículo 26. Consulta preceptiva al órgano ambiental de"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ],
   "dispusiesen": [
@@ -295877,6 +296741,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación farmacéutica."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "diafragmas": [
@@ -297149,6 +298019,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-54",
+      "Artículo 54. Condiciones específicas para la autorizaci"
     ]
   ],
   "diluyendo": [
@@ -297853,6 +298729,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-58",
+      "Artículo 58. Clasificación de las infracciones."
     ]
   ],
   "divulgan": [
@@ -299147,6 +300029,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-43",
       "Artículo 43. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "dinamizando": [
@@ -299907,6 +300795,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-62",
       "Artículo 62. Principios en materia de acceso a la infor"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección especial de los datos perso­nal"
     ]
   ],
   "dilucidarse": [
@@ -300679,6 +301573,22 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ]
+  ],
+  "divulgandola": [
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-19",
+      "Artículo 19. Mediación familiar."
+    ]
+  ],
+  "diagramacion": [
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
     ]
   ]
 };

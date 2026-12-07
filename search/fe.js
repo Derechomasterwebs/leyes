@@ -577,6 +577,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-30",
       "Artículo 30. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
     ]
   ],
   "ferroviarias": [
@@ -4907,6 +4913,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-57",
+      "Artículo 57. Consejo Aragonés de Consumo."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Juego responsable."
     ]
   ],
   "fermentacion": [
@@ -9577,6 +9595,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-45",
       "Artículo 45. Federación de Cofradías."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-31",
+      "Artículo 31. Relaciones con las comunidades andaluzas, "
     ]
   ],
   "federacion": [
@@ -15321,6 +15345,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuación de la Administración de la Comun"
     ]
   ],
   "ferial": [
@@ -15955,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-28",
       "Artículo 28. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "ferroviarios": [
@@ -19013,6 +19049,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-19",
+      "Artículo 19. Aceptación."
     ]
   ],
   "federal": [
@@ -27113,6 +27155,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-67",
+      "Artículo 67. Permisos por razón de violencia de género."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-72",
+      "Artículo 72. Excedencia por razón de violencia sobre la"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
     ]
   ],
   "fehacientes": [
@@ -27403,6 +27469,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice de documentación de entrega precepti"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-124",
+      "Artículo 124. Suspensión del procedimiento."
     ]
   ],
   "festivo": [
@@ -27891,6 +27963,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "ferreas": [
@@ -28393,6 +28471,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "fecales": [
@@ -32867,6 +32957,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-49",
+      "Artículo 49. La producción integrada."
     ]
   ],
   "fechara": [
@@ -33591,6 +33687,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidad de las asociaciones no ins"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "fechando": [
@@ -36303,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ferrosos": [

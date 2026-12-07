@@ -5027,6 +5027,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-17",
+      "Artículo 17. Construcción."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "bancarios": [
@@ -5881,6 +5893,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-12",
       "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "baja": [
@@ -19997,6 +20015,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Empresas de Inserción de la Com"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-34",
+      "Artículo 34. Ponencias de Valoración."
     ]
   ],
   "bajas": [
@@ -23573,6 +23603,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-18",
+      "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-23",
+      "Artículo 23. Lugares, locales y establecimientos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "bancaria": [
@@ -25065,6 +25119,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-70",
+      "Artículo 70. Cooperativas de crédito."
     ]
   ],
   "barras": [
@@ -29927,6 +29987,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-91",
       "Artículo 91. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-33",
+      "Artículo 33. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-57",
+      "Artículo 57. Escritura de fusión."
     ]
   ],
   "bancarias": [
@@ -34411,6 +34483,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
     ]
   ],
   "bandas": [
@@ -43543,6 +43621,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-26",
+      "Artículo 26. Participación de las empresas y organizaci"
     ]
   ],
   "baile": [
@@ -45525,6 +45621,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento de disolución."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentación a acompañar a las solicitude"
     ]
   ],
   "baterias": [
@@ -47675,6 +47777,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Prestaciones en favor de los miembros de l"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-37",
+      "Artículo 37. Convocatoria y resolución del concurso de "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
     ]
   ],
   "barrera": [
@@ -48195,6 +48309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. Planificación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes y programas."
     ]
   ],
   "bar": [
@@ -49413,6 +49533,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-29",
       "Artículo 29. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "basandolas": [
@@ -54985,6 +55111,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "barbadun": [
@@ -55977,6 +56109,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "bailes": [
@@ -56743,6 +56887,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-21",
+      "Artículo 21. Puntos de biblioteca."
     ]
   ],
   "batimetricos": [

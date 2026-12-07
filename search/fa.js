@@ -35657,6 +35657,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-123",
       "Artículo 123. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-28",
+      "Artículo 28. Facultades inspectoras."
     ]
   ],
   "fabricacion": [
@@ -41591,6 +41609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-42",
       "Artículo 42. Actividad administrativa de apoyo y contro"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
     ]
   ],
   "facilmente": [
@@ -46441,6 +46465,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Punto de Coordinación de las Órdenes de Pr"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title6",
+      "art-51",
+      "Artículo 51. Impulso a la actividad del Estado."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-34",
+      "Artículo 34. Incentivos y apoyos a entidades y voluntar"
     ]
   ],
   "favoreceran": [
@@ -49041,6 +49077,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "favoritismo": [
@@ -49921,6 +49963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53513,6 +53561,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Servicio de mediación familiar."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "facilitadas": [
@@ -54163,6 +54217,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-55",
       "Artículo 55. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "favorecera": [
@@ -56173,6 +56233,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facturacion": [
@@ -59667,6 +59733,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de las oficinas de farmacia."
     ]
   ],
   "facial": [
@@ -62853,6 +62925,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "favorezca": [
@@ -65835,6 +65913,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-55",
+      "Artículo 55. Responsables."
     ]
   ],
   "falsas": [
@@ -67865,6 +67949,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-31",
       "Artículo 31. Provisión de vacantes y sustitución patron"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-24",
+      "Artículo 24. Sustitución, cese y suspensión del cargo d"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "fallos": [
@@ -70895,6 +70991,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-149",
       "Artículo 149"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-18",
+      "Artículo 18. Sustitución y suspensión de los patronos."
     ]
   ],
   "fallecidos": [
@@ -73147,6 +73249,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-123",
       "Artículo 123. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-46",
+      "Artículo 46. Funciones relativas al cumplimiento de fin"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-71",
+      "Artículo 71. Cooperativas de servicios."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-10",
+      "Artículo 10. Las bibliotecas de centros de enseñanza no"
     ]
   ],
   "favorecen": [
@@ -74519,6 +74639,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "farmacologicos": [
@@ -76531,6 +76657,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-57",
       "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title8",
+      "art-71",
+      "Artículo 71. Comisión de Farmacia de Extremadura."
     ]
   ],
   "fallecimientos": [
@@ -80393,6 +80531,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Enajenación mediante adjudicación directa"
     ]
   ],
   "falso": [
@@ -83619,6 +83763,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes específicos de los usuar"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "farmacopea": [
@@ -84499,6 +84661,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-10",
+      "Artículo 10. Proyecto y construcción."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-11",
+      "Artículo 11. Estudios de carreteras."
     ]
   ],
   "fabrique": [
@@ -87797,6 +87977,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "facilitadores": [
@@ -87999,6 +88185,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-25",
       "Artículo 25. Protectorado."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-44",
+      "Artículo 44. Funciones en relación con el patronato."
     ]
   ],
   "facultan": [
@@ -89107,6 +89299,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "falsamente": [
@@ -89163,6 +89361,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
     ]
   ],
   "facilitarla": [
@@ -91489,6 +91693,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y sanción."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas tendentes a facilitar el retorno."
     ]
   ],
   "facto": [
@@ -92787,6 +92997,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-24",
       "Artículo 24. Fomento de las acciones de I+D+i en el ámb"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "facultando": [
@@ -92989,6 +93205,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-28",
+      "Artículo 28. Ludotecas."
     ]
   ],
   "fallecieran": [
@@ -93337,6 +93559,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-55",
       "Artículo 55. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-19",
+      "Artículo 19. Medios para hacer efectivas las modalidade"
     ]
   ],
   "farmacologica": [
@@ -93941,6 +94169,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "falsificada": [
@@ -94057,6 +94291,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-71",
       "Artículo 71. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-92",
+      "Artículo 92. Sanciones complementarias en supuestos de "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-61",
+      "Artículo 61. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -94239,6 +94485,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen sancionador."
     ]
   ],
   "fallecieron": [
@@ -94703,6 +94955,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-95",
       "Artículo 95. Enajenación de títulos representativos del"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-118",
+      "Artículo 118. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-132",
+      "Artículo 132. Procedimiento de enajenación."
     ]
   ],
   "falleciese": [
@@ -95505,6 +95769,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title4",
+      "art-59",
+      "Artículo 59. Vinculación de los depósitos de medicament"
     ]
   ],
   "farmacodinamicos": [
@@ -95719,6 +96007,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-43",
       "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "farmacoterapia": [
@@ -95763,6 +96063,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-43",
       "Artículo 43. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "farmacoterapeutica": [
@@ -95965,6 +96271,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "farmacoeconomica": [
@@ -96239,6 +96551,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "fabril": [
@@ -99401,6 +99725,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ]
+  ],
+  "fago": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
     ]
   ]
 };

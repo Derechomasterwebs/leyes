@@ -6687,6 +6687,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-42",
       "Artículo 42. Transferencias al Archivo General de Extre"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Autorizaciones especiales de uso sobre bie"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-13",
+      "Artículo 13. Espectáculos públicos y actividades recrea"
     ]
   ],
   "esten": [
@@ -83265,6 +83277,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Garantía del suministro."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title4",
+      "art-36",
+      "Artículo 36. De los ayuntamientos."
     ]
   ],
   "escalamiento": [
@@ -83899,6 +83923,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-54",
+      "Artículo 54. Criterios generales."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-23",
+      "Artículo 23. Definición y estructura."
     ]
   ],
   "estudiantado": [
@@ -89113,6 +89149,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditación de la situación de violencia d"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "estudiantil": [
@@ -125501,6 +125543,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. Estructura, contenido y modificación del p"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones derivadas de la calificación."
     ]
   ],
   "estatutaria": [
@@ -129961,6 +130009,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-73",
       "Artículo 73. Créditos de compromiso."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-69",
+      "Artículo 69. Expectativa de destino."
     ]
   ],
   "estimasen": [
@@ -131215,6 +131269,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-19",
       "Artículo 19. Presupuestos de la inscripción."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-94",
+      "Artículo 94. Adquisiciones a título gratuito."
     ]
   ],
   "estella": [
@@ -141951,6 +142011,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Determinación de los índices acústicos y e"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a los registros culturales y de info"
     ]
   ],
   "estandarizadas": [
@@ -142875,6 +142941,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-76",
       "Artículo 76. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-102",
+      "Artículo 102. Adquisición de edificios en construcción."
     ]
   ],
   "estipulados": [
@@ -154733,6 +154805,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-43",
+      "Artículo 43. Escisión."
     ]
   ],
   "estuvieren": [
@@ -157869,6 +157947,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-136",
       "Artículo 136. Órgano responsable de la gestión y admini"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-54",
+      "Artículo 54. Condiciones específicas para la autorizaci"
     ]
   ],
   "estableciera": [
@@ -158845,6 +158929,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
     ]
   ],
   "estandolo": [
@@ -161087,6 +161177,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-58",
       "Artículo 58. Conflictos de intereses con la cooperativa"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de información."
     ]
   ],
   "esperados": [
@@ -161671,6 +161773,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho a la información previa."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-6",
+      "Artículo 6. Consentimiento informado de los donantes."
     ]
   ],
   "estimulando": [
@@ -163787,6 +163895,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-46",
+      "Artículo 46. Liquidación."
     ]
   ],
   "estimable": [
@@ -166001,6 +166121,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "estibadoras": [
@@ -166343,6 +166469,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "espumosos": [
@@ -173937,6 +174069,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-24",
       "Artículo 24. Forma y contenido de las solicitudes de di"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-17",
+      "Artículo 17. Embargo de bienes o derechos de reducido v"
     ]
   ],
   "estampilla": [
@@ -176529,6 +176667,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8",
       "Artículo 8. Suelo industrial y Planes Territoriales Esp"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-69",
+      "Artículo 69. Extinción de concesiones y autorizaciones "
     ]
   ],
   "estimaren": [
@@ -176615,6 +176759,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-43",
       "Artículo 43. Vinculación con los órganos jurisdiccional"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de instalaciones no permane"
     ]
   ],
   "estrados": [
@@ -178041,6 +178191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "escalones": [
@@ -180009,6 +180165,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-54",
+      "Artículo 54. Aprovechamiento especial."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "estimulen": [
@@ -184261,6 +184429,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-31",
       "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "estandose": [
@@ -185335,6 +185509,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "esclarecimiento": [
@@ -187957,6 +188137,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-38",
       "Artículo 38. Clases de Asamblea General."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "estribo": [
@@ -188613,6 +188805,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones. Circunstancia"
     ]
   ],
   "estadio": [
@@ -190403,6 +190601,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-segundo-modificacion-parcial-de-la-ley-16-1999-de-2",
       "Artículo segundo. Modificación parcial de la Ley 16/199"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "estacionado": [
@@ -192841,6 +193045,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-42",
       "Artículo 42. Funcionamiento."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
     ]
   ],
   "estimatorias": [
@@ -196319,6 +196529,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Renta familiar estandarizada."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas de calidad."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-13",
+      "Artículo 13. Programa de evaluación."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-15",
+      "Artículo 15. Programa de normalización y estandarizació"
     ]
   ],
   "escogida": [
@@ -197357,6 +197585,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "escapes": [
@@ -197489,6 +197735,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "espumas": [
@@ -200301,6 +200553,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Uso esporádico de equipamientos o espacios "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-53",
+      "Artículo 53. Control público del funcionamiento y activ"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido mínimo de la cartera de servicio"
     ]
   ],
   "escolarizado": [
@@ -200749,6 +201013,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-61",
       "Artículo 61. Planificación del patrimonio cultural."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "escolarizarse": [
@@ -205511,6 +205787,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Prevención."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "especulativa": [
@@ -205825,6 +206113,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-142",
+      "Artículo 142. Vinculación de la cesión al fin."
     ]
   ],
   "estipularse": [
@@ -206011,6 +206305,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-39",
       "Artículo 39. Escisión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-43",
+      "Artículo 43. Escisión."
     ]
   ],
   "esperase": [
@@ -206847,6 +207147,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "escayola": [
@@ -207231,6 +207537,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-20",
       "Artículo 20. Registro de Centros e Instituciones de inv"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
     ]
   ],
   "escalona": [
@@ -207325,6 +207637,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-32",
       "Artículo 32. Exclusión de socios."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-27",
+      "Artículo 27. Obligaciones de los socios."
     ]
   ],
   "esmero": [
@@ -207863,6 +208181,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-53",
+      "Artículo 53. Recuperación de la condición de personal e"
     ]
   ],
   "esperables": [
@@ -208603,6 +208927,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-45",
       "Artículo 45. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-92",
+      "Artículo 92. Sanciones complementarias en supuestos de "
     ]
   ],
   "estatuido": [
@@ -210641,6 +210971,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-109",
       "Artículo 109. Concurrencia de infracciones y delitos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-31",
+      "Artículo 31. Sanciones."
     ]
   ],
   "estornino": [
@@ -211745,6 +212081,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Conectividad del curso."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
     ]
   ],
   "estatica": [
@@ -212163,6 +212505,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
     ]
   ],
   "escenografos": [
@@ -214655,6 +215009,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "esponjas": [
@@ -217539,6 +217899,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-21",
       "Artículo 21. Venta y reventa de entradas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-25",
+      "Artículo 25. Hojas de Reclamaciones."
     ]
   ],
   "estereotipados": [
@@ -218867,6 +219233,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
     ]
   ],
   "estres": [
@@ -220315,6 +220693,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-30",
       "Artículo 30. Infracciones dolosas de autoridades y pers"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-35",
+      "Artículo 35. Funcionamiento."
     ]
   ],
   "estropeadas": [
@@ -227831,6 +228215,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-11",
+      "Artículo 11. Resultados del ejercicio."
     ]
   ],
   "estabece": [
@@ -228091,6 +228481,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
     ]
   ],
   "esquistos": [
@@ -231363,6 +231759,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "esclarezcan": [
@@ -236421,6 +236823,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Venta de entradas y localidades."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "estirados": [
@@ -236697,6 +237105,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-79",
+      "Artículo 79. Infracciones en materia de normalización, "
     ]
   ],
   "espantados": [
@@ -238145,6 +238565,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48-bis",
       "Artículo 48 bis. Mujeres gitanas."
+    ]
+  ],
+  "espermatozoide": [
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

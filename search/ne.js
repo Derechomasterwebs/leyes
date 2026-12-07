@@ -11497,6 +11497,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-62",
       "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidades en supuestos de extinció"
     ]
   ],
   "negarse": [
@@ -16381,6 +16387,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos y deberes en el ejercicio de la pa"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title14",
+      "art-91",
+      "Artículo 91. Pactos y acuerdos."
     ]
   ],
   "negociadoras": [
@@ -25277,6 +25289,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-42",
       "Artículo 42. Competencia y estructura."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-32",
+      "Artículo 32. La actividad estadística no incluida en el"
     ]
   ],
   "negociadores": [
@@ -26259,6 +26277,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Jornada, horario, permisos y licencias."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-45",
+      "Artículo 45. Promoción interna temporal."
     ]
   ],
   "negligentes": [
@@ -31965,6 +31989,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "negativas": [
@@ -34091,6 +34121,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-78",
       "Artículo 78. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title4",
+      "art-58",
+      "Artículo 58. Atención farmacéutica en los centros socio"
     ]
   ],
   "negar": [
@@ -34729,6 +34771,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-27",
       "Artículo 27. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones muy graves."
     ]
   ],
   "negociable": [
@@ -35135,6 +35195,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-40",
       "Artículo 40. Retribuciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-14",
+      "Artículo 14. Ordenación de los Recursos Humanos en los "
     ]
   ],
   "neutralizacion": [
@@ -36573,6 +36639,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-10",
       "Artículo 10. Menores trans."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-29",
+      "Artículo 29. Actas."
     ]
   ],
   "negado": [
@@ -40283,6 +40355,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-48",
       "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "necesitare": [
@@ -42853,6 +42931,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "necesitaria": [

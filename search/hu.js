@@ -10311,6 +10311,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "huida": [
@@ -11505,6 +11517,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-63",
       "Artículo 63. Limitación del derecho de huelga."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Consejero competente en ma"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos colectivos."
     ]
   ],
   "huespedes": [
@@ -15725,6 +15749,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Celebración de convenios con carácter excep"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title3",
+      "art-12",
+      "Artículo 12. Recursos económicos."
     ]
   ],
   "humanidad": [
@@ -16541,6 +16571,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director del Instituto."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-74",
+      "Artículo 74. Órganos administrativos competentes."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-5",
+      "Artículo 5. Dirección del Parque."
     ]
   ],
   "humedales": [
@@ -18947,6 +18989,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-13",
+      "Artículo 13. Coordinación con el Organismo de cuenca."
     ]
   ],
   "huerfano": [
@@ -20007,6 +20055,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "huecos": [
@@ -22161,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "huertas": [
@@ -23575,6 +23641,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección del humedal y el acuífero en el"
     ]
   ],
   "hubie": [
@@ -24170,6 +24242,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
     ],
     [
       "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

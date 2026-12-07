@@ -27325,6 +27325,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-94",
       "Artículo 94. Régimen general."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-52",
+      "Artículo 52. Aplicación de los excedentes netos disponi"
     ]
   ],
   "nuts": [
@@ -27425,6 +27431,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-11",
+      "Artículo 11. Las bibliotecas universitarias."
     ]
   ],
   "nubesara": [
@@ -28059,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-30",
       "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
     ]
   ],
   "nules": [
@@ -28761,6 +28779,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-24",
       "Artículo 24. Finalidad, objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
     ]
   ],
   "nutra": [
@@ -28785,6 +28809,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Propiedad de los ejemplares de especies obj"
+    ]
+  ],
+  "nutrido": [
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-66",
+      "Artículo 66. Régimen económico de las cooperativas agra"
     ]
   ]
 };

@@ -481,6 +481,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "artificiales": [
@@ -14017,6 +14023,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-11",
+      "Artículo 11. Modalidades."
     ]
   ],
   "articule": [
@@ -18237,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación e investigación para el desarrol"
     ]
   ],
   "articularan": [
@@ -22093,6 +22111,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-53",
       "Artículo 53. Utilización de medios electrónicos por órg"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "artistas": [
@@ -27701,6 +27725,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-40",
       "Artículo 40. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-84",
+      "Artículo 84. Grados de la carrera profesional."
     ]
   ],
   "aras": [
@@ -37265,6 +37295,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Información y promoción."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-42",
+      "Artículo 42. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-44",
+      "Artículo 44. Consejo de la artesanía alimentaria de Ara"
     ]
   ],
   "archiveros": [
@@ -39543,6 +39591,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-61",
+      "Artículo 61. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-142",
+      "Artículo 142. Vinculación de la cesión al fin."
     ]
   ],
   "arbitrara": [
@@ -41505,6 +41565,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre administraciones públic"
     ]
   ],
   "armonizada": [
@@ -43881,6 +43947,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencia de la Junta Económico-Administ"
     ]
   ],
   "armamento": [
@@ -45687,6 +45759,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Acceso a los documentos públicos."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones relativas a la movilidad geográfi"
     ]
   ],
   "arquitectura": [
@@ -61057,6 +61135,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones y efectos de la integración de"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
     ]
   ],
   "articulo138": [
@@ -61493,6 +61577,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-39",
+      "Artículo 39. Particularidades respecto de la informació"
     ]
   ],
   "archivarse": [
@@ -63851,6 +63941,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-70",
       "Artículo 70. Promoción de los productos pesqueros."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición y objetivo de su reconocimiento"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-44",
+      "Artículo 44. Consejo de la artesanía alimentaria de Ara"
     ]
   ],
   "artesanas": [
@@ -64117,6 +64225,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
     ]
   ],
   "archipielagos": [
@@ -71327,6 +71441,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-175",
       "Artículo 175. Cooperación con las universidades andaluz"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
     ]
   ],
   "armonico": [
@@ -79911,6 +80031,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-35",
       "Artículo 35. Instalaciones en suelo no urbanizable o ur"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-26",
+      "Artículo 26. Procedimientos de actualización del Regist"
     ]
   ],
   "argumentar": [
@@ -80591,6 +80717,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-111",
+      "Artículo 111. Utilización del bien arrendado."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-112",
+      "Artículo 112. Resolución anticipada del contrato."
     ]
   ],
   "arrendaticia": [
@@ -82281,6 +82419,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Aplazamiento excepcional del ingreso de det"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-28",
+      "Artículo 28. Censo de empresarios o profesionales."
     ]
   ],
   "arrojaren": [
@@ -83215,6 +83359,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-15",
+      "Artículo 15. Zona de protección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-16",
+      "Artículo 16. Reducción de distancias."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
     ]
   ],
   "arista": [
@@ -83595,6 +83769,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "armonizados": [
@@ -84445,6 +84649,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de promoción de la energía solar."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "armonica": [
@@ -88437,6 +88647,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de actuación como medio propio pers"
     ]
   ],
   "arriba": [
@@ -89767,6 +89983,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-13",
       "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-107",
+      "Artículo 107. Arrendamiento de inmuebles por la Adminis"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección Gerencial."
     ]
   ],
   "arrendando": [
@@ -89987,6 +90221,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "arada": [
@@ -91193,6 +91433,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "articulo15": [
@@ -93357,6 +93609,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrumentos de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "armazon": [
@@ -96263,6 +96521,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-43",
+      "Artículo 43. Registro de la artesanía alimentaria de Ar"
     ]
   ],
   "arreglistas": [
@@ -96685,6 +96955,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. El Catálogo de Juegos de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "arriesgadas": [
@@ -96791,6 +97067,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-19",
+      "Artículo 19. Apuestas."
     ]
   ],
   "archipielagico": [
@@ -97867,6 +98149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
     ]
   ],
   "articulo102": [
@@ -98239,6 +98527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "arrendarse": [
@@ -104303,6 +104597,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "arcenes": [
@@ -104509,6 +104809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "arrimado": [
@@ -105579,6 +105885,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "aridez": [
@@ -107433,6 +107745,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades recreativas y espectáculos púb"
     ]
   ],
   "arrendare": [
@@ -108033,6 +108363,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición y objetivo de su reconocimiento"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-42",
+      "Artículo 42. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-44",
+      "Artículo 44. Consejo de la artesanía alimentaria de Ara"
     ]
   ],
   "aromatizado": [
@@ -109909,6 +110263,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
     ]
   ],
   "aroclor": [
@@ -112803,6 +113163,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Promoción artística y cultural."
+    ]
+  ],
+  "aragues": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ]
+  ],
+  "arago": [
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ]
 };

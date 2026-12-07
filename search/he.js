@@ -7965,6 +7965,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación del servicio público de radio y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
     ]
   ],
   "hechas": [
@@ -14355,6 +14361,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-21",
       "Artículo 21. Gastos de la sucesión y beneficio de separ"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-96",
+      "Artículo 96. Normas especiales para las adquisiciones h"
     ]
   ],
   "hereditaria": [
@@ -23231,6 +23243,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "hematologicos": [
@@ -24901,6 +24919,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-15-bis",
       "Artículo 15 bis. Integración de contenidos curriculares"
+    ]
+  ],
+  "herboristerias": [
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
+    ]
+  ],
+  "hermanamientos": [
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-19",
+      "Artículo 19. Medios para hacer efectivas las modalidade"
     ]
   ]
 };

@@ -3893,6 +3893,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-75",
       "Artículo 75. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen sancionador."
     ]
   ],
   "omitida": [
@@ -4787,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-60",
       "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-34",
+      "Artículo 34. Medidas cautelares durante la instrucción "
     ]
   ],
   "omfn": [

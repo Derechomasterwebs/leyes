@@ -32853,6 +32853,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-51",
       "Artículo 51. Derechos."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-79",
+      "Artículo 79. Características de la formación."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ],
   "organizarse": [
@@ -33449,6 +33467,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-66",
       "Artículo 66. Escuelas oficiales de idiomas."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-14",
+      "Artículo 14. Ordenación de los Recursos Humanos en los "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-69",
+      "Artículo 69. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-9",
+      "Artículo 9. Programas y proyectos."
     ]
   ],
   "organizan": [
@@ -58653,6 +58689,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
     ]
   ],
   "originar": [
@@ -63127,6 +63169,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-67",
       "Artículo 67. Obligación de los notarios de remitir por "
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de información."
     ]
   ],
   "ordenandose": [
@@ -64137,6 +64185,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-105",
       "Artículo 105. Arrendamiento de inmuebles."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
     ]
   ],
   "ordenaran": [
@@ -64883,6 +64937,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Asentamientos irregulares."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación de actividades."
     ]
   ],
   "ornamentacion": [
@@ -64957,6 +65017,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "origine": [
@@ -66535,6 +66607,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "ornato": [
@@ -66993,6 +67071,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen de usos existentes."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-52",
+      "Artículo 52. Conservación y explotación."
     ]
   ],
   "ornamental": [
@@ -69493,6 +69589,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-20",
+      "Artículo 20. Servicios de vigilancia y seguridad propio"
     ]
   ],
   "originarian": [
@@ -70839,6 +70941,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "organizador": [
@@ -72151,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-83",
       "Artículo 83. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "ordinales": [
@@ -73533,6 +73659,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-31",
       "Artículo 31. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-31",
+      "Artículo 31. Limitaciones a la circulación."
     ]
   ],
   "organizadoras": [
@@ -79103,6 +79235,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-19",
       "Artículo 19. Presupuestos de la inscripción."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "ordenare": [
@@ -80437,6 +80575,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orientativa": [
@@ -82243,6 +82387,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-13",
       "Artículo 13. Criterios de valoración del trabajo para l"
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title2",
+      "art-6",
+      "Artículo 6. Agilización de la tramitación."
     ]
   ],
   "ornamentales": [
@@ -82761,6 +82911,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones leves."
     ]
   ],
   "orientarse": [
@@ -83225,6 +83393,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-78",
+      "Artículo 78. Principios generales."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-80",
+      "Artículo 80. Planes y programas de formación."
     ]
   ],
   "ortogonal": [
@@ -86879,6 +87059,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. El Plan Director."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
     ]
   ],
   "ortofotografias": [
@@ -86965,6 +87151,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-21",
       "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "ortofotografia": [
@@ -87427,6 +87619,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-27",
+      "Artículo 27. Empresas de juego."
     ]
   ],
   "originador": [
@@ -87629,6 +87827,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-31",
+      "Artículo 31. Campañas de información."
     ]
   ],
   "orografia": [
@@ -87817,6 +88021,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-17",
       "Artículo 17. Accesibilidad."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "originaren": [
@@ -87965,6 +88175,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Modificación de la Directriz 63 del texto "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "ortodoxa": [
@@ -89747,6 +89963,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencia para la realización de los con"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "orofaringea": [
@@ -90171,6 +90393,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-144",
       "Artículo 144. Servicios de apoyo a la educación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-27",
+      "Artículo 27. Fomento de la información."
     ]
   ],
   "orlas": [
@@ -90823,6 +91051,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de personal."
     ]
   ],
   "ordenarlo": [
@@ -91891,6 +92131,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "ortograficamente": [
@@ -94309,6 +94555,20 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-121",
       "Artículo 121. Infracciones graves."
+    ]
+  ],
+  "oriundas": [
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

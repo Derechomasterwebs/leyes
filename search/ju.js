@@ -23789,6 +23789,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "jugadores": [
@@ -34733,6 +34745,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los Proyectos de Ordenación."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-122",
+      "Artículo 122. Iniciación del procedimiento de enajenaci"
     ]
   ],
   "jueza": [
@@ -44711,6 +44729,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Nombramiento del consejero secretario o co"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-50",
+      "Artículo 50. Adquisición de la condición de personal es"
     ]
   ],
   "juventud": [
@@ -49661,6 +49685,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Creación de servicios públicos de mediación"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los voluntarios."
     ]
   ],
   "justificante": [
@@ -60657,6 +60687,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-28",
+      "Artículo 28. Convocatorias."
     ]
   ],
   "jurisprudencial": [
@@ -62895,6 +62931,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
     ]
   ],
   "juzgada": [
@@ -63623,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivo de las medidas y campañas de sens"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-25",
+      "Artículo 25. Salas de bingo."
     ]
   ],
   "juguetes": [
@@ -64281,6 +64329,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-53",
       "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "jucar": [
@@ -65833,6 +65887,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de los menores."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos."
     ]
   ],
   "jugados": [
@@ -66169,6 +66229,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "judo": [
@@ -67169,6 +67235,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-bis",
+      "Artículo 2 bis. Juego responsable."
     ]
   ],
   "junior": [

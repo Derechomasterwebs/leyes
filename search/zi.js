@@ -210,5 +210,13 @@ window.BOE_SEARCH_SHARDS["zi"] = {
       "art-5",
       "Artículo 5. Tasas."
     ]
+  ],
+  "zigoto": [
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

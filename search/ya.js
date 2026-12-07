@@ -1317,6 +1317,18 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title7",
       "art-71",
       "Artículo 71. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-28",
+      "Artículo 28. Censo de empresarios o profesionales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares."
     ]
   ],
   "yacente": [

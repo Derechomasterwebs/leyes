@@ -4279,6 +4279,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-6",
       "Artículo 6. Itinerarios."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "isfg": [
@@ -5361,6 +5367,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-45",
       "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
     ]
   ],
   "isocianatos": [
@@ -5561,6 +5573,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-4",
       "Artículo 4. Agentes."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "isquemico": [

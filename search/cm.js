@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "cmt": [

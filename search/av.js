@@ -15937,6 +15937,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-49",
       "Artículo 49. Del acto de la inspección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y acreditación del personal i"
     ]
   ],
   "averiguar": [
@@ -21699,6 +21705,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "avd": [
@@ -22151,6 +22169,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-15",
       "Artículo 15. De la administración socialmente responsab"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title6",
+      "art-25",
+      "Artículo 25. Contratación administrativa."
     ]
   ],
   "aventura": [
@@ -22395,6 +22419,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-39",
       "Artículo 39. Derecho a conocer el nivel de calidad de l"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los profesionale"
     ]
   ],
   "avancen": [
@@ -23869,6 +23899,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Homologación de títulos con contenido equiv"
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación de la actividad docente e inves"
     ]
   ],
   "avsf": [

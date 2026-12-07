@@ -43399,6 +43399,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Fomento y programas de investigación sobre"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "metodologicas": [
@@ -44055,6 +44061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-19",
+      "Artículo 19. Difusión estadística."
     ]
   ],
   "memorias": [
@@ -57279,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Audiencia."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "meras": [
@@ -59149,6 +59167,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
     ]
   ],
   "merindades": [
@@ -59299,6 +59323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-105",
       "Artículo 105. Cooperativas de comercio ambulante."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-86",
+      "Artículo 86. Otras formas de colaboración no cooperativ"
     ]
   ],
   "metales": [
@@ -63443,6 +63473,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-80",
       "Artículo 80. Definición."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad solidaria del Estado, de l"
     ]
   ],
   "medicina": [
@@ -71881,6 +71917,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso privativo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-13",
+      "Artículo 13. Espectáculos públicos y actividades recrea"
     ]
   ],
   "meramente": [
@@ -78469,6 +78517,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-22",
+      "Artículo 22. Contribuciones especiales."
     ]
   ],
   "merma": [
@@ -87295,6 +87349,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-26",
+      "Artículo 26. Homogeneidad."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "medias": [
@@ -93605,6 +93671,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos generales para el ingreso."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-80",
+      "Artículo 80. Otras infracciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-58",
+      "Artículo 58. Autorizaciones especiales de uso sobre bie"
     ]
   ],
   "merman": [
@@ -97957,6 +98035,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-12",
+      "Artículo 12. La cooperación técnica."
     ]
   ],
   "mejoraran": [
@@ -98873,6 +98963,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-111",
       "Artículo 111. Competencia."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas especiales para sistemas ferroviari"
     ]
   ],
   "metas": [
@@ -99595,6 +99697,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
     ]
   ],
   "mediatica": [
@@ -100847,6 +100955,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-162",
       "Artículo 162. Fines y objetivos de la Agencia."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "medien": [
@@ -101343,6 +101457,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
     ]
   ],
   "mentoria": [
@@ -104237,6 +104357,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-7",
       "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-19",
+      "Artículo 19. Programas y Protocolos específicos para Ce"
     ]
   ],
   "mediata": [
@@ -106649,6 +106775,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "megavatio": [
@@ -106847,6 +106979,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-41",
       "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title8",
+      "art-55",
+      "Artículo 55. Calificación y régimen jurídico de los act"
     ]
   ],
   "metadatados": [
@@ -108511,6 +108649,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-91",
+      "Artículo 91. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
     ]
   ],
   "metodologico": [
@@ -108807,6 +108957,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de análisis de la demanda y grado"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mentol": [
@@ -109305,6 +109467,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-8",
+      "Artículo 8. Productos, bienes y servicios seguros y med"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-49",
+      "Artículo 49. La producción integrada."
     ]
   ],
   "mezclaran": [
@@ -111313,6 +111487,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-119",
       "Artículo 119. Reconocimiento y apoyo al profesorado."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-13",
+      "Artículo 13. Programa de evaluación."
     ]
   ],
   "mermado": [
@@ -111369,6 +111549,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-58",
       "Artículo 58. Puestos de segunda actividad."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-45",
+      "Artículo 45. Funciones en relación con el patrimonio de"
     ]
   ],
   "medicamentosa": [
@@ -114937,6 +115123,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-48",
       "Artículo 48. Personal directivo."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios Ferroviarios Convencionales de An"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas especiales para sistemas ferroviari"
     ]
   ],
   "mejilloneras": [
@@ -116787,6 +116991,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-121",
       "Artículo 121. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-74",
+      "Artículo 74. Cooperativas de transportes."
     ]
   ],
   "mezcladas": [
@@ -118155,6 +118365,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-15",
       "Artículo 15. Creación, naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title2",
+      "art-5",
+      "Artículo 5. Sede."
     ]
   ],
   "medina": [
@@ -119669,6 +119885,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-18",
+      "Artículo 18. Máquinas de juego."
     ]
   ],
   "metanfetaminas": [
@@ -120610,6 +120832,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2007-10026",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -122075,6 +122303,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Fomento de la competitividad, la calidad y"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-59",
+      "Artículo 59. Desarrollo de disposiciones."
     ]
   ],
   "mediatico": [
@@ -123649,6 +123883,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Zona de protección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "metalurgia": [
@@ -128731,6 +128971,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-31",
       "Artículo 31. Contenido."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title5",
+      "art-39",
+      "Artículo 39. Las comisiones técnicas insulares de bibli"
     ]
   ],
   "memo": [
@@ -129473,6 +129719,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-24",
       "Artículo 24. Deber de información."
+    ]
+  ],
+  "menoscabarse": [
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-11",
+      "Artículo 11. Autorizaciones de instalaciones no permane"
     ]
   ]
 };

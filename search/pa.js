@@ -30049,6 +30049,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-14",
       "Artículo 14. Requisitos de los planes de previsión soci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-57",
+      "Artículo 57. Consejo Aragonés de Consumo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37",
+      "Artículo 37. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-88",
+      "Artículo 88. El Consejo Cooperativo de Navarra."
     ]
   ],
   "partidas": [
@@ -44167,6 +44185,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-29",
+      "Artículo 29. Mapa de lectura pública de las Illes Balea"
     ]
   ],
   "pasara": [
@@ -45245,6 +45269,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "participan": [
@@ -49569,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-24",
       "Artículo 24. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-102",
+      "Artículo 102. Adquisición de edificios en construcción."
     ]
   ],
   "parientes": [
@@ -67171,6 +67207,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Formulación y contestación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-64",
+      "Artículo 64. Prescripción."
     ]
   ],
   "parental": [
@@ -73745,6 +73787,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-54",
       "Artículo 54. Ayudas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "patrocinio": [
@@ -79139,6 +79193,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-18",
       "Artículo 18. Director general."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del patronato."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-14",
+      "Artículo 14. Estructura y organización del patronato."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-16",
+      "Artículo 16. Gastos del patronato y gratuidad de los ca"
     ]
   ],
   "pasaporte": [
@@ -85837,6 +85909,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Las fuentes de energía renovables y la pla"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "paralelo": [
@@ -92049,6 +92127,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-21",
       "Artículo 21. Relaciones con el Parlamento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
     ]
   ],
   "paliativo": [
@@ -100905,6 +100989,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-12",
       "Artículo 12. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-12",
+      "Artículo 12. Asamblea constituyente."
     ]
   ],
   "pasado": [
@@ -103483,6 +103591,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Valoración y resolución."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-70",
+      "Artículo 70. Plazo para resolver."
     ]
   ],
   "paraiso": [
@@ -108343,6 +108457,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
     ]
   ],
   "padecidos": [
@@ -109713,6 +109833,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-169",
       "Artículo 169. Representación en los órganos sociales y "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del patronato."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-18",
+      "Artículo 18. Sustitución y suspensión de los patronos."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-24",
+      "Artículo 24. Actas."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-35",
+      "Artículo 35. Autocontratación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-20",
+      "Artículo 20. Duración del cargo de patrono."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-23",
+      "Artículo 23. Gratuidad del cargo de patrono."
     ]
   ],
   "patriotica": [
@@ -110505,6 +110667,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "paralizadas": [
@@ -123533,6 +123701,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "pareceres": [
@@ -126787,6 +126961,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos del personal de las empresas de"
     ]
   ],
   "participasen": [
@@ -129431,6 +129617,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención psicológica."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "padecido": [
@@ -142919,6 +143111,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-49",
       "Artículo 49. Carga y descarga de mercancías."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "palomillas": [
@@ -147123,6 +147321,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Supuestos de inadmisión de quejas y solici"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
     ]
   ],
   "pactaren": [
@@ -151235,6 +151439,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-15",
+      "Artículo 15. Zona de protección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
     ]
   ],
   "paneles": [
@@ -153619,6 +153841,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "parteria": [
@@ -155975,6 +156203,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
     ]
   ],
   "parajes": [
@@ -156379,6 +156619,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Clases de servicios."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "parcelaciones": [
@@ -158069,6 +158315,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Patronatos."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-43",
+      "Artículo 43. Escisión."
     ]
   ],
   "patologica": [
@@ -158173,6 +158437,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "papiloma": [
@@ -158759,6 +159029,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Contenido de las bases de reestructuración"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-51",
+      "Artículo 51. Medios utilizados para la coordinación."
     ]
   ],
   "pagaderos": [
@@ -159429,6 +159717,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "parapsicologicos": [
@@ -160073,6 +160367,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Convenios de autorregulación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "pac": [
@@ -166043,6 +166343,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "patentados": [
@@ -166935,6 +167241,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
     ]
   ],
   "participare": [
@@ -168413,6 +168749,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-66",
+      "Artículo 66. Régimen económico de las cooperativas agra"
     ]
   ],
   "paulatino": [
@@ -170799,6 +171141,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "patrocinadas": [
@@ -171283,6 +171631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Objetivos del Plan director urbanístico me"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "pare": [
@@ -172095,6 +172449,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "patronazgo": [
@@ -172987,6 +173347,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-59",
       "Artículo 59. Servicios de acogida sustitutoria del hoga"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "parcelarias": [
@@ -173151,6 +173517,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-51",
+      "Artículo 51. Medios utilizados para la coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-53",
+      "Artículo 53. Alcance de la coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-54",
+      "Artículo 54. Aportación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-57",
+      "Artículo 57. Presentación del título inscribible en el "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-58",
+      "Artículo 58. Práctica de la coordinación o suspensión d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-60",
+      "Artículo 60. Coordinación mediante operación específica"
     ]
   ],
   "paneuropeo": [
@@ -175253,6 +175691,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "paramilitares": [
@@ -177139,6 +177583,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "parido": [
@@ -186223,6 +186673,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de cooperación y colaboración."
+    ]
+  ],
+  "paternal": [
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayuda por permisos de paternidad."
+    ]
+  ],
+  "paratextos": [
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ]
+  ],
+  "pancorbo": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

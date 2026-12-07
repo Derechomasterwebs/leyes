@@ -4935,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad."
     ]
   ],
   "ilegalidades": [
@@ -6309,6 +6315,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-55",
       "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-48",
+      "Artículo 48. Medidas cautelares o preventivas."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "ilustrisima": [
@@ -8393,6 +8411,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-53",
       "Artículo 53. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos sociales."
     ]
   ],
   "ilicitud": [
@@ -8677,6 +8701,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-40",
       "Artículo 40. Régimen jurídico de las inscripciones."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones en relación con el ejercicio de "
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "ilegitimos": [
@@ -8851,6 +8893,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-77",
       "Artículo 77. Memoria histórica y democrática y visibili"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
     ]
   ],
   "ilegibles": [
@@ -9335,6 +9383,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-108",
       "Artículo 108. Sanciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-44",
+      "Artículo 44. Graduación de la sanción."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-77",
+      "Artículo 77. Calificación de las infracciones."
     ]
   ],
   "ilustrada": [
@@ -9679,6 +9745,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y funciones"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
     ]
   ],
   "ilimitado": [
@@ -10853,6 +10925,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
     ]
   ],
   "ils": [
@@ -11295,6 +11373,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "iluminancias": [
@@ -11509,6 +11593,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-18",
       "Artículo 18. Evaluación acústica."
+    ]
+  ],
+  "ilustrador": [
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
     ]
   ]
 };

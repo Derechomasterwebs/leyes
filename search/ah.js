@@ -1823,6 +1823,24 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-53",
       "Artículo 53. Obligación de informar acerca de las aport"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas en viviendas existentes."
     ]
   ],
   "ahorrado": [

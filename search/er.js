@@ -4817,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-44",
       "Artículo 44. Liquidación de autorizaciones y concesione"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-69",
+      "Artículo 69. Extinción de concesiones y autorizaciones "
     ]
   ],
   "erupciones": [
@@ -5315,6 +5321,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-53",
       "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-19",
+      "Artículo 19. Supuestos de adopción."
     ]
   ],
   "erronea": [
@@ -5719,6 +5731,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-16",
       "Artículo 16. Actos dispositivos sobre la vivienda habit"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
     ]
   ],
   "eruptivos": [
@@ -6843,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-16",
       "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las entidades de voluntari"
     ]
   ],
   "erige": [

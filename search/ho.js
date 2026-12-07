@@ -22195,6 +22195,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-101",
       "Artículo 101. Planificación de la actividad inspectora."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-26",
+      "Artículo 26. Homogeneidad."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-36",
+      "Artículo 36. Fines generales."
     ]
   ],
   "hoteles": [
@@ -22947,6 +22959,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-79-septies",
       "Artículo 79 septies. Contratación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "hostales": [
@@ -34287,6 +34305,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditación de la situación de violencia d"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-16",
+      "Artículo 16. Inhabilitados para la organización y explo"
     ]
   ],
   "honores": [
@@ -37129,6 +37153,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-41",
       "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejes de prioridades."
     ]
   ],
   "honorario": [
@@ -39475,6 +39505,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-29",
+      "Artículo 29. De los asociados."
     ]
   ],
   "homologo": [
@@ -40399,6 +40435,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-15",
       "Artículo 15. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-5",
+      "Artículo 5. Otras funciones."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del director/a general."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-68",
+      "Artículo 68. Derechos y deberes de la iniciativa privad"
     ]
   ],
   "homologarse": [
@@ -40661,6 +40715,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
     ]
   ],
   "hormigon": [
@@ -42449,6 +42509,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "hostiles": [
@@ -44389,6 +44455,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "homonimas": [
@@ -44563,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación del artículo 29 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
     ]
   ],
   "homogeneizaciones": [
@@ -50045,6 +50123,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-15",
       "Artículo 15. Paradas de los transportes de viajeros por"
+    ]
+  ],
+  "homogeneizandola": [
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ]
 };

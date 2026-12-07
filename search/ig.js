@@ -4077,6 +4077,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-6",
       "Artículo 6. Uso esporádico de equipamientos o espacios "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos para el reconocimiento."
     ]
   ],
   "iguale": [
@@ -4801,6 +4807,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-44",
       "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
     ]
   ],
   "iglesia": [
@@ -5571,6 +5595,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento de Integración en el Sistema"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Enajenación mediante adjudicación directa"
     ]
   ],
   "ignorancia": [
@@ -8697,6 +8727,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-27",
+      "Artículo 27. Denominaciones geográficas de calidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-32",
+      "Artículo 32. Reconocimiento."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-33",
+      "Artículo 33. Los órganos de gestión."
     ]
   ],
   "igualase": [

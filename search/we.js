@@ -1173,6 +1173,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
     ]
   ],
   "western": [

@@ -15241,6 +15241,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-17",
+      "Artículo 17. Obligaciones de los inspeccionados."
     ]
   ],
   "alimenticios": [
@@ -20333,6 +20339,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Juego del bingo."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aleatorio": [
@@ -20455,6 +20467,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-20",
       "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-19",
+      "Artículo 19. Apuestas."
     ]
   ],
   "algoritmos": [
@@ -35665,6 +35683,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-52",
       "Artículo 52. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-41",
+      "Artículo 41. Mutación demanial por afectación a otras A"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-44",
+      "Artículo 44. Adscripción."
     ]
   ],
   "alegar": [
@@ -50687,6 +50717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Información pública."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-59",
+      "Artículo 59. Transformación."
     ]
   ],
   "alterado": [
@@ -54353,6 +54389,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-58",
+      "Artículo 58. Administraciones públicas."
     ]
   ],
   "alcanzara": [
@@ -58225,6 +58267,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-37",
+      "Artículo 37. Recurso extraordinario de revisión."
     ]
   ],
   "alzara": [
@@ -59081,6 +59129,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-126",
       "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-129",
+      "Artículo 129. Imposibilidad de la venta."
     ]
   ],
   "alimentario": [
@@ -61529,6 +61583,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Autoprotección."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienes y derechos de dominio público o dema"
     ]
   ],
   "alojados": [
@@ -61897,6 +61957,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso privativo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Ocupación de espacios en edificios adminis"
     ]
   ],
   "aland": [
@@ -64395,6 +64461,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "aleatorias": [
@@ -65285,6 +65357,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-22",
+      "Artículo 22. Combinaciones aleatorias."
     ]
   ],
   "alcohol": [
@@ -69417,6 +69495,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Contrato de gestión y plan de acción anual."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-16",
+      "Artículo 16. Inhabilitados para la organización y explo"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales."
     ]
   ],
   "aliviar": [
@@ -69731,6 +69821,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayuda humanitaria y de emergencia."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "alcantarillados": [
@@ -71357,6 +71453,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibición de productos no conformes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-48",
+      "Artículo 48. Las especialidades tradicionales garantiza"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "alhajas": [
@@ -85689,6 +85821,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "alivio": [
@@ -86069,6 +86207,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "almacenada": [
@@ -88519,6 +88663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
     ]
   ],
   "almagro": [
@@ -89505,6 +89655,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-39",
       "Artículo 39. Licencias de edificación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "alzadas": [
@@ -89867,6 +90023,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-53",
       "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-34",
+      "Artículo 34. Medidas cautelares durante la instrucción "
     ]
   ],
   "alzo": [
@@ -91093,6 +91255,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Servicios de la Administración no clasific"
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title4",
+      "art-11",
+      "Artículo 11. Censos de la Red de Instalaciones Juvenile"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
     ]
   ],
   "aljibes": [
@@ -91889,6 +92075,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección especial de los datos perso­nal"
     ]
   ],
   "alambiques": [
@@ -93827,6 +94019,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-163",
       "Artículo 163. Modificación del artículo 64 de la Ley 4/"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección jurídica y a la re"
     ]
   ],
   "alienables": [
@@ -95891,6 +96089,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "alimentarias": [
@@ -97083,6 +97287,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-54",
+      "Artículo 54. Condiciones específicas para la autorizaci"
     ]
   ],
   "aledanos": [
@@ -97205,6 +97415,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Aparcamientos disuasorios."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
     ]
   ],
   "alargamiento": [
@@ -98823,6 +99039,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas de Navarra."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-18",
+      "Artículo 18. Máquinas de juego."
     ]
   ],
   "alineamiento": [
@@ -101465,6 +101699,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-58",
       "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "alternando": [
@@ -102363,6 +102603,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-46",
       "Artículo 46. Autorización de obras en los conjuntos his"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-54",
+      "Artículo 54. Condiciones específicas para la autorizaci"
     ]
   ],
   "alfabeto": [
@@ -103095,6 +103353,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-36",
       "Artículo 36. Características del cargo de comisario y p"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades de constitución."
     ]
   ],
   "alegorica": [
@@ -106151,6 +106421,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Control permanente del potencial vitícola: "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
     ]
   ],
   "algodon": [
@@ -106927,6 +107209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-58",
+      "Artículo 58. Administraciones públicas."
     ]
   ],
   "aladas": [
@@ -107563,6 +107851,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto legal de sociedad cooperativa y pr"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y caracteres."
     ]
   ],
   "alzadamente": [
@@ -108193,6 +108487,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "alquilado": [
@@ -108569,6 +108869,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-34",
       "Artículo 34. Requisitos comunes de los establecimientos"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos no amparados por el secreto estadíst"
     ]
   ],
   "alcudia": [
@@ -111035,6 +111341,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "ala": [
@@ -112905,6 +113217,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ],
   "alferez": [
@@ -116515,6 +116833,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-121",
       "Artículo 121. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-122",
+      "Artículo 122. Iniciación del procedimiento de enajenaci"
     ]
   ],
   "alertar": [
@@ -119607,6 +119931,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-45",
       "Artículo 45. La relación jurídica de los miembros de lo"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de voluntario."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-19",
+      "Artículo 19. Incorporación de voluntarios y compromiso "
     ]
   ],
   "altruistas": [
@@ -121921,6 +122269,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación de riesgo o ex"
     ]
   ],
   "alcubierre": [
@@ -123333,6 +123687,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-42",
       "Artículo 42. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-29",
+      "Artículo 29. Divulgación y promoción del voluntariado."
     ]
   ],
   "alces": [
@@ -127339,6 +127699,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
     ]
   ],
   "alterarlas": [
@@ -127609,6 +127975,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ],
   "alterativo": [

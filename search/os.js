@@ -4817,6 +4817,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-20",
       "Artículo 20. Composición del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-666",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo General."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-14",
+      "Artículo 14. Titularidad de la oficina de farmacia."
     ]
   ],
   "ostenta": [
@@ -7481,6 +7493,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-51",
       "Artículo 51. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-27",
+      "Artículo 27. Requisitos de participación."
     ]
   ],
   "ostentaria": [
@@ -8497,6 +8515,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-119",
       "Artículo 119. Comisión Técnica de Valoración."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-30",
+      "Artículo 30. Órganos de selección."
     ]
   ],
   "ostentaban": [
@@ -11245,6 +11269,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
     ]
   ],
   "ostatu": [

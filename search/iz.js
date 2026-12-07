@@ -663,6 +663,18 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "izado": [

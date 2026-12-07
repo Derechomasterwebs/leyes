@@ -8629,6 +8629,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "canon": [
@@ -37769,6 +37775,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-131",
       "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las entidades de voluntari"
     ]
   ],
   "causen": [
@@ -52621,6 +52633,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-28",
       "Artículo 28. Tallas y Cupos de captura."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-82",
+      "Artículo 82. Grupo cooperativo."
     ]
   ],
   "canas": [
@@ -53357,6 +53375,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-81",
       "Artículo 81. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-46",
+      "Artículo 46. Liquidación."
     ]
   ],
   "campanas": [
@@ -55829,6 +55853,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de voluntario."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los voluntarios."
     ]
   ],
   "cancelaran": [
@@ -56395,6 +56431,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura e inscripción de la fusión."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-95",
+      "Artículo 95. Sanciones, graduación, anotación registral"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-10",
+      "Artículo 10. Cancelación de las inscripciones."
     ]
   ],
   "categoria": [
@@ -60231,6 +60279,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-19",
+      "Artículo 19. Programas y Protocolos específicos para Ce"
     ]
   ],
   "capitales": [
@@ -62267,6 +62321,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-85",
       "Artículo 85. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-54",
+      "Artículo 54. Actos inscribibles."
     ]
   ],
   "campos": [
@@ -64983,6 +65043,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-46",
       "Artículo 46. Finalidades de estas enseñanzas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas de Navarra."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
     ]
   ],
   "calificaciones": [
@@ -91317,6 +91389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-69",
       "Artículo 69. Recursos genéticos forestales."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "carentes": [
@@ -96873,6 +96951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "carteles": [
@@ -98071,6 +98155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso privativo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Ocupación de espacios en edificios adminis"
     ]
   ],
   "canje": [
@@ -100513,6 +100603,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-18",
+      "Artículo 18. Apoyo a redes e iniciativas del denominado"
     ]
   ],
   "camara": [
@@ -109621,6 +109717,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-28",
+      "Artículo 28. Comunidades castellanas y leonesas asentad"
     ]
   ],
   "cauciones": [
@@ -128085,6 +128193,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-31",
       "Artículo 31. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-15",
+      "Artículo 15. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-53",
+      "Artículo 53. Principios registrales."
     ]
   ],
   "campana": [
@@ -136683,6 +136803,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-34",
       "Artículo 34. Ordenación."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-46",
+      "Artículo 46. Régimen del capital social."
     ]
   ],
   "cancelada": [
@@ -137357,6 +137489,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "catastroficos": [
@@ -137749,6 +137887,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-108",
       "Artículo 108. Fondo de Mejoras."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
     ]
   ],
   "calidades": [
@@ -138123,6 +138267,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-29",
       "Artículo 29. Racionalización del uso de los medios de d"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "caracterizarlos": [
@@ -139455,6 +139611,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-19",
       "Artículo 19. Presupuestos de la inscripción."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title8",
+      "art-55",
+      "Artículo 55. Calificación y régimen jurídico de los act"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
     ]
   ],
   "caracterizacion": [
@@ -140581,6 +140755,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-7",
       "Artículo 7. Receta veterinaria para animales de producc"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "causales": [
@@ -144123,6 +144303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-44",
       "Artículo 44. Ruido producido por medios de transporte."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen patrimonial de las instituciones pr"
     ]
   ],
   "cancelen": [
@@ -145763,6 +145949,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-50",
       "Artículo 50. Limpieza de calles y recogida de residuos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "cargaderos": [
@@ -145891,6 +146089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-60",
       "Artículo 60. El plan de obras."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "cantinas": [
@@ -151733,6 +151937,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-37",
       "Artículo 37. Ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "carpinteria": [
@@ -151849,6 +152059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "caritativas": [
@@ -160355,6 +160571,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "calcularse": [
@@ -162841,6 +163069,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso privativo."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Ocupación de espacios en edificios adminis"
     ]
   ],
   "cadiz": [
@@ -166079,6 +166319,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la prestación de los"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-24",
+      "Artículo 24. Principio general."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación al desarrollo en"
     ]
   ],
   "calificador": [
@@ -166339,6 +166603,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-30",
+      "Artículo 30. Órganos de selección."
     ]
   ],
   "catedraticos": [
@@ -168923,6 +169193,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-103",
       "Artículo 103. Extinción."
+    ],
+    [
+      "BOE-A-2007-3602",
+      "title1",
+      "art-4",
+      "Artículo 4. Integración del transporte de uso general y"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "casados": [
@@ -175551,6 +175833,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-76",
       "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "calificarian": [
@@ -175867,6 +176155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-75",
       "Artículo 75. Registro de Sanciones."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-10",
+      "Artículo 10. Cancelación de las inscripciones."
     ]
   ],
   "cabecera": [
@@ -176861,6 +177155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-19",
       "Artículo 19. Centro de Elaboración y Proceso de Datos p"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "carecera": [
@@ -181071,6 +181371,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Las Administraciones Públicas competentes e"
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de Canarias."
     ]
   ],
   "causada": [
@@ -182871,6 +183183,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title13",
       "art-183",
       "Artículo 183. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
     ]
   ],
   "careciera": [
@@ -189789,6 +190107,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas de apoyo a las comunidades extreme"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
     ]
   ],
   "canjeables": [
@@ -189965,6 +190289,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "cantado": [
@@ -193451,6 +193787,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title4",
+      "art-36",
+      "Artículo 36. De los ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
     ]
   ],
   "captaciones": [
@@ -194549,6 +194903,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-79",
       "Artículo 79. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-47",
+      "Artículo 47. Recursos propios."
     ]
   ],
   "caducadas": [
@@ -197183,6 +197543,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitación y declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "cante": [
@@ -201423,6 +201789,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "carnes": [
@@ -204653,6 +205025,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-49",
       "Artículo 49. Carga y descarga de mercancías."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "calamidades": [
@@ -210935,6 +211313,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "cajetilla": [
@@ -214227,6 +214611,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas de apoyo a las comunidades extreme"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-28",
+      "Artículo 28. Comunidades castellanas y leonesas asentad"
     ]
   ],
   "capacitar": [
@@ -221059,6 +221455,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "catedratica": [
@@ -222089,6 +222491,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "calientes": [
@@ -225357,6 +225765,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los transportes."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "castigo": [
@@ -231735,6 +232155,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-55",
+      "Artículo 55. Retribuciones básicas."
     ]
   ],
   "carpooling": [
@@ -232453,6 +232879,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-41",
       "Artículo 41. Carriles guagua-taxi y de vehículos de alt"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-31",
+      "Artículo 31. Limitaciones a la circulación."
     ]
   ],
   "canalizarse": [
@@ -233065,6 +233497,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-28",
       "Artículo 28. Modificación del título XII del texto refu"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido."
     ]
   ],
   "calzadas": [
@@ -233481,6 +233919,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "carecieren": [
@@ -239837,6 +240287,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Productos artesanos de montaña y caseros."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-15",
+      "Artículo 15. Caracterización de los bienes inmuebles y "
     ]
   ],
   "carabineros": [
@@ -243229,6 +243685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-5",
+      "Artículo 5. La Red de Carreteras del Principado de Astu"
     ]
   ],
   "careciesen": [
@@ -245089,6 +245551,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "cambiados": [
@@ -245217,6 +245685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "cajetin": [
@@ -245509,6 +245983,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "caberle": [
@@ -246783,6 +247269,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-53",
+      "Artículo 53. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "capitalizada": [
@@ -249537,6 +250035,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la asistencia sanitaria de calid"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-47",
+      "Artículo 47. Servicio de farmacia hospitalaria."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-48",
+      "Artículo 48. Servicio de farmacia de complejo hospitala"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-52",
+      "Artículo 52. Depósitos de medicamentos de centros hospi"
     ]
   ],
   "carestia": [
@@ -252445,6 +252961,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-57",
       "Artículo 57. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-2",
+      "Artículo 2. Principio general de protección de los cons"
     ]
   ],
   "capacitada": [
@@ -257919,6 +258441,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo de Seguridad Pública de Euskadi."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "catadores": [
@@ -261145,6 +261673,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "castanas": [
@@ -261281,6 +261821,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "canjeada": [
@@ -262289,6 +262835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title21",
       "art-523",
       "Artículo 523."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "capcioso": [
@@ -263549,6 +264101,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
     ]
   ],
   "capellanes": [
@@ -266481,6 +267045,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-54",
       "Artículo 54. El control de los productos agrarios y ali"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido."
     ]
   ],
   "calostros": [
@@ -268361,6 +268931,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "cabanes": [
@@ -269121,6 +269703,96 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-63",
       "Artículo 63. Tasa por expedición de documentación, info"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto, contenido y competencia sobre la "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-10",
+      "Artículo 10. Titulares catastrales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-12",
+      "Artículo 12. Ficheros y datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación del Registro de la Riqueza Te"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuación de la Administración de la Comun"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuación de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-38",
+      "Artículo 38. Fijación e impugnación del valor individua"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sujetos legitimados para efectuar el acces"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "capitalizaria": [
@@ -272335,6 +273007,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Zonas rurales naturalizadas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "campesinos": [
@@ -274361,6 +275039,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cache": [
@@ -275137,6 +275821,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Programas de formación específica sobre la"
+    ]
+  ],
+  "casp": [
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ]
+  ],
+  "cario": [
+    [
+      "BOE-A-2006-22262",
+      "title5",
+      "art-38",
+      "Artículo 38. La Comisión Técnica de Bibliotecas de las "
+    ]
+  ],
+  "carios": [
+    [
+      "BOE-A-2006-22262",
+      "title5",
+      "art-38",
+      "Artículo 38. La Comisión Técnica de Bibliotecas de las "
     ]
   ]
 };

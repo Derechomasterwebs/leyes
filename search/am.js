@@ -14029,6 +14029,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. Abstención y recusación del mediador famil"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "ampliables": [
@@ -22257,6 +22263,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-130",
       "Artículo 130. Asunción de nuevas competencias."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-20",
+      "Artículo 20. Presencia, actuación profesional e identif"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title8",
+      "art-71",
+      "Artículo 71. Comisión de Farmacia de Extremadura."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "amortizaciones": [
@@ -27179,6 +27209,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-11",
+      "Artículo 11. Prestaciones técnicas."
     ]
   ],
   "amparado": [
@@ -30227,6 +30263,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-62",
       "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-43",
+      "Artículo 43. Inmovilización o retirada de productos o s"
     ]
   ],
   "amojonamiento": [
@@ -30727,6 +30769,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-33",
       "Artículo 33. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-31",
+      "Artículo 31. El deslinde."
     ]
   ],
   "amarres": [
@@ -32777,6 +32825,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-86",
       "Artículo 86. Incorporación por el Departamento competen"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "amateur": [
@@ -36221,6 +36275,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-142",
+      "Artículo 142. Vinculación de la cesión al fin."
     ]
   ],
   "ambulatorio": [
@@ -37075,6 +37135,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-42",
       "Artículo 42. Modalidades."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
     ]
   ],
   "amparar": [
@@ -42807,6 +42873,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen disciplinario de los alumnos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-91",
+      "Artículo 91. Amonestaciones."
     ]
   ],
   "ampliarlas": [
@@ -45465,6 +45537,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos básicos de los consumidores."
     ]
   ],
   "amarilla": [
@@ -50189,6 +50267,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades."
+    ]
+  ],
+  "amas": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ]
 };

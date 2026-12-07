@@ -12215,6 +12215,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-58",
       "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-66",
+      "Artículo 66. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
     ]
   ],
   "riqueza": [
@@ -16123,6 +16135,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-12",
       "Artículo 12. Coeducación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-26",
+      "Artículo 26. Plan Estratégico de Servicios Sociales de "
     ]
   ],
   "ritmos": [
@@ -19347,6 +19365,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-25",
       "Artículo 25. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "rindio": [
@@ -20003,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-195",
       "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "riaza": [

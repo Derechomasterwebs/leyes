@@ -22337,6 +22337,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
     ]
   ],
   "hipotecaria": [
@@ -30049,6 +30055,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-55",
+      "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de la información a suminis"
     ]
   ],
   "hitos": [
@@ -32689,6 +32707,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-22",
       "Artículo 22. Acceso a los documentos públicos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-24",
+      "Artículo 24. Personal estatutario sustituto."
     ]
   ],
   "higienicas": [
@@ -36333,6 +36357,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-21",
       "Artículo 21. Promoción de cultivos energéticos en el ám"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "hidrogeologicas": [
@@ -37969,6 +37999,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-63",
+      "Artículo 63. Liquidación."
     ]
   ],
   "hibridadas": [
@@ -42885,6 +42921,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "hidromorfologicas": [
@@ -46183,6 +46225,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-45",
       "Artículo 45. Zonas de planificación."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "hidronivel": [
@@ -47101,6 +47149,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la denominación de categor"
+    ],
+    [
+      "BOE-A-2007-494",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "hidroalcoholica": [
@@ -49299,6 +49353,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-494",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-494",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "hirio": [
@@ -50193,6 +50259,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-55",
       "Artículo 55. Proyectos de restauración hidrológico-fore"
+    ]
+  ],
+  "hidroeficiencia": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-5",
+      "Artículo 5. Industrias y edificios industriales."
     ]
   ]
 };

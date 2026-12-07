@@ -367,6 +367,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-494",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "odio": [
@@ -1741,6 +1747,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-7",
       "Artículo 7. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "ods": [

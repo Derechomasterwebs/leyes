@@ -7927,6 +7927,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones muy graves."
     ]
   ],
   "usando": [
@@ -8193,6 +8211,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de la información a suminis"
     ]
   ],
   "usufructo": [
@@ -12599,6 +12623,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-62",
+      "Artículo 62. Contenido del acuerdo de autorización de u"
     ]
   ],
   "usual": [
@@ -13003,6 +13033,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-120",
       "Artículo 120. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-115-bis",
+      "Artículo 115 bis. Aplazamiento de pago."
     ]
   ],
   "usura": [
@@ -14249,6 +14285,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-27",
       "Artículo 27. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
     ]
   ],
   "usarlas": [
@@ -15369,6 +15411,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-171",
       "Artículo 171. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-154",
+      "Artículo 154. Infracciones."
     ]
   ],
   "usurpados": [
@@ -15419,6 +15473,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
     ]
   ],
   "usucapion": [
@@ -15643,6 +15703,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-98",
       "Artículo 98. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-35",
+      "Artículo 35. Forma de la afectación."
     ]
   ],
   "usuj": [
@@ -15991,6 +16057,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-22",
       "Artículo 22. Deberes."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las entidades de voluntari"
     ]
   ],
   "ustorio": [

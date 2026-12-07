@@ -17611,6 +17611,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "natividad": [
@@ -23215,6 +23221,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-44",
+      "Artículo 44. Entes legitimados para el acceso a datos p"
     ]
   ],
   "navarro": [
@@ -27841,6 +27859,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-44",
+      "Artículo 44. Ayudas por nacimiento múltiple o adopción "
     ]
   ],
   "naturalmente": [
@@ -28533,6 +28557,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-51",
       "Artículo 51. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-33",
+      "Artículo 33. Aprobación de los resultados estadísticos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-43",
+      "Artículo 43. Destino de los bienes en el caso de reestr"
     ]
   ],
   "narraran": [
@@ -30285,6 +30321,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
     ]
   ],
   "narcotica": [
@@ -30931,6 +30973,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
     ]
   ],
   "navines": [
@@ -32523,6 +32571,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "nava": [
@@ -32655,6 +32709,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-31",
       "Artículo 31. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección especial de los datos perso­nal"
     ]
   ],
   "nabitantes": [
@@ -33003,6 +33063,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-31",
       "Artículo 31. Sensibilización."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "naoh": [

@@ -3145,6 +3145,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Montes protectores y montes con otras figu"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-64",
+      "Artículo 64. Clases de cooperativas."
     ]
   ],
   "clausulas": [
@@ -20301,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. El Sistema Regional de Ciencia, Tecnología"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección especial de los datos perso­nal"
     ]
   ],
   "clave": [
@@ -28619,6 +28631,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-5",
+      "Artículo 5. Industrias y edificios industriales."
     ]
   ],
   "clinicas": [
@@ -34229,6 +34247,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-35",
+      "Artículo 35. El consumo en la sociedad de la informació"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-36",
+      "Artículo 36. Principio de equiparación en la protección"
     ]
   ],
   "clasifica": [
@@ -34801,6 +34831,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. La red de carreteras de titularidad de la C"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-16",
+      "Artículo 16. Criterios de Clasificación."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-17",
+      "Artículo 17. Clasificación por la función desarrollada."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación por el nivel del título exig"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-19",
+      "Artículo 19. Clasificación por el tipo de nombramiento."
     ]
   ],
   "clasifiquen": [
@@ -37267,6 +37321,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-36",
+      "Artículo 36. Principio de equiparación en la protección"
     ]
   ],
   "clinicoestadistica": [
@@ -37555,6 +37615,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "clerigos": [
@@ -38347,6 +38413,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de voluntario."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-19",
+      "Artículo 19. Incorporación de voluntarios y compromiso "
     ]
   ],
   "clausurar": [
@@ -38597,6 +38675,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
     ]
   ],
   "cl2020m": [
@@ -40167,6 +40251,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "clavijo": [
@@ -40889,6 +40979,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-53",
+      "Artículo 53. Depósito forzoso de fondos bibliográficos."
     ]
   ],
   "climate": [

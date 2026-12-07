@@ -12419,6 +12419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "vinculado": [
@@ -15379,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-71",
       "Artículo 71. Funciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ],
   "visualizacion": [
@@ -29257,6 +29269,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. El trabajo para la casa y conceptos asimi­"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "viceversa": [
@@ -51085,6 +51103,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Principios del sistema de selección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-65",
+      "Artículo 65. Otras responsabilidades."
     ]
   ],
   "viviendas": [
@@ -52481,6 +52511,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramo de inserción."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "vicepresidencia": [
@@ -55091,6 +55127,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-43",
       "Artículo 43. Fomento de la competitividad, la calidad y"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-11",
+      "Artículo 11. Información con carácter previo a la adqui"
     ]
   ],
   "viniendo": [
@@ -64629,6 +64677,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Información general del sector público."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-4",
+      "Artículo 4. Equilibrio en la atención al teatro y la da"
     ]
   ],
   "vivas": [
@@ -65509,6 +65563,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "viajes": [
@@ -71603,6 +71681,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "videojuegos": [
@@ -72375,6 +72465,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-78",
       "Artículo 78. Definición."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "videomagneticos": [
@@ -76059,6 +76155,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-26",
       "Artículo 26. Servicio de atención psicológica a hombres"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "viven": [
@@ -82265,6 +82367,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Competencias básicas de las enseñanzas obl"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes específicos de los usuar"
     ]
   ],
   "violentos": [
@@ -83059,6 +83167,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho de admisión."
     ]
   ],
   "virus": [
@@ -85653,6 +85779,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-53",
+      "Artículo 53. Autorizaciones."
     ]
   ],
   "vision": [
@@ -89963,6 +90095,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Verdad."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "viera": [
@@ -92273,6 +92411,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-43",
       "Artículo 43. La liquidación de la germanía. Posibilidad"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
     ]
   ],
   "videollamada": [
@@ -92693,6 +92837,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "vinagre": [
@@ -95465,6 +95615,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "vibraciones": [
@@ -97411,6 +97567,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "virgen": [
@@ -101229,6 +101391,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Realización de los planes."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "vigesimocuarta": [
@@ -103917,6 +104085,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Conceptos de denominación de origen y de in"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-27",
+      "Artículo 27. Denominaciones geográficas de calidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistemas de control."
     ]
   ],
   "vinedos": [
@@ -107323,6 +107503,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso privativo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-57",
+      "Artículo 57. Ocupación de espacios en edificios adminis"
     ]
   ],
   "viceconsejeria": [
@@ -115463,6 +115649,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aumento artificial de la graduación alcohól"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-27",
+      "Artículo 27. Denominaciones geográficas de calidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-31",
+      "Artículo 31. Pliego de condiciones y reglamento de func"
     ]
   ],
   "victorias": [
@@ -122019,6 +122217,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "viciadas": [
@@ -122725,6 +122929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-33",
+      "Artículo 33. Los órganos de gestión."
     ]
   ],
   "violines": [

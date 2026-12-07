@@ -17727,6 +17727,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-57",
       "Artículo 57. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-41",
+      "Artículo 41. Mutación demanial por afectación a otras A"
     ]
   ],
   "afiliados": [
@@ -21419,6 +21425,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-81",
+      "Artículo 81. Prohibiciones de contratar."
     ]
   ],
   "afloren": [
@@ -21855,6 +21867,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-154",
       "Artículo 154. Iniciativa de las administraciones para l"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-36",
+      "Artículo 36. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title6",
+      "art-153",
+      "Artículo 153. Comisión Coordinadora de Edificios Admini"
     ]
   ],
   "afectarlo": [
@@ -22193,6 +22217,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aforamiento": [
@@ -24193,6 +24223,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-41",
       "Artículo 41. Zonas de gran afluencia turística."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "afirmada": [
@@ -27553,6 +27589,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-32",
       "Artículo 32. Instalaciones de control."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes y programas de carreteras del Princi"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación y revisión de los planes autonóm"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de usos."
     ]
   ],
   "afecciones": [
@@ -28953,6 +29007,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-73",
       "Artículo 73. Créditos de compromiso."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "afirmativas": [
@@ -30245,6 +30305,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades recreativas y espectáculos púb"
     ]
   ],
   "afianzar": [
@@ -35821,6 +35887,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-27",
       "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ]
+  ],
+  "afrontaciones": [
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
     ]
   ]
 };

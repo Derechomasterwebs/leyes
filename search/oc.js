@@ -19097,6 +19097,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "octavo": [
@@ -21931,6 +21937,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-28",
       "Artículo 28. Selección."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-38",
+      "Artículo 38. Libre designación."
     ]
   ],
   "ocasionar": [
@@ -28795,6 +28807,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-107",
+      "Artículo 107. Arrendamiento de inmuebles por la Adminis"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-112",
+      "Artículo 112. Resolución anticipada del contrato."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Enajenación mediante adjudicación directa"
     ]
   ],
   "ocde": [
@@ -29271,6 +29307,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ocurrencia": [
@@ -32307,6 +32349,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Miembros no adscritos."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del patronato."
     ]
   ],
   "ocupantes": [
@@ -34715,6 +34763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-27",
       "Artículo 27. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -35657,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-36",
       "Artículo 36. Declaración de emergencias de interés gall"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Ejercicio de la acción popular en dete"
     ]
   ],
   "ocean": [
@@ -42733,6 +42793,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-31",
       "Artículo 31. Talla mínima de peces."
+    ]
+  ],
+  "occidentales": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ]
 };

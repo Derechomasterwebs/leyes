@@ -8983,6 +8983,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "bromo": [
@@ -11111,6 +11117,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "brekky": [

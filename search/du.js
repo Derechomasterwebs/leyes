@@ -3203,6 +3203,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-10",
       "Artículo 10. Objeto."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-27",
+      "Artículo 27. Coordinación y cooperación."
     ]
   ],
   "duplicidad": [
@@ -5363,6 +5375,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-68",
       "Artículo 68. Imposición de sanciones accesorias, correl"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "dudas": [
@@ -12889,6 +12913,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "duplicada": [
@@ -13553,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de las oficinas de farmacia."
     ]
   ],
   "dudar": [
@@ -14171,6 +14207,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "duenos": [
@@ -16361,6 +16409,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. De la mediación familiar y su finalidad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección especial en materia de vivienda"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "duales": [
@@ -16957,6 +17023,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-15",
       "Artículo 15. Nuevas carreteras y variantes."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-15",
+      "Artículo 15. Información pública."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-32",
+      "Artículo 32. La actividad estadística no incluida en el"
     ]
   ],
   "duros": [
@@ -18153,6 +18237,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-97",
       "Artículo 97. Propuestas no decisorias."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "dudosas": [

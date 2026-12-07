@@ -3121,6 +3121,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-21",
       "Artículo 21. Promoción de cultivos energéticos en el ám"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title5",
+      "art-34",
+      "Artículo 34. Inspección del juego y de las apuestas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-83",
+      "Artículo 83. Libertad de asociación."
     ]
   ],
   "gozar": [
@@ -13003,6 +13015,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-14",
       "Artículo 14. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-666",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo General."
     ]
   ],
   "goa": [
@@ -13261,6 +13279,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-40",
       "Artículo 40. Otros residuos no peligrosos generados en "
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "golpearse": [

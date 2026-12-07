@@ -3277,6 +3277,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-3",
+      "Artículo 3. Participación."
     ]
   ],
   "velar": [
@@ -21099,6 +21105,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "veracidad": [
@@ -22867,6 +22879,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-55",
       "Artículo 55. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Empresas de Inserción de la Com"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "velaran": [
@@ -27543,6 +27573,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Cese en un puesto de trabajo provisto por "
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-61",
+      "Artículo 61. Jornada complementaria."
     ]
   ],
   "versar": [
@@ -28181,6 +28217,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-9",
+      "Artículo 9. Establecimiento."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-15",
+      "Artículo 15. Información pública."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-53",
+      "Artículo 53. Autorizaciones."
     ]
   ],
   "vendra": [
@@ -42557,6 +42611,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
     ]
   ],
   "veraz": [
@@ -50295,6 +50355,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title13",
+      "art-86",
+      "Artículo 86. Plan estratégico de actuación en seguridad"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "vencimientos": [
@@ -51403,6 +51481,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-168",
       "Artículo 168. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
     ]
   ],
   "venido": [
@@ -53159,6 +53243,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Potenciación de la investigación sobre la "
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-29",
+      "Artículo 29. De las reclamaciones económico-administrat"
     ]
   ],
   "vendedores": [
@@ -53731,6 +53821,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-22",
       "Artículo 22. Producción y comercialización de productos"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-9",
+      "Artículo 9. Sujetos responsables."
     ]
   ],
   "ventajosa": [
@@ -54357,6 +54453,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-83",
+      "Artículo 83. Procedimientos de contratación."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-118",
+      "Artículo 118. Formas de enajenación."
     ]
   ],
   "venga": [
@@ -64899,6 +65007,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-100",
       "Artículo 100. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-18",
+      "Artículo 18. Compensación de oficio."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-19",
+      "Artículo 19. Extinción de deudas de las entidades de De"
     ]
   ],
   "venzan": [
@@ -65269,6 +65389,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-129",
+      "Artículo 129. Imposibilidad de la venta."
     ]
   ],
   "vegetales": [
@@ -75467,6 +75593,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-148",
       "Artículo 148. Evaluaciones generales de diagnóstico."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title14",
+      "art-91",
+      "Artículo 91. Pactos y acuerdos."
     ]
   ],
   "versado": [
@@ -76341,6 +76473,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones relativas a la movilidad geográfi"
     ]
   ],
   "veintiun": [
@@ -77317,6 +77455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificaciones relativas a los plazos de pr"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-23",
+      "Artículo 23. Personal estatutario eventual."
     ]
   ],
   "vecindario": [
@@ -81669,6 +81813,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "verificando": [
@@ -83225,6 +83381,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-117",
+      "Artículo 117. Trámites previos a la enajenación."
     ]
   ],
   "vegetacion": [
@@ -86315,6 +86477,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "veleros": [
@@ -86489,6 +86657,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-11",
+      "Artículo 11. Información con carácter previo a la adqui"
     ]
   ],
   "verificarlo": [
@@ -87277,6 +87451,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-111",
       "Artículo 111. Guarda voluntaria."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
     ]
   ],
   "vencedora": [
@@ -89007,6 +89187,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "verdes": [
@@ -92529,6 +92715,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-40",
       "Artículo 40. Aseguramiento de la trazabilidad de los pr"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-7",
+      "Artículo 7. Trazabilidad."
     ]
   ],
   "verla": [
@@ -93873,6 +94065,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-66",
       "Artículo 66. Condiciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "venteada": [
@@ -100155,6 +100353,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho de admisión."
     ]
   ],
   "vector": [
@@ -102949,6 +103153,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Autorizaciones para los espectáculos públi"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "verterlas": [
@@ -103143,6 +103353,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-83",
+      "Artículo 83. Procedimientos de contratación."
     ]
   ],
   "veinteavos": [
@@ -104623,6 +104839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "vejar": [

@@ -10393,6 +10393,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "cruces": [
@@ -13863,6 +13875,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-35",
       "Artículo 35. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "creadas": [
@@ -22793,6 +22817,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-5",
+      "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
     ]
   ],
   "creencias": [
@@ -29277,6 +29313,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
     ]
   ],
   "criminales": [
@@ -29797,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-121",
       "Artículo 121."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "cronicidad": [
@@ -30949,6 +30997,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-84",
       "Artículo 84. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-51",
+      "Artículo 51. Régimen jurídico del personal de la Inspec"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-67",
+      "Artículo 67. Realización de las actuaciones inspectoras"
     ]
   ],
   "creaciones": [
@@ -31959,6 +32019,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-21",
       "Artículo 21. Libros de registro."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "creciente": [
@@ -32895,6 +32967,60 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y concepto."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "critica": [
@@ -34245,6 +34371,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-74",
       "Artículo 74. Extensión, policía y custodia forestal."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ],
   "crediticio": [
@@ -34737,6 +34881,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-99",
       "Artículo 99. Otros recursos de atención a la infancia y"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "criaderos": [
@@ -36383,6 +36539,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de la planificación de carret"
     ]
   ],
   "crecimientoyalamejora": [
@@ -37313,6 +37475,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Animación juvenil."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
     ]
   ],
   "criticamente": [
@@ -37853,6 +38021,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
     ]
   ],
   "crece": [
@@ -38241,6 +38415,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
     ]
   ],
   "cruzamientos": [
@@ -39459,6 +39645,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
     ]
   ],
   "cronologica": [
@@ -42075,6 +42267,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación del artículo 169 del texto re"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-26",
+      "Artículo 26. Plan Estratégico de Servicios Sociales de "
     ]
   ],
   "creador": [
@@ -42889,6 +43087,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "cristalizacion": [
@@ -44413,6 +44635,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. La Comisión Asesora."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-62",
+      "Artículo 62. Apercibimiento."
     ]
   ],
   "cromatografico": [
@@ -45989,6 +46217,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cristianas": [
@@ -49383,6 +49617,26 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Consejo Asesor Regional de "
+    ]
+  ],
+  "crecemos": [
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de los Centros de atención i"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-27",
+      "Artículo 27. Centros «Crecemos»."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-48",
+      "Artículo 48. Centros de apoyo a las familias."
     ]
   ]
 };

@@ -12551,6 +12551,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-24",
       "Artículo 24. Resolución."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "niepi": [

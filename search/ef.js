@@ -23365,6 +23365,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-99",
       "Artículo 99. Liquidación."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-25",
+      "Artículo 25. Anuncio de comparecencia para notificación"
     ]
   ],
   "efectuarla": [
@@ -26487,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-81",
+      "Artículo 81. Cooperativas de segundo y ulterior grado. "
     ]
   ],
   "efectuarlas": [
@@ -26669,6 +26681,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-44",
       "Artículo 44. Inspecciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "efectuaron": [
@@ -28683,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-79",
       "Artículo 79. Fraccionamiento de pagos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-31",
+      "Artículo 31. El deslinde."
     ]
   ],
   "efectuaria": [
@@ -29179,6 +29203,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "eft": [

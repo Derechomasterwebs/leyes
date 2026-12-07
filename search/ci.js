@@ -31303,6 +31303,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-27",
       "Artículo 27. Sujetos legitimados."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-42",
+      "Artículo 42. Constitución y duración del mandato."
     ]
   ],
   "circunscripcion": [
@@ -32905,6 +32911,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-36",
       "Artículo 36. La educación en valores."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title6",
+      "art-54",
+      "Artículo 54. Garantía y alcance de la participación cív"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title6",
+      "art-55",
+      "Artículo 55. Formas de participación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-85",
+      "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "cinegeticos": [
@@ -37831,6 +37867,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Hecho imponible."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "citacion": [
@@ -47395,6 +47437,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "cif": [
@@ -48217,6 +48265,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
     ]
   ],
   "circuito": [
@@ -49029,6 +49089,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-39",
       "Artículo 39. Sistema de reclamaciones y retirada de pro"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "circunstanciada": [
@@ -50223,6 +50301,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "cifrada": [
@@ -50441,6 +50525,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-52",
       "Artículo 52. Presupuesto de la mancomunidad."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-13",
+      "Artículo 13. Instrumentos de ordenación: la plantilla o"
     ]
   ],
   "circulo": [
@@ -51713,6 +51803,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-31",
       "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-34",
+      "Artículo 34. Ponencias de Valoración."
     ]
   ],
   "ciclista": [
@@ -53405,6 +53501,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
     ]
   ],
   "cinematicas": [
@@ -54473,6 +54575,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "cisterna": [
@@ -55105,6 +55219,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-35",
       "Artículo 35. Ordenanzas locales reguladoras del servici"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "circularan": [
@@ -56019,6 +56139,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-45",
       "Artículo 45. Deberes en relación con el adecuado uso de"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de reconocimiento."
     ]
   ],
   "cite": [
@@ -56841,6 +56967,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-37",
       "Artículo 37. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
     ]
   ],
   "cictiap": [
@@ -59943,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "circundado": [
@@ -60855,6 +60999,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Cierres definitivos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "ciemat": [
@@ -65115,6 +65277,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-45",
       "Artículo 45. Créditos presupuestarios."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones de las unidades estadísticas."
     ]
   ],
   "circunstancialmente": [
@@ -65659,6 +65827,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-22",
       "Artículo 22. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "circulara": [
@@ -68091,6 +68265,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido de la revisión y evaluación supe"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "cinturon": [
@@ -68467,6 +68647,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cianobacterias": [
@@ -73235,6 +73421,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cisternografia": [
@@ -74221,6 +74413,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ]
+  ],
+  "cillaperlata": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

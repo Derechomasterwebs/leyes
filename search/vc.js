@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["vc"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-27",
+      "Artículo 27. Denominaciones geográficas de calidad."
     ]
   ]
 };

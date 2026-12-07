@@ -727,6 +727,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-35",
       "Artículo 35. Finalidades y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y objetivos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
     ]
   ],
   "lecho": [
@@ -1137,6 +1155,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-35",
       "Artículo 35. Alteración de fondos, márgenes y riberas."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-16",
+      "Artículo 16. Bienes especiales."
     ]
   ],
   "les": [
@@ -16033,6 +16063,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-136",
       "Artículo 136. Integración de los aspectos formales y no"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-5",
+      "Artículo 5. Conciliación de la vida personal, familiar "
     ]
   ],
   "lectiva": [
@@ -21065,6 +21101,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-5",
       "Artículo 5. El director técnico farmacéutico."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "legitimacion": [
@@ -35901,6 +35943,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-82-documentacion-social",
       "Artículo. 82. Documentación social."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "lege": [
@@ -36765,6 +36819,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-55",
       "Artículo 55. Funciones del órgano de intervención."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-72",
+      "Artículo 72. Procedimiento de concesión de las autoriza"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-78",
+      "Artículo 78. Procedimiento de concesión de la homologac"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-95",
+      "Artículo 95. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -38067,6 +38145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-52",
       "Artículo 52. Publicidad discriminatoria."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "leyendas": [
@@ -40343,6 +40427,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Del acto de la inspección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y acreditación del personal i"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-29",
+      "Artículo 29. Actas."
     ]
   ],
   "letrada": [
@@ -41637,6 +41733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-36",
       "Artículo 36. Definición y disposiciones generales."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
     ]
   ],
   "lesa": [
@@ -45509,6 +45611,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-47",
       "Artículo 47. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos sociales."
     ]
   ],
   "legitime": [
@@ -47303,6 +47411,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ],
   "lesionan": [
@@ -49333,6 +49447,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-61",
       "Artículo 61. Reinicio de la actividad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-12",
+      "Artículo 12. Inmovilización de bienes y productos y cie"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-39",
+      "Artículo 39. Procedimiento para la desafectación de los"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-49",
+      "Artículo 49. Recepción de los bienes."
     ]
   ],
   "legatarios": [
@@ -50731,6 +50863,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. La colaboración de las familias."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-15",
+      "Artículo 15. Personal."
     ]
   ],
   "lechos": [
@@ -53201,6 +53339,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-42",
       "Artículo 42. Colaboración de los empleados públicos."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-27",
+      "Artículo 27. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-28",
+      "Artículo 28. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-29",
+      "Artículo 29. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-30",
+      "Artículo 30. Herencias y donaciones."
     ]
   ],
   "lento": [
@@ -57461,6 +57623,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-80",
       "Artículo 80. Objetivos."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-5",
+      "Artículo 5. Atención a otras disciplinas."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "lecto": [
@@ -58119,6 +58299,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-32",
+      "Artículo 32. Funcionamiento."
     ]
   ],
   "lex": [
@@ -58491,6 +58677,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Proyectos de Ordenación de los Centros de O"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-13",
+      "Artículo 13. Otorgamiento o concesión de autorizaciones"
     ]
   ],
   "lejano": [
@@ -59357,6 +59549,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "leyendo": [
@@ -60291,6 +60489,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-59",
       "Artículo 59. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-33",
+      "Artículo 33. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-36",
+      "Artículo 36. Contabilidad."
     ]
   ],
   "levantes": [
@@ -60481,6 +60691,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos de los botiquines."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
     ]
   ],
   "lea": [
@@ -61589,6 +61811,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas de Navarra."
     ]
   ],
   "lema": [
@@ -61947,6 +62175,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "legionella": [
@@ -62155,6 +62395,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "leanse": [
@@ -63699,6 +63945,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-12",
+      "Artículo 12. De los clubes del libro."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
     ]
   ],
   "levantarlos": [
@@ -65959,6 +66217,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido de los Planes de fomento de la le"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-12",
+      "Artículo 12. De los clubes del libro."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-35",
+      "Artículo 35. Apoyo a la formación."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "lector": [
@@ -66111,6 +66393,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-126",
       "Artículo 126. Bibliotecas escolares en los centros públ"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "leishmaniosis": [
@@ -66963,6 +67251,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-70",
       "Artículo 70. Señalización turística."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "leoneses": [
@@ -67157,6 +67451,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
     ]
   ],
   "leonesa": [
@@ -67321,6 +67627,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-29",
+      "Artículo 29. Fomento de la cooperación al desarrollo en"
     ]
   ],
   "lesionare": [
@@ -68605,6 +68929,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Continuidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title8",
+      "art-33",
+      "Artículo 33. Medios financieros."
     ]
   ],
   "legatarias": [
@@ -69839,6 +70169,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-22",
+      "Artículo 22. Los agentes castellanos y leoneses de la c"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-28",
+      "Artículo 28. Comunidades castellanas y leonesas asentad"
     ]
   ],
   "lease": [
@@ -70161,6 +70503,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ]
+  ],
+  "lectorado": [
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
     ]
   ]
 };

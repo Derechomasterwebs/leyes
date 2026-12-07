@@ -25519,6 +25519,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-75",
       "Artículo 75. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-82",
+      "Artículo 82. Grupo cooperativo."
     ]
   ],
   "ejercerlos": [
@@ -25833,6 +25839,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-83",
       "Artículo 83. Principios de actuación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-31",
+      "Artículo 31. Campañas de información."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-44",
+      "Artículo 44. Principio general."
     ]
   ],
   "ejercerla": [
@@ -32463,6 +32481,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-20",
       "Artículo 20. Ejecutoriedad."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-21",
+      "Artículo 21. Valor de los bienes inmuebles inscritos en"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-36",
+      "Artículo 36. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
     ]
   ],
   "ejecutan": [
@@ -43137,6 +43179,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones genéricas."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-13",
+      "Artículo 13. Excedencia."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-14",
+      "Artículo 14. Reducción de jornada."
     ]
   ],
   "ejercerlo": [
@@ -44361,6 +44415,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-13",
+      "Artículo 13. Ejercicio de los derechos de socio en empr"
     ]
   ],
   "ejemplaridad": [
@@ -46451,6 +46511,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-44",
       "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-67",
+      "Artículo 67. Cooperativas de trabajo asociado."
     ]
   ],
   "ejercitasen": [
@@ -47219,6 +47285,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-175",
       "Artículo 175. Reparación e indemnización de daños y per"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-156",
+      "Artículo 156. Reparación de daños."
     ]
   ],
   "ejecutaba": [
@@ -49245,6 +49317,60 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los artistas, in"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones técnicas y de seguridad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-17",
+      "Artículo 17. Publicidad de los espectáculos públicos y "
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-26",
+      "Artículo 26. Obligaciones de los ejecutantes."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "ejecutorio": [
@@ -49963,6 +50089,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-83",
       "Artículo 83. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "ejecutores": [
@@ -50151,6 +50283,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-32",
       "Artículo 32. Profesionales de las políticas de juventud"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-11",
+      "Artículo 11. Concepto de voluntario."
     ]
   ],
   "ejerciere": [
@@ -53487,6 +53625,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-106",
       "Artículo 106. Ejercicio de la tutela."
+    ],
+    [
+      "BOE-A-2007-494",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "ejercitaron": [

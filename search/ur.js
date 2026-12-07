@@ -13659,6 +13659,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-22",
+      "Artículo 22. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "urbanas": [
@@ -19329,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "urgentemente": [
@@ -20227,6 +20245,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "urgel": [
@@ -21549,6 +21573,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
     ]
   ],
   "ureter": [

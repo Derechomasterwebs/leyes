@@ -14127,6 +14127,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-82",
+      "Artículo 82. Grupo cooperativo."
     ]
   ],
   "formulados": [
@@ -28211,6 +28217,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-49",
+      "Artículo 49. Colección local de las bibliotecas pública"
     ]
   ],
   "formados": [
@@ -46981,6 +46999,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-36",
+      "Artículo 36. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones de las unidades estadísticas."
     ]
   ],
   "formadas": [
@@ -55829,6 +55865,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Igualdad de derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "forense": [
@@ -64229,6 +64271,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-17",
       "Artículo 17. Ámbito de la enseñanza universitaria."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "fortuitas": [
@@ -66841,6 +66889,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-74",
       "Artículo 74. Inspección."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de modificación de datos del"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "forzoso": [
@@ -72317,6 +72383,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-22",
       "Artículo 22. Cierres temporales."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-70",
+      "Artículo 70. Excedencia forzosa."
     ]
   ],
   "formalizando": [
@@ -72439,6 +72511,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-28",
       "Artículo 28. Educación para la paz y la convivencia."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-12",
+      "Artículo 12. Ficheros y datos personales."
     ]
   ],
   "formentera": [
@@ -75003,6 +75081,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Modificación de la Tasa 23 por inscripción"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "fortalecimiento": [
@@ -76611,6 +76695,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-34",
       "Artículo 34. Escuela Regional de Animación y Tiempo Lib"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-25",
+      "Artículo 25. Participación de las universidades y otras"
     ]
   ],
   "fotogrametria": [
@@ -83927,6 +84017,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "forzosamente": [
@@ -85083,6 +85185,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ],
   "fotos": [
@@ -85221,6 +85329,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-41",
       "Artículo 41. Formalización."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-27",
+      "Artículo 27. Requisitos de participación."
     ]
   ],
   "fonprode": [
@@ -87173,6 +87287,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas de apoyo a las comunidades extreme"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
     ]
   ],
   "forros": [
@@ -88225,6 +88345,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -88915,6 +89041,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-38",
+      "Artículo 38. Aprobación y presentación de las cuentas."
     ]
   ],
   "foliacion": [
@@ -89039,6 +89171,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
     ]
   ],
   "fotogramas": [
@@ -92301,6 +92439,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Patrimonio cultural histórico y artístico d"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "folin": [
@@ -93089,6 +93233,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-25",
       "Artículo 25. Libro Oficial de Movimientos."
+    ]
+  ],
+  "fotogrametrica": [
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ]
 };

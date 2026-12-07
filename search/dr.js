@@ -1181,6 +1181,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
     ]
   ],
   "drenaje": [
@@ -1951,6 +1957,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-11",
       "Artículo 11. Características fotométricas de los pavime"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "dragados": [
@@ -2629,6 +2653,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-89",
       "Artículo 89. Denominación de los centros."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
     ]
   ],
   "drenajes": [
@@ -4063,6 +4099,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
     ]
   ],
   "droga": [
@@ -4725,6 +4767,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación de riesgo o ex"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "dragonera": [
@@ -5309,6 +5363,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ]
+  ],
+  "drogadas": [
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ]
 };

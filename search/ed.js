@@ -3309,6 +3309,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones del Consejo Asesor del Li"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "educacion": [
@@ -13729,6 +13741,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-15",
       "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
     ]
   ],
   "editorial": [
@@ -14541,6 +14565,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-26",
       "Artículo 26. Título habilitante."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-17",
+      "Artículo 17. Participación de la Xunta de Galicia en fe"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-19",
+      "Artículo 19. Creación de la Cámara del Libro de Galicia"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones del Consejo Asesor del Li"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-25",
+      "Artículo 25. Prestaciones y servicios."
     ]
   ],
   "editor": [
@@ -14813,6 +14897,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-58",
+      "Artículo 58. Clasificación de las infracciones."
     ]
   ],
   "edulcorantes": [
@@ -16313,6 +16409,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Calificación de las Actividades Feriales Of"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "edictal": [
@@ -17549,6 +17669,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
     ]
   ],
   "editoriales": [
@@ -17845,6 +17989,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección, mandato e incompatibilidades de "
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-16",
+      "Artículo 16. Cooperación en la edición."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "editara": [
@@ -18021,6 +18183,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-23",
       "Artículo 23. Boletín informativo municipal."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-36",
+      "Artículo 36. Difusión."
     ]
   ],
   "editaran": [
@@ -19469,6 +19637,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "edificatorio": [
@@ -19771,6 +19945,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación de la Ley 9/2001, de 17 de ju"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "editado": [
@@ -19851,6 +20031,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-19",
+      "Artículo 19. Creación de la Cámara del Libro de Galicia"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-27",
+      "Artículo 27. Finalidad del depósito legal."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "edafologicas": [
@@ -20179,6 +20395,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "educador": [
@@ -20957,6 +21203,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-27",
       "Artículo 27. Fines de las asociaciones de madres y padr"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-45",
+      "Artículo 45. Actuaciones y programas."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones relativas a la educación en el oc"
     ]
   ],
   "ede": [
@@ -21995,6 +22253,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
     ]
   ],
   "editarse": [
@@ -23251,6 +23521,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-95",
       "Artículo 95. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-102",
+      "Artículo 102. Adquisición de edificios en construcción."
     ]
   ],
   "edifico": [
@@ -25831,6 +26107,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-32",
       "Artículo 32. Bibliotecas de los centros públicos de ens"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-10",
+      "Artículo 10. Las bibliotecas de centros de enseñanza no"
     ]
   ],
   "edipsa": [
@@ -26443,6 +26725,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-177",
       "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes específicos de los usuar"
     ]
   ],
   "educacionales": [
@@ -26481,6 +26769,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-53",
       "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-7",
+      "Artículo 7. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-64",
+      "Artículo 64. Clases de cooperativas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-76",
+      "Artículo 76. Cooperativas educacionales."
     ]
   ],
   "edificatorios": [

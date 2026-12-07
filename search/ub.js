@@ -4401,6 +4401,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "ubicaciones": [
@@ -4937,6 +4943,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-11",
       "Artículo 11. Las fuentes de energía renovables y la pla"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-70",
+      "Artículo 70. Clases de autorizaciones administrativas."
     ]
   ],
   "ubiquen": [
@@ -6705,6 +6717,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-85",
       "Artículo 85. Órgano ambiental y órgano sustantivo."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-25",
+      "Artículo 25. Acceso y uso de los servicios de biblio­te"
     ]
   ],
   "ubicada": [
@@ -9259,6 +9277,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-55",
       "Artículo 55. Asistencia especializada."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-79",
+      "Artículo 79. Cooperativas mixtas."
     ]
   ],
   "ubicar": [
@@ -9855,6 +9879,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "ubicara": [

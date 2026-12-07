@@ -32755,6 +32755,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-51",
+      "Artículo 51. Alteración de la funcionalidad y cambio de"
     ]
   ],
   "transcurrido": [
@@ -42817,6 +42823,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "tripartito": [
@@ -47631,6 +47643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title4",
+      "art-34",
+      "Artículo 34. De la comunidad autónoma de las Illes Bale"
     ]
   ],
   "tratamiento": [
@@ -74349,6 +74367,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-24",
+      "Artículo 24. Distancia y ubicación."
     ]
   ],
   "tradicion": [
@@ -77171,6 +77201,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-53",
       "Artículo 53. Descripción de sanciones."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-10",
+      "Artículo 10. Capital social."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones por infracciones del artículo 61"
     ]
   ],
   "transmisiones": [
@@ -81117,6 +81159,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Indemnizaciones en la lucha obligatoria."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-76",
+      "Artículo 76. Infracciones en materia de protección a la"
     ]
   ],
   "trabajan": [
@@ -82711,6 +82759,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-20",
       "Artículo 20. Eficacia."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-79",
+      "Artículo 79. Infracciones en materia de normalización, "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-87",
+      "Artículo 87. Restitución de la situación alterada por l"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-18",
+      "Artículo 18. Tracto sucesivo."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-64",
+      "Artículo 64. Prescripción."
     ]
   ],
   "tramitaran": [
@@ -85149,6 +85227,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "trabajarse": [
@@ -86307,6 +86391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Coordinación de servicios urbanos e interu"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
     ]
   ],
   "transcripcion": [
@@ -87751,6 +87841,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "transmitidos": [
@@ -91691,6 +91787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-60",
       "Artículo 60. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-14",
+      "Artículo 14. Causa especial de disolución."
     ]
   ],
   "transformarse": [
@@ -92221,6 +92323,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-59",
+      "Artículo 59. Transformación."
     ]
   ],
   "transformaciones": [
@@ -93533,6 +93641,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-95",
       "Artículo 95. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-13",
+      "Artículo 13. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-59",
+      "Artículo 59. Transformación."
     ]
   ],
   "trienal": [
@@ -98535,6 +98655,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-37",
       "Artículo 37. Registro de Industrias Agroalimentarias."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-48",
+      "Artículo 48. Las especialidades tradicionales garantiza"
     ]
   ],
   "transfiera": [
@@ -99125,6 +99257,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-42",
       "Artículo 42. Fondo de mejoras."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de ley."
     ]
   ],
   "tradicional": [
@@ -101423,6 +101561,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas para fomentar el aprovechamiento c"
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-13",
+      "Artículo 13. Recursos económicos."
     ]
   ],
   "transitorias": [
@@ -107499,6 +107643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
     ]
   ],
   "tributarios": [
@@ -111899,6 +112049,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-17",
+      "Artículo 17. Embargo de bienes o derechos de reducido v"
     ]
   ],
   "trimestral": [
@@ -125237,6 +125393,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Suspensión y ejecución de intervenciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
     ]
   ],
   "trazado": [
@@ -126615,6 +126777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-61",
       "Artículo 61. Responsabilidad."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-20",
+      "Artículo 20. Transacción y sometimiento a arbitraje."
     ]
   ],
   "traspasa": [
@@ -126713,6 +126881,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-103",
       "Artículo 103. Escisión parcial."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title7",
+      "art-14",
+      "Artículo 14. Instalaciones destinadas a actividades de "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title8",
+      "art-15",
+      "Artículo 15. Centros y servicios de información joven c"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title15",
+      "art-25",
+      "Artículo 25. Bienes inmuebles cuya titularidad se trasp"
     ]
   ],
   "transmitente": [
@@ -128451,6 +128637,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-70",
       "Artículo 70. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "tributacion": [
@@ -130153,6 +130345,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-76-bis",
       "Artículo 76 bis. Transporte escolar o de menores."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "transformados": [
@@ -132197,6 +132395,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
     ]
   ],
   "transeuntes": [
@@ -132669,6 +132879,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-27",
       "Artículo 27. Aprobación final."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
     ]
   ],
   "transitarios": [
@@ -133243,6 +133471,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "tratantes": [
@@ -133625,6 +133859,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-54",
       "Artículo 54. Adscripción."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title7",
+      "art-14",
+      "Artículo 14. Instalaciones destinadas a actividades de "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title14",
+      "art-24",
+      "Artículo 24. Medios personales adscritos a los servicio"
     ]
   ],
   "trofeos": [
@@ -135565,6 +135811,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-22",
       "Artículo 22. Infraestructuras ferroviarias. Integración"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "trayectos": [
@@ -136925,6 +137177,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-43",
+      "Artículo 43. Escisión."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-28",
+      "Artículo 28. Transmisión de las oficinas de farmacia."
     ]
   ],
   "trapos": [
@@ -141513,6 +141777,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Transferencias documentales."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title7",
+      "art-14",
+      "Artículo 14. Instalaciones destinadas a actividades de "
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title8",
+      "art-15",
+      "Artículo 15. Centros y servicios de información joven c"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title14",
+      "art-24",
+      "Artículo 24. Medios personales adscritos a los servicio"
     ]
   ],
   "traspasado": [
@@ -144173,6 +144455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Concursos de pesca."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-34",
+      "Artículo 34. Ponencias de Valoración."
     ]
   ],
   "transitos": [
@@ -147167,6 +147455,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-65",
       "Artículo 65. Inscripción registral."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-9",
+      "Artículo 9. Efectos de la inscripción registral."
     ]
   ],
   "trabajada": [
@@ -147961,6 +148255,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-56",
       "Artículo 56. Sanidad y salud pública."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "traspasada": [
@@ -149931,6 +150231,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "trienios": [
@@ -151423,6 +151729,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-31",
+      "Artículo 31. Alcance del régimen sancionador en materia"
     ]
   ],
   "trienio": [
@@ -151989,6 +152301,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-55",
+      "Artículo 55. Retribuciones básicas."
     ]
   ],
   "transcurrida": [
@@ -153039,6 +153357,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-12",
+      "Artículo 12. Autorización."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y acreditación del personal i"
     ]
   ],
   "trebep": [
@@ -155465,6 +155795,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-51",
       "Artículo 51. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-86",
+      "Artículo 86. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
     ]
   ],
   "trasladarlas": [
@@ -160463,6 +160811,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Gestión de los servicios por las sociedades"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-132",
+      "Artículo 132. Procedimiento de enajenación."
     ]
   ],
   "traspasen": [
@@ -160609,6 +160969,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-15",
       "Artículo 15. Valoración de los servicios traspasados."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-45",
+      "Artículo 45. Consejo interadministrativo de servicios s"
+    ],
+    [
+      "BOE-A-2007-666",
+      "title3",
+      "art-16",
+      "Artículo 16. Recursos."
     ]
   ],
   "transcurrieran": [
@@ -162043,6 +162421,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-53",
       "Artículo 53. Extinción de los contratos."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "tributara": [
@@ -166931,6 +167315,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-23",
       "Artículo 23. Procedimiento de reconocimiento de las beb"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-30",
+      "Artículo 30. Solicitud de reconocimiento."
     ]
   ],
   "trashumante": [
@@ -168123,6 +168513,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-37",
       "Artículo 37. Conservación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "tranquilo": [
@@ -169227,6 +169623,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "troquelado": [
@@ -169733,6 +170135,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-17",
+      "Artículo 17. Embargo de bienes o derechos de reducido v"
     ]
   ],
   "transcurren": [
@@ -172933,6 +173341,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-97",
       "Artículo 97. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
     ]
   ],
   "transpone": [
@@ -174781,6 +175195,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "tranvia": [
@@ -174945,6 +175371,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
     ]
   ],
   "transportan": [
@@ -175223,6 +175655,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-53",
       "Artículo 53. Adopción de medidas cautelares y preventiv"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-19",
+      "Artículo 19. Supuestos de adopción."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-20",
+      "Artículo 20. Tipos de medidas cautelares."
     ]
   ],
   "transbordando": [
@@ -180871,6 +181315,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-33",
+      "Artículo 33. Control de ediciones."
     ]
   ],
   "transaccional": [
@@ -181523,6 +181973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Actas de inspección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-69",
+      "Artículo 69. Toma de muestras."
     ]
   ],
   "transmitiera": [
@@ -185363,6 +185819,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-83",
       "Artículo 83. Guarda temporal en casos de estancias temp"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
     ]
   ],
   "traducidos": [
@@ -185521,6 +185983,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
     ]
   ],
   "transcurriese": [
@@ -188743,6 +189211,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-30",
       "Artículo 30. Agentes del Sistema Andaluz del Conocimien"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title2",
+      "art-2",
+      "Artículo 2. Competencias en materia de juventud y ocio "
     ]
   ],
   "transformara": [
@@ -189225,6 +189699,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-109",
       "Artículo 109. Normas generales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-115",
+      "Artículo 115. Negocios jurídicos de enajenación."
     ]
   ],
   "transparencias": [
@@ -189433,6 +189913,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Conceptos generales."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "transfusion": [
@@ -190835,6 +191321,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-9",
       "Artículo 9. Determinaciones mínimas de los instrumentos"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
     ]
   ],
   "tranviaria": [
@@ -192687,6 +193191,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Autorizaciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre administraciones públic"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-50",
+      "Artículo 50. Definición de tramo urbano y régimen aplic"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title9",
+      "art-67",
+      "Artículo 67. Cesión de carreteras a los Concejos."
     ]
   ],
   "tractor": [
@@ -195791,6 +196313,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-70",
       "Artículo 70. Sanciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-80",
+      "Artículo 80. Sanciones."
     ]
   ],
   "trla": [
@@ -203087,6 +203615,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Consejo LGTBI de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones del Consejo Asesor del Li"
     ]
   ],
   "trianuales": [
@@ -204685,6 +205219,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "trapaga": [
@@ -205413,6 +205953,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas especiales para sistemas ferroviari"
     ]
   ],
   "tranviarios": [
@@ -205463,6 +206009,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Transporte ferroviario y tranviario."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-23",
+      "Artículo 23. Normas especiales para sistemas ferroviari"
     ]
   ],
   "tranviarias": [
@@ -207471,6 +208029,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "traductoras": [
@@ -207479,6 +208043,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-10",
       "Artículo 10. Carácter presencial."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
     ]
   ],
   "trlotup": [
@@ -209637,6 +210207,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. La persona titular de la consellería compe"
+    ]
+  ],
+  "traductora": [
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-15",
+      "Artículo 15. Ayudas a la promoción del sector del libro"
+    ]
+  ],
+  "transformase": [
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ]
+  ],
+  "trasmitirlos": [
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-50",
+      "Artículo 50. Supuestos de incorporación."
     ]
   ]
 };

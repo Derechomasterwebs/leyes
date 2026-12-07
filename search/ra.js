@@ -715,6 +715,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-10",
       "Artículo 10. Funciones del Sistema de información en sa"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
     ]
   ],
   "razon": [
@@ -14207,6 +14213,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Contenido."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de información."
     ]
   ],
   "racionalizacion": [
@@ -20383,6 +20395,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-108",
       "Artículo 108. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-44",
+      "Artículo 44. Causas y formas de extinción."
     ]
   ],
   "ratificar": [
@@ -21189,6 +21207,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-28",
       "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-47",
+      "Artículo 47. Funciones en relación con la modificación,"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-83",
+      "Artículo 83. Medidas Cautelares."
     ]
   ],
   "rastrojeras": [
@@ -26531,6 +26561,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-27",
       "Artículo 27. Inspección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-12",
+      "Artículo 12. Inmovilización de bienes y productos y cie"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title5",
+      "art-34",
+      "Artículo 34. Inspección del juego y de las apuestas."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
     ]
   ],
   "ratifican": [
@@ -29281,6 +29329,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-126",
       "Artículo 126. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-72",
+      "Artículo 72. Cooperativas de enseñanza."
     ]
   ],
   "razonadamente": [
@@ -31531,6 +31597,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Fomento del ahorro y aumento del rendimien"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-31",
+      "Artículo 31. Programas de los Servicios Sociales de bas"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-32",
+      "Artículo 32. Centros de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-41",
+      "Artículo 41. Zonas Básicas de servicios sociales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-62",
+      "Artículo 62. Carácter de la intervención de los profesi"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "rangos": [
@@ -34927,6 +35023,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Estacionamientos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-48",
+      "Artículo 48. Pasos inferiores."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "razonamiento": [
@@ -39993,6 +40107,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Adscripción y domicilio."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
     ]
   ],
   "radiotelevision": [
@@ -41323,6 +41443,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-38",
+      "Artículo 38. Aplicación del derecho público aragonés."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-43",
+      "Artículo 43. Inmovilización o retirada de productos o s"
     ]
   ],
   "radicara": [
@@ -41637,6 +41769,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title2",
+      "art-5",
+      "Artículo 5. Sede."
     ]
   ],
   "radioelectrico": [
@@ -44687,6 +44825,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-29",
       "Artículo 29. Racionalización del uso de los medios de d"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-135",
+      "Artículo 135. Permuta por inmuebles futuros."
     ]
   ],
   "ratificando": [
@@ -45859,6 +46003,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-95",
       "Artículo 95. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-95",
+      "Artículo 95. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-41",
+      "Artículo 41. Interventores de cuentas."
     ]
   ],
   "razone": [
@@ -49619,6 +49775,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-7",
+      "Artículo 7. Concepto de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de protección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "railes": [
@@ -49857,6 +50031,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
     ]
   ],
   "rampas": [
@@ -50835,6 +51015,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de emprendedor."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-5",
+      "Artículo 5. Domicilio."
     ]
   ],
   "rafagas": [
@@ -51313,6 +51499,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-42",
       "Artículo 42. Proyectos sometidos a evaluación ambiental"
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "racista": [
@@ -52263,6 +52455,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title15",
+      "art-25",
+      "Artículo 25. Bienes inmuebles cuya titularidad se trasp"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-34",
+      "Artículo 34. Ponencias de Valoración."
     ]
   ],
   "radioavisos": [
@@ -54323,6 +54527,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
     ]
   ],
   "racionados": [
@@ -58993,6 +59203,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-28",
       "Artículo 28. Servicios a los miembros de las comunidade"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
     ]
   ],
   "raciones": [
@@ -59571,6 +59787,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35",
       "Artículo 35. Inventario de Árboles y Ejemplares Singula"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "radicase": [
@@ -61583,6 +61805,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Radiofármacos de aplicación veterinaria."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-48",
+      "Artículo 48. Servicio de farmacia de complejo hospitala"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-49",
+      "Artículo 49. Farmacéutico especialista responsable."
     ]
   ],
   "radiofarmaco": [
@@ -61827,6 +62061,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-46",
+      "Artículo 46. Atención farmacéutica en centros y complej"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-48",
+      "Artículo 48. Servicio de farmacia de complejo hospitala"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-49",
+      "Artículo 49. Farmacéutico especialista responsable."
     ]
   ],
   "rancio": [
@@ -65761,6 +66019,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-18",
+      "Artículo 18. Apoyo a redes e iniciativas del denominado"
     ]
   ],
   "rabino": [
@@ -67571,6 +67835,20 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-20",
       "Artículo 20. Radiofármacos de aplicación veterinaria."
+    ]
+  ],
+  "racionalizado": [
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes específicos de los usuar"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ]
 };

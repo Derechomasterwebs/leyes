@@ -29459,6 +29459,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-48",
       "Artículo 48. Modificación del artículo 15 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title13",
+      "art-86",
+      "Artículo 86. Plan estratégico de actuación en seguridad"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento para la Transmisión."
     ]
   ],
   "autos": [
@@ -36623,6 +36635,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-56",
       "Artículo 56. Sistema Riojano de Información de Servicio"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del consejero competente en ma"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "aulas": [
@@ -41117,6 +41141,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-24",
+      "Artículo 24. Personal estatutario sustituto."
     ]
   ],
   "ausentarse": [
@@ -41605,6 +41635,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-100",
       "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-67",
+      "Artículo 67. Permisos por razón de violencia de género."
     ]
   ],
   "automatizados": [
@@ -49543,6 +49579,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autentican": [
@@ -52805,6 +52847,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-64",
       "Artículo 64. Capital social."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-13",
+      "Artículo 13. Dotación de la fundación."
     ]
   ],
   "auditados": [
@@ -55627,6 +55675,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-84",
       "Artículo 84. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-12",
+      "Artículo 12. Auditorías de cuentas."
     ]
   ],
   "automoviles": [
@@ -57245,6 +57299,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-26",
+      "Artículo 26. Canon por el uso del dominio público."
     ]
   ],
   "auditores": [
@@ -61931,6 +61991,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "audio": [
@@ -62197,6 +62263,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-62",
       "Artículo 62. Medios audiovisuales."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-25",
+      "Artículo 25. Prestaciones y servicios."
     ]
   ],
   "autoliquidaciones": [
@@ -64201,6 +64273,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Consumo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ],
   "autorizarla": [
@@ -64415,6 +64493,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "autenticada": [
@@ -64681,6 +64765,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-76",
       "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento."
     ]
   ],
   "autorizase": [
@@ -66163,6 +66253,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-116",
       "Artículo 116. Documentación soporte."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "ausentado": [
@@ -69293,6 +69389,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-16",
+      "Artículo 16. Farmacéutico sustituto."
     ]
   ],
   "autorizare": [
@@ -69873,6 +69981,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title6",
+      "art-149",
+      "Artículo 149. Principios de la gestión de los edificios"
     ]
   ],
   "autoctona": [
@@ -75335,6 +75455,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-10-2",
       "Artículo 10. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-15",
+      "Artículo 15. Ámbito temporal del deber de secreto estad"
     ]
   ],
   "autocartera": [
@@ -76095,6 +76221,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-96",
       "Artículo 96. Causas de disolución."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-27",
+      "Artículo 27. Fomento de la información."
     ]
   ],
   "auna": [
@@ -76353,6 +76485,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-122",
       "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-96",
+      "Artículo 96. Concurso de infracciones."
     ]
   ],
   "aumenta": [
@@ -80247,6 +80385,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-36",
+      "Artículo 36. Impugnación de los acuerdos sociales."
     ]
   ],
   "autoproductores": [
@@ -84535,6 +84685,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-36",
       "Artículo 36. Autocontratación."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-35",
+      "Artículo 35. Autocontratación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-40",
+      "Artículo 40. Autocontratación."
     ]
   ],
   "autorregula": [
@@ -85331,6 +85493,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-50",
       "Artículo 50. Elección."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-23",
+      "Artículo 23. Las organizaciones no gubernamentales de d"
     ]
   ],
   "autoctonos": [
@@ -85819,6 +85987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "automocion": [
@@ -86067,6 +86241,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "autoinmunes": [
@@ -87379,6 +87559,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-92",
       "Artículo 92. Moción de censura."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-17",
+      "Artículo 17. Registro de Cooperativas de Navarra."
     ]
   ],
   "autoliquidado": [
@@ -90091,6 +90277,60 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación del Impacto Ambiental."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "autopromocion": [
@@ -90873,6 +91113,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "auricular": [
@@ -91257,6 +91503,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación del Impacto Ambiental."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "autopista": [
@@ -91397,6 +91655,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-12",
+      "Artículo 12. Evaluación del Impacto Ambiental."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "audiciones": [
@@ -91441,6 +91711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-40",
       "Artículo 40. Espacios destinados a reuniones, espectácu"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autodeterminacion": [
@@ -92373,6 +92649,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Ampliación del equipamiento de uso deportiv"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-54",
+      "Artículo 54. Condiciones específicas para la autorizaci"
     ]
   ],
   "autonomias": [
@@ -93497,6 +93779,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-35",
+      "Artículo 35. Aparcamientos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-42",
+      "Artículo 42. Movimientos de tierras y explanaciones, de"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "autentificacion": [
@@ -94329,6 +94641,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "automedicacion": [
@@ -96609,6 +96939,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-128",
       "Artículo 128. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-79",
+      "Artículo 79. Cooperativas mixtas."
     ]
   ],
   "autorreactivas": [
@@ -96985,6 +97321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-21",
       "Artículo 21. Funciones del Alto Consejo Consultivo en I"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "autoservicio": [
@@ -99607,6 +99949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-117",
       "Artículo 117. Medidas contra deudores."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-29",
+      "Artículo 29. De los asociados."
     ]
   ],
   "autoevaluarse": [
@@ -100495,6 +100843,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Formación permanente del profesorado."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "autorenovacion": [
@@ -101967,6 +102321,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ]
+  ],
+  "audiometrica": [
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "autoorganizativas": [
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-63",
+      "Artículo 63. Servicios de Inspección de Consumo."
     ]
   ]
 };

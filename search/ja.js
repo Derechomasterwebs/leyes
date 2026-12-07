@@ -3799,6 +3799,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-unico-integracion-del-consorcio-aragones-sanitario-",
       "Artículo único. Integración del Consorcio Aragonés Sani"
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "jaume": [
@@ -4035,6 +4041,22 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ]
+  ],
+  "jasa": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ]
+  ],
+  "jacetania": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ]
 };

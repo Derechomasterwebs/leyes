@@ -10469,6 +10469,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-116",
       "Artículo 116. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "lograrlos": [
@@ -12065,6 +12071,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-18",
       "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "localizarse": [
@@ -13553,6 +13565,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones de pescar por razón del luga"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "localizadas": [
@@ -14035,6 +14053,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-81",
       "Artículo 81. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-21",
+      "Artículo 21. Horario de atención al público."
     ]
   ],
   "logra": [
@@ -15141,6 +15165,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "loterias": [
@@ -15809,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
     ]
   ],
   "logopedas": [
@@ -17821,6 +17857,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-47",
       "Artículo 47. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "longitudinal": [
@@ -18201,6 +18249,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "logros": [
@@ -18611,6 +18665,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Limitaciones."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title2",
+      "art-11",
+      "Artículo 11. El Consejo Asesor en materia de Ahorro y C"
     ]
   ],
   "locomocion": [
@@ -18865,6 +18925,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-14",
       "Artículo 14. Retribuciones."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-16",
+      "Artículo 16. Gastos del patronato y gratuidad de los ca"
     ]
   ],
   "localizado": [
@@ -20891,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-151",
       "Artículo 151. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "lodos": [
@@ -25393,6 +25465,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-25",
+      "Artículo 25. Salas de bingo."
     ]
   ],
   "locuciones": [

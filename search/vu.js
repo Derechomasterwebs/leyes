@@ -9089,6 +9089,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-60",
+      "Artículo 60. Clasificación de las sanciones."
     ]
   ],
   "vulneradas": [
@@ -9809,6 +9815,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen de suspensión y nulidad."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen de suspensión y nulidad."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "vuelvan": [
@@ -12057,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-58",
+      "Artículo 58. Clasificación de las infracciones."
     ]
   ],
   "vuelto": [

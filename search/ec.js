@@ -7351,6 +7351,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "ecosistemas": [
@@ -14217,6 +14223,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-13",
       "Artículo 13. Coeficientes horizontales de aportación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-23",
+      "Artículo 23. Módulos poblacionales."
     ]
   ],
   "ecofin": [
@@ -18049,6 +18061,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-3-3",
       "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "economizador": [

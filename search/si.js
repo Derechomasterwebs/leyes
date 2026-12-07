@@ -17519,6 +17519,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "simulacion": [
@@ -35317,6 +35323,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-57",
+      "Artículo 57. Consejo Aragonés de Consumo."
     ]
   ],
   "similar": [
@@ -36803,6 +36815,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias de las Administraciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-36",
+      "Artículo 36. Principio de equiparación en la protección"
     ]
   ],
   "sindicato": [
@@ -37857,6 +37875,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-62",
       "Artículo 62. Derecho de sindicación."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos colectivos."
     ]
   ],
   "sigilo": [
@@ -42393,6 +42417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-666",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
     ]
   ],
   "significativas": [
@@ -45473,6 +45503,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "siendole": [
@@ -45997,6 +46033,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-16",
       "Artículo 16. Deber de sigilo."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title4",
+      "art-14",
+      "Artículo 14. De la relación de puestos de trabajo."
     ]
   ],
   "similares": [
@@ -48673,6 +48715,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-64",
       "Artículo 64. Disposiciones específicas sobre el transpo"
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Patronato."
     ]
   ],
   "situa": [
@@ -49071,6 +49119,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-37",
+      "Artículo 37. Empresarios y profesionales de la sociedad"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "singularidad": [
@@ -60639,6 +60705,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "simplificados": [
@@ -64899,6 +64971,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "significativamente": [
@@ -72237,6 +72321,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "siembra": [
@@ -72959,6 +73055,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-26",
       "Artículo 26. Límites máximos de residuos."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "sillas": [
@@ -76359,6 +76461,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-39",
       "Artículo 39. Situaciones especiales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37",
+      "Artículo 37. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "sirvieren": [
@@ -77917,6 +78055,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
     ]
   ],
   "situen": [
@@ -78633,6 +78777,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Planificación y reserva de frecuencias."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-47",
+      "Artículo 47. Recursos propios."
     ]
   ],
   "simplificada": [
@@ -81007,6 +81163,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-33",
       "Artículo 33. Acceso a la categoría de subinspector."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-8",
+      "Artículo 8. Fundaciones extranjeras."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
     ]
   ],
   "significa": [
@@ -84239,6 +84413,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-27",
+      "Artículo 27. Declaraciones censales."
     ]
   ],
   "simulada": [
@@ -84719,6 +84899,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley de Patrimonio"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-114",
+      "Artículo 114. Bienes y derechos enajenables."
     ]
   ],
   "siguio": [
@@ -85175,6 +85361,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-179",
       "Artículo 179. Vía de apremio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
     ]
   ],
   "siguiere": [
@@ -88111,6 +88309,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos del local."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
     ]
   ],
   "sincrona": [
@@ -88223,6 +88427,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-102",
       "Artículo 102. Concepto y principios."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-13",
+      "Artículo 13. Instrumentos de ordenación: la plantilla o"
     ]
   ],
   "sirviendo": [
@@ -89481,6 +89691,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Información y vigilancia epidemiológica."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "simplifiquen": [
@@ -90077,6 +90293,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-43",
       "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
     ]
   ],
   "sida": [
@@ -92061,6 +92289,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-8",
+      "Artículo 8. Identificación de productos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "sinoptico": [
@@ -92385,6 +92625,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "siguiera": [
@@ -93419,6 +93665,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-129",
       "Artículo 129. El proyecto de gestión."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
     ]
   ],
   "sistematizar": [
@@ -93571,6 +93829,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-155",
       "Artículo 155. Planes de actuación."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-28",
+      "Artículo 28. El Plan Asturiano de Estadística."
     ]
   ],
   "simultanee": [
@@ -94581,6 +94845,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-75",
       "Artículo 75. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "silicatos": [
@@ -94645,6 +94915,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-25",
       "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sincronizar": [
@@ -95821,6 +96097,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-231",
       "Artículo 231. Embarque clandestino."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
     ]
   ],
   "sir": [
@@ -97927,6 +98209,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-19",
       "Artículo 19. Importe, contribución y distribución."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "sinopsis": [
@@ -100885,6 +101173,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-19",
       "Artículo 19. Implantación de la economía circular en la"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-31",
+      "Artículo 31. Acciones específicas de fomento e impulso."
     ]
   ],
   "silbato": [
@@ -100957,6 +101251,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "sight": [

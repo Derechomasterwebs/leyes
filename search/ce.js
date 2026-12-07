@@ -583,6 +583,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
     ]
   ],
   "ceuta": [
@@ -19759,6 +19771,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "certificara": [
@@ -28071,6 +28089,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-17",
       "Artículo 17. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
     ]
   ],
   "celeridad": [
@@ -32547,6 +32577,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones de todas las entidades organi"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-12",
+      "Artículo 12. Asamblea constituyente."
     ]
   ],
   "cesar": [
@@ -34183,6 +34219,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-18",
+      "Artículo 18. Delegación y apoderamientos."
     ]
   ],
   "cerradas": [
@@ -34941,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title14",
       "art-138",
       "Artículo 138. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "cerrado": [
@@ -37593,6 +37641,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos Directivos."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo de Administración."
     ]
   ],
   "cesado": [
@@ -47225,6 +47285,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "certificada": [
@@ -48817,6 +48883,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-79",
+      "Artículo 79. Características de la formación."
     ]
   ],
   "cederan": [
@@ -52955,6 +53027,72 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Modificación de la disposición adicional v"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-51",
+      "Artículo 51. Medios utilizados para la coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-53",
+      "Artículo 53. Alcance de la coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-54",
+      "Artículo 54. Aportación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-57",
+      "Artículo 57. Presentación del título inscribible en el "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-58",
+      "Artículo 58. Práctica de la coordinación o suspensión d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-60",
+      "Artículo 60. Coordinación mediante operación específica"
     ]
   ],
   "cedula": [
@@ -55535,6 +55673,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "cerveza": [
@@ -58049,6 +58193,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
     ]
   ],
   "cesionarios": [
@@ -58783,6 +58933,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-125",
       "Artículo 125. Cesiones gratuitas de uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-138",
+      "Artículo 138. Cesiones gratuitas del uso de bienes inmu"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-142",
+      "Artículo 142. Vinculación de la cesión al fin."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-146",
+      "Artículo 146. Cesión de bienes de las entidades institu"
     ]
   ],
   "cedan": [
@@ -60373,6 +60541,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-78",
       "Artículo 78. Definición."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "certifiquen": [
@@ -63359,6 +63533,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-169",
       "Artículo 169. Evaluaciones generales de diagnóstico."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-27",
+      "Artículo 27. Declaraciones censales."
     ]
   ],
   "centrara": [
@@ -63553,6 +63733,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-44",
       "Artículo 44. Las universidades y otras instituciones de"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-25",
+      "Artículo 25. Participación de las universidades y otras"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-27",
+      "Artículo 27. Participación de los sindicatos y organiza"
     ]
   ],
   "cesaran": [
@@ -65751,6 +65943,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-30",
       "Artículo 30. Movilidad."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro Regional de Entidades de Voluntar"
     ]
   ],
   "cesaron": [
@@ -67199,6 +67397,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-119",
       "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-27",
+      "Artículo 27. Declaraciones censales."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-28",
+      "Artículo 28. Censo de empresarios o profesionales."
     ]
   ],
   "centrarse": [
@@ -67963,6 +68173,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-42",
       "Artículo 42. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
     ]
   ],
   "celulares": [
@@ -68157,6 +68373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cesce": [
@@ -68831,6 +69053,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-22",
       "Artículo 22. Participación de la Comunidad de Madrid en"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios Ferroviarios Convencionales de An"
     ]
   ],
   "cef": [
@@ -69191,6 +69419,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-49",
       "Artículo 49. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-28",
+      "Artículo 28. Comunidades castellanas y leonesas asentad"
     ]
   ],
   "celebran": [
@@ -69941,6 +70175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones de las Administraciones Pública"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-41",
+      "Artículo 41. Vinculación y titularidad del botiquín."
     ]
   ],
   "cederse": [
@@ -70633,6 +70873,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27. Cesión e intercambio de muestras biológica"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-138",
+      "Artículo 138. Cesiones gratuitas del uso de bienes inmu"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-140",
+      "Artículo 140. Cesiones gratuitas de bienes muebles y de"
     ]
   ],
   "cercanas": [
@@ -71013,6 +71271,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentación a acompañar a las solicitude"
     ]
   ],
   "centenario": [
@@ -75437,6 +75701,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de terrenos para suelo industrial p"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "cerramiento": [
@@ -76033,6 +76303,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-41",
       "Artículo 41. Condiciones acústicas de las actividades c"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-42",
+      "Artículo 42. Movimientos de tierras y explanaciones, de"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades recreativas y espectáculos púb"
     ]
   ],
   "certificadoras": [
@@ -77169,6 +77463,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones de los Consejos Escolares de Loc"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "certificable": [
@@ -77569,6 +77869,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-46",
       "Artículo 46. Prohibición y suspensión."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones formativas."
     ]
   ],
   "cerrara": [
@@ -78827,6 +79133,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la programación general de la "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-41",
+      "Artículo 41. Vinculación y titularidad del botiquín."
     ]
   ],
   "cederlas": [
@@ -80239,6 +80557,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-104",
+      "Artículo 104. Adquisición de bienes muebles."
     ]
   ],
   "cerrajeria": [
@@ -80935,6 +81259,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "centradas": [
@@ -82757,6 +83087,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "certifican": [
@@ -85509,6 +85863,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "certificante": [
@@ -85637,6 +85997,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-84",
       "Artículo 84. Formalización."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
     ]
   ],
   "cevhc": [
@@ -91469,6 +91835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-73",
       "Artículo 73. Entrevistas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-35",
+      "Artículo 35. Funcionamiento."
     ]
   ],
   "ceras": [
@@ -92557,6 +92929,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6-2",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "cexveg": [
@@ -93213,6 +93591,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-34",
       "Artículo 34. Modificación de la Ley 5/2000, de 25 de oc"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "centrando": [

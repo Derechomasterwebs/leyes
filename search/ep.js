@@ -5775,6 +5775,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-31",
       "Artículo 31. Conservación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
     ]
   ],
   "epizootias": [

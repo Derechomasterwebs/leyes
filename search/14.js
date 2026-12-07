@@ -138,5 +138,13 @@ window.BOE_SEARCH_SHARDS["14"] = {
       "art-2",
       "Artículo 2. Financiación."
     ]
+  ],
+  "14y": [
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
+    ]
   ]
 };

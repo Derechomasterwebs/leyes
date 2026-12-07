@@ -10529,6 +10529,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-21",
       "Artículo 21. Memoria e Informe."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title5",
+      "art-26",
+      "Artículo 26. De las funciones del Consejo Asesor del Li"
     ]
   ],
   "biblioteca": [
@@ -15813,6 +15831,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. El sistema de gestión documental."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-18",
+      "Artículo 18. Las bibliotecas centrales insulares."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-26",
+      "Artículo 26. Catálogo bibliográfico de las Illes Balear"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title6",
+      "art-44",
+      "Artículo 44. Reconocimiento de las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-52",
+      "Artículo 52. Depósitos bibliográficos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-53",
+      "Artículo 53. Depósito forzoso de fondos bibliográficos."
     ]
   ],
   "biometricos": [
@@ -17569,6 +17641,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "bic": [
@@ -19397,6 +19475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "bibliotecaria": [
@@ -19873,6 +19957,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-41",
       "Artículo 41. Funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title4",
+      "art-36",
+      "Artículo 36. De los ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-54",
+      "Artículo 54. Digitalización y microfilmación."
     ]
   ],
   "bibliotecarias": [
@@ -20291,6 +20393,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-31",
       "Artículo 31. Obligaciones de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "bibliotecarios": [
@@ -24999,6 +25113,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "biomedica": [
@@ -26745,6 +26865,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "biopsicosocial": [
@@ -28825,6 +28951,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Zona de influencia entre salones recre"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-23",
+      "Artículo 23. Lugares, locales y establecimientos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "bioenergia": [
@@ -30881,6 +31019,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-33",
       "Artículo 33. Bibliotecas de los centros públicos de ens"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-52",
+      "Artículo 52. Depósitos bibliográficos."
     ]
   ],
   "bibliometria": [
@@ -30999,6 +31149,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-25",
+      "Artículo 25. Acceso y uso de los servicios de biblio­te"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title6",
+      "art-42",
+      "Artículo 42. Contenido del expediente de reconocimiento"
     ]
   ],
   "bioeconomicas": [
@@ -31123,6 +31285,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-19",
       "Artículo 19. Tutela de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes y programas."
     ]
   ],
   "bizkaia": [
@@ -36375,6 +36543,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de colección."
     ]
   ],
   "bibloteca": [
@@ -37471,6 +37645,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "bibliobuses": [
@@ -37727,6 +37907,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "bibliopiscinas": [
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
+    ]
+  ],
+  "bibliotren": [
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
+    ]
+  ],
+  "bibliote": [
+    [
+      "BOE-A-2006-22262",
+      "title5",
+      "art-38",
+      "Artículo 38. La Comisión Técnica de Bibliotecas de las "
     ]
   ]
 };

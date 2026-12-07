@@ -7385,6 +7385,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-56",
       "Artículo 56. Medidas cautelares respecto a productos pe"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-69",
+      "Artículo 69. Toma de muestras."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "benefico": [
@@ -7921,6 +7933,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencia."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
     ]
   ],
   "becas": [
@@ -10935,6 +10953,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Comisión de Coordinación de la Política de "
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
     ]
   ],
   "beneficiarse": [
@@ -13337,6 +13361,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-24",
       "Artículo 24. Pliego de condiciones."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "belico": [
@@ -14305,6 +14335,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title12",
       "art-42",
       "Artículo 42. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
     ]
   ],
   "benefician": [
@@ -15455,6 +15497,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-22",
+      "Artículo 22. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -17865,6 +17913,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-32",
       "Artículo 32. Sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio general de protección al consumi"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-44",
+      "Artículo 44. Principio general."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-98",
+      "Artículo 98. Principios de proporcionalidad y efectivid"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-65",
+      "Artículo 65. Proporcionalidad y efectividad de la sanci"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-40",
+      "Artículo 40. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18197,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
     ]
   ],
   "belleza": [
@@ -19801,6 +19885,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "beneficiencia": [
@@ -21327,6 +21417,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "bethencourt": [
@@ -22827,6 +22923,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "berberana": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

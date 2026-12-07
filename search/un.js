@@ -2417,6 +2417,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitud de aprobación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "uniformes": [
@@ -15083,6 +15089,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-52",
+      "Artículo 52. Registro de fundaciones."
     ]
   ],
   "unilateral": [
@@ -16573,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunidades de bienes y derechos."
     ]
   ],
   "uniendose": [
@@ -36101,6 +36119,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-23",
       "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title6",
+      "art-31",
+      "Artículo 31. Los cooperantes."
     ]
   ],
   "unicas": [
@@ -39007,6 +39031,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "unificadas": [
@@ -43735,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
     ]
   ],
   "unibertsitatea": [

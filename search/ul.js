@@ -3693,6 +3693,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title11",
       "art-258",
       "Artículo 258. Garantías de conservación y terminación d"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
     ]
   ],
   "ultimada": [

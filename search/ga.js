@@ -27305,6 +27305,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
     ]
   ],
   "gaciones": [
@@ -29195,6 +29201,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-7",
+      "Artículo 7. Concepto de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "galvanicos": [
@@ -34129,6 +34147,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-16",
+      "Artículo 16. Cooperación en la edición."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
     ]
   ],
   "gallegas": [
@@ -36553,6 +36601,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones y modalidades."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gananciales": [
@@ -37903,6 +37957,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "garantizarlo": [
@@ -37983,6 +38043,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-56",
       "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-11",
+      "Artículo 11. El deber de secreto estadístico."
     ]
   ],
   "gasolina": [
@@ -42045,6 +42111,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios del Sistema Público Riojano de S"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
     ]
   ],
   "gastar": [
@@ -43635,6 +43707,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "gaseros": [
@@ -46639,6 +46723,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-34",
       "Artículo 34. Reconocimiento de la calidad de los servic"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title2",
+      "art-11",
+      "Artículo 11. El Consejo Asesor en materia de Ahorro y C"
     ]
   ],
   "gays": [
@@ -48583,6 +48673,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gatera": [
@@ -48641,6 +48737,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción y divulgación de valores relativo"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
     ]
   ],
   "garrotxa": [
@@ -48861,6 +48963,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-15",
       "Artículo 15. Planificación eléctrica y gasística."
+    ]
+  ],
+  "gamueta": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
+    ]
+  ],
+  "gatoriamente": [
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura y órganos de gobierno."
+    ]
+  ],
+  "gadea": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

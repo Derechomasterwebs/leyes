@@ -21381,6 +21381,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Bases reguladoras de la concesión de subven"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-155",
+      "Artículo 155. Sanciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "graduaran": [
@@ -22253,6 +22265,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-40",
+      "Artículo 40. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -25377,6 +25395,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición y objetivo de su reconocimiento"
     ]
   ],
   "granel": [
@@ -28705,6 +28729,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-50",
+      "Artículo 50. Objeto de la coordinación."
     ]
   ],
   "gratuitos": [
@@ -37571,6 +37607,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-55",
       "Artículo 55. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-37",
+      "Artículo 37. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -37849,6 +37891,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-18",
       "Artículo 18. Gestión del servicio."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "graduandose": [
@@ -40813,6 +40861,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-10",
       "Artículo 10. Atención al ciudadano."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con la Administración."
     ]
   ],
   "gravosas": [
@@ -41645,6 +41699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-9",
+      "Artículo 9. Del sector de las artes gráficas y reproduc"
     ]
   ],
   "grande": [
@@ -42491,6 +42551,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-5",
+      "Artículo 5. De los creadores y creadoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-27",
+      "Artículo 27. Finalidad del depósito legal."
     ]
   ],
   "granada": [
@@ -43203,6 +43275,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido de los instrumentos de ordenació"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de modificación de datos del"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ],
   "granallas": [
@@ -46073,6 +46169,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-30",
       "Artículo 30. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "grifos": [
@@ -46117,6 +46219,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ],
   "graso": [
@@ -46819,6 +46933,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-48",
       "Artículo 48. Dispositivos de atención urgente, de acogi"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "grupaje": [
@@ -48331,6 +48451,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-23",
       "Artículo 23. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-17",
+      "Artículo 17. Publicidad de los espectáculos públicos y "
     ]
   ],
   "gramaticales": [
@@ -49599,6 +49725,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación y señalización de las ofici"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de las oficinas de farmacia."
     ]
   ],
   "graduable": [

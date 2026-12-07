@@ -447,6 +447,24 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-12",
+      "Artículo 12. Protección del humedal y el acuífero en el"
     ]
   ],
   "ebu": [

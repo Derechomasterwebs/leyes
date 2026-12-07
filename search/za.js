@@ -2074,5 +2074,31 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-3",
       "Artículo 3. Ámbito territorial."
     ]
+  ],
+  "zadornil": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ]
   ]
 };

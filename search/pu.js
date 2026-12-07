@@ -21853,6 +21853,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Replantaciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "publicitarias": [
@@ -26607,6 +26613,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-43",
       "Artículo 43. Colaboración ciudadana, notarial y registr"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
     ]
   ],
   "publicado": [
@@ -30775,6 +30787,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-126",
       "Artículo 126. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-142",
+      "Artículo 142. Vinculación de la cesión al fin."
     ]
   ],
   "puntual": [
@@ -40107,6 +40125,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
     ]
   ],
   "puja": [
@@ -41963,6 +41987,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de la declaración ambiental e"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-41",
+      "Artículo 41. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -42995,6 +43025,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-27",
       "Artículo 27. Prohibiciones por razón del sitio o lugar."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "publicitarios": [
@@ -44703,6 +44757,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20770",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos para el ejercicio de la profesió"
     ]
   ],
   "puros": [
@@ -46993,6 +47053,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-48",
       "Artículo 48. Recurso extraordinario de revisión. Objeto"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-37",
+      "Artículo 37. Recurso extraordinario de revisión."
     ]
   ],
   "pudiesen": [
@@ -49977,6 +50043,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-160",
       "Artículo 160. Prescripción de infracción y sanciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-44",
+      "Artículo 44. Responsabilidades."
     ]
   ],
   "puso": [
@@ -50233,6 +50305,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-110",
       "Artículo 110. Restitución del exceso percibido."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-22",
+      "Artículo 22. Combinaciones aleatorias."
     ]
   ],
   "puerta": [
@@ -50877,6 +50955,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Preferencia en los asientos y plazas reser"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-29",
+      "Artículo 29. Los Servicios Sociales de base."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-11",
+      "Artículo 11. Las bibliotecas universitarias."
     ]
   ],
   "publicitadas": [
@@ -50969,6 +51065,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-95",
       "Artículo 95. Enajenación de títulos representativos del"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-132",
+      "Artículo 132. Procedimiento de enajenación."
     ]
   ],
   "puerperio": [
@@ -52293,6 +52395,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "publicitar": [
@@ -52607,6 +52715,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-53",
       "Artículo 53. Publicidad de la conducta infractora."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2-ter",
+      "Artículo 2 ter. Medidas de prevención del juego problem"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-23",
+      "Artículo 23. Lugares, locales y establecimientos."
     ]
   ],
   "publicandolas": [
@@ -54255,6 +54375,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "pulverulentos": [
@@ -57457,6 +57583,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "publicitarse": [
@@ -60027,6 +60159,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Catálogo de Montes de Utilidad Pública."
+    ]
+  ],
+  "puertito": [
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ]
 };

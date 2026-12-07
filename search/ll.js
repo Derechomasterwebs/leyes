@@ -18753,6 +18753,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-9",
+      "Artículo 9. Programas y proyectos."
     ]
   ],
   "llamada": [
@@ -23583,6 +23595,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-122",
       "Artículo 122. Permuta por edificios futuros o a constru"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-135",
+      "Artículo 135. Permuta por inmuebles futuros."
     ]
   ],
   "llevarlos": [
@@ -26397,6 +26415,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-144",
+      "Artículo 144. Resolución de la cesión."
     ]
   ],
   "llegarse": [
@@ -28483,6 +28507,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "llevandolas": [
@@ -28809,6 +28839,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-58",
       "Artículo 58. Apoyo económico a las mancomunidades de in"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
     ]
   ],
   "llevaba": [

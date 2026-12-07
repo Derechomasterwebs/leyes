@@ -29863,6 +29863,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-46",
       "Artículo 46. La actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-27",
+      "Artículo 27. Fomento de la información."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
     ]
   ],
   "cubierto": [
@@ -48763,6 +48775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones del director o directora."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-18",
+      "Artículo 18. Clasificación por el nivel del título exig"
     ]
   ],
   "curricular": [
@@ -57043,6 +57061,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-89",
       "Artículo 89. Documentos de control."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones de los profesionale"
     ]
   ],
   "cuantificables": [
@@ -59095,6 +59119,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "cumpliran": [
@@ -60497,6 +60527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-64",
       "Artículo 64. Publicidad destinada a las personas facult"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento para la adscripción."
     ]
   ],
   "cuidado": [
@@ -67629,6 +67665,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-70",
       "Artículo 70. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-21",
+      "Artículo 21. De los socios de trabajo."
     ]
   ],
   "culpa": [
@@ -90341,6 +90389,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-58",
       "Artículo 58. Análisis de la demanda y grado de satisfac"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de análisis de la demanda y grado"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-15",
+      "Artículo 15. Caracterización de los bienes inmuebles y "
     ]
   ],
   "cualitativas": [
@@ -90733,6 +90793,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de análisis de la demanda y grado"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-9",
+      "Artículo 9. Registros de alimentos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "cumplimente": [
@@ -90843,6 +90921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-133",
       "Artículo 133. Publicidad de la cesión."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-145",
+      "Artículo 145. Publicidad de la cesión."
     ]
   ],
   "cubrirse": [
@@ -91589,6 +91673,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. La presidencia del Consejo."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-45",
+      "Artículo 45. Promoción interna temporal."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ],
   "cumpliria": [
@@ -92001,6 +92097,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos y obligaciones de los intervinient"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "cuidara": [
@@ -92923,6 +93025,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Zonas de protección acústica especial."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-10",
+      "Artículo 10. Modalidades de constitución."
     ]
   ],
   "cubriera": [
@@ -95427,6 +95541,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-178",
       "Artículo 178. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-66",
+      "Artículo 66. Multas coercitivas."
     ]
   ],
   "cuantificandolos": [
@@ -104523,6 +104643,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Los Archivos Centrales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-106",
+      "Artículo 106. Adquisición de títulos representativos de"
     ]
   ],
   "curacion": [
@@ -112251,6 +112377,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Igualdad de oportunidades en la Educación "
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación de actividades."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title4",
+      "art-20",
+      "Artículo 20. Planificación de la cooperación al desarro"
     ]
   ],
   "cuadriciclos": [
@@ -112797,6 +112935,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-79-quinquies",
       "Artículo 79 quinquies. Proporcionalidad de las autoriza"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "cumplimentarlo": [
@@ -113333,6 +113477,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "culpas": [
@@ -115957,6 +116107,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "cualitativamente": [
@@ -116055,6 +116211,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "cultivado": [
@@ -116915,6 +117077,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones cometidas por el personal al "
     ]
   ],
   "cunicultura": [
@@ -117333,6 +117507,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-100",
       "Artículo 100. Adjudicación en pago."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-28",
+      "Artículo 28. Censo de empresarios o profesionales."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas y solicitudes específicas de inf"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-93",
+      "Artículo 93. Adjudicaciones de bienes y derechos en otr"
     ]
   ],
   "cualificar": [
@@ -121597,6 +121789,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-73",
       "Artículo 73. Clases, anotación, prescripción y cancelac"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-95",
+      "Artículo 95. Sanciones, graduación, anotación registral"
     ]
   ],
   "cuatrienales": [
@@ -121707,6 +121905,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title9",
+      "art-38",
+      "Artículo 38. La consejería competente en materia de coo"
     ]
   ],
   "cumplimentando": [
@@ -124535,6 +124739,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-39",
       "Artículo 39. Funciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-47",
+      "Artículo 47. Desadscripción por incumplimiento del fin."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-71",
+      "Artículo 71. Reservas demaniales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-136",
+      "Artículo 136. Procedimiento para la permuta de bienes y"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-145",
+      "Artículo 145. Publicidad de la cesión."
     ]
   ],
   "cuartil": [
@@ -127053,6 +127281,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "cud": [
@@ -132347,6 +132587,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "cugat": [
@@ -133321,6 +133567,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "cuartango": [
@@ -133883,6 +134135,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios y deberes en el ejercicio profes"
+    ]
+  ],
+  "cuma": [
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ]
 };

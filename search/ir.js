@@ -667,6 +667,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-28",
       "Artículo 28. Imposición de sanciones accesorias y reinc"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-60",
+      "Artículo 60. Obligación de restitución y reparación de "
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title9",
+      "art-58",
+      "Artículo 58. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-156",
+      "Artículo 156. Reparación de daños."
     ]
   ],
   "iran": [
@@ -8109,6 +8127,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Precisiones sobre el ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-99",
+      "Artículo 99. Prescripción."
     ]
   ],
   "irroguen": [
@@ -9523,6 +9547,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Irrenunciabilidad de los derechos del consu"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-7",
+      "Artículo 7. Irrenunciabilidad de los derechos de los co"
     ]
   ],
   "irreducibles": [
@@ -11161,6 +11191,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-154",
+      "Artículo 154. Infracciones."
     ]
   ],
   "irrecuperable": [
@@ -11921,6 +11957,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "irremediablemente": [
@@ -12441,6 +12483,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-102",
       "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-11",
+      "Artículo 11. Resultados del ejercicio."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
     ]
   ],
   "iris": [
@@ -12703,6 +12757,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-13",
+      "Artículo 13. Destino de los fondos y reservas."
     ]
   ],
   "irreemplazable": [

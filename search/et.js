@@ -9931,6 +9931,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "etilico": [
@@ -10799,6 +10811,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
     ]
   ],
   "etias": [
@@ -12173,6 +12191,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-21",
       "Artículo 21. Condiciones generales de comercialización "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-55",
+      "Artículo 55. Responsables."
     ]
   ],
   "etnica": [
@@ -12427,6 +12451,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8-ter",
       "Artículo 8 ter. Investigación y debate público sobre la"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
     ]
   ],
   "etnicidad": [
@@ -12929,6 +12959,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y sanción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "etanol": [
@@ -13151,6 +13187,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "etnia": [
@@ -13975,6 +14017,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los destinatarios de los servic"
     ]
   ],
   "etnicos": [
@@ -16101,6 +16149,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-48",
+      "Artículo 48. Las especialidades tradicionales garantiza"
     ]
   ],
   "etnozootecnia": [

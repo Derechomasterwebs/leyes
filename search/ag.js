@@ -3229,6 +3229,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-23",
       "Artículo 23. Régimen jurídico-administrativo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-16",
+      "Artículo 16. Bienes especiales."
     ]
   ],
   "agrupar": [
@@ -7037,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones leves."
     ]
   ],
   "agencias": [
@@ -9443,6 +9455,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-63",
       "Artículo 63. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "agricolas": [
@@ -29365,6 +29383,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación administrativa."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title2",
+      "art-6",
+      "Artículo 6. Agilización de la tramitación."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-31",
+      "Artículo 31. Acciones específicas de fomento e impulso."
     ]
   ],
   "agrupa": [
@@ -29796,6 +29826,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2007-8714",
+      "title1",
+      "art-2",
+      "Artículo 2. Profesionales colegiados."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2006-20770",
       "title1",
       "art-2",
       "Artículo 2. Profesionales colegiados."
@@ -33237,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-50",
       "Artículo 50. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
     ]
   ],
   "agrupan": [
@@ -33755,6 +33803,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-126",
       "Artículo 126. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-16",
+      "Artículo 16. Programas de servicios sociales."
     ]
   ],
   "agricultores": [
@@ -34851,6 +34905,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
     ]
   ],
   "agraviado": [
@@ -38851,6 +38911,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
     ]
   ],
   "agregar": [
@@ -39389,6 +39455,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Efectos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "agilizar": [
@@ -43997,6 +44069,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de los actos dictados por "
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title3",
+      "art-12",
+      "Artículo 12. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de revisión de actos administrativ"
+    ],
+    [
+      "BOE-A-2007-666",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen jurídico-administrativo."
     ]
   ],
   "agruparan": [
@@ -44281,6 +44371,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación relativa al procedimiento de t"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-84",
+      "Artículo 84. De las asociaciones y uniones."
     ]
   ],
   "agilizara": [
@@ -47113,6 +47209,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Planes Técnicos de Caza."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-82",
+      "Artículo 82. Grupo cooperativo."
     ]
   ],
   "agraviada": [
@@ -55755,6 +55857,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "agresividad": [
@@ -55853,6 +55961,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "agredirlos": [
@@ -61995,6 +62109,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-41",
       "Artículo 41. Illes Balears Film Commission."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-31",
+      "Artículo 31. Acciones específicas de fomento e impulso."
     ]
   ],
   "agredidas": [
@@ -62585,6 +62705,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Formación de los cuerpos y fuerzas de segu"
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
     ]
   ],
   "agrodiversidad": [

@@ -19625,6 +19625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-48",
       "Artículo 48. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
     ]
   ],
   "maniobras": [
@@ -26723,6 +26729,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-17",
+      "Artículo 17. Obligaciones de las entidades de voluntari"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "matricula": [
@@ -28777,6 +28795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "manifiesto": [
@@ -46875,6 +46899,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-55",
       "Artículo 55. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-22",
+      "Artículo 22. Combinaciones aleatorias."
     ]
   ],
   "manifestar": [
@@ -59261,6 +59291,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-123",
       "Artículo 123. Gratuidad de los servicios complementario"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-49",
+      "Artículo 49. Movilidad voluntaria en los centros e inst"
     ]
   ],
   "matrimonio": [
@@ -61893,6 +61929,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-128",
       "Artículo 128. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-79",
+      "Artículo 79. Cooperativas mixtas."
     ]
   ],
   "mandatarios": [
@@ -82223,6 +82265,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-14",
       "Artículo 14. Asistencia y cooperación de los entes loca"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-18",
+      "Artículo 18. Delegación y apoderamientos."
     ]
   ],
   "manteniendose": [
@@ -87381,6 +87429,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-81",
+      "Artículo 81. Prohibiciones de contratar."
     ]
   ],
   "matematica": [
@@ -91113,6 +91167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-76",
       "Artículo 76. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-41",
+      "Artículo 41. Reclamaciones por vía electrónica."
     ]
   ],
   "marcan": [
@@ -92235,6 +92295,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-11",
       "Artículo 11. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y objetivos."
     ]
   ],
   "maestranzas": [
@@ -93909,6 +93975,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Coordinación."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title7",
+      "art-32",
+      "Artículo 32. La coordinación de la política de cooperac"
     ]
   ],
   "manifestados": [
@@ -94247,6 +94319,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-51",
       "Artículo 51. Evaluación de calidad."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-11",
+      "Artículo 11. Información con carácter previo a la adqui"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "mandamientos": [
@@ -98853,6 +98937,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-21",
       "Artículo 21. Relaciones con el Parlamento."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "maquetas": [
@@ -99789,6 +99879,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title6",
+      "art-67",
+      "Artículo 67. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
     ]
   ],
   "mapas": [
@@ -103411,6 +103543,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-15",
       "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines generales del voluntariado."
     ]
   ],
   "maltratadas": [
@@ -104757,6 +104895,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-90",
       "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "materna": [
@@ -105973,6 +106117,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-79-bis",
       "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "materializar": [
@@ -107243,6 +107393,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-32",
       "Artículo 32. Del Consejo de Participación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-29",
+      "Artículo 29. Enajenación y gravamen."
     ]
   ],
   "magistrado": [
@@ -110011,6 +110167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-53",
       "Artículo 53. Prescripción."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "mantenida": [
@@ -110457,6 +110619,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-30",
       "Artículo 30. Gradación de las sanciones al mediador o l"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "mancomunen": [
@@ -111459,6 +111627,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Asamblea de aprobación provisional de los "
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición."
     ]
   ],
   "manuscrita": [
@@ -111857,6 +112031,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-48",
+      "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "mallorca": [
@@ -112991,6 +113177,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-35",
+      "Artículo 35. El consumo en la sociedad de la informació"
     ]
   ],
   "mayoritarios": [
@@ -115087,6 +115279,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación del artículo 114 de la Ley 5/"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-41",
+      "Artículo 41. Reclamaciones por vía electrónica."
     ]
   ],
   "maquinacion": [
@@ -115161,6 +115359,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-48",
       "Artículo 48. Recurso extraordinario de revisión. Objeto"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-37",
+      "Artículo 37. Recurso extraordinario de revisión."
     ]
   ],
   "magneticos": [
@@ -115403,6 +115607,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. Forma."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-6",
+      "Artículo 6. Características de la información a suminis"
     ]
   ],
   "macroprudencial": [
@@ -116381,6 +116591,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-22",
       "Artículo 22. Inventario de fondos."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-19",
+      "Artículo 19. Incorporación de voluntarios y compromiso "
     ]
   ],
   "mayoracion": [
@@ -116625,6 +116841,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-139",
       "Artículo 139. Infracciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-44",
+      "Artículo 44. Responsabilidades."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones cometidas por personas ajenas"
     ]
   ],
   "manuel": [
@@ -120815,6 +121043,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "madera": [
@@ -122653,6 +122893,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación y señalización de las ofici"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de las oficinas de farmacia."
     ]
   ],
   "marcador": [
@@ -125051,6 +125297,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Tecores de carácter societario."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
     ]
   ],
   "manifestaren": [
@@ -126325,6 +126577,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio simultáneo de actividad comercial"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title5",
+      "art-63",
+      "Artículo 63. Disposiciones generales."
     ]
   ],
   "manejen": [
@@ -127551,6 +127809,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Los animadores o monitores deportivos profe"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-41",
+      "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-42",
+      "Artículo 42. Protección de los términos referidos a la "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-44",
+      "Artículo 44. Consejo de la artesanía alimentaria de Ara"
     ]
   ],
   "maestros": [
@@ -129693,6 +129969,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-9",
+      "Artículo 9. Registros de alimentos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "manipular": [
@@ -131799,6 +132087,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "manipuladora": [
@@ -132595,6 +132895,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-48",
       "Artículo 48. Constitución, funciones y composición del "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-26",
+      "Artículo 26. Naturaleza de los bienes y derechos que fo"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-31",
+      "Artículo 31. Actividades mercantiles e industriales."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-33",
+      "Artículo 33. Financiación."
     ]
   ],
   "mantenerlas": [
@@ -132969,6 +133287,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-55",
       "Artículo 55. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "matematico": [
@@ -135699,6 +136023,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-51",
       "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-29",
+      "Artículo 29. Requisitos de los participantes."
     ]
   ],
   "manuscritos": [
@@ -135809,6 +136139,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "mandos": [
@@ -137167,6 +137503,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-50",
       "Artículo 50. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de la planificación de carret"
     ]
   ],
   "matroneria": [
@@ -140005,6 +140347,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-24",
       "Artículo 24. Registro Oficial de Establecimientos y Ser"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "macroprudenciales": [
@@ -140923,6 +141271,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-18",
+      "Artículo 18. Pérdida de la condición de entidad de volu"
     ]
   ],
   "manipuladas": [
@@ -141661,6 +142015,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-44",
       "Artículo 44. Patrimonio bibliográfico de Canarias."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "mayordomia": [
@@ -145043,6 +145403,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-16",
       "Artículo 16. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-79",
+      "Artículo 79. Infracciones en materia de normalización, "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-35",
+      "Artículo 35. Finalidad y funciones de los consejos regu"
     ]
   ],
   "marchamadores": [
@@ -146697,6 +147069,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "manteniendolos": [
@@ -147531,6 +147909,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencia profesional."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-8",
+      "Artículo 8. Responsabilidad."
     ]
   ],
   "maltratarlos": [
@@ -149035,6 +149419,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-9",
+      "Artículo 9. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-65",
+      "Artículo 65. Obligaciones ante la Inspección de Consumo"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-85",
+      "Artículo 85. Sujetos responsables."
     ]
   ],
   "manantial": [
@@ -150997,6 +151399,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación social."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
     ]
   ],
   "matricularan": [
@@ -152541,6 +152949,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-40",
+      "Artículo 40. Presunción de que los actos por los que se"
     ]
   ],
   "maritalmente": [
@@ -163723,6 +164137,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Suspensión de la condición de perro de asis"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
     ]
   ],
   "mainstreaming": [
@@ -166531,6 +166951,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-22",
       "Artículo 22. Accesibilidad en centros educativos, de fo"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y áreas de actuación."
     ]
   ],
   "marcharse": [
@@ -166951,6 +167383,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "maltratadores": [
@@ -167035,6 +167473,22 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. El trabajo para la casa y conceptos asimi­"
+    ]
+  ],
+  "malpais": [
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ]
+  ],
+  "manufacturacion": [
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-18",
+      "Artículo 18. Apoyo a redes e iniciativas del denominado"
     ]
   ]
 };

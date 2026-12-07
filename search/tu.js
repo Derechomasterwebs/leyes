@@ -19413,6 +19413,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "turisticas": [
@@ -20807,6 +20825,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "turquesa": [
@@ -22047,6 +22077,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-17",
       "Artículo 17. Participaciones en sociedades contratistas"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "tutelando": [
@@ -24845,6 +24881,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-129",
+      "Artículo 129. Imposibilidad de la venta."
     ]
   ],
   "tutelante": [
@@ -28955,6 +28997,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-107",
       "Artículo 107. Condiciones esenciales de la concesión, a"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "tundido": [

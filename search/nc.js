@@ -611,6 +611,18 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title1",
       "art-4",
       "Artículo 4. Homologación de títulos con contenido equiv"
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title3",
+      "art-19",
+      "Artículo 19. Evaluación de la actividad docente e inves"
     ]
   ],
   "nca": [

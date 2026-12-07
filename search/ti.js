@@ -18911,6 +18911,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-18",
+      "Artículo 18. Apoyo a redes e iniciativas del denominado"
     ]
   ],
   "tiendan": [
@@ -19729,6 +19741,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-6",
       "Artículo 6. Asesoramiento y divulgación en materia de s"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "ticu": [
@@ -21699,6 +21717,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-25",
       "Artículo 25. Socio colaborador."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "titulizaciones": [
@@ -22045,6 +22069,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-49",
       "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-99",
+      "Artículo 99. Prescripción."
     ]
   ],
   "tipicos": [
@@ -26755,6 +26785,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-129",
       "Artículo 129. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "titulizadas": [
@@ -30733,6 +30769,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-88",
       "Artículo 88. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-8",
+      "Artículo 8. Ficheros de datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-10",
+      "Artículo 10. Titulares catastrales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-12",
+      "Artículo 12. Ficheros y datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento de modificación directa de d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
     ]
   ],
   "tireostatico": [
@@ -32891,6 +32963,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de la evaluación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title5",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "tiva": [

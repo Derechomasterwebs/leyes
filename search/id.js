@@ -15237,6 +15237,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la prestación de los"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-22",
+      "Artículo 22. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "identificarse": [
@@ -20915,6 +20933,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-10",
+      "Artículo 10. Datos de carácter voluntario y protección "
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos de las entidades de voluntariado."
     ]
   ],
   "idae": [
@@ -24037,6 +24073,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "idiomas": [
@@ -25301,6 +25349,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-18",
       "Artículo 18. Impulso a la explotación comercial del con"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title13",
+      "art-86",
+      "Artículo 86. Plan estratégico de actuación en seguridad"
     ]
   ],
   "identidades": [
@@ -25789,6 +25843,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-19",
       "Artículo 19. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-43",
+      "Artículo 43. Incapacidades e incompatibilidades."
     ]
   ],
   "identificadores": [
@@ -26307,6 +26367,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-86",
       "Artículo 86. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto, contenido y competencia sobre la "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ],
   "identificador": [
@@ -26969,6 +27041,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-187",
       "Artículo 187. Modificación de la disposición adicional "
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-2",
+      "Artículo 2. Reconocimiento del libro como elemento iden"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
     ]
   ],
   "identificables": [
@@ -31861,6 +31945,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-48",
       "Artículo 48. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de centro de documentación."
     ]
   ],
   "identification": [
@@ -31955,6 +32045,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-35",
       "Artículo 35. Señalización."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title6",
+      "art-43",
+      "Artículo 43. Fin del procedimiento de reconocimiento."
     ]
   ],
   "identificativas": [
@@ -33273,6 +33369,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las personas usuarias de los Se"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los destinatarios de los servic"
     ]
   ],
   "identificarlas": [
@@ -33397,6 +33505,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de la seguridad indus"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-22",
+      "Artículo 22. Datos que deben constar en el Inventario G"
     ]
   ],
   "identificarlos": [
@@ -33573,6 +33687,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "ideacion": [
@@ -34041,6 +34167,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-32",
       "Artículo 32. Aplicación del principio non bis in ídem."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-97",
+      "Artículo 97. Principio de non bis in idem."
     ]
   ],
   "ido": [
@@ -34123,6 +34255,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-41",
       "Artículo 41. Sueltas y repoblaciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-12",
+      "Artículo 12. Ficheros y datos personales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-14",
+      "Artículo 14. Bien inmueble y unidad inmobiliaria. Conce"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-58",
+      "Artículo 58. Práctica de la coordinación o suspensión d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-62",
+      "Artículo 62. Efectos de la coordinación."
     ]
   ],
   "ideologico": [
@@ -35323,6 +35497,32 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ]
+  ],
+  "identificadora": [
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-59",
+      "Artículo 59. Comunicación al Registro de la Riqueza Ter"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-61",
+      "Artículo 61. Actuación del Registro de la Riqueza Terri"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones."
     ]
   ]
 };

@@ -16351,6 +16351,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones generales de acceso a los esta"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones muy graves."
     ]
   ],
   "posterior": [
@@ -27639,6 +27651,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-42",
       "Artículo 42. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-44",
+      "Artículo 44. Graduación de la sanción."
     ]
   ],
   "posibiliten": [
@@ -33655,6 +33673,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Sistema Educativo."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "porciones": [
@@ -43537,6 +43573,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "porcentajes": [
@@ -48717,6 +48759,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-107",
       "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-13",
+      "Artículo 13. Dispensación de medicamentos."
     ]
   ],
   "portavoces": [
@@ -50265,6 +50319,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-33",
       "Artículo 33. Eje Transinsular de Infraestructuras de Tr"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios Ferroviarios Convencionales de An"
     ]
   ],
   "polizas": [
@@ -51757,6 +51823,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Creación de Cuerpos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "portados": [
@@ -64611,6 +64683,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Efectos de los planes y programas."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-30",
+      "Artículo 30. Acciones de información, formación y aseso"
     ]
   ],
   "ponderara": [
@@ -65261,6 +65339,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-68",
       "Artículo 68. Compatibilidad con la utilidad pública."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-60",
+      "Artículo 60. Jornada ordinaria de trabajo."
     ]
   ],
   "ponerse": [
@@ -78249,6 +78333,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-140",
       "Artículo 140. Infracciones en materia de garantía y ser"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías y recambios."
     ]
   ],
   "ponderada": [
@@ -80575,6 +80665,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title13",
+      "art-87",
+      "Artículo 87. Plan de prevención de riesgos laborales, e"
     ]
   ],
   "porcentuales": [
@@ -93405,6 +93501,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación y orientación."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-31",
+      "Artículo 31. Acciones específicas de fomento e impulso."
     ]
   ],
   "potencialmente": [
@@ -95081,6 +95189,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-6",
+      "Artículo 6. Consentimiento informado de los donantes."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "poseera": [
@@ -98969,6 +99089,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-95",
       "Artículo 95. Funciones del Instituto."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title4",
+      "art-21",
+      "Artículo 21. Estudios de posgrado."
     ]
   ],
   "polos": [
@@ -102101,6 +102233,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-34",
+      "Artículo 34. Apoyo a las asociaciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas de apoyo y fomento."
     ]
   ],
   "potencialidades": [
@@ -103833,6 +103983,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-13",
       "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-8",
+      "Artículo 8. Composición del consejo rector."
     ]
   ],
   "posposicion": [
@@ -105495,6 +105651,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Investigación y recuperación posesoria de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares."
     ]
   ],
   "portadas": [
@@ -105763,6 +105925,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-21",
       "Artículo 21. Propaganda electoral."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "poblados": [
@@ -105963,6 +106131,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de monte."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-23",
+      "Artículo 23. Módulos poblacionales."
     ]
   ],
   "pondere": [
@@ -107777,6 +107957,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. Censo de Archivos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-50",
+      "Artículo 50. Catálogo colectivo del patrimonio bibliogr"
     ]
   ],
   "poseedora": [
@@ -108845,6 +109037,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes y programas."
     ]
   ],
   "pormenorizada": [
@@ -110223,6 +110421,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-100",
       "Artículo 100. Adjudicación en pago."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-22",
+      "Artículo 22. Entidad Administradora de las infraestruct"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. El desahucio administrativo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-93",
+      "Artículo 93. Adjudicaciones de bienes y derechos en otr"
     ]
   ],
   "poseyera": [
@@ -113017,6 +113245,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "portadores": [
@@ -118713,6 +118947,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Planes y programas sometidos a evaluación a"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "poquer": [
@@ -119635,6 +119875,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-57",
       "Artículo 57. Transporte urbano."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-34",
+      "Artículo 34. Servicios Sociales especializados."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-41",
+      "Artículo 41. Zonas Básicas de servicios sociales."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-23",
+      "Artículo 23. Módulos poblacionales."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
     ]
   ],
   "postergara": [
@@ -123323,6 +123587,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones promocionales."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-18",
+      "Artículo 18. Promoción de actividades feriales en el se"
     ]
   ],
   "polilla": [
@@ -125931,6 +126201,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "podian": [
@@ -126309,6 +126585,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-46",
       "Artículo 46. De la afectación presunta."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-35",
+      "Artículo 35. Forma de la afectación."
     ]
   ],
   "portadora": [
@@ -128979,6 +129261,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-39",
       "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-42",
+      "Artículo 42. Movimientos de tierras y explanaciones, de"
     ]
   ],
   "poseerlas": [
@@ -129697,6 +129985,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "potabilizadoras": [
@@ -131369,6 +131663,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "postsalado": [
@@ -134741,6 +135041,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-26",
+      "Artículo 26. Modalidades del procedimiento."
     ]
   ],
   "posesores": [
@@ -136747,6 +137053,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "poseyeron": [
@@ -137021,6 +137333,22 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-26",
       "Artículo 26. Límites máximos de residuos."
+    ]
+  ],
+  "pontevedresa": [
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede."
+    ]
+  ],
+  "poesia": [
+    [
+      "BOE-A-2007-3036",
+      "title3",
+      "art-21",
+      "Artículo 21. De premios, becas y otros reconocimientos."
     ]
   ]
 };

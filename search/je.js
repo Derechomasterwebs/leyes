@@ -7059,6 +7059,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title13",
+      "art-87",
+      "Artículo 87. Plan de prevención de riesgos laborales, e"
     ]
   ],
   "jefa": [

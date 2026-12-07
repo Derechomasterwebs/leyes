@@ -13771,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "salvaguardar": [
@@ -25269,6 +25275,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Prestaciones en materia de salud pública."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades recreativas y espectáculos púb"
     ]
   ],
   "sanitaria": [
@@ -32781,6 +32793,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-51",
       "Artículo 51. Reincidencia."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-40",
+      "Artículo 40. Graduación de las sanciones."
     ]
   ],
   "satisfaga": [
@@ -36577,6 +36595,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-24",
+      "Artículo 24. Declaración de los sábados como días inháb"
     ]
   ],
   "sancionadores": [
@@ -44201,6 +44225,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-153",
       "Artículo 153. Finalidades y ámbitos de la evaluación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "salvaguardando": [
@@ -48061,6 +48091,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-111",
       "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones. Circunstancia"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de los estatutos."
     ]
   ],
   "satisface": [
@@ -50797,6 +50851,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-54",
       "Artículo 54. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "salgan": [
@@ -51391,6 +51451,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación y exclusiones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sanguineos": [
@@ -52253,6 +52319,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-23",
+      "Artículo 23. Lugares, locales y establecimientos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-30",
+      "Artículo 30. Requisitos del personal de las empresas de"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
     ]
   ],
   "sabia": [
@@ -54545,6 +54635,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-9",
       "Artículo 9. Financiación de la capitalidad."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "salvoconductos": [
@@ -56785,6 +56881,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-26",
       "Artículo 26. Modificación del complemento de atención c"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-65",
+      "Artículo 65. Régimen de vacaciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-24",
+      "Artículo 24. Declaración de los sábados como días inháb"
     ]
   ],
   "sancione": [
@@ -60153,6 +60261,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8",
       "Artículo 8. Suspensión de la condición de perro de asis"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-31",
+      "Artículo 31. Alcance del régimen sancionador en materia"
     ]
   ],
   "salvado": [
@@ -60569,6 +60683,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-44",
+      "Artículo 44. Responsabilidades."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "saneen": [
@@ -63503,6 +63629,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-50",
       "Artículo 50. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "sad": [
@@ -65259,6 +65391,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-66",
       "Artículo 66. De la guarda rogada."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "salvamentos": [
@@ -65921,6 +66059,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -66667,6 +66811,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-37",
       "Artículo 37. Exclusividad y localización."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-63",
+      "Artículo 63. Liquidación."
     ]
   ],
   "sacarse": [
@@ -70779,6 +70929,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-65",
       "Artículo 65. Órganos competentes para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-41",
+      "Artículo 41. Competencia para sancionar."
     ]
   ],
   "sareb": [
@@ -72293,6 +72449,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "salamanca": [
@@ -73031,6 +73193,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Recibimientos y despedidas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "saldadas": [
@@ -73117,6 +73285,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "saliera": [
@@ -73465,6 +73645,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "saldaran": [
@@ -74627,6 +74813,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-82",
       "Artículo 82. Régimen económico y tarifario de los servi"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-16",
+      "Artículo 16. Bienes especiales."
     ]
   ],
   "saciedad": [
@@ -78639,6 +78837,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11-bis",
       "Artículo 11 bis. Zona de influencia entre salones recre"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
     ]
   ],
   "sazonadores": [

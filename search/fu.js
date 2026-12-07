@@ -23627,6 +23627,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
     ]
   ],
   "fundamentada": [
@@ -24469,6 +24475,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-81",
       "Artículo 81. Principios."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-10",
+      "Artículo 10. Régimen de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
     ]
   ],
   "fundamento": [
@@ -31509,6 +31527,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-92",
       "Artículo 92. Fusión de las sociedades cooperativas con "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
     ]
   ],
   "futuros": [
@@ -33921,6 +33951,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-160",
       "Artículo 160. Delimitación del sector público de la Com"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Empresas de Inserción de la Com"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
     ]
   ],
   "funcionalidades": [
@@ -36475,6 +36535,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "funiculares": [
@@ -39287,6 +39353,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-61",
       "Artículo 61. Acuerdos de valoración previa vinculante."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-89",
+      "Artículo 89. Tasaciones periciales e informes técnicos."
     ]
   ],
   "funciona": [
@@ -40943,6 +41015,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-13",
       "Artículo 13. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-7",
+      "Artículo 7. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-9",
+      "Artículo 9. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-15",
+      "Artículo 15. Escritura de constitución."
     ]
   ],
   "funcionaria": [
@@ -44759,6 +44849,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-28",
+      "Artículo 28. Transmisión de las oficinas de farmacia."
     ]
   ],
   "fundacionales": [
@@ -45903,6 +45999,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-35",
       "Artículo 35. Fusión de asociaciones."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "fundados": [
@@ -48111,6 +48225,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y difusión de las actividades de"
     ]
   ],
   "funerales": [
@@ -48769,6 +48889,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidad de las asociaciones no ins"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
     ]
   ],
   "fundicion": [
@@ -48909,6 +49047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fumigacion": [
@@ -50793,6 +50937,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación del servicio público de radio y"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
     ]
   ],
   "fundamentadas": [
@@ -51161,6 +51311,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-70",
       "Artículo 70. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-37",
+      "Artículo 37. Convocatoria y resolución del concurso de "
     ]
   ],
   "fundamentarlo": [
@@ -53871,6 +54027,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
     ]
   ],
   "funcionado": [
@@ -54599,6 +54767,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-88",
       "Artículo 88. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "funcionen": [
@@ -55087,6 +55261,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-126",
       "Artículo 126. Bibliotecas escolares en los centros públ"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-5",
+      "Artículo 5. Industrias y edificios industriales."
     ]
   ],
   "funerarias": [
@@ -56087,6 +56267,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-21",
+      "Artículo 21. El Inventario General de Bienes y Derechos"
     ]
   ],
   "fusiones": [
@@ -56869,6 +57055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-92",
       "Artículo 92. Fusión de las sociedades cooperativas con "
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "funcionariado": [
@@ -57153,6 +57345,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-46",
       "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-29",
+      "Artículo 29. Inspección."
     ]
   ],
   "fundo": [
@@ -60297,6 +60495,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "fungible": [
@@ -60647,6 +60851,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-13",
       "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title3",
+      "art-8",
+      "Artículo 8. Del Patrimonio."
     ]
   ],
   "fumadoras": [
@@ -61561,6 +61771,126 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-169",
       "Artículo 169. Representación en los órganos sociales y "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title1",
+      "art-2",
+      "Artículo 2. Normas reguladoras."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-16",
+      "Artículo 16. Gastos del patronato y gratuidad de los ca"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-26",
+      "Artículo 26. Naturaleza de los bienes y derechos que fo"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-46",
+      "Artículo 46. Funciones relativas al cumplimiento de fin"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-29",
+      "Artículo 29. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-43",
+      "Artículo 43. Escisión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-45",
+      "Artículo 45. Destino de los bienes en caso de extinción"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "fusione": [
@@ -61641,6 +61971,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title11",
       "art-35",
       "Artículo 35. Determinación del umbral de aplicación de "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-37",
+      "Artículo 37. Fusión."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
     ]
   ],
   "fuga": [
@@ -62661,6 +63003,54 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-42",
       "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-11",
+      "Artículo 11. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-12",
+      "Artículo 12. Estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-13",
+      "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad de los patronos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-23",
+      "Artículo 23. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de los estatutos."
     ]
   ],
   "futbolisticas": [
@@ -64825,6 +65215,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "fundan": [
@@ -66385,6 +66787,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-117",
       "Artículo 117. Aprobación, publicación y registro de los"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones de las unidades estadísticas."
     ]
   ],
   "funcio": [

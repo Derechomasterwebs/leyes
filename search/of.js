@@ -14453,6 +14453,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-7",
       "Artículo 7. Convocatoria."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-115-bis",
+      "Artículo 115 bis. Aplazamiento de pago."
     ]
   ],
   "ofertadas": [
@@ -16595,6 +16607,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-38",
+      "Artículo 38. Cierre forzoso de las oficinas de farmacia"
     ]
   ],
   "ofrecido": [
@@ -22251,6 +22269,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-47",
       "Artículo 47. Del doble precio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "ofreceran": [
@@ -24877,6 +24901,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title6",
+      "art-67",
+      "Artículo 67. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-72",
+      "Artículo 72. Información, promoción y publicidad de los"
     ]
   ],
   "oferte": [
@@ -25089,6 +25155,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Causas de pérdida o de suspensión de la gar"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "ofendida": [
@@ -27051,6 +27123,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Ayudas en materia de empleo."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title5",
+      "art-17",
+      "Artículo 17. Clasificación por la función desarrollada."
     ]
   ],
   "ofimaticos": [
@@ -27885,6 +27963,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos de las máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-8",
+      "Artículo 8. Productos, bienes y servicios seguros y med"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "ofreciese": [
@@ -28749,6 +28839,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-72",
       "Artículo 72. Sistema Andaluz de Cualificaciones Profesi"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores alimentarios"
     ]
   ],
   "ofrecerla": [
@@ -29427,6 +29529,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones generales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los Servicios Sociales de bas"
     ]
   ],
   "ofenda": [
@@ -29963,6 +30071,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "off": [
@@ -32253,6 +32367,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "ofreciendole": [
@@ -32381,6 +32501,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de las Administraciones Públicas."
+    ]
+  ],
+  "ofertarian": [
+    [
+      "BOE-A-2007-6611",
+      "title4",
+      "art-37",
+      "Artículo 37. Beneficios y otras actuaciones en favor de"
     ]
   ]
 };

@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-47",
+      "Artículo 47. Control y certificación de la producción e"
     ]
   ],
   "iet": [

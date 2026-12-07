@@ -10179,6 +10179,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-37",
       "Artículo 37. Certificación forestal y compra responsabl"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "botanica": [
@@ -13447,6 +13453,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos y servicios farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-44",
+      "Artículo 44. Definición y organización."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title7",
+      "art-69",
+      "Artículo 69. De la Sanidad Farmacéutica en el Área de S"
     ]
   ],
   "bocas": [
@@ -13653,6 +13695,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Coubicación y uso compartido de las infraes"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "bonificada": [
@@ -15711,6 +15759,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-36",
       "Artículo 36. Autorizaciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "bombas": [
@@ -16157,6 +16229,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-40",
       "Artículo 40. Sustitución de instalaciones y aparatos."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "boquillas": [
@@ -20317,6 +20395,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-18",
       "Artículo 18. Boletos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
     ]
   ],
   "boletos": [
@@ -20733,6 +20817,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-20",
+      "Artículo 20. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "bocadillos": [
@@ -21446,6 +21548,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
     ],
     [
       "BOE-A-2009-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2006-20186",
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
@@ -22433,6 +22541,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-41",
       "Artículo 41. Cierre."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-39",
+      "Artículo 39. Definición de botiquín farmacéutico."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-41",
+      "Artículo 41. Vinculación y titularidad del botiquín."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-42",
+      "Artículo 42. Régimen de funcionamiento del botiquín far"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-43",
+      "Artículo 43. Cierre del botiquín farmacéutico."
     ]
   ],
   "borrado": [
@@ -25161,6 +25299,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
     ]
   ],
   "borregos": [
@@ -25975,6 +26119,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-13",
       "Artículo 13. Ayudas y Subvenciones."
+    ]
+  ],
+  "borau": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ]
+  ],
+  "bozoo": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

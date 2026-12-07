@@ -6501,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-12",
       "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "fluvial": [
@@ -9895,6 +9901,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-34",
       "Artículo 34. Equipos y maquinaria."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "fletamiento": [
@@ -12909,6 +12921,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "flexibilizarse": [
@@ -14229,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-23",
+      "Artículo 23. Explotación."
     ]
   ],
   "flamenco": [
@@ -14765,6 +14789,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-85",
       "Artículo 85. Protocolos para una intervención coordinad"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-10",
+      "Artículo 10. De las distribuidoras."
     ]
   ],
   "flexibilizada": [
@@ -17289,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-58",
       "Artículo 58. Conciliación en las empresas."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-15",
+      "Artículo 15. Flexibilización de la jornada laboral."
     ]
   ],
   "flix": [

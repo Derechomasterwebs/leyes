@@ -1397,6 +1397,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-84",
+      "Artículo 84. Infracciones muy graves."
     ]
   ],
   "dominio": [
@@ -8831,6 +8837,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-36",
       "Artículo 36. La restitución subsiguiente a la revocació"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-26",
+      "Artículo 26. Naturaleza de los bienes y derechos que fo"
     ]
   ],
   "donaciones": [
@@ -24087,6 +24099,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-49",
+      "Artículo 49. Recepción de los bienes."
     ]
   ],
   "domingos": [
@@ -24605,6 +24629,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-24",
+      "Artículo 24. Declaración de los sábados como días inháb"
     ]
   ],
   "domingo": [
@@ -31139,6 +31169,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Secretaría."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencia de la Junta Económico-Administ"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-36",
+      "Artículo 36. Recurso extraordinario para la unificación"
     ]
   ],
   "documentales": [
@@ -36093,6 +36135,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-46",
       "Artículo 46. De la vigilancia."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-79",
+      "Artículo 79. Infracciones en materia de normalización, "
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido mínimo de la cartera de servicio"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-45",
+      "Artículo 45. Funciones del servicio de farmacia de aten"
     ]
   ],
   "domiciliada": [
@@ -37771,6 +37831,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-36",
       "Artículo 36. Acta de inspección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "doloso": [
@@ -41785,6 +41857,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "documentada": [
@@ -42669,6 +42747,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-49",
+      "Artículo 49. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento para la incorporación de bie"
     ]
   ],
   "dolosa": [
@@ -44063,6 +44159,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-40",
       "Artículo 40. Autorización de intervenciones sobre biene"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ],
   "donativos": [
@@ -44749,6 +44851,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Financiación de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-13",
+      "Artículo 13. Dotación de la fundación."
     ]
   ],
   "documenten": [
@@ -54655,6 +54769,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-36",
       "Artículo 36. La restitución subsiguiente a la revocació"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-5",
+      "Artículo 5. Donación."
     ]
   ],
   "donataria": [
@@ -55781,6 +55901,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-51",
       "Artículo 51. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-25",
+      "Artículo 25. Procedimientos de modificación de los dato"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de las entidades instituciona"
     ]
   ],
   "documentes": [
@@ -56201,6 +56339,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento de modificación de datos del"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
     ]
   ],
   "dolosas": [
@@ -59653,6 +59803,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-5",
+      "Artículo 5. Donación."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-6",
+      "Artículo 6. Consentimiento informado de los donantes."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-9",
+      "Artículo 9. Disponibilidad de los resultados."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
     ]
   ],
   "dote": [
@@ -61717,6 +61891,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-82",
       "Artículo 82. Régimen jurídico de los negocios patrimoni"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "dotacional": [
@@ -62505,6 +62685,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-43",
+      "Artículo 43. Funciones en relación con el proceso de co"
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "dorado": [
@@ -62819,6 +63011,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Medicamentos veterinarios para otros animal"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "docup": [
@@ -63233,6 +63431,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Igualdad de acceso de los ciudadanos a los"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "dops": [
@@ -64191,6 +64395,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-25",
       "Artículo 25. Bonificaciones de la cuota tributaria por "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
     ]
   ],
   "domos": [
@@ -64981,6 +65191,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-27",
+      "Artículo 27. Denominaciones geográficas de calidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-32",
+      "Artículo 32. Reconocimiento."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-33",
+      "Artículo 33. Los órganos de gestión."
     ]
   ],
   "doctorales": [
@@ -70429,6 +70657,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-35",
       "Artículo 35. Registro General de Identificación de Anim"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-5",
+      "Artículo 5. Donación."
     ]
   ],
   "dosimetro": [
@@ -71341,6 +71575,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-21",
+      "Artículo 21. Arbitraje. Sistema arbitral de consumo."
     ]
   ],
   "doblamiento": [
@@ -71499,6 +71739,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-57",
       "Artículo 57. No disponibilidad de los créditos."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
     ]
   ],
   "dogv": [
@@ -71759,6 +72005,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-57",
       "Artículo 57. Concepto."
+    ]
+  ],
+  "documentarlo": [
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
+    ]
+  ],
+  "dorsiblanco": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
+    ]
+  ],
+  "dosifique": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas para locales de pública concurrenci"
     ]
   ]
 };

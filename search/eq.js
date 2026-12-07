@@ -6037,6 +6037,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-14",
       "Artículo 14. Excepciones a la compensación del trabajo "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-6",
+      "Artículo 6. Las redes de carreteras municipales."
     ]
   ],
   "equidad": [
@@ -9093,6 +9099,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y objetivos generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-36",
+      "Artículo 36. Principio de equiparación en la protección"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-6",
+      "Artículo 6. Las redes de carreteras municipales."
     ]
   ],
   "equivalentes": [
@@ -11283,6 +11301,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de los transportes."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "equipamiento": [
@@ -14153,6 +14177,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-34",
       "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-69",
+      "Artículo 69. Expectativa de destino."
     ]
   ],
   "equipararan": [
@@ -25221,6 +25251,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "equitacion": [
@@ -25525,6 +25567,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "equinos": [

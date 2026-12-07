@@ -32495,6 +32495,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-31",
       "Artículo 31. Fuerzas y cuerpos de seguridad."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "variar": [
@@ -36907,6 +36913,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-75",
       "Artículo 75. Medidas de protección a la población."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de la planificación de carret"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-15",
+      "Artículo 15. Información pública."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-30",
+      "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-51",
+      "Artículo 51. Alteración de la funcionalidad y cambio de"
     ]
   ],
   "variaran": [
@@ -37035,6 +37071,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-10",
+      "Artículo 10. Educación."
     ]
   ],
   "valorarse": [
@@ -39863,6 +39905,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "vacio": [
@@ -43749,6 +43797,48 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-12",
       "Artículo 12. Funciones del Observatorio."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-8",
+      "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción y difusión de las actividades de"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
     ]
   ],
   "valencianidad": [
@@ -45535,6 +45625,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-174",
       "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-23",
+      "Artículo 23. Servicios de atención infantil."
     ]
   ],
   "valorarlo": [
@@ -48055,6 +48157,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones leves."
     ]
   ],
   "varie": [
@@ -48267,6 +48381,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-5",
       "Artículo 5. Distribución."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
     ]
   ],
   "variara": [
@@ -48383,6 +48503,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Fomento y financiación."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title2",
+      "art-7",
+      "Artículo 7. Ayudas por nacimiento o adopción."
     ]
   ],
   "vacios": [
@@ -48853,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-38",
+      "Artículo 38. Desafectación de los bienes y derechos de "
     ]
   ],
   "variado": [
@@ -49323,6 +49455,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento de la información en los medio"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-41",
+      "Artículo 41. Modificación de los estatutos."
     ]
   ],
   "variedades": [
@@ -51141,6 +51285,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de la planificación de carret"
     ]
   ],
   "vaselina": [
@@ -52034,6 +52184,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
     ],
     [
       "BOE-A-2009-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2006-20186",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
@@ -61057,6 +61219,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-81",
       "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "valijas": [
@@ -63317,6 +63485,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-16",
+      "Artículo 16. Bienes especiales."
     ]
   ],
   "variada": [
@@ -63445,6 +63625,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-37",
       "Artículo 37. Principios que orientan el currículo."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "vascos": [
@@ -66219,6 +66411,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-77-bis",
       "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "vallar": [
@@ -71603,6 +71801,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universitat Internacio"
+    ]
+  ],
+  "variasen": [
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ]
 };

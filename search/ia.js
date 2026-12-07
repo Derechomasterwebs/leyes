@@ -165,6 +165,102 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos obligados a suministrar información"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-8",
+      "Artículo 8. Ficheros y registros administrativos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación y custodia de la información "
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas y solicitudes específicas de inf"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-26",
+      "Artículo 26. Homogeneidad."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-30",
+      "Artículo 30. Elaboración y aprobación del Plan Asturian"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-31",
+      "Artículo 31. Desarrollo del Plan Asturiano de Estadísti"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-32",
+      "Artículo 32. La actividad estadística no incluida en el"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-33",
+      "Artículo 33. Aprobación de los resultados estadísticos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-34",
+      "Artículo 34. El sistema estadístico."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-36",
+      "Artículo 36. Fines generales."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-49",
+      "Artículo 49. Unidades estadísticas."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-50",
+      "Artículo 50. Requisitos para la constitución de unidade"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones de las unidades estadísticas."
     ]
   ],
   "ia2023": [

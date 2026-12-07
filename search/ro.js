@@ -2317,6 +2317,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-66",
+      "Artículo 66. Régimen económico de las cooperativas agra"
     ]
   ],
   "roles": [
@@ -5619,6 +5625,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-49",
+      "Artículo 49. Movilidad voluntaria en los centros e inst"
     ]
   ],
   "rotulacion": [
@@ -5999,6 +6011,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-8",
+      "Artículo 8. Identificación de productos."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "roca": [
@@ -7927,6 +7957,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-44",
       "Artículo 44. Prohibición de productos no conformes."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibición de productos no conformes."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "rodadura": [
@@ -8657,6 +8711,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-7",
+      "Artículo 7. Concepto de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title6",
+      "art-28",
+      "Artículo 28. Personal ferroviario, material móvil y pue"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-41",
+      "Artículo 41. Medidas provisionales."
     ]
   ],
   "rodado": [
@@ -9313,6 +9391,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-47",
       "Artículo 47. Control de ruidos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "rotulo": [
@@ -9747,6 +9831,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26",
+      "Artículo 26. Salones de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis. Locales de apuestas deportivas."
     ]
   ],
   "rotaciones": [
@@ -11499,6 +11595,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-28",
       "Artículo 28. El plurilingüismo en los procesos de forma"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title1",
+      "art-4",
+      "Artículo 4. Planes y programas."
     ]
   ],
   "rombica": [
@@ -13481,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-66",
+      "Artículo 66. Régimen económico de las cooperativas agra"
     ]
   ],
   "romanas": [

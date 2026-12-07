@@ -7205,6 +7205,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. El titular del derecho a la información as"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
     ]
   ],
   "tareas": [
@@ -9155,6 +9161,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Publicidad de las limitaciones de acceso en"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho de admisión."
     ]
   ],
   "tarde": [
@@ -18215,6 +18233,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglas generales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-30",
+      "Artículo 30. Premio por denuncia."
     ]
   ],
   "tasadora": [
@@ -18627,6 +18651,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-85",
       "Artículo 85. Valoración."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-89",
+      "Artículo 89. Tasaciones periciales e informes técnicos."
     ]
   ],
   "tarifa": [
@@ -19945,6 +19975,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-47",
+      "Artículo 47. Recursos propios."
     ]
   ],
   "tasador": [
@@ -20459,6 +20495,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "tanques": [
@@ -21133,6 +21175,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "tarjetas": [
@@ -23617,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-42",
+      "Artículo 42. Movimientos de tierras y explanaciones, de"
     ]
   ],
   "tampones": [
@@ -26491,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
     ]
   ],
   "tara": [
@@ -32521,6 +32581,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "taras": [
@@ -34165,6 +34231,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-14",
+      "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-25",
+      "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "talar": [
@@ -34269,6 +34353,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-25",
       "Artículo 25. Zona de afección."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
     ]
   ],
   "tarifados": [
@@ -36013,6 +36103,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-47",
       "Artículo 47. Sistema de escrutinio."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "talon": [
@@ -36525,6 +36621,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-24",
       "Artículo 24. Difusión específica."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas y solicitudes específicas de inf"
     ]
   ],
   "tarifado": [
@@ -41349,6 +41451,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-37",
       "Artículo 37. Certificación forestal y compra responsabl"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "tablero": [

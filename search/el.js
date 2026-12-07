@@ -17917,6 +17917,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-19",
       "Artículo 19. Los estudios de opinión de evaluación de p"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición y objetivo de su reconocimiento"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-77",
+      "Artículo 77. Cooperativas de bienestar social."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos de los locales de las oficinas "
     ]
   ],
   "eliminar": [
@@ -28705,6 +28723,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-70",
       "Artículo 70. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-87",
+      "Artículo 87. Infracciones muy graves."
     ]
   ],
   "elegiran": [
@@ -29529,6 +29553,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-14",
+      "Artículo 14. Estructura y organización del patronato."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-26",
+      "Artículo 26. Modalidades del procedimiento."
     ]
   ],
   "electorales": [
@@ -39639,6 +39681,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-38",
       "Artículo 38. Duración de los proyectos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan de lectura pública de las Illes Balea"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
     ]
   ],
   "elevada": [
@@ -44871,6 +44925,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-27",
       "Artículo 27. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a ser elector y elegible."
     ]
   ],
   "elevaran": [
@@ -48345,6 +48405,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-90",
       "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "eliminadas": [
@@ -51515,6 +51581,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-134",
       "Artículo 134. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-82",
+      "Artículo 82. Grupo cooperativo."
     ]
   ],
   "elegidas": [
@@ -53741,6 +53813,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-22",
       "Artículo 22. Medio ambiente."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title3",
+      "art-9",
+      "Artículo 9. Órgano de administración y representación."
     ]
   ],
   "electas": [
@@ -54973,6 +55057,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-32",
       "Artículo 32. Tratamiento de las solicitudes de potencia"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-7",
+      "Artículo 7. Concepto de infraestructura ferroviaria."
     ]
   ],
   "electrico": [
@@ -57067,6 +57157,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Fines ambientales de las autorizaciones re"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
     ]
   ],
   "elevaciones": [
@@ -59141,6 +59237,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-118",
       "Artículo 118. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title4",
+      "art-16",
+      "Artículo 16. Derechos de las entidades de voluntariado."
     ]
   ],
   "elevadas": [
@@ -60465,6 +60567,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-55",
+      "Artículo 55. Responsables."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "electroliticos": [
@@ -63041,6 +63155,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-28",
       "Artículo 28. Selección."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-28",
+      "Artículo 28. Convocatorias."
     ]
   ],
   "elaborandose": [
@@ -63913,6 +64033,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Actualización de tasas de la Administración"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-51",
+      "Artículo 51. Alteración de la funcionalidad y cambio de"
     ]
   ],
   "electromagneticas": [
@@ -64301,6 +64427,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-34",
+      "Artículo 34. Composición, estructura y funcionamiento d"
     ]
   ],
   "elprimer": [
@@ -69661,6 +69793,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-22",
       "Artículo 22. Publicidad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "electrovalvulas": [

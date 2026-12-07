@@ -14689,6 +14689,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-15",
+      "Artículo 15. Registro de Personal."
     ]
   ],
   "anulacion": [
@@ -33517,6 +33523,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-83",
       "Artículo 83. La saca foral."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-37",
+      "Artículo 37. Convocatoria y resolución del concurso de "
     ]
   ],
   "anticipos": [
@@ -51571,6 +51583,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-65",
+      "Artículo 65. Régimen de vacaciones."
     ]
   ],
   "anonimas": [
@@ -55013,6 +55031,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Efectos de la aprobación."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-6",
+      "Artículo 6. Presidente."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "anotaciones": [
@@ -57873,6 +57909,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-17",
+      "Artículo 17. Régimen de revisión de actos administrativ"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title5",
+      "art-18",
+      "Artículo 18. Revisión de oficio."
     ]
   ],
   "anormalmente": [
@@ -58861,6 +58909,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-41",
       "Artículo 41. Forma de convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-25",
+      "Artículo 25. Hojas de Reclamaciones."
     ]
   ],
   "anadido": [
@@ -61301,6 +61355,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Base liquidable."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-63",
+      "Artículo 63. Liquidación."
     ]
   ],
   "anunciados": [
@@ -61585,6 +61645,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Actas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección jurídica y a la re"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-88",
+      "Artículo 88. Restitución de cantidades indebidamente pe"
     ]
   ],
   "anunciarse": [
@@ -62579,6 +62657,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-17",
+      "Artículo 17. Publicidad de los espectáculos públicos y "
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "antecedente": [
@@ -63115,6 +63211,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del artículo 67 del texto refu"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
     ]
   ],
   "anonimato": [
@@ -67249,6 +67351,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de modificación del catálogo."
+    ],
+    [
+      "BOE-A-2007-3602",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "anadidos": [
@@ -67587,6 +67701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones de información y sensibilizació"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "anticonceptivos": [
@@ -72057,6 +72177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Domicilio."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-77",
+      "Artículo 77. Infracciones por alteración, adulteración,"
     ]
   ],
   "antiguos": [
@@ -74693,6 +74819,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
     ]
   ],
   "anuncie": [
@@ -88403,6 +88535,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "anunciadores": [
@@ -88811,6 +88949,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Garantías."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "anexas": [
@@ -91177,6 +91321,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17. Control analítico en laboratorios."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-75",
+      "Artículo 75. Actuaciones y medidas provisionales."
     ]
   ],
   "anestesia": [
@@ -94505,6 +94655,192 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas designables e incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y principios."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title6",
+      "art-27",
+      "Artículo 27. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a ser elector y elegible."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a formular preguntas de iniciativa "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a participar en las iniciativas leg"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a elevar comunicación al Defensor d"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-9",
+      "Artículo 9. Personas mayores."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-11",
+      "Artículo 11. Igualdad entre géneros."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso al patrimonio cultural de Andalucía"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-13",
+      "Artículo 13. Conservación del patrimonio y la memoria h"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso a la participación en programas del"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-16",
+      "Artículo 16. Acceso a los servicios de carácter social,"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-17",
+      "Artículo 17. Educación."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-18",
+      "Artículo 18. Información."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-19",
+      "Artículo 19. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-23",
+      "Artículo 23. Procedimiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-29",
+      "Artículo 29. Cancelación del reconocimiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicios de carácter general."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-35",
+      "Artículo 35. Creación y adscripción."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-36",
+      "Artículo 36. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-39",
+      "Artículo 39. Creación y adscripción del Consejo de Comu"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-40",
+      "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-44",
+      "Artículo 44. Vocalías en representación de las comunida"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas tendentes a facilitar el retorno."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-50",
+      "Artículo 50. Orientación y asesoramiento."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title6",
+      "art-51",
+      "Artículo 51. Impulso a la actividad del Estado."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title6",
+      "art-52",
+      "Artículo 52. Convenios con otras Comunidades Autónomas."
     ]
   ],
   "andaluza": [
@@ -96893,6 +97229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de control."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title9",
+      "art-74",
+      "Artículo 74. La Comisión de Uso Racional del Medicament"
     ]
   ],
   "antropogenicas": [
@@ -97365,6 +97707,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-19",
+      "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
     ]
   ],
   "anada": [
@@ -97481,6 +97847,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Fines y funciones de los órganos de gestió"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-35",
+      "Artículo 35. Finalidad y funciones de los consejos regu"
     ]
   ],
   "anonimos": [
@@ -99303,6 +99675,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "anualizados": [
@@ -101247,6 +101625,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-75",
       "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-9",
+      "Artículo 9. Las bibliotecas públicas."
     ]
   ],
   "antropozoonosis": [
@@ -106057,6 +106441,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. La Comisión Especial de Cuentas."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de centro de documentación."
     ]
   ],
   "antiterrorista": [
@@ -107469,6 +107859,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "anisakis": [
@@ -108129,6 +108525,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
     ]
   ],
   "anac": [
@@ -108847,6 +109249,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "antidiscriminatorios": [
@@ -108937,6 +109345,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "androgenico": [
@@ -112185,6 +112599,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Niveles de vibraciones."
+    ]
+  ],
+  "anteojeria": [
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "anso": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-2",
+      "Artículo 2. Área de Influencia Socioeconómica."
     ]
   ]
 };

@@ -4743,6 +4743,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title9",
       "art-73",
       "Artículo 73. Bienes integrantes del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencia de la Junta Económico-Administ"
     ]
   ],
   "oirle": [

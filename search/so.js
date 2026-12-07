@@ -19377,6 +19377,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-68",
       "Artículo 68. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-35",
+      "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "solidos": [
@@ -39077,6 +39101,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-18",
+      "Artículo 18. Delegación y apoderamientos."
     ]
   ],
   "solidez": [
@@ -39649,6 +39679,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones técnicas y de seguridad."
     ]
   ],
   "solucion": [
@@ -47089,6 +47125,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-115",
       "Artículo 115. Enajenación directa."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-22",
+      "Artículo 22. Los servicios de apoyo a la lectura públic"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-31",
+      "Artículo 31. El deslinde."
     ]
   ],
   "sola": [
@@ -64605,6 +64653,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Funciones de la Dirección del Servicio Púb"
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones del director/a general."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "societaria": [
@@ -67983,6 +68043,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicios objeto de concierto."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "soportada": [
@@ -72067,6 +72133,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-44",
       "Artículo 44. Competencia."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-65",
+      "Artículo 65. Competencia."
     ]
   ],
   "sobrepasara": [
@@ -74925,6 +74997,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-35",
       "Artículo 35. Solicitudes."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-29",
+      "Artículo 29. De los asociados."
     ]
   ],
   "societarios": [
@@ -75545,6 +75623,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-120",
       "Artículo 120. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "solucionar": [
@@ -79507,6 +79591,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-55",
       "Artículo 55. Clasificación de actuaciones arqueológicas"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title4",
+      "art-16",
+      "Artículo 16. Programa de análisis de la demanda y grado"
     ]
   ],
   "solicitase": [
@@ -80423,6 +80513,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-40",
       "Artículo 40. Convocatoria de la Asamblea General."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-13",
+      "Artículo 13. Otorgamiento o concesión de autorizaciones"
     ]
   ],
   "solar": [
@@ -82197,6 +82293,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-103",
       "Artículo 103. Extinción."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-15",
+      "Artículo 15. Adjudicación del haber social."
     ]
   ],
   "soportaron": [
@@ -83789,6 +83891,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-55",
       "Artículo 55. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title3",
+      "art-26-ter",
+      "Artículo 26 ter. Terminales de apuestas en establecimie"
     ]
   ],
   "soja": [
@@ -86335,6 +86443,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Registros de montes protectores y de monte"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-5",
+      "Artículo 5. La Red de Carreteras del Principado de Astu"
     ]
   ],
   "sobraron": [
@@ -87143,6 +87257,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-43",
       "Artículo 43. De la pesca intensiva."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-6",
+      "Artículo 6. Las redes de carreteras municipales."
     ]
   ],
   "solicitare": [
@@ -90261,6 +90381,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación y revisión de los planes autonóm"
     ]
   ],
   "socializacion": [
@@ -91055,6 +91181,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-22",
+      "Artículo 22. Aspectos generales."
     ]
   ],
   "societario": [
@@ -91477,6 +91609,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-107-bis",
       "Artículo 107 bis. Reducción del anticipo societario por"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-30",
+      "Artículo 30. De los socios colaboradores."
     ]
   ],
   "soberana": [
@@ -93031,6 +93169,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-19",
       "Artículo 19. Casas de acogida."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sod": [
@@ -95995,6 +96139,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-32",
       "Artículo 32. Ingreso Aragonés de Inserción."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title5",
+      "art-22",
+      "Artículo 22. Observatorio de la calidad."
     ]
   ],
   "sobreexplotados": [
@@ -96529,6 +96679,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-50-ter",
       "Artículo 50 ter. Cultura."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
     ]
   ],
   "sonorama": [
@@ -96671,6 +96827,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "sobrevenir": [
@@ -97979,6 +98147,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Actuación bajo la coordinación de la Comun"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title8",
+      "art-55",
+      "Artículo 55. Calificación y régimen jurídico de los act"
     ]
   ],
   "solventado": [
@@ -101855,6 +102029,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-31",
+      "Artículo 31. Programas de los Servicios Sociales de bas"
     ]
   ],
   "sometiendose": [
@@ -102277,6 +102457,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-80",
       "Artículo 80. Calificación o declaración de actuación pr"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title9",
+      "art-67",
+      "Artículo 67. Cesión de carreteras a los Concejos."
     ]
   ],
   "sospechas": [
@@ -104021,6 +104207,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-124",
       "Artículo 124. Los centros docentes como referente educa"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-20",
+      "Artículo 20. Contenido mínimo de la cartera de servicio"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los Servicios Sociales de bas"
     ]
   ],
   "socioprofesionales": [
@@ -104029,6 +104227,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones y requisitos mínimos para la au"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-27",
+      "Artículo 27. Selección de personal estatutario fijo."
     ]
   ],
   "socioeducativa": [
@@ -105491,6 +105695,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Articulo 17. Reservas de la Biosfera."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "socioeducativas": [
@@ -105733,6 +105943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-90",
       "Artículo 90. Servicio de centro de día."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-43",
+      "Artículo 43. Otras sanciones accesorias."
     ]
   ],
   "socia": [
@@ -108701,6 +108917,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-4",
+      "Artículo 4. Establecimientos y servicios farmacéuticos."
     ]
   ],
   "sociosanitarias": [
@@ -109269,6 +109497,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-40",
+      "Artículo 40. Apertura de botiquines farmacéuticos."
     ]
   ],
   "sostenibiiidad": [
@@ -110307,6 +110541,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-131",
       "Artículo 131. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-65",
+      "Artículo 65. Otras responsabilidades."
     ]
   ],
   "solapes": [
@@ -111379,6 +111619,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-51",
       "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "soportarlos": [
@@ -111803,6 +112049,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-45",
       "Artículo 45. Condiciones de circulación."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-27",
+      "Artículo 27. Finalidad del depósito legal."
     ]
   ],
   "socioculturales": [
@@ -114591,6 +114843,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
     ]
   ],
   "sobreinjertado": [
@@ -117261,6 +117519,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-44",
       "Artículo 44. Mujeres mayores."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "sofritos": [
@@ -117989,6 +118253,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-78",
       "Artículo 78. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-51",
+      "Artículo 51. Régimen de los servicios de farmacia de ce"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title4",
+      "art-58",
+      "Artículo 58. Atención farmacéutica en los centros socio"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "sobrepeso": [
@@ -118071,6 +118353,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Fomento y difusión de la economía social."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-32",
+      "Artículo 32. Centros de servicios sociales."
     ]
   ],
   "sobreviene": [
@@ -118657,6 +118945,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
     ]
   ],
   "solicitandolo": [
@@ -121503,6 +121803,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Segundo nivel."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "somaticas": [
@@ -121613,6 +121919,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-46",
       "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-5",
+      "Artículo 5. Donación."
     ]
   ],
   "sordoceguera": [
@@ -123493,6 +123823,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "sobreviniesen": [
@@ -124701,6 +125037,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-26",
       "Artículo 26. Autorizaciones para la organización, explo"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "sometiendole": [
@@ -125079,6 +125421,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "sostienen": [
@@ -125619,6 +125967,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title14",
       "art-22-2",
       "Artículo 22. Trasvase a/o desde equipos de transporte."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "sombrerete": [
@@ -126911,6 +127265,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-56",
       "Artículo 56. Sistema Riojano de Información de Servicio"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-42",
+      "Artículo 42. Áreas de servicios sociales."
     ]
   ],
   "sombreamientos": [
@@ -127303,6 +127663,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-28",
       "Artículo 28. Ingreso Aragonés de Inserción."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las personas usuarias de los Se"
     ]
   ],
   "sobrevienen": [
@@ -128681,6 +129047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
     ]
   ],
   "sobreoferta": [
@@ -129031,6 +129403,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-114",
       "Artículo 114. Modificación de los contratos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-64",
+      "Artículo 64. Funciones de la Inspección de Consumo."
     ]
   ],
   "socorra": [
@@ -129935,6 +130313,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "sopores": [
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ]
 };

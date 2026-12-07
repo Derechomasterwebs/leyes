@@ -12621,6 +12621,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-21",
       "Artículo 21. Mapas de ruido. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-119",
+      "Artículo 119. Enajenación mediante adjudicación directa"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "ruinas": [
@@ -12949,6 +12961,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-16",
       "Artículo 16. Obligación de formar Inventario."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-22",
+      "Artículo 22. Datos que deben constar en el Inventario G"
     ]
   ],
   "ruidos": [
@@ -14487,6 +14505,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-38",
       "Artículo 38. Construcciones ruinosas que puedan ocasion"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "rubricados": [
@@ -16321,6 +16345,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-20",
       "Artículo 20. Ratificación judicial de los acuerdos."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title3",
+      "art-19",
+      "Artículo 19. Mediación familiar."
     ]
   ],
   "ruidosas": [
@@ -16493,6 +16529,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ]
+  ],
+  "ruletas": [
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-17",
+      "Artículo 17. Juegos y apuestas."
     ]
   ]
 };

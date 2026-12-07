@@ -2875,6 +2875,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-17",
       "Artículo 17. Denominación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-64",
+      "Artículo 64. Profesional de referencia."
     ]
   ],
   "glp": [

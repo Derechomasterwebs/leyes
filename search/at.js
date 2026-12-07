@@ -8011,6 +8011,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "ateniendose": [
@@ -8457,6 +8463,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-100",
       "Artículo 100. Régimen jurídico de los liquidadores."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
+    ],
+    [
+      "BOE-A-2007-3824",
+      "title1",
+      "art-15",
+      "Artículo 15. Personal."
     ]
   ],
   "atribuciones": [
@@ -9907,6 +9925,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-26",
       "Artículo 26. Criterio para la graduación de las sancion"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-91",
+      "Artículo 91. Amonestaciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-155",
+      "Artículo 155. Sanciones."
     ]
   ],
   "atender": [
@@ -16877,6 +16907,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "atribuir": [
@@ -18443,6 +18479,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen Jurídico del Personal."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-5",
+      "Artículo 5. Titulares."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-6",
+      "Artículo 6. Comunidades de bienes y derechos."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "atribuira": [
@@ -24019,6 +24073,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Atribuciones de la Consejería competente."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title9",
+      "art-57",
+      "Artículo 57. Funciones."
     ]
   ],
   "atendidas": [
@@ -25433,6 +25493,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-22",
+      "Artículo 22. Consultas y solicitudes específicas de inf"
     ]
   ],
   "atmosferico": [
@@ -28453,6 +28525,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-36",
+      "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes de los ciudadanos."
     ]
   ],
   "atribuibles": [
@@ -29115,6 +29199,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-52",
+      "Artículo 52. Beneficios atribuibles a las asociaciones "
     ]
   ],
   "atenuantes": [
@@ -29987,6 +30077,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones. Circunstancia"
     ]
   ],
   "atribuible": [
@@ -38221,6 +38323,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-55",
       "Artículo 55. Evaluación, títulos y convalidaciones."
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "atenuando": [
@@ -39431,6 +39545,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen económico."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "atmosferas": [
@@ -42267,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "atlantic": [
@@ -43757,6 +43883,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-17",
+      "Artículo 17. Delegaciones y apoderamientos."
     ]
   ],
   "atendiere": [
@@ -43885,6 +44017,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
     ]
   ],
   "atendiera": [
@@ -44031,6 +44175,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title7",
+      "art-49",
+      "Artículo 49. Intervención temporal."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. El desahucio administrativo."
     ]
   ],
   "atrasadas": [
@@ -45727,6 +45883,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción de pescar."
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "atenuacion": [
@@ -51607,6 +51769,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-43",
       "Artículo 43. Estatuto del Inspector de Consumo."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-19",
+      "Artículo 19. Incorporación de voluntarios y compromiso "
     ]
   ],
   "atractivos": [

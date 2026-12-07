@@ -2477,6 +2477,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-22",
       "Artículo 22. Planificación y gestión medioambiental."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title2",
+      "art-4",
+      "Artículo 4. Servicios Ferroviarios Convencionales de An"
     ]
   ],
   "aereas": [
@@ -21653,6 +21659,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ]
+  ],
+  "aerofotograficos": [
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ]
 };

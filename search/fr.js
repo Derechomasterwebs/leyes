@@ -9827,6 +9827,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-57",
       "Artículo 57. Procedimiento administrativo sancionador."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-50",
+      "Artículo 50. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-27",
+      "Artículo 27. Obligaciones de los socios."
     ]
   ],
   "fraudes": [
@@ -10159,6 +10177,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-32",
+      "Artículo 32. Campañas específicas de información en mat"
     ]
   ],
   "frecuencia": [
@@ -12539,6 +12563,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
     ]
   ],
   "francesa": [
@@ -23131,6 +23161,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Niveles de perturbación. Normas generales."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-27",
+      "Artículo 27. Zona de servidumbre."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-28",
+      "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-16",
+      "Artículo 16. Actividades recreativas y espectáculos púb"
     ]
   ],
   "frustrar": [
@@ -23259,6 +23313,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-30",
       "Artículo 30. Ejercicio de sus derechos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
     ]
   ],
   "fraccionamiento": [
@@ -24963,6 +25023,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-21",
+      "Artículo 21. Dispensa de constitución de garantía en la"
     ]
   ],
   "fraudulento": [
@@ -25571,6 +25637,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "frigorificos": [
@@ -26397,6 +26475,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-63",
+      "Artículo 63. Liquidación."
     ]
   ],
   "frenar": [
@@ -26573,6 +26657,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "frutales": [
@@ -30689,6 +30779,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
     ]
   ],
   "fringilidas": [
@@ -31007,6 +31103,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Suspensión de la aplicación de determinados"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "frescura": [
@@ -34419,6 +34521,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-78",
       "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-85",
+      "Artículo 85. Sujetos responsables."
     ]
   ],
   "frambuesa": [
@@ -34833,6 +34941,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-56",
       "Artículo 56. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-85",
+      "Artículo 85. Sujetos responsables."
     ]
   ],
   "franquiciada": [
@@ -35631,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-43",
       "Artículo 43. Estatuto del Inspector de Consumo."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-67",
+      "Artículo 67. Realización de las actuaciones inspectoras"
     ]
   ],
   "fracasadas": [

@@ -6909,6 +6909,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-3",
+      "Artículo 3. Autonomía patrimonial de las Cortes de Cast"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-11",
+      "Artículo 11. Competencias de las restantes consejerías."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de las entidades instituciona"
     ]
   ],
   "sector": [
@@ -33399,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-11",
       "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "sexies": [
@@ -39337,6 +39361,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-51",
       "Artículo 51. Evaluación del Sistema Andaluz del Conocim"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-22",
+      "Artículo 22. Comprobación de valores."
     ]
   ],
   "separar": [
@@ -50701,6 +50731,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseño de subestaciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-46",
+      "Artículo 46. Edificios e instalaciones colindantes con "
     ]
   ],
   "servidores": [
@@ -60317,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
     ]
   ],
   "semestral": [
@@ -62019,6 +62061,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Prestación del servicio público de radio y"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "sesgos": [
@@ -65517,6 +65565,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-43",
+      "Artículo 43. Inmovilización o retirada de productos o s"
     ]
   ],
   "senalen": [
@@ -85041,6 +85095,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Centros de documentación."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de centro de documentación."
     ]
   ],
   "servira": [
@@ -86677,6 +86743,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "separase": [
@@ -88645,6 +88717,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-19",
+      "Artículo 19. Publicidad de las oficinas de farmacia."
     ]
   ],
   "senalizada": [
@@ -96561,6 +96645,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-132",
       "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
     ]
   ],
   "severa": [
@@ -100785,6 +100875,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-119",
       "Artículo 119. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-37",
+      "Artículo 37. Empresarios y profesionales de la sociedad"
     ]
   ],
   "serian": [
@@ -110433,6 +110529,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Selección del profesorado."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-12",
+      "Artículo 12. Recursos humanos."
     ]
   ],
   "seguidos": [
@@ -119451,6 +119553,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-24",
+      "Artículo 24. Gestión del Inventario General."
     ]
   ],
   "sexiesdecies": [
@@ -121029,6 +121137,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-29",
+      "Artículo 29. Alcance de la protección."
     ]
   ],
   "selladas": [
@@ -127127,6 +127241,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Declaración."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
     ]
   ],
   "seleccionaran": [
@@ -128487,6 +128613,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-56",
       "Artículo 56. Demarcaciones territoriales de las cámaras"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-117",
+      "Artículo 117. Trámites previos a la enajenación."
     ]
   ],
   "segregarse": [
@@ -129453,6 +129585,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
     ]
   ],
   "semejante": [
@@ -130037,6 +130175,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominación social."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-14",
+      "Artículo 14. De los lectores y lectoras."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-25",
+      "Artículo 25. Gestión de la fundación."
     ]
   ],
   "sectorialmente": [
@@ -133849,6 +134005,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-58",
       "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-5",
+      "Artículo 5. Espectáculos públicos y actividades recreat"
     ]
   ],
   "sedentarismo": [
@@ -137909,6 +138071,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-8",
+      "Artículo 8. Limpieza viaria."
     ]
   ],
   "seco": [
@@ -139399,6 +139567,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-115",
       "Artículo 115. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-86",
+      "Artículo 86. Informe de la Intervención General."
     ]
   ],
   "separen": [
@@ -141447,6 +141627,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-66",
       "Artículo 66. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-40",
+      "Artículo 40. Documentación a acompañar a las solicitude"
     ]
   ],
   "separatas": [
@@ -146505,6 +146691,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title7",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "semejanza": [
@@ -146689,6 +146881,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-6",
+      "Artículo 6. Denominación."
     ]
   ],
   "seudonimizacion": [
@@ -147385,6 +147583,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de gobierno y dirección."
+    ],
+    [
+      "BOE-A-2007-666",
+      "title1",
+      "art-5",
+      "Artículo 5. Sede."
     ]
   ],
   "senas": [
@@ -148065,6 +148269,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de Carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-3",
+      "Artículo 3. Clases de carreteras según sus característi"
     ]
   ],
   "sepi": [
@@ -149007,6 +149217,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "sentinel": [
@@ -149539,6 +149755,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "secuestros": [
@@ -151433,6 +151661,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Línea roja"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-31",
+      "Artículo 31. Limitaciones a la circulación."
     ]
   ],
   "semirremolque": [
@@ -153247,6 +153481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-47",
       "Artículo 47. Competencias."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-14",
+      "Artículo 14. Objeto de la inspección."
     ]
   ],
   "sepides": [
@@ -154599,6 +154839,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Colaboración de particulares."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
     ]
   ],
   "senaladamente": [
@@ -157717,6 +157963,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-32",
+      "Artículo 32. Recuperación de la posesión de los bienes "
     ]
   ],
   "sena": [
@@ -163393,6 +163645,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "sensorica": [
@@ -169555,6 +169813,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Superficie mínima."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "servil": [
@@ -171879,6 +172143,40 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "servef": [
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Empresas de Inserción de la Com"
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title3",
+      "art-11",
+      "Artículo 11. Requisitos para la contratación de trabaja"
+    ]
+  ],
+  "sectorizarse": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ]
 };

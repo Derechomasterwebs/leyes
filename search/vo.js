@@ -18917,6 +18917,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-87",
       "Artículo 87. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-42",
+      "Artículo 42. Prescripción."
     ]
   ],
   "voluntarios": [
@@ -24659,6 +24665,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-25",
       "Artículo 25. Configuración de los Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2007-7419",
+      "title2",
+      "art-9",
+      "Artículo 9. Consejo de Dirección."
     ]
   ],
   "voluminosos": [
@@ -25855,6 +25867,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos de las personas usuarias de servic"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-8",
+      "Artículo 8. Formas de constitución."
     ]
   ],
   "volviesen": [
@@ -27069,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "voladizos": [

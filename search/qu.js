@@ -6603,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalación de cerramientos cinegéticos en"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "quedara": [
@@ -10291,6 +10297,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-41",
       "Artículo 41. Forma de convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-23",
+      "Artículo 23. Módulos poblacionales."
     ]
   ],
   "quorum": [
@@ -15603,6 +15615,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-45",
       "Artículo 45. Adopción de acuerdo."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-56",
+      "Artículo 56. Fusión y absorción."
     ]
   ],
   "queja": [
@@ -19435,6 +19453,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-16",
+      "Artículo 16. Inhabilitados para la organización y explo"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-43",
+      "Artículo 43. Incapacidades e incompatibilidades."
     ]
   ],
   "quedase": [
@@ -21213,6 +21243,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-56",
       "Artículo 56. Finalización de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-37",
+      "Artículo 37. Recurso extraordinario de revisión."
     ]
   ],
   "quirofano": [
@@ -22737,6 +22773,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-31",
       "Artículo 31. De las zonas no cinegéticas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
     ]
   ],
   "quepa": [
@@ -29205,6 +29247,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-30",
       "Artículo 30. Extinción."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-60",
+      "Artículo 60. Disolución."
     ]
   ],
   "quieres": [
@@ -29859,6 +29907,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-90",
+      "Artículo 90. Sanciones pecuniarias. Cuantías."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-80",
+      "Artículo 80. Sanciones."
     ]
   ],
   "quincena": [
@@ -30643,6 +30703,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistema de información."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-56",
+      "Artículo 56. Depósitos de medicamentos."
     ]
   ],
   "quirurgicas": [
@@ -32509,6 +32575,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividades recreativas y espectáculos púb"
     ]
   ],
   "quieren": [
@@ -36015,6 +36099,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "quemados": [
@@ -38331,6 +38421,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-35",
       "Artículo 35. Régimen de prescripciones."
+    ]
+  ],
+  "quintanaelez": [
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

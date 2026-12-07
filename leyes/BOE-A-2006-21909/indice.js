@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2006-21909 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2006-21909"] = {
+  "idBoe": "BOE-A-2006-21909",
+  "titulo": "Ley 12/2006, de 26 de octubre, de creación de la empresa pública «Sociedad Pública de Medio Ambiente de Castilla y León».",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20061026",
+  "fechaPublicacion": "20061214",
+  "fechaVigencia": "20061103",
+  "fechaActualizacionBoe": "20251218T213617Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cl/l/2006/10/26/12",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Objeto social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Capital social.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Régimen de actuación como medio propio personificado.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Financiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2006-21909/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

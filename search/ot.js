@@ -10961,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title6",
+      "art-40",
+      "Artículo 40. Liquidación."
     ]
   ],
   "otorgaron": [
@@ -13057,6 +13063,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-97",
       "Artículo 97. Acuerdo de disolución o de solicitud de de"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-54",
+      "Artículo 54. Aportación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-55",
+      "Artículo 55. Incorporación de las cédulas parcelarias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-16",
+      "Artículo 16. Inscripción."
     ]
   ],
   "otorgaran": [
@@ -17055,6 +17103,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-52",
       "Artículo 52. Autorización de intervenciones en bienes i"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title7",
+      "art-53",
+      "Artículo 53. Autorizaciones."
     ]
   ],
   "otorgare": [
@@ -17377,6 +17431,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title2",
+      "art-33",
+      "Artículo 33. El desahucio administrativo."
     ]
   ],
   "otor": [

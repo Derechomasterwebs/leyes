@@ -7267,6 +7267,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
     ]
   ],
   "dato": [
@@ -11771,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-28",
       "Artículo 28. Otros medios de defensa fitosanitaria."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización para el uso de espacios abier"
     ]
   ],
   "dada": [
@@ -17995,6 +18013,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "danando": [
@@ -21391,6 +21415,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-295",
       "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-17",
+      "Artículo 17. Embargo de bienes o derechos de reducido v"
     ]
   ],
   "dable": [
@@ -22021,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-45",
       "Artículo 45. Boletines de circulación."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
     ]
   ],
   "danarlos": [
@@ -23921,6 +23957,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
     ]
   ],
   "damnificada": [
@@ -24173,6 +24215,14 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ]
+  ],
+  "damasquinado": [
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ]
 };

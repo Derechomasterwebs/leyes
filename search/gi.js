@@ -819,6 +819,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-54",
       "Artículo 54. Dirección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-29",
+      "Artículo 29. Línea límite de edificación."
     ]
   ],
   "girar": [
@@ -1073,6 +1079,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "giros": [
@@ -1243,6 +1255,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-70",
       "Artículo 70. Sistemas de ingreso y medios de pago."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title4",
+      "art-24",
+      "Artículo 24. Zonas de protección."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
     ]
   ],
   "gitana": [
@@ -1915,6 +1939,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación relativa al procedimiento de t"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-60",
+      "Artículo 60. Obligación de restitución y reparación de "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-61",
+      "Artículo 61. Infracciones en el dominio público."
     ]
   ],
   "gigajulios": [

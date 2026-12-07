@@ -4681,6 +4681,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-41",
       "Artículo 41. Acta final de la mediación."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "guardadoras": [
@@ -7409,6 +7415,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-17",
       "Artículo 17. De los grupos de trabajo del Consejo Galle"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen sancionador."
     ]
   ],
   "guardar": [
@@ -17509,6 +17521,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-95",
       "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-92",
+      "Artículo 92. Graduación de las sanciones."
     ]
   ],
   "guardadas": [
@@ -18731,6 +18749,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-77",
       "Artículo 77. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-98",
+      "Artículo 98. Principios de proporcionalidad y efectivid"
     ]
   ],
   "guadalajara": [
@@ -19873,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención a las demandas de la ciudadanía."
     ]
   ],
   "guerrilla": [
@@ -21325,6 +21355,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2007-4065",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "guadahortuna": [
@@ -21623,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-46",
       "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "guaguas": [
@@ -21775,6 +21817,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligados a mantener el secreto estadístic"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-14",
+      "Artículo 14. Ámbito subjetivo del deber de secreto esta"
     ]
   ],
   "guiran": [

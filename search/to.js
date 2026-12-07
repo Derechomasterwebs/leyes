@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-33",
       "Artículo 33. Instrumentos de apoyo a la realización de "
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-9",
+      "Artículo 9. Concepto, contenido y competencia sobre la "
     ]
   ],
   "totalidad": [
@@ -3193,6 +3199,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-111",
       "Artículo 111. Aprovechamiento de fincas no recolectadas"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-63",
+      "Artículo 63. Sanciones por infracciones del artículo 61"
     ]
   ],
   "toxicas": [
@@ -9423,6 +9435,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-51",
+      "Artículo 51. Pérdida de la condición de personal estatu"
     ]
   ],
   "tomo": [
@@ -15381,6 +15399,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-35",
       "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "toponimos": [
@@ -20235,6 +20259,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-104",
       "Artículo 104. Cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "tocador": [
@@ -24629,6 +24659,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
     ]
   ],
   "toxicos": [
@@ -25309,6 +25345,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-25",
       "Artículo 25. Libro Oficial de Movimientos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "totalizacion": [
@@ -25957,6 +26005,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
     ]
   ],
   "toxicidad": [
@@ -27857,6 +27911,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-20",
+      "Artículo 20. Ajustes de carácter técnico del Registro d"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
     ]
   ],
   "totalizador": [
@@ -28969,6 +29035,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Ayudas y Subvenciones."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
     ]
   ],
   "torre": [
@@ -33005,6 +33077,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "torremolinos": [
@@ -36749,6 +36827,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "tona": [
@@ -37583,6 +37667,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-44",
       "Artículo 44. Fines del Gobierno de Aragón en el ámbito "
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "tourist": [

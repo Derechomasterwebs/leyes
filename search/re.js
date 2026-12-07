@@ -29279,6 +29279,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Planificación y asignación de frecuencias d"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-71",
+      "Artículo 71. Reservas demaniales."
     ]
   ],
   "reales": [
@@ -34211,6 +34223,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Causas de cese y suspensión en el ejercici"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "requisitos": [
@@ -45331,6 +45349,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-21",
       "Artículo 21. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración de utilidad pública."
     ]
   ],
   "refundido": [
@@ -84157,6 +84181,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-49-sexies",
       "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title2",
+      "art-13",
+      "Artículo 13. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección Gerencial."
     ]
   ],
   "recabar": [
@@ -157729,6 +157771,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-96",
       "Artículo 96. Causas de disolución."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-24",
+      "Artículo 24. Sustitución, cese y suspensión del cargo d"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-60",
+      "Artículo 60. Disolución."
     ]
   ],
   "restablecer": [
@@ -168999,6 +169053,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "reglamentario": [
@@ -174803,6 +174863,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-16",
+      "Artículo 16. Potestades genéricas que se reservan el Go"
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
     ]
   ],
   "resultante": [
@@ -196505,6 +196577,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title1",
+      "art-2",
+      "Artículo 2. Bienes y derechos que integran el patrimoni"
     ]
   ],
   "respetando": [
@@ -198797,6 +198875,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-88",
+      "Artículo 88. El Consejo Cooperativo de Navarra."
     ]
   ],
   "recibiran": [
@@ -200565,6 +200649,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-61",
       "Artículo 61.Régimen de personal."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-11",
+      "Artículo 11. Planificación de recursos humanos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-40",
+      "Artículo 40. Reasignación de efectivos con motivo de pl"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-69",
+      "Artículo 69. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-70",
+      "Artículo 70. Excedencia forzosa."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-73",
+      "Artículo 73. Excedencia voluntaria incentivada."
     ]
   ],
   "recogida": [
@@ -206455,6 +206575,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-109",
       "Artículo 109. Plan Anual de Mejoras."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title3",
+      "art-31",
+      "Artículo 31. Relaciones con las comunidades andaluzas, "
     ]
   ],
   "referido": [
@@ -246249,6 +246375,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "replica": [
@@ -254919,6 +255051,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación de la Ley 9/2001, de 17 de ju"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "reconstruccion": [
@@ -266495,6 +266639,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-89",
       "Artículo 89. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-47",
+      "Artículo 47. Cédula parcelaria y referencia identificad"
     ]
   ],
   "recoger": [
@@ -279465,6 +279627,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-117",
       "Artículo 117. Recursos."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2007-1894",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones relativas a la potestad inspecto"
     ]
   ],
   "resuelvan": [
@@ -287911,6 +288085,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-77",
       "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-80",
+      "Artículo 80. Otras infracciones."
     ]
   ],
   "recibe": [
@@ -299327,6 +299507,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Marca de Calidad Agroalimentaria de Castill"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-50",
+      "Artículo 50. Las marcas de calidad alimentaria."
     ]
   ],
   "resumenes": [
@@ -299779,6 +299965,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-43",
       "Artículo 43. Comisiones de coordinación policial de ámb"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-46",
+      "Artículo 46. Certificados y documentos normalizados de "
     ]
   ],
   "rechazar": [
@@ -304327,6 +304519,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-2007-1562",
+      "title1",
+      "art-17",
+      "Artículo 17. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-21",
+      "Artículo 21. Colaboración de los particulares."
     ]
   ],
   "recuperar": [
@@ -309237,6 +309441,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Deber de secreto."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-10",
+      "Artículo 10. Datos de carácter voluntario y protección "
     ]
   ],
   "retrasare": [
@@ -318315,6 +318525,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-2",
       "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title4",
+      "art-58",
+      "Artículo 58. Atención farmacéutica en los centros socio"
     ]
   ],
   "respetaran": [
@@ -328247,6 +328463,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Acuerdo expresivo de la voluntad inicial de"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "repuesto": [
@@ -328663,6 +328885,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-109",
       "Artículo 109. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "refleje": [
@@ -332157,6 +332385,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-31",
+      "Artículo 31. Procedimiento de modificación gráfica sign"
     ]
   ],
   "responderan": [
@@ -333405,6 +333639,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones del director o directora."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-56",
+      "Artículo 56. Retribuciones complementarias."
     ]
   ],
   "representativo": [
@@ -338505,6 +338745,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Proyectos sectoriales de parcelación urban"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-126",
+      "Artículo 126. Enajenación de inmuebles litigiosos."
     ]
   ],
   "rendimientos": [
@@ -339787,6 +340033,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Aprobación del proyecto por los municipios"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-53",
+      "Artículo 53. Recuperación de la condición de personal e"
     ]
   ],
   "reservado": [
@@ -346727,6 +346979,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-34",
+      "Artículo 34. Destino de rentas e ingresos."
     ]
   ],
   "recaera": [
@@ -356107,6 +356365,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Suspensión temporal de los objetivos de ca"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-90",
+      "Artículo 90. Sanciones pecuniarias. Cuantías."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-60",
+      "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-80",
+      "Artículo 80. Sanciones."
     ]
   ],
   "relevados": [
@@ -356399,6 +356675,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-48",
       "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-67",
+      "Artículo 67. Realización de las actuaciones inspectoras"
     ]
   ],
   "repartidos": [
@@ -357351,6 +357633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-18",
+      "Artículo 18. Límite de edificación."
     ]
   ],
   "redactara": [
@@ -369031,6 +369319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-6",
+      "Artículo 6. Consentimiento informado de los donantes."
     ]
   ],
   "recusacion": [
@@ -374397,6 +374691,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-9",
       "Artículo 9. Formas de colaboración."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-35",
+      "Artículo 35. El consumo en la sociedad de la informació"
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-3",
+      "Artículo 3. Reserva de ley."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-31",
+      "Artículo 31. Alcance del régimen sancionador en materia"
     ]
   ],
   "recusado": [
@@ -378813,6 +379125,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-102",
       "Artículo 102. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-29",
+      "Artículo 29. Funciones de las oficinas de información a"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuación de los Ayuntamientos."
     ]
   ],
   "responsabilizarse": [
@@ -379229,6 +379553,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-15",
       "Artículo 15. Farmacéutico responsable de establecimient"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes de las personas usuarias de los Ser"
     ]
   ],
   "reconversion": [
@@ -388969,6 +389299,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-33",
       "Artículo 33. Declaración."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-40",
+      "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-13",
+      "Artículo 13. Dispensación de medicamentos."
     ]
   ],
   "repite": [
@@ -391499,6 +391841,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias del consejero competente en ma"
     ]
   ],
   "recogieron": [
@@ -394493,6 +394841,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-212",
       "Artículo 212. Obras y usos terminados, sin licencia o s"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
     ]
   ],
   "respetado": [
@@ -397543,6 +397897,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-27",
       "Artículo 27. Publicidad en las carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-36",
+      "Artículo 36. Áreas de servicio."
     ]
   ],
   "requeridas": [
@@ -403727,6 +404087,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-68",
       "Artículo 68. Deber de colaboración con la inspección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-64",
+      "Artículo 64. Funciones de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a los registros culturales y de info"
     ]
   ],
   "refrendo": [
@@ -404023,6 +404401,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "rechazo": [
@@ -406679,6 +407063,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-40",
       "Artículo 40. Cultura andaluza."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-14",
+      "Artículo 14. Principio general de protección al consumi"
     ]
   ],
   "representa": [
@@ -414173,6 +414563,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "reunida": [
@@ -423877,6 +424273,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
     ]
   ],
   "reciproco": [
@@ -424599,6 +425001,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Cooperación y auxilio interadministrativo."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-63",
+      "Artículo 63. Derechos y deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación del Registro de la Riqueza Te"
     ]
   ],
   "respetuosa": [
@@ -434633,6 +435047,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación relativa a los requisitos de a"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title1",
+      "art-4",
+      "Artículo 4. Espectáculos públicos y actividades recreat"
     ]
   ],
   "reversion": [
@@ -442109,6 +442529,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones excepcionales."
     ]
   ],
   "reclamantes": [
@@ -445295,6 +445721,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-91",
       "Artículo 91. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-65",
+      "Artículo 65. Obligaciones ante la Inspección de Consumo"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-81",
+      "Artículo 81. Cooperativas de segundo y ulterior grado. "
     ]
   ],
   "remitirla": [
@@ -445857,6 +446295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento sancionador y medidas provis"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-43",
+      "Artículo 43. Registro de infracciones y sanciones."
     ]
   ],
   "referencias": [
@@ -452659,6 +453103,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title6",
+      "art-65",
+      "Artículo 65. Procedimiento sancionador."
     ]
   ],
   "reciprocamente": [
@@ -455307,6 +455757,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidad solidaria del Estado, de l"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-18",
+      "Artículo 18. Máquinas de juego."
     ]
   ],
   "reputacion": [
@@ -459275,6 +459737,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-22",
+      "Artículo 22. Multas coercitivas."
     ]
   ],
   "rebase": [
@@ -459787,6 +460255,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-44",
       "Artículo 44. Ruido producido por medios de transporte."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "retirado": [
@@ -465923,6 +466409,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificación de la Ley 16/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-8",
+      "Artículo 8. Productos, bienes y servicios seguros y med"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-82",
+      "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "reanudar": [
@@ -472721,6 +473225,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-84",
       "Artículo 84. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-41",
+      "Artículo 41. Interventores de cuentas."
     ]
   ],
   "reproduccion": [
@@ -475083,6 +475593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-47",
+      "Artículo 47. Recursos propios."
     ]
   ],
   "restituir": [
@@ -476497,6 +477013,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. El informe de sostenibilidad ambiental de "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
     ]
   ],
   "reintegrable": [
@@ -477881,6 +478403,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-23",
       "Artículo 23. Socio temporal."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-67",
+      "Artículo 67. Cooperativas de trabajo asociado."
     ]
   ],
   "reestructurarse": [
@@ -484717,6 +485245,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones contables, fiscales y patrimo"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title4",
+      "art-49",
+      "Artículo 49. Información gráfica."
     ]
   ],
   "rehabilitados": [
@@ -485031,6 +485565,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-16",
+      "Artículo 16. Inhabilitados para la organización y explo"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-43",
+      "Artículo 43. Incapacidades e incompatibilidades."
     ]
   ],
   "regulatorio": [
@@ -488763,6 +489309,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Actividades con música, entretenimiento u "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-49",
+      "Artículo 49. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title3",
+      "art-83",
+      "Artículo 83. Libertad de asociación."
     ]
   ],
   "rechazando": [
@@ -493847,6 +494405,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Establecimientos con régimen especial de h"
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-24",
+      "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad del juego."
     ]
   ],
   "recupere": [
@@ -498295,6 +498865,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos y recursos."
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title3",
+      "art-12",
+      "Artículo 12. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-37",
+      "Artículo 37. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-42",
+      "Artículo 42. Otros órganos."
     ]
   ],
   "resolverlo": [
@@ -500935,6 +501523,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-29",
+      "Artículo 29. De las reclamaciones económico-administrat"
     ]
   ],
   "reclamando": [
@@ -507425,6 +508019,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title14",
       "art-151",
       "Artículo 151. Suspensión condicional y remisión de la s"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-10",
+      "Artículo 10. Datos de carácter voluntario y protección "
     ]
   ],
   "reduciran": [
@@ -513049,6 +513649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
     ]
   ],
   "restrinja": [
@@ -513521,6 +514127,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías y recambios."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-25",
+      "Artículo 25. Extensión del derecho de información."
     ]
   ],
   "reciclados": [
@@ -515981,6 +516599,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-16",
       "Artículo 16. Salidas de documentos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones de comunicación."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "recibiera": [
@@ -516259,6 +516889,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-45",
       "Artículo 45. Competencia e iniciativa para convocar la "
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-33",
+      "Artículo 33. Financiación."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-49",
+      "Artículo 49. Régimen de las autorizaciones."
     ]
   ],
   "resuelve": [
@@ -520745,6 +521387,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Compromiso de colaboración."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-24",
+      "Artículo 24. Pérdida de la condición de voluntario."
     ]
   ],
   "representaria": [
@@ -522711,6 +523359,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-35",
+      "Artículo 35. Forma de la afectación."
     ]
   ],
   "reiterarse": [
@@ -523127,6 +523781,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title7",
+      "art-160",
+      "Artículo 160. Ejecución de las sanciones."
     ]
   ],
   "recogieran": [
@@ -525139,6 +525799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-72",
       "Artículo 72. Aportaciones no integradas en el capital s"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title11",
+      "art-76",
+      "Artículo 76. Anticipos reintegrables."
     ]
   ],
   "revertiran": [
@@ -525471,6 +526137,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-144",
+      "Artículo 144. Resolución de la cesión."
     ]
   ],
   "retribuira": [
@@ -532743,6 +533415,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-8",
+      "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title6",
+      "art-27",
+      "Artículo 27. Finalidad del depósito legal."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title2",
+      "art-18",
+      "Artículo 18. Las bibliotecas centrales insulares."
     ]
   ],
   "relacionara": [
@@ -533447,6 +534143,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2007-6034",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la administración."
     ]
   ],
   "reclame": [
@@ -534109,6 +534811,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "representara": [
@@ -543865,6 +544579,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de los servicios soc"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "reclusos": [
@@ -544023,6 +544755,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title1",
+      "art-4",
+      "Artículo 4. Acreditación de la situación de riesgo o ex"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-78",
+      "Artículo 78. De las cooperativas de iniciativa social."
     ]
   ],
   "residencias": [
@@ -552247,6 +552991,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones en materia de documentación, "
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-17",
+      "Artículo 17. Garantías y recambios."
     ]
   ],
   "reyes": [
@@ -555351,6 +556107,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas provisionales inmediatas."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-18",
+      "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-30",
+      "Artículo 30. Supuestos de urgencia para la adopción de "
     ]
   ],
   "retenidas": [
@@ -556835,6 +557603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "recortes": [
@@ -565041,6 +565815,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-55",
       "Artículo 55. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "rectifiquen": [
@@ -565319,6 +566099,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-42",
       "Artículo 42. Medidas sin carácter de sanción."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-83",
+      "Artículo 83. Medidas Cautelares."
     ]
   ],
   "rectifican": [
@@ -568603,6 +569389,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Licencia federativa."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "recaudara": [
@@ -568985,6 +569777,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "refrigerados": [
@@ -571081,6 +571879,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias del Consejero competente en ma"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-56",
+      "Artículo 56. Retribuciones complementarias."
     ]
   ],
   "restrictivas": [
@@ -576913,6 +577723,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-50",
       "Artículo 50. Causas de disolución de la asociación."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-16",
+      "Artículo 16. Reducción de distancias."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "revisandose": [
@@ -578499,6 +579321,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Traslados provisionales."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-50",
+      "Artículo 50. Orientación y asesoramiento."
     ]
   ],
   "refugiadas": [
@@ -579615,6 +580455,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Daños en las viviendas de las personas fís"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-13",
+      "Artículo 13. Deberes de los voluntarios."
     ]
   ],
   "rechazable": [
@@ -580083,6 +580935,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-91",
       "Artículo 91. Servicio de convivencia con otra persona, "
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
     ]
   ],
   "retiraran": [
@@ -580759,6 +581617,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-72",
       "Artículo 72. Transportes de ocio y recreo privados comp"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title6",
+      "art-54",
+      "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-74",
+      "Artículo 74. Autorizaciones específicas."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-20",
+      "Artículo 20. Obras y actividades ilegales en zonas de d"
     ]
   ],
   "reuniendo": [
@@ -583669,6 +584551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-21",
       "Artículo 21. Mapas de ruido. Objeto y contenido."
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
     ]
   ],
   "renovara": [
@@ -584757,6 +585645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. El Consejo Asesor de Contenidos y de Progr"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-52",
+      "Artículo 52. La jubilación."
     ]
   ],
   "retrotraera": [
@@ -587905,6 +588799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Prestaciones y servicios a los extremeños "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
     ]
   ],
   "reconocio": [
@@ -589773,6 +590673,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Prestaciones y servicios a los extremeños "
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-17",
+      "Artículo 17. Educación."
     ]
   ],
   "retornos": [
@@ -590917,6 +591823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Retribución de la carrera profesional."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-72",
+      "Artículo 72. Resolución."
     ]
   ],
   "recaida": [
@@ -592557,6 +593469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-69",
       "Artículo 69. Comisión de Obra Social"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-40",
+      "Artículo 40. Procedimiento sancionador."
     ]
   ],
   "restaurar": [
@@ -594135,6 +595053,66 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-29",
       "Artículo 29. Presencia del farmacéutico."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-15",
+      "Artículo 15. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-16",
+      "Artículo 16. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-17",
+      "Artículo 17. Farmacéutico adjunto."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-18",
+      "Artículo 18. Personal técnico auxiliar de farmacia."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-20",
+      "Artículo 20. Presencia, actuación profesional e identif"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-21",
+      "Artículo 21. Horario de atención al público."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-30",
+      "Artículo 30. Supuestos especiales de transmisión de Ofi"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-31",
+      "Artículo 31. Supuestos especiales de transmisión de Ofi"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-42",
+      "Artículo 42. Régimen de funcionamiento del botiquín far"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "rebajarle": [
@@ -595651,6 +596629,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "repartiendo": [
@@ -596547,6 +597531,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-107",
       "Artículo 107. Competencias, estructura y organización."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title4",
+      "art-37",
+      "Artículo 37. Competencias del Gobierno de Navarra."
     ]
   ],
   "refiriendolos": [
@@ -597763,6 +598753,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-116",
       "Artículo 116. Profesorado y personal de atención educat"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
     ]
   ],
   "resena": [
@@ -601033,6 +602029,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-26",
       "Artículo 26. Copias, reproducciones y digitalización."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-68",
+      "Artículo 68. Visitas de inspección."
     ]
   ],
   "repetirlo": [
@@ -604663,6 +605665,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Revocación del consentimiento."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-60",
+      "Artículo 60. Autorizaciones demaniales."
     ]
   ],
   "renuncian": [
@@ -606265,6 +607279,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-10",
       "Artículo 10. Compatibilidad con el ejercicio de activid"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title8",
+      "art-58",
+      "Artículo 58. Retribuciones de los aspirantes en práctic"
     ]
   ],
   "reproducido": [
@@ -607213,6 +608233,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-32",
       "Artículo 32. Jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-38",
+      "Artículo 38. Libre designación."
     ]
   ],
   "restaurativa": [
@@ -608135,6 +609161,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Reducción de los precios máximos de venta "
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en viviendas de nueva construcción."
     ]
   ],
   "reemplazar": [
@@ -608715,6 +609747,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-29",
       "Artículo 29. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "reiteradamente": [
@@ -613663,6 +614707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-113",
       "Artículo 113. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-95",
+      "Artículo 95. Sanciones, graduación, anotación registral"
     ]
   ],
   "reconducira": [
@@ -615403,6 +616453,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Calificación de «Empresa socialmente respon"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title6",
+      "art-42",
+      "Artículo 42. Fusión."
     ]
   ],
   "referenciado": [
@@ -618517,6 +619573,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de dopaje y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
     ]
   ],
   "reintegros": [
@@ -619629,6 +620691,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-23",
       "Artículo 23. Admisión de nuevos socios."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-46",
+      "Artículo 46. Régimen del capital social."
     ]
   ],
   "retenerse": [
@@ -622539,6 +623607,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de los voluntarios."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-33",
+      "Artículo 33. Financiación de la acción voluntaria."
     ]
   ],
   "reconociese": [
@@ -623995,6 +625075,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Carácter de urgencia y silencio positivo."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-40",
+      "Artículo 40. Presunción de que los actos por los que se"
     ]
   ],
   "reconsiderar": [
@@ -625449,6 +626535,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-46",
       "Artículo 46. Revisión de los planes."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-4",
+      "Artículo 4. Equilibrio en la atención al teatro y la da"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación y revisión de los planes autonóm"
     ]
   ],
   "rebaja": [
@@ -630365,6 +631463,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-9",
+      "Artículo 9. Producción propia."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuación de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones del servicio de farmacia de cent"
     ]
   ],
   "repartir": [
@@ -630931,6 +632047,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-102",
       "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-46",
+      "Artículo 46. Régimen del capital social."
     ]
   ],
   "retracto": [
@@ -632147,6 +633269,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "reeleccion": [
@@ -635315,6 +636443,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-6",
+      "Artículo 6. Acceso a los registros culturales y de info"
     ]
   ],
   "recomendada": [
@@ -636591,6 +637725,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-73",
       "Artículo 73. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title5",
+      "art-19",
+      "Artículo 19. Incorporación de voluntarios y compromiso "
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-11",
+      "Artículo 11. Modalidades."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-13",
+      "Artículo 13. La cooperación económica."
     ]
   ],
   "representarse": [
@@ -639547,6 +640699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejercicio de actividades y uso de denomina"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-96",
+      "Artículo 96. Concurso de infracciones."
     ]
   ],
   "recibiese": [
@@ -640457,6 +641615,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "restituidos": [
@@ -641815,6 +642979,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-31",
+      "Artículo 31. Alcance del régimen sancionador en materia"
     ]
   ],
   "remitirsele": [
@@ -642667,6 +643837,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-15",
+      "Artículo 15. Planes de servicios sociales."
     ]
   ],
   "retirarlos": [
@@ -642873,6 +644049,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-43",
+      "Artículo 43. Tendidos aéreos."
     ]
   ],
   "resolutoria": [
@@ -643523,6 +644705,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-35",
       "Artículo 35. La revocación de las donaciones por razón "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-115-bis",
+      "Artículo 115 bis. Aplazamiento de pago."
     ]
   ],
   "resolutorias": [
@@ -644397,6 +645585,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-103",
       "Artículo 103. Adquisición de títulos representativos de"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-106",
+      "Artículo 106. Adquisición de títulos representativos de"
     ]
   ],
   "representantivos": [
@@ -649803,6 +650997,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-44",
+      "Artículo 44. Vocalías en representación de las comunida"
     ]
   ],
   "revoca": [
@@ -652471,6 +653689,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "recirculacion": [
@@ -652995,6 +654219,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-86",
       "Artículo 86. Cuenta de pérdidas y ganancias del ejercic"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title5",
+      "art-34",
+      "Artículo 34. Destino de rentas e ingresos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de los ingresos de las fundaciones"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-50",
+      "Artículo 50. Determinación de los resultados del ejerci"
     ]
   ],
   "reintegren": [
@@ -653587,6 +654829,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-12",
       "Artículo 12. Recursos económicos del Instituto."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-16",
+      "Artículo 16. Gastos del patronato y gratuidad de los ca"
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de los ingresos de las fundaciones"
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de los voluntarios."
     ]
   ],
   "reapertura": [
@@ -653955,6 +655215,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "recuperadoras": [
@@ -657005,6 +658271,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-25",
       "Artículo 25. Excedencia por prestación de servicios en "
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title10",
+      "art-74",
+      "Artículo 74. Reingreso al servicio activo."
     ]
   ],
   "recauden": [
@@ -657759,6 +659031,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-89",
+      "Artículo 89. Ejecución forzosa."
     ]
   ],
   "retenido": [
@@ -659941,6 +661219,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "articulo-cuarenta-y-cuatro",
       "Artículo cuarenta y cuatro."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "rehabilitadores": [
@@ -660267,6 +661551,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-12",
+      "Artículo 12. Planes de Ordenación de Recursos Humanos."
     ]
   ],
   "reasegurar": [
@@ -661365,6 +662655,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-38",
       "Artículo 38. Disolución de las entidades de previsión s"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-42",
+      "Artículo 42. Sujetos legitimados para efectuar el acces"
     ]
   ],
   "reconsiderara": [
@@ -662061,6 +663357,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-5",
       "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-47",
+      "Artículo 47. Recursos propios."
     ]
   ],
   "rebajada": [
@@ -662377,6 +663679,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-104",
       "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-37",
+      "Artículo 37. Del Consejo Rector."
     ]
   ],
   "redondeado": [
@@ -663035,6 +664343,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Responsables."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de calificación."
     ]
   ],
   "recaudan": [
@@ -663389,6 +664703,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-61",
       "Artículo 61. Reinicio de la actividad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones del público."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de los titulares de los estab"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones graves."
     ]
   ],
   "reaseguradas": [
@@ -666795,6 +668127,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-22",
+      "Artículo 22. Contribuciones especiales."
     ]
   ],
   "reavales": [
@@ -671003,6 +672341,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-21",
       "Artículo 21. Transparencia de los viajes y actuaciones "
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "reintroduccion": [
@@ -671951,6 +673295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento de modificación de las titul"
     ]
   ],
   "rellenos": [
@@ -675891,6 +677241,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title7",
+      "art-52",
+      "Artículo 52. La jubilación."
     ]
   ],
   "recaudadoras": [
@@ -676617,6 +677973,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Subrogación en las competencias de planeam"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rehusar": [
@@ -677367,6 +678729,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Tipo de gravamen reducido del Impuesto Gene"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-30",
+      "Artículo 30. Defensa de las infraestructuras ferroviari"
     ]
   ],
   "reanude": [
@@ -678673,6 +680041,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-155",
       "Artículo 155. Actos impugnables."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title3",
+      "art-29",
+      "Artículo 29. De las reclamaciones económico-administrat"
     ]
   ],
   "retrotraerse": [
@@ -681917,6 +683291,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Acreditación del cumplimiento del requisit"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-21",
+      "Artículo 21. Rifas y tómbolas."
     ]
   ],
   "repartida": [
@@ -684083,6 +685463,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "repelera": [
@@ -684267,6 +685653,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-71",
       "Artículo 71. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-46",
+      "Artículo 46. Régimen del capital social."
     ]
   ],
   "reconvencional": [
@@ -687049,6 +688447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-112",
       "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-68",
+      "Artículo 68. Cooperativas de viviendas."
     ]
   ],
   "redimibles": [
@@ -688735,6 +690139,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-46",
       "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-17",
+      "Artículo 17. Normas especiales en las zonas de dominio "
     ]
   ],
   "recabando": [
@@ -692077,6 +693487,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-54",
       "Artículo 54. Carácter de las dotaciones y recursos."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title3",
+      "art-31",
+      "Artículo 31. Desarrollo del Plan Asturiano de Estadísti"
     ]
   ],
   "respetada": [
@@ -698415,6 +699831,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-61",
       "Artículo 61. Espacios electorales."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-7",
+      "Artículo 7. Parques y jardines."
     ]
   ],
   "relajacion": [
@@ -699427,6 +700849,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-35",
       "Artículo 35. Transportes regulares temporales."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-6",
+      "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-9",
+      "Artículo 9. Establecimiento."
     ]
   ],
   "rehusan": [
@@ -700083,6 +701517,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-59",
       "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title12",
+      "art-79",
+      "Artículo 79. Características de la formación."
     ]
   ],
   "recibieran": [
@@ -700729,6 +702169,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-46",
       "Artículo 46. De las prescripciones técnico-facultativas"
+    ],
+    [
+      "BOE-A-2007-8041",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title8",
+      "art-56",
+      "Artículo 56. Potestad sancionadora."
     ]
   ],
   "realizarian": [
@@ -701009,6 +702461,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-111",
       "Artículo 111. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title7",
+      "art-38",
+      "Artículo 38. Multas coercitivas."
     ]
   ],
   "refrigerante": [
@@ -706591,6 +708049,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "reprobabilidad": [
@@ -706927,6 +708391,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los sujetos responsables."
     ]
   ],
   "redefinida": [
@@ -707849,6 +709319,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-45",
       "Artículo 45. Medidas tendentes a facilitar el retorno."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title2",
+      "art-15",
+      "Artículo 15. Retorno."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-48",
+      "Artículo 48. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title5",
+      "art-49",
+      "Artículo 49. Medidas tendentes a facilitar el retorno."
     ]
   ],
   "refrendados": [
@@ -709145,6 +710645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title3",
+      "art-20",
+      "Artículo 20. Colaboración entre administraciones públic"
     ]
   ],
   "reubicacion": [
@@ -709931,6 +711437,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Efectos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-34",
+      "Artículo 34. Accesos."
     ]
   ],
   "reagrupamiento": [
@@ -711207,6 +712719,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title7",
+      "art-30",
+      "Artículo 30. Acciones de información, formación y aseso"
     ]
   ],
   "realidades": [
@@ -712333,6 +713851,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de las autorizaciones."
     ]
   ],
   "reservarle": [
@@ -713637,6 +715161,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-112",
       "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-23",
+      "Artículo 23. Gratuidad del cargo de patrono."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-68",
+      "Artículo 68. Cooperativas de viviendas."
     ]
   ],
   "repudiacion": [
@@ -713825,6 +715361,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones contables, fiscales y patrimo"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-28",
+      "Artículo 28. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-30",
+      "Artículo 30. Herencias y donaciones."
     ]
   ],
   "remuneratorias": [
@@ -713893,6 +715441,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones contables, fiscales y patrimo"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-28",
+      "Artículo 28. Herencias y donaciones."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title4",
+      "art-30",
+      "Artículo 30. Herencias y donaciones."
     ]
   ],
   "rehuse": [
@@ -715619,6 +717179,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "reproductivo": [
@@ -715993,6 +717559,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "reversibles": [
@@ -719255,6 +720827,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-18",
       "Artículo 18. Los terceros adquirentes de la vivienda ha"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-50",
+      "Artículo 50. Determinación de los resultados del ejerci"
     ]
   ],
   "recogiese": [
@@ -719701,6 +721279,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-16",
+      "Artículo 16. Bienes especiales."
     ]
   ],
   "refinerias": [
@@ -721631,6 +723215,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-42",
       "Artículo 42. Delimitación de las actividades promociona"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "retrocesiones": [
@@ -721755,6 +723345,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-9",
       "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorización y registro de los proyectos de"
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibición para uso reproductivo."
     ]
   ],
   "repetitivos": [
@@ -722143,6 +723757,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-26",
       "Artículo 26. Indemnización en los casos de denegación d"
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-15",
+      "Artículo 15. Adjudicación del haber social."
     ]
   ],
   "rendirse": [
@@ -723802,6 +725422,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
     ],
     [
       "BOE-A-2009-13689",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2007-2008",
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
@@ -727769,6 +729395,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-11",
+      "Artículo 11. Estudios de carreteras."
     ]
   ],
   "reaseguradora": [
@@ -730205,6 +731837,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "redimible": [
@@ -730659,6 +732297,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-128",
       "Artículo 128. Pérdida automática y revocación de la ido"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-45",
+      "Artículo 45. Condiciones de acceso, entrega y utilizaci"
     ]
   ],
   "reanuden": [
@@ -732765,6 +734409,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones para actuar en el ámbito de la"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title5",
+      "art-26",
+      "Artículo 26. Participación de las empresas y organizaci"
     ]
   ],
   "rebajados": [
@@ -732863,6 +734513,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "rev": [
@@ -733571,6 +735227,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de precios."
     ]
   ],
   "residio": [
@@ -735129,6 +736791,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-54",
       "Artículo 54. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title7",
+      "art-63",
+      "Artículo 63. Derechos y deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2006-21909",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto social."
     ]
   ],
   "recurran": [
@@ -735577,6 +737251,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
     ]
   ],
   "recapitalizacion": [
@@ -737083,6 +738763,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Carencia de rentas."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title5",
+      "art-35",
+      "Artículo 35. Destino de los ingresos de las fundaciones"
     ]
   ],
   "revertidos": [
@@ -737589,6 +739275,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-127",
       "Artículo 127. Cesiones en precario de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-72",
+      "Artículo 72. Órganos competentes."
     ]
   ],
   "reordenaciones": [
@@ -743453,6 +745145,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
     ]
   ],
   "rebiun": [
@@ -743955,6 +745653,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-33",
       "Artículo 33. Deberes de las asociaciones de consumidore"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-54",
+      "Artículo 54. Obligaciones y deberes de las asociaciones"
     ]
   ],
   "resumir": [
@@ -745269,6 +746973,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-67",
       "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title15",
+      "art-94",
+      "Artículo 94. Faltas y prescripción."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title10",
+      "art-78",
+      "Artículo 78. Tipificación de las infracciones."
     ]
   ],
   "reorganizar": [
@@ -748167,6 +749883,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Modificación de la Ley 2/2006, de 10 de ma"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-9",
+      "Artículo 9. Establecimiento."
     ]
   ],
   "restablecida": [
@@ -748963,6 +750685,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Prohibición de productos no conformes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibición de productos no conformes."
     ]
   ],
   "remesas": [
@@ -750305,6 +752033,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20850",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "recibi": [
@@ -750989,6 +752723,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Prohibición de productos no conformes."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-11",
+      "Artículo 11. Prohibición de productos no conformes."
     ]
   ],
   "reexp": [
@@ -751789,6 +753529,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-109-ter",
       "Artículo 109 ter. Inmovilización."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
     ]
   ],
   "reexportaran": [
@@ -751877,6 +753623,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-22",
       "Artículo 22. Prescripción excepcional por vacío terapéu"
+    ],
+    [
+      "BOE-A-2006-19353",
+      "title2",
+      "art-7",
+      "Artículo 7. Dirección Gerencial."
     ]
   ],
   "reparta": [
@@ -752649,6 +754401,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-47",
       "Artículo 47. Destino de los objetos o productos inmovil"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-21",
+      "Artículo 21. Destino de los productos sometidos a inmov"
     ]
   ],
   "reexpedira": [
@@ -757893,6 +759651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Infraestructuras ferroviarias. Integración"
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
     ]
   ],
   "refugiada": [
@@ -757985,6 +759749,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-15",
+      "Artículo 15. La acción humanitaria."
     ]
   ],
   "recogiere": [
@@ -765437,6 +767213,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-45",
+      "Artículo 45. Cierres."
     ]
   ],
   "reincidentes": [
@@ -766031,6 +767813,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-48",
       "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
     ]
   ],
   "retrocedidos": [
@@ -767663,6 +769451,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-25",
       "Artículo 25. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-20",
+      "Artículo 20. Presencia, actuación profesional e identif"
     ]
   ],
   "regentes": [
@@ -769763,6 +771557,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-51",
       "Artículo 51. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title3",
+      "art-43",
+      "Artículo 43. Destino de los bienes en el caso de reestr"
     ]
   ],
   "revistiendo": [
@@ -770349,6 +772149,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Refugio de pesca."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title6",
+      "art-27",
+      "Artículo 27. Deberes de los destinatarios de la acción "
     ]
   ],
   "reinyeccion": [
@@ -771419,6 +773225,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-28",
+      "Artículo 28. Herencias y donaciones."
     ]
   ],
   "recibiendose": [
@@ -779059,6 +780871,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title8",
+      "art-66",
+      "Artículo 66. Fomento de la investigación."
     ]
   ],
   "retirable": [
@@ -779101,6 +780919,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Prestación de atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title2",
+      "art-8",
+      "Artículo 8. Acción protectora."
     ]
   ],
   "rechazarla": [
@@ -779811,6 +781635,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-50",
       "Artículo 50. Seguridad en la caza."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-38",
+      "Artículo 38. Publicidad."
     ]
   ],
   "resenan": [
@@ -780467,6 +782297,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Protección a menores de edad."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección del menor."
     ]
   ],
   "recocido": [
@@ -781513,6 +783349,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-48",
       "Artículo 48. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-32",
+      "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
     ]
   ],
   "referendos": [
@@ -781663,6 +783511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del artículo 71 del texto refu"
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ],
   "replicarse": [
@@ -783765,6 +785619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-451-7",
       "Artículo 451-7. Atribución a título de herencia o de le"
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title4",
+      "art-28",
+      "Artículo 28. Herencias y donaciones."
     ]
   ],
   "repudiandola": [
@@ -786055,6 +787915,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title2",
+      "art-9",
+      "Artículo 9. Registros de alimentos."
     ]
   ],
   "reinstaurar": [
@@ -786687,6 +788553,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-13",
       "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title2",
+      "art-8",
+      "Artículo 8. Prioridades sociales."
     ]
   ],
   "rediseno": [
@@ -790977,6 +792849,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-102",
       "Artículo 102. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title4",
+      "art-11",
+      "Artículo 11. Resultados del ejercicio."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title5",
+      "art-15",
+      "Artículo 15. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-51",
+      "Artículo 51. De los fondos obligatorios."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-52",
+      "Artículo 52. Aplicación de los excedentes netos disponi"
     ]
   ],
   "repartibles": [
@@ -791189,6 +793091,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-94",
       "Artículo 94. Transformación de sociedad cooperativa en "
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-59",
+      "Artículo 59. Transformación."
     ]
   ],
   "reactivada": [
@@ -791819,6 +793727,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-33",
       "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
     ]
   ],
   "revisarlas": [
@@ -794467,6 +796381,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "reservase": [
@@ -795573,6 +797493,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2007-492",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "refundidas": [
@@ -796247,6 +798185,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Tasa 24 por derechos de"
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title3",
+      "art-72",
+      "Artículo 72. Documentación de la actuación inspectora."
     ]
   ],
   "reasignado": [
@@ -796297,6 +798241,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-127",
       "Artículo 127. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-40",
+      "Artículo 40. Reasignación de efectivos con motivo de pl"
     ]
   ],
   "reconocimineto": [
@@ -796403,6 +798353,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Donantes y contratos de donación."
+    ],
+    [
+      "BOE-A-2007-7789",
+      "title1",
+      "art-5",
+      "Artículo 5. Donación."
     ]
   ],
   "resarcen": [
@@ -798987,6 +800943,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-9",
+      "Artículo 9. Redes públicas de distribución."
     ]
   ],
   "remplazar": [
@@ -800781,6 +802743,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-51",
       "Artículo 51. Contenido."
+    ],
+    [
+      "BOE-A-2006-21906",
+      "title2",
+      "art-34",
+      "Artículo 34. Traslados de oficinas de farmacia."
     ]
   ],
   "reav": [
@@ -800823,6 +802791,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos."
     ]
   ],
   "rececho": [
@@ -802793,6 +804767,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-73",
       "Artículo 73. Servicio de intervención familiar especial"
+    ],
+    [
+      "BOE-A-2007-6611",
+      "title1",
+      "art-4",
+      "Artículo 4. Protección, promoción y apoyo a las familia"
     ]
   ],
   "recobrare": [
@@ -815253,6 +817233,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones del personal directivo de la"
+    ],
+    [
+      "BOE-A-2007-6610",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de las personas usuarias de los Se"
     ]
   ],
   "refinancie": [
@@ -815617,6 +817603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "reinterpretar": [
@@ -816829,6 +818821,38 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-36",
       "Artículo 36. La restitución subsiguiente a la revocació"
+    ]
+  ],
+  "regentan": [
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-32",
+      "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ]
+  ],
+  "reaj": [
+    [
+      "BOE-A-2007-1894",
+      "title9",
+      "art-17",
+      "Artículo 17. Potestades específicas que se reservan el "
+    ]
+  ],
+  "referibles": [
+    [
+      "BOE-A-2006-20184",
+      "title6",
+      "art-25",
+      "Artículo 25. Concepto de destinatario de la acción volu"
+    ]
+  ],
+  "retrolavados": [
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
     ]
   ]
 };

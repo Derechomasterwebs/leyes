@@ -1719,6 +1719,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2006-22262",
+      "title3",
+      "art-24",
+      "Artículo 24. Criterios generales."
     ]
   ],
   "apoyado": [
@@ -21445,6 +21451,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Agencia Tributaria de Galicia."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-16",
+      "Artículo 16. Declaración de utilidad pública."
     ]
   ],
   "aprobara": [
@@ -28481,6 +28493,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuación del Instituto."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title2",
+      "art-14",
+      "Artículo 14. Coordinación de la planificación de carret"
     ]
   ],
   "aprendizaje": [
@@ -32187,6 +32205,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-actos-promovidos-por-las-administraciones-pub",
       "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-49",
+      "Artículo 49. Infracciones penales."
     ]
   ],
   "aplicara": [
@@ -41267,6 +41291,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-22",
       "Artículo 22. Material para la práctica de los juegos de"
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-4",
+      "Artículo 4. Juegos y apuestas permitidos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title1",
+      "art-15",
+      "Artículo 15. Garantías."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-18",
+      "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title2",
+      "art-19",
+      "Artículo 19. Apuestas."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title4",
+      "art-31",
+      "Artículo 31. Derechos."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "apreciara": [
@@ -44563,6 +44623,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-106",
       "Artículo 106. Régimen de trabajo de los socios trabajad"
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title2",
+      "art-16",
+      "Artículo 16. Actividades recreativas y espectáculos púb"
     ]
   ],
   "aparejada": [
@@ -51299,6 +51365,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-73",
       "Artículo 73. Otras medidas."
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-18",
+      "Artículo 18. Sustitución y suspensión de los patronos."
+    ],
+    [
+      "BOE-A-2006-19732",
+      "title4",
+      "art-41",
+      "Artículo 41. Competencia para sancionar."
     ]
   ],
   "aprecien": [
@@ -60679,6 +60757,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-67",
       "Artículo 67. Principios del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "aplicarse": [
@@ -62327,6 +62411,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-96",
+      "Artículo 96. Concurso de infracciones."
     ]
   ],
   "aprobatorio": [
@@ -81101,6 +81191,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-110",
       "Artículo 110. Negocios jurídicos de enajenación."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-115-bis",
+      "Artículo 115 bis. Aplazamiento de pago."
     ]
   ],
   "apreciaran": [
@@ -81517,6 +81613,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-49",
       "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49",
+      "Artículo 49. Efectos de la autorización."
     ]
   ],
   "aportara": [
@@ -84429,6 +84531,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-38",
       "Artículo 38. Clases de Asamblea General."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-9",
+      "Artículo 9. Establecimiento."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-21",
+      "Artículo 21. Valor de los bienes inmuebles inscritos en"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-36",
+      "Artículo 36. Elaboración, aprobación, publicación, efic"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-37-bis",
+      "Artículo 37 bis. Elaboración, aprobación, publicación, "
     ]
   ],
   "aproximado": [
@@ -85021,6 +85147,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-94",
+      "Artículo 94. Adquisiciones a título gratuito."
     ]
   ],
   "apartara": [
@@ -85781,6 +85913,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-48",
       "Artículo 48. Naturaleza y competencias. Representación "
+    ],
+    [
+      "BOE-A-2007-4944",
+      "title3",
+      "art-17",
+      "Artículo 17. Delegaciones y apoderamientos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-18",
+      "Artículo 18. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title8",
+      "art-54",
+      "Artículo 54. Actos inscribibles."
     ]
   ],
   "aparejador": [
@@ -87999,6 +88149,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-1724",
+      "title6",
+      "art-16",
+      "Artículo 16. Cooperación y colaboración empresarial."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title5",
+      "art-37",
+      "Artículo 37. Estaciones de servicio situadas fuera de u"
     ]
   ],
   "aperitivos": [
@@ -90059,6 +90221,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title3",
+      "art-43",
+      "Artículo 43. Acceso a datos protegidos sin consentimien"
     ]
   ],
   "aportarse": [
@@ -92557,6 +92725,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-36",
       "Artículo 36. Acta de inspección."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-89",
+      "Artículo 89. Tasaciones periciales e informes técnicos."
     ]
   ],
   "aparentemente": [
@@ -92973,6 +93147,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-78",
+      "Artículo 78. Infracciones por transacciones comerciales"
     ]
   ],
   "apatrida": [
@@ -95545,6 +95725,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title14",
       "art-159",
       "Artículo 159. Abanderamiento de conveniencia."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas destinatarias de los servicios soc"
     ]
   ],
   "apud": [
@@ -101481,6 +101667,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-24",
       "Artículo 24. Objetivos generales."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title2",
+      "art-28",
+      "Artículo 28. Oficinas de información al consumidor. Imp"
     ]
   ],
   "aportarlo": [
@@ -103283,6 +103475,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-34",
       "Artículo 34. Planificación insular."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-40",
+      "Artículo 40. Reasignación de efectivos con motivo de pl"
     ]
   ],
   "aproxime": [
@@ -105263,6 +105461,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Catálogo Canario de Especi"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Procedimiento de renovación colectiva "
     ]
   ],
   "aplazarse": [
@@ -106397,6 +106601,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-95",
       "Artículo 95. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-16",
+      "Artículo 16. Deudas de reducida cuantía."
+    ],
+    [
+      "BOE-A-2007-3699",
+      "title2",
+      "art-21",
+      "Artículo 21. Dispensa de constitución de garantía en la"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-102",
+      "Artículo 102. Adquisición de edificios en construcción."
     ]
   ],
   "aplicabilidad": [
@@ -108857,6 +109079,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-12",
+      "Artículo 12. De los clubes del libro."
     ]
   ],
   "apresamiento": [
@@ -111633,6 +111861,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-20186",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "apelante": [
@@ -113277,6 +113511,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2007-6033",
+      "title2",
+      "art-9",
+      "Artículo 9. Efectos de la inscripción registral."
     ]
   ],
   "aprehendidos": [
@@ -113523,6 +113763,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-152",
       "Artículo 152. Suspensión y revocación del reconocimient"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-62",
+      "Artículo 62. Apercibimiento."
     ]
   ],
   "apremie": [
@@ -113851,6 +114097,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-33",
       "Artículo 33. Incumplimiento de las obligaciones de los "
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-64",
+      "Artículo 64. Gradación de las sanciones."
     ]
   ],
   "aprobandolas": [
@@ -114969,6 +115221,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-24",
       "Artículo 24. Publicidad del mecenazgo cultural."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title4",
+      "art-13",
+      "Artículo 13. Instrumentos de ordenación: la plantilla o"
     ]
   ],
   "apoyan": [
@@ -115665,6 +115923,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-76",
       "Artículo 76. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-17",
+      "Artículo 17. Registro de Cooperativas de Navarra."
     ]
   ],
   "aplicandosele": [
@@ -117317,6 +117581,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones para actuar en el ámbito de la"
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title3",
+      "art-28",
+      "Artículo 28. Titularidad y uso."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y objetivos."
     ]
   ],
   "aprovecharan": [
@@ -120397,6 +120673,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-38",
       "Artículo 38. Definición y estructuras."
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title2",
+      "art-13",
+      "Artículo 13. El Circuito Valenciano de Teatro y Danza."
     ]
   ],
   "aplazara": [
@@ -120849,6 +121131,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-66",
+      "Artículo 66. Régimen económico de las cooperativas agra"
     ]
   ],
   "apagar": [
@@ -121833,6 +122121,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-65-bis",
       "Artículo 65 bis. Control de las obligaciones materiales"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-24",
+      "Artículo 24. Métodos de valoración."
     ]
   ],
   "aportandolas": [
@@ -123971,6 +124265,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-26",
+      "Artículo 26. Derecho de información."
     ]
   ],
   "apeos": [
@@ -124485,6 +124785,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title2",
+      "art-65",
+      "Artículo 65. Cooperativas agrarias."
     ]
   ],
   "apartarlo": [
@@ -125269,6 +125575,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-2117",
+      "title6",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "apostante": [
@@ -125353,6 +125665,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-7",
+      "Artículo 7. Concepto de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title4",
+      "art-25",
+      "Artículo 25. Infraestructuras ferroviarias de titularid"
     ]
   ],
   "aparado": [
@@ -127131,6 +127455,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas graves."
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title10",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "apostar": [
@@ -128195,6 +128525,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title2",
+      "art-6",
+      "Artículo 6. La acción voluntaria y las actividades de i"
     ]
   ],
   "aproximaciones": [
@@ -128995,6 +129331,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Modificaciones de los casinos."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-56",
+      "Artículo 56. Constancia notarial y advertencias legales"
     ]
   ],
   "aplicandolas": [
@@ -131389,6 +131731,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2007-665",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "apareamiento": [
@@ -132255,6 +132603,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-82",
       "Artículo 82. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-62",
+      "Artículo 62. Apercibimiento."
     ]
   ],
   "apostan": [

@@ -3735,6 +3735,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Desafectación de montes demaniales."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-23",
+      "Artículo 23. Clases de baja y responsabilidad."
     ]
   ],
   "pierdan": [
@@ -5271,6 +5277,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-62",
       "Artículo 62. Obligaciones de restauración y de indemniz"
+    ],
+    [
+      "BOE-A-2007-189",
+      "title1",
+      "art-13",
+      "Artículo 13. Naturaleza inmueble de los bienes."
     ]
   ],
   "pisos": [
@@ -12231,6 +12243,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-44",
+      "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title1",
+      "art-6",
+      "Artículo 6. Piscinas públicas y privadas."
+    ],
+    [
+      "BOE-A-2006-19358",
+      "title3",
+      "art-14",
+      "Artículo 14. Infracciones leves."
     ]
   ],
   "pivat": [
@@ -14879,6 +14909,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-56",
       "Artículo 56. Cebos y señuelos prohibidos."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-47",
+      "Artículo 47. Pasos superiores."
     ]
   ],
   "pidan": [
@@ -17283,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
     ]
   ],
   "pilar": [
@@ -18327,6 +18369,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-99",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de carreteras."
     ]
   ],
   "pignorado": [
@@ -18759,6 +18807,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-45-bis",
       "Artículo 45 bis. Usos sujetos a declaración responsable"
+    ],
+    [
+      "BOE-A-2007-99",
+      "title6",
+      "art-49-bis",
+      "Artículo 49 bis. Declaración responsable."
     ]
   ],
   "pic": [
@@ -25553,6 +25607,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2006-20769",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "pistacia": [
@@ -28135,6 +28195,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de especies."
+    ]
+  ],
+  "pirenaico": [
+    [
+      "BOE-A-2007-1617",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ]
+  ],
+  "pificadas": [
+    [
+      "BOE-A-2007-98",
+      "title5",
+      "art-58",
+      "Artículo 58. Órgano competente."
     ]
   ]
 };

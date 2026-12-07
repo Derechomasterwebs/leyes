@@ -14145,6 +14145,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-28",
       "Artículo 28. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-13",
+      "Artículo 13. Datos no amparados por el secreto estadíst"
     ]
   ],
   "normalidad": [
@@ -26023,6 +26029,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación de los po"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-95",
+      "Artículo 95. Obligación de comunicar."
     ]
   ],
   "notaria": [
@@ -30475,6 +30487,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-49",
       "Artículo 49. Carga y descarga de mercancías."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title6",
+      "art-49",
+      "Artículo 49. Movilidad voluntaria en los centros e inst"
     ]
   ],
   "noche": [
@@ -31083,6 +31101,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2007-7033",
+      "title9",
+      "art-60",
+      "Artículo 60. Jornada ordinaria de trabajo."
     ]
   ],
   "normalmente": [
@@ -46313,6 +46337,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-45",
+      "Artículo 45. Capital social."
     ]
   ],
   "notablemente": [
@@ -47277,6 +47307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Comunicación previa."
+    ],
+    [
+      "BOE-A-2006-20184",
+      "title6",
+      "art-27",
+      "Artículo 27. Deberes de los destinatarios de la acción "
     ]
   ],
   "normalizados": [
@@ -51855,6 +51891,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-80",
       "Artículo 80. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title4",
+      "art-70",
+      "Artículo 70. Derecho de adquisición preferente."
     ]
   ],
   "norte": [
@@ -52583,6 +52625,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-16",
+      "Artículo 16. Educación y sensibilización social para el"
+    ],
+    [
+      "BOE-A-2006-20185",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación e investigación para el desarrol"
     ]
   ],
   "noches": [
@@ -55533,6 +55587,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-7",
+      "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title2",
+      "art-13",
+      "Artículo 13. De las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-22",
+      "Artículo 22. Fomento de la lectura en las bibliotecas."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title4",
+      "art-23",
+      "Artículo 23. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2007-3036",
+      "title7",
+      "art-36",
+      "Artículo 36. Difusión."
     ]
   ],
   "notorias": [
@@ -62083,6 +62167,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de modificación del catálogo."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title5",
+      "art-52",
+      "Artículo 52. Forma de coordinación."
     ]
   ],
   "notificando": [
@@ -62769,6 +62859,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-16",
       "Artículo 16. Inscripción."
+    ],
+    [
+      "BOE-A-2007-189",
+      "title2",
+      "art-27",
+      "Artículo 27. Procedimiento de modificación de datos bás"
     ]
   ],
   "notificarla": [
@@ -65703,6 +65799,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-69",
       "Artículo 69. Cambios de uso."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-107",
+      "Artículo 107. Arrendamiento de inmuebles por la Adminis"
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-108",
+      "Artículo 108. Arrendamiento de inmuebles por entidades "
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-109",
+      "Artículo 109. Procedimiento para el arrendamiento de in"
     ]
   ],
   "notoriedad": [
@@ -66035,6 +66149,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-18",
+      "Artículo 18. Tracto sucesivo."
     ]
   ],
   "nobiliarios": [
@@ -67713,6 +67833,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-41",
       "Artículo 41. Prohibiciones y limitaciones."
+    ],
+    [
+      "BOE-A-2007-191",
+      "title1",
+      "art-17",
+      "Artículo 17. Registro de Cooperativas de Navarra."
     ]
   ],
   "notificase": [
@@ -69351,6 +69477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-76",
+      "Artículo 76. Infracciones en materia de protección a la"
     ]
   ],
   "novedad": [
@@ -69695,6 +69827,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de protección de las denominac"
+    ],
+    [
+      "BOE-A-2007-5236",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "novedosas": [
@@ -70091,6 +70229,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones de los servicios sociales especi"
+    ],
+    [
+      "BOE-A-2007-2008",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones de los Servicios Sociales especi"
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-26",
+      "Artículo 26. Homogeneidad."
+    ],
+    [
+      "BOE-A-2006-21908",
+      "title5",
+      "art-120",
+      "Artículo 120. Enajenación de parcelas inedificables y f"
     ]
   ],
   "notificarselo": [
@@ -71069,6 +71225,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-38",
       "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title2",
+      "art-26",
+      "Artículo 26. Homogeneidad."
+    ],
+    [
+      "BOE-A-2007-98",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "nodo": [
@@ -71671,6 +71839,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2007-1561",
+      "title4",
+      "art-55",
+      "Artículo 55. Responsables."
     ]
   ],
   "novedosa": [
@@ -73279,6 +73453,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-46",
       "Artículo 46. Incorporación de la juventud a la activida"
+    ],
+    [
+      "BOE-A-2007-6121",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y fines de la ley."
     ]
   ],
   "novarse": [
@@ -74211,6 +74391,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-37",
       "Artículo 37. Gestión de riesgos ordinarios."
+    ],
+    [
+      "BOE-A-2007-3601",
+      "title4",
+      "art-97",
+      "Artículo 97. Principio de non bis in idem."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición del patronato."
+    ],
+    [
+      "BOE-A-2007-885",
+      "title7",
+      "art-49",
+      "Artículo 49. Régimen de las autorizaciones."
     ]
   ],
   "notificandolas": [
