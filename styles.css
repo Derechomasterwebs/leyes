@@ -592,9 +592,7 @@ mark { background: var(--highlight); color: inherit; padding: 0 2px; border-radi
     background: #ffffff !important;
     color: #000000 !important;
   }
-  #app-shell,
-  #btn-scroll-top,
-  #ui-backdrop {
+  body > *:not(#pdf-print-sheet) {
     display: none !important;
   }
   #pdf-print-sheet {

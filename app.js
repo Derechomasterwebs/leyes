@@ -1339,15 +1339,45 @@
         const prevText = btnPdf.textContent;
         btnPdf.disabled = true;
         try {
-          const bloques = indice.bloques || [];
+          const totalBloques = bloques.length;
+          const rutasUnicas = [...new Set(
+            bloques.flatMap((b) => (b.articulos || []).map((a) => a.archivo || `leyes/${idBoe}/${b.slug}.md`))
+          )];
+
+          // Limpiar posibles marcas previas de fallo offline para forzar descarga real
+          for (const ruta of rutasUnicas) {
+            if (STATE.fileCache.get(ruta) === "__OFFLINE_NOT_CACHED__") {
+              STATE.fileCache.delete(ruta);
+            }
+          }
+
+          // Descargar todos los bloques (cacheados o de red) en lotes de 4 con progreso
+          let descargados = 0;
+          const BATCH_DL = 4;
+          for (let i = 0; i < rutasUnicas.length; i += BATCH_DL) {
+            const lote = rutasUnicas.slice(i, i + BATCH_DL);
+            btnPdf.textContent = `⏳ Descargando (${Math.min(descargados, rutasUnicas.length)}/${rutasUnicas.length})...`;
+            await Promise.all(lote.map((ruta) => ensureBloqueFileLoaded(ruta)));
+            descargados += lote.length;
+          }
+
+          btnPdf.textContent = "⏳ Maquetando PDF...";
           const bloquesData = [];
-          for (let i = 0; i < bloques.length; i++) {
-            btnPdf.textContent = `⏳ Preparando PDF (${i + 1}/${bloques.length})...`;
+          let totalArtsPdf = 0;
+          let bloquesSinDatos = 0;
+
+          for (let i = 0; i < totalBloques; i++) {
             const b = bloques[i];
             const artsHtml = [];
+            let bloqueTuvoFallo = false;
+
             for (const artItem of b.articulos || []) {
-              const rawArtMd = await fetchArticuloFromBloque(`leyes/${idBoe}/${b.slug}.md`, artItem.id);
-              if (!rawArtMd || rawArtMd === "__OFFLINE_NOT_CACHED__") continue;
+              const rutaArt = artItem.archivo || `leyes/${idBoe}/${b.slug}.md`;
+              const rawArtMd = await fetchArticuloFromBloque(rutaArt, artItem.id);
+              if (!rawArtMd || rawArtMd === "__OFFLINE_NOT_CACHED__") {
+                bloqueTuvoFallo = true;
+                continue;
+              }
               const fFutArt = normalizarFechaIso(artItem.proximaVigencia || "");
               const ver = resolverVersionPorFecha(
                 rawArtMd,
@@ -1360,10 +1390,23 @@
               if (STATE.caseDate && ver.noExistiaEnFecha) continue;
               const esDer = ver.noExistiaEnFecha || yaDerogadaEnFecha || ver.esDerogado || (!STATE.caseDate && (artItem.derogado || normaDerogadaHoy));
               artsHtml.push(`<article class="pdf-art ${esDer ? "pdf-derogado" : ""}">${renderMarkdown(ver.vigenteMd || `# ${artItem.titulo}`)}</article>`);
+              totalArtsPdf++;
+            }
+
+            if (bloqueTuvoFallo && artsHtml.length === 0) {
+              bloquesSinDatos++;
             }
             if (artsHtml.length) {
               bloquesData.push(`<h2 class="pdf-bloque-title">${escapeHtml(b.nombre)}</h2>${artsHtml.join("")}`);
             }
+          }
+
+          if (totalArtsPdf === 0) {
+            alert("No se pudieron descargar los artículos de esta ley (comprueba tu conexión a internet).");
+            return;
+          }
+          if (bloquesSinDatos > 0) {
+            alert(`Aviso: ${bloquesSinDatos} bloque(s) no estaban en caché ni pudieron descargarse; el PDF se generará con los bloques disponibles.`);
           }
 
           let sheet = document.getElementById("pdf-print-sheet");
@@ -1377,7 +1420,7 @@
             <div class="pdf-header">
               <h1>${escapeHtml(metaCombinada.titulo || idBoe)}</h1>
               <div class="pdf-meta">
-                <strong>${escapeHtml(idBoe)}</strong> · ${escapeHtml(fechaEtiqueta)} · Fuente: https://bcloud.es.eu.org/l/${escapeHtml(idBoe)}/title1
+                <strong>${escapeHtml(idBoe)}</strong> · ${escapeHtml(fechaEtiqueta)} · ${totalArtsPdf} artículos · Fuente: https://bcloud.es.eu.org/l/${escapeHtml(idBoe)}/title1
               </div>
             </div>
             ${bloquesData.join("")}
