@@ -444,6 +444,8 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
         return [], ""
 
     articulos: list[dict] = []
+    historial_caducados: dict[str, list[str]] = {}
+    hashes_caducados: dict[str, set[str]] = {}
     proxima_vigencia_ley = ""
     jerarquia = {"libro": "", "titulo": "", "capitulo": "", "seccion": ""}
 
@@ -451,12 +453,48 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
         if tag_local(bloque) != "bloque":
             continue
 
-        fecha_cad = (bloque.attrib.get("fecha_caducidad") or "").strip()
-        if len(fecha_cad) == 8 and fecha_cad.isdigit() and fecha_cad <= hoy_aaaammdd:
-            continue
-
         tipo = (bloque.attrib.get("tipo") or "").strip().lower()
         titulo_attr = " ".join((bloque.attrib.get("titulo") or "").split())
+        fecha_cad = (bloque.attrib.get("fecha_caducidad") or "").strip()
+
+        if len(fecha_cad) == 8 and fecha_cad.isdigit() and fecha_cad <= hoy_aaaammdd:
+            if tipo in ("precepto", "parte_dispositiva", ""):
+                vers_cad = [
+                    ((v.attrib.get("fecha_vigencia") or v.attrib.get("fecha_publicacion") or "").strip(), idx, v)
+                    for idx, v in enumerate(bloque)
+                    if tag_local(v) == "version"
+                ]
+                vers_cad.sort(key=lambda item: (item[0], item[1]))
+                for i in range(len(vers_cad) - 1, -1, -1):
+                    f_ini, _, ver_ant = vers_cad[i]
+                    f_fin = vers_cad[i + 1][0] if i + 1 < len(vers_cad) else fecha_cad
+                    tit_ant, cuerpo_ant, nota_ant = _renderizar_version_xml(ver_ant, titulo_attr)
+                    if not tit_ant or not cuerpo_ant:
+                        continue
+                    if es_articulo_derogado(tit_ant, cuerpo_ant) and len(cuerpo_ant) <= 40:
+                        continue
+                    slug_cad = slug_articulo(tit_ant)
+                    md_ant = f"# {tit_ant}\n\n{cuerpo_ant}".strip()
+                    h_ant = normalizar_hash(md_ant)
+                    seen_h = hashes_caducados.setdefault(slug_cad, set())
+                    if h_ant in seen_h:
+                        continue
+                    seen_h.add(h_ant)
+
+                    id_norma_ant = (ver_ant.attrib.get("id_norma") or "").strip()
+                    info_extra = []
+                    if f_ini:
+                        info_extra.append(f"en vigor desde {fmt_fecha(f_ini)}")
+                    if id_norma_ant:
+                        info_extra.append(f"redacción {id_norma_ant}")
+                    if nota_ant and not nota_ant.startswith("Ref. BOE-"):
+                        info_extra.append(nota_ant)
+                    sufijo = f" — {' | '.join(info_extra)}" if info_extra else ""
+                    cierre = fmt_fecha(f_fin) if f_fin else fmt_fecha(fecha_cad)
+                    historial_caducados.setdefault(slug_cad, []).append(
+                        f"### Anterior (vigente hasta el {cierre}{sufijo})\n\n{md_ant}"
+                    )
+            continue
         versiones = [el for el in bloque if tag_local(el) == "version"]
         if not versiones:
             continue
@@ -536,7 +574,7 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                     "slug": f"art-{num}",
                     "titulo": tit_ind,
                     "markdown": f"# {tit_ind}\n\n{cuerpo}",
-                    "historial_md": entradas_hist,
+                    "historial_md": list(entradas_hist),
                     "libro": jerarquia["libro"],
                     "tituloNorma": jerarquia["titulo"],
                     "capitulo": jerarquia["capitulo"],
@@ -550,7 +588,7 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                 "slug": slug_articulo(titulo),
                 "titulo": titulo,
                 "markdown": f"# {titulo}\n\n{cuerpo}".strip(),
-                "historial_md": entradas_hist,
+                "historial_md": list(entradas_hist),
                 "libro": jerarquia["libro"],
                 "tituloNorma": jerarquia["titulo"],
                 "capitulo": jerarquia["capitulo"],
@@ -559,6 +597,17 @@ def parsear_norma_xml_completa(xml_str: str, hoy_aaaammdd: str) -> tuple[list[di
                 "derogado": es_articulo_derogado(titulo, cuerpo),
                 "proximaVigencia": prox_vig_bloque,
             })
+
+    if historial_caducados:
+        for art in articulos:
+            extras = historial_caducados.get(art["slug"])
+            if not extras:
+                continue
+            existentes = {normalizar_hash(h) for h in art["historial_md"]}
+            for ent in extras:
+                if normalizar_hash(ent) not in existentes:
+                    art["historial_md"].append(ent)
+                    existentes.add(normalizar_hash(ent))
 
     vistos: dict[str, int] = {}
     for art in articulos:
