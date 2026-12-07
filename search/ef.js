@@ -23419,6 +23419,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación."
     ]
   ],
   "efectuarla": [
@@ -27639,6 +27645,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "efluente": [

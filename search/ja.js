@@ -2175,6 +2175,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title7",
       "art-158",
       "Artículo 158. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "jaen": [
@@ -3401,6 +3407,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "jardineros": [
@@ -3955,6 +3967,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "jaume": [
@@ -4153,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "jarreta": [
@@ -4326,6 +4350,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
   "jarque": [
     [
       "BOE-A-2003-1494",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "jaraba": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

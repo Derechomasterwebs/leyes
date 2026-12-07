@@ -16217,6 +16217,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-34",
+      "Artículo 34. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "vocacion": [
@@ -18119,6 +18131,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-72",
+      "Artículo 72. Graduación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "volado": [
@@ -19037,6 +19067,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento de elección."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-96",
+      "Artículo 96. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-119",
+      "Artículo 119. Prescripción de las infracciones y sancio"
     ]
   ],
   "voluntarios": [
@@ -25339,6 +25381,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "voltio": [
@@ -26209,6 +26269,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "volviesen": [
@@ -26427,6 +26493,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-28",
       "Artículo 28. Socios excedentes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-32",
+      "Artículo 32. Socios excedentes."
     ]
   ],
   "volviera": [
@@ -28033,6 +28105,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-41",
       "Artículo 41. De los responsables."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "vocablos": [

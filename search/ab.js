@@ -9555,6 +9555,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-82",
       "Artículo 82. Comisión Nacional para una Intervención Co"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-21",
+      "Artículo 21. Inserción social y programas específicos."
     ]
   ],
   "abusiva": [
@@ -23273,6 +23279,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-38",
       "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-25",
+      "Artículo 25. Atención infantil en guarderías y otros ce"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración de los centros escolares."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title5",
+      "art-84",
+      "Artículo 84. Corporaciones locales."
     ]
   ],
   "abarca": [
@@ -26841,6 +26871,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-26",
       "Artículo 26. Causas de abstención y recusación."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-88",
+      "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-104",
+      "Artículo 104. Concurrencia con otros órdenes."
     ]
   ],
   "abonada": [
@@ -29157,6 +29199,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y denominación."
     ]
   ],
   "absorbido": [
@@ -30079,6 +30127,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-83",
       "Artículo 83. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-83",
+      "Artículo 83. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-84",
+      "Artículo 84. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-85",
+      "Artículo 85. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura de fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-87",
+      "Artículo 87. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
     ]
   ],
   "abiertas": [
@@ -33751,6 +33835,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-159",
       "Artículo 159. Proyectos de Urbanización."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-81",
+      "Artículo 81. Contenido."
     ]
   ],
   "abonado": [
@@ -36825,6 +36915,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-79",
       "Artículo 79. Fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-83",
+      "Artículo 83. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
     ]
   ],
   "abonos": [
@@ -40367,6 +40469,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones tras el ingreso."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-8",
+      "Artículo 8. Carreteras."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-52",
+      "Artículo 52. Funcionamiento."
     ]
   ],
   "abonarsele": [
@@ -41259,6 +41373,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Prórroga de las concesiones otorgadas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-71",
+      "Artículo 71. Determinación de resultados."
     ]
   ],
   "abonables": [
@@ -41593,6 +41713,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-69",
       "Artículo 69. Planificación de riesgos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "abstenciones": [
@@ -41835,6 +41961,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-37",
       "Artículo 37. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-40",
+      "Artículo 40. Adopción de acuerdos."
     ]
   ],
   "abandonados": [
@@ -45039,6 +45171,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-15",
       "Artículo 15. Visado."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-quinquies",
+      "Artículo 10 quinquies. Visado."
     ]
   ],
   "absolucion": [
@@ -46533,6 +46671,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-14",
       "Artículo 14. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "abstendra": [
@@ -48377,6 +48539,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-53",
       "Artículo 53. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "absueltos": [
@@ -49613,6 +49781,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "abstracta": [
@@ -52275,6 +52449,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-136",
+      "Artículo 136. Constitución e inscripción."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "abrevadero": [
@@ -56319,6 +56511,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "abertura": [
@@ -56381,6 +56591,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-20",
       "Artículo 20. Publicidad del horario comercial."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "abatible": [
@@ -56759,6 +56975,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-135",
       "Artículo 135. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-138",
+      "Artículo 138. Medidas de fomento."
     ]
   ],
   "abarquen": [
@@ -58191,6 +58413,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Medicamentos estupefacientes y psicotropos"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
     ]
   ],
   "abanico": [
@@ -58801,6 +59029,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "absorber": [
@@ -61891,6 +62125,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-71",
       "Artículo 71. Comisión o comité de recursos."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-quater",
+      "Artículo 10 quáter. Servicio de atención a los consumid"
     ]
   ],
   "abrirlo": [
@@ -68597,6 +68837,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "abadesses": [
@@ -68825,6 +69071,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-22",
+      "Artículo 22. Cese."
     ]
   ],
   "abeurador": [

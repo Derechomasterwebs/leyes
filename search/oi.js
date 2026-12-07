@@ -4519,6 +4519,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-75",
       "Artículo 75. De los precios y de las ayudas a jóvenes a"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de cese."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-52",
+      "Artículo 52. Trámite de audiencia."
     ]
   ],
   "oiran": [

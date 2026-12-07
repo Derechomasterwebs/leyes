@@ -8953,6 +8953,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
     ]
   ],
   "jet": [
@@ -9245,6 +9251,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-21",
       "Artículo 21. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-23",
+      "Artículo 23. Niveles asistenciales y de inserción socia"
     ]
   ],
   "jerarquizaran": [
@@ -9327,6 +9339,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-30",
       "Artículo 30. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "jeria": [

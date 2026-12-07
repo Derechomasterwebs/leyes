@@ -29941,6 +29941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Salud Pública."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-22",
+      "Artículo 22. Promoción de la actividad deportiva de alt"
     ]
   ],
   "cubierto": [
@@ -59305,6 +59311,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-53",
       "Artículo 53. Asamblea general de Delegados."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
     ]
   ],
   "cumpliran": [
@@ -67905,6 +67917,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-93",
+      "Artículo 93. Creación y extinción."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "culpa": [
@@ -76453,6 +76495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "cubiertos": [
@@ -81641,6 +81689,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-48",
       "Artículo 48. Definición."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación del nombramiento y toma de pose"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-11",
+      "Artículo 11. Privatización de Entidades Públicas."
     ]
   ],
   "custodiados": [
@@ -84551,6 +84611,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Asamblea General de Delegados."
     ]
   ],
   "curador": [
@@ -88333,6 +88399,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-96",
       "Artículo 96. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-38",
+      "Artículo 38. Libertad de pactos, competencia y capacida"
     ]
   ],
   "cumplida": [
@@ -90333,6 +90405,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-60",
       "Artículo 60. Nombramiento."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-34",
+      "Artículo 34. Falta de colaboración."
     ]
   ],
   "cuantitativas": [
@@ -93317,6 +93395,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-36",
       "Artículo 36. Actuaciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-69",
+      "Artículo 69. Los acogimientos residenciales especiales."
     ]
   ],
   "cumpliendose": [
@@ -98583,6 +98667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "cuadernos": [
@@ -103225,6 +103315,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-36",
       "Artículo 36. Canódromos."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento, control y evaluación de la me"
     ]
   ],
   "curriculum": [
@@ -103755,6 +103851,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-34",
       "Artículo 34. Educación para la salud."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-10",
+      "Artículo 10. La prevención a través del ocio y la utili"
     ]
   ],
   "cubriran": [
@@ -104603,6 +104705,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-29",
       "Artículo 29. Personal al servicio del Consejo de Cuenta"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-47",
+      "Artículo 47. Reelección, renovación y vacantes."
     ]
   ],
   "cubre": [
@@ -105543,6 +105657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-23",
       "Artículo 23. Conservación y custodia de la información."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-17",
+      "Artículo 17. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "curacion": [
@@ -106127,6 +106247,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-57",
       "Artículo 57. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "cultiven": [
@@ -107765,6 +107897,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-113",
+      "Artículo 113. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-114",
+      "Artículo 114. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-115",
+      "Artículo 115. Sanciones por la comisión de infracciones"
     ]
   ],
   "cuaderno": [
@@ -109111,6 +109267,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-30",
+      "Artículo 30. De la promoción de la cultura para los niñ"
     ]
   ],
   "cuidando": [
@@ -109491,6 +109659,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-67",
+      "Artículo 67. Características de los centros de protecci"
     ]
   ],
   "cuantificado": [
@@ -112891,6 +113065,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-41",
       "Artículo 41. Presupuesto."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-110",
+      "Artículo 110. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-112",
+      "Artículo 112. Sanciones por la comisión de infracciones"
     ]
   ],
   "cuatrienal": [
@@ -113619,6 +113805,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title8",
+      "art-63",
+      "Artículo 63. Constitución y composición del Consejo."
     ]
   ],
   "cuadriciclos": [
@@ -114195,6 +114387,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitación en la publicidad exterior e int"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "cumplimentarlo": [
@@ -114567,6 +114771,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-22",
       "Artículo 22. Dictamen de conciliación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "cupones": [
@@ -117537,6 +117747,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "cultivado": [
@@ -118947,6 +119163,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-58",
       "Artículo 58. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-58",
+      "Artículo 58. Publicidad y carteles."
     ]
   ],
   "cualificar": [
@@ -119263,6 +119485,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-26",
+      "Artículo 26. Registro de empresas y actividades turísti"
     ]
   ],
   "cursarla": [
@@ -121963,6 +122191,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "cumulativa": [
@@ -122893,6 +123127,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-23",
+      "Artículo 23. Formación de los padres."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento del consentimiento por sustitu"
     ]
   ],
   "cundo": [
@@ -123929,6 +124175,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-71",
+      "Artículo 71. Contabilidad."
     ]
   ],
   "cumpliesen": [
@@ -124115,6 +124367,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones genéricas."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones genéricas."
     ]
   ],
   "culposos": [
@@ -129213,6 +129471,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "cud": [
@@ -130795,6 +131059,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-36",
+      "Artículo 36. Establecimientos dedicados exclusivamente "
     ]
   ],
   "cultivan": [
@@ -132583,6 +132853,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Puestos de Pedagogía Terapéutica y de Audic"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
     ]
   ],
   "cuadradode": [
@@ -135047,6 +135323,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidades de los titulares de docum"
     ]
   ],
   "cuorums": [

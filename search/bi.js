@@ -8845,6 +8845,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-16",
+      "Artículo 16. Loterías."
     ]
   ],
   "billetes": [
@@ -15927,6 +15933,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Efectos de la integración en el Sistema Bib"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-12",
+      "Artículo 12. Efectos y obligaciones de la pertenencia a"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-28",
+      "Artículo 28. Obligaciones del Gobierno de Cantabria."
     ]
   ],
   "biometricos": [
@@ -20059,6 +20095,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-13",
       "Artículo 13. Mapa de Lectura Pública."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-21",
+      "Artículo 21. Extensión bibliotecaria."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-22",
+      "Artículo 22. Convenios y préstamo interbibliotecario."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-26",
+      "Artículo 26. Dotación y cualificación del personal."
     ]
   ],
   "bibliotecarias": [
@@ -20193,6 +20259,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Otros servicios sociales y de interés gene"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-6",
+      "Artículo 6. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-19",
+      "Artículo 19. Distribución de los servicios bibliotecari"
     ]
   ],
   "bibliograficas": [
@@ -26365,6 +26443,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-175",
       "Artículo 175. Cooperación con las universidades andaluz"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
     ]
   ],
   "bilingues": [
@@ -27077,6 +27161,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-14",
       "Artículo 14. Promoción de la salud de los jóvenes."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
     ]
   ],
   "biopsicosociales": [
@@ -27883,6 +27973,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-22",
       "Artículo 22. Funciones del Consejo Catalán de la Movili"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "bianualmente": [
@@ -29179,6 +29275,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-39",
       "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "bioenergia": [
@@ -31277,6 +31385,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-127",
       "Artículo 127. Centros y entidades dependientes de la Ag"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-5",
+      "Artículo 5. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición y funciones."
     ]
   ],
   "bibliometria": [
@@ -33323,6 +33443,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-38",
+      "Artículo 38. De la promoción de un entorno urbano adecu"
     ]
   ],
   "biosimilar": [
@@ -36915,6 +37041,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de colección."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de colección."
     ]
   ],
   "bibloteca": [
@@ -37929,6 +38061,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-48",
       "Artículo 48. Salones recreativos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "biometrica": [
@@ -38428,6 +38566,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
   "bierge": [
     [
       "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bisimbre": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "biescas": [
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bijuesca": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

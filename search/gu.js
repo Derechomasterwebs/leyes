@@ -7511,6 +7511,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-15",
       "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-66",
+      "Artículo 66. Acción inspectora."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para garantizar el ejercicio de los"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "guardar": [
@@ -16687,6 +16705,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias y funciones relativas al rendi"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la libertad ideológica."
     ]
   ],
   "guardas": [
@@ -17295,6 +17319,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de la escala de guardas forestal"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-53",
+      "Artículo 53. Notificación y comunicación al Ministerio "
     ]
   ],
   "guinovart": [
@@ -17637,6 +17667,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de la escala de guardas forestal"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-25",
+      "Artículo 25. Atención infantil en guarderías y otros ce"
     ]
   ],
   "guarismos": [
@@ -19329,6 +19377,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title7",
+      "art-95",
+      "Artículo 95. Contenido de la habilitación."
     ]
   ],
   "guardacostas": [
@@ -20249,6 +20303,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title7",
+      "art-95",
+      "Artículo 95. Contenido de la habilitación."
     ]
   ],
   "guarnicion": [

@@ -837,6 +837,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-126",
       "Artículo 126. Modificación del Decreto 177/1989, de 25 "
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-56",
+      "Artículo 56. Dirección o Gerencia."
     ]
   ],
   "girar": [
@@ -4943,6 +4955,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-15",
       "Artículo 15. De la promoción y formación del empleo."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "gimnospermas": [

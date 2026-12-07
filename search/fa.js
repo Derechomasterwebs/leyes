@@ -10531,6 +10531,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las empresas turísticas."
     ]
   ],
   "facultativo": [
@@ -35753,6 +35759,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-46",
       "Artículo 46. Publicidad de los medicamentos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto y ámbito."
     ]
   ],
   "fabricacion": [
@@ -49221,6 +49233,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Régimen de comprobación y servicios de"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las empresas turísticas."
     ]
   ],
   "favoritismo": [
@@ -60027,6 +60045,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de local."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "facial": [
@@ -61009,6 +61033,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "facture": [
@@ -71989,6 +72019,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "falsedades": [
@@ -73139,6 +73175,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos del Decreto Foral."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios turísticos."
     ]
   ],
   "facilitan": [
@@ -75137,6 +75179,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "farmacologicos": [
@@ -75643,6 +75691,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-63",
       "Artículo 63. Responsables."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-69",
+      "Artículo 69. Lista de sustancias y métodos de dopaje de"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "falseen": [
@@ -79441,6 +79501,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "fabricarse": [
@@ -84125,6 +84191,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-21",
       "Artículo 21. Sustitución y suspensión de los patronos o"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "facturara": [
@@ -85399,6 +85471,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-23",
       "Artículo 23. De la integración social."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyecto de construcción."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-31",
+      "Artículo 31. Proyecto de restauración paisajística."
     ]
   ],
   "fabrique": [
@@ -89589,6 +89673,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-43",
+      "Artículo 43. Control de la prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-46",
+      "Artículo 46. Sustancias estimulantes en el deporte."
     ]
   ],
   "favorecedora": [
@@ -91045,6 +91141,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las empresas turísticas."
     ]
   ],
   "facilitarlos": [
@@ -94071,6 +94173,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
     ]
   ],
   "facultando": [
@@ -95363,6 +95471,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "falsificada": [
@@ -98549,6 +98663,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-64",
       "Artículo 64. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
     ]
   ],
   "familiaridad": [
@@ -99499,6 +99619,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-57",
       "Artículo 57. Procedimiento administrativo sancionador."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-73",
+      "Artículo 73. Medidas cautelares."
     ]
   ],
   "fallara": [
@@ -101295,6 +101421,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "fayos": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

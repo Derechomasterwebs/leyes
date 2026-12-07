@@ -419,6 +419,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-35",
       "Artículo 35. Modificación del artículo 18 del texto úni"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-74",
+      "Artículo 74. Acciones para la prevención de la violenci"
     ]
   ],
   "oleaginosos": [
@@ -4218,6 +4224,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
   "olba": [
     [
       "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "olves": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

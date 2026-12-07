@@ -19901,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-131",
       "Artículo 131. Tipificación y clasificación."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-88",
+      "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-116",
+      "Artículo 116. Régimen y graduación de las sanciones."
     ]
   ],
   "gravedad": [
@@ -21441,6 +21453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-22",
       "Artículo 22. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "graduaran": [
@@ -31683,6 +31701,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
     ]
   ],
   "gravados": [
@@ -39041,6 +39065,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación del Servicio Meteorológico de Cata"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen económico, patrimonial y documenta"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-10",
+      "Artículo 10. Inembargabilidad, gravamen, transacciones "
     ]
   ],
   "gravimetrica": [
@@ -41601,6 +41637,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "graficas": [
@@ -42209,6 +42251,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "grande": [
@@ -43091,6 +43151,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-11",
       "Artículo 11. Finalidad del Depósito Legal."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-48",
+      "Artículo 48. Sobre el control de la publicidad de susta"
     ]
   ],
   "granada": [
@@ -46871,6 +46937,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-50",
       "Artículo 50. Sanciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-15",
+      "Artículo 15. Infracciones sancionables."
     ]
   ],
   "grifos": [
@@ -47781,6 +47853,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title26",
       "art-11-12",
       "Artículo 11. Asignación y reserva de recursos."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "greening": [
@@ -48445,6 +48523,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-56",
       "Artículo 56. Graduación."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-105",
+      "Artículo 105. Condiciones de las disposiciones discipli"
     ]
   ],
   "gravasen": [
@@ -49755,6 +49839,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-12",
       "Artículo 12. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-20",
+      "Artículo 20. Graduación de las sanciones."
     ]
   ],
   "grgs": [
@@ -50735,6 +50825,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-28",
       "Artículo 28. De las prohibiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-34",
+      "Artículo 34. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "graveras": [
@@ -56943,6 +57051,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
     ]
   ],
   "grd088": [
@@ -59456,6 +59570,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
   "grisen": [
     [
       "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "grisel": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "gracian": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

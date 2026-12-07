@@ -18367,6 +18367,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title7",
+      "art-85",
+      "Artículo 85. Apoderado y Director."
     ]
   ],
   "poseerse": [
@@ -27693,6 +27699,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-144",
       "Artículo 144. Ayudas públicas para la conservación y re"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones."
     ]
   ],
   "posibiliten": [
@@ -52225,6 +52237,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismos de colaboración y cooperación in"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title9",
+      "art-16",
+      "Artículo 16. Mecanismos de colaboración e información m"
     ]
   ],
   "portados": [
@@ -65328,6 +65346,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-21720",
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
@@ -81433,6 +81463,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title3",
+      "art-24",
+      "Artículo 24. Definición."
     ]
   ],
   "porcentuales": [
@@ -84341,6 +84377,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. El titular del derecho a la información clí"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "ponencia": [
@@ -93209,6 +93257,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-90",
       "Artículo 90. Organización de los centros de acogimiento"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-66",
+      "Artículo 66. Acogimiento residencial en centro de prote"
     ]
   ],
   "pontevedra": [
@@ -94407,6 +94461,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-23",
       "Artículo 23. De la integración social."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-13",
+      "Artículo 13. Disposiciones sobre la implantación de est"
     ]
   ],
   "potencialmente": [
@@ -96597,6 +96657,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-67",
       "Artículo 67. Extinción."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "poblado": [
@@ -103241,6 +103307,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5",
       "Artículo 5. De las editoriales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención desde los servicios sociales"
     ]
   ],
   "potencialidades": [
@@ -104073,6 +104145,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Creación, ampliación y recuperación."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares."
     ]
   ],
   "poseidas": [
@@ -104885,6 +104963,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-6",
+      "Artículo 6. Usos."
     ]
   ],
   "potenciados": [
@@ -106805,6 +106889,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. De la publicidad en los medios de comunica"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
     ]
   ],
   "postes": [
@@ -110267,6 +110357,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-26",
       "Artículo 26. Grupos de separación interior."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción del uso de las tecnologías."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-103",
+      "Artículo 103. Procedimiento aplicable."
     ]
   ],
   "pormenorizada": [
@@ -111759,6 +111861,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-67",
       "Artículo 67. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "poseyera": [
@@ -116289,6 +116397,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Examen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-18",
+      "Artículo 18. El Consejo de Gobierno."
     ]
   ],
   "potencialidad": [
@@ -116663,6 +116777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "postcombustion": [
@@ -118019,6 +118139,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "portatil": [
@@ -119651,6 +119777,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "ponerle": [
@@ -120295,6 +120427,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-49",
       "Artículo 49. Circunstancias mixtas."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-95",
+      "Artículo 95. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-117",
+      "Artículo 117. Criterios de proporcionalidad."
     ]
   ],
   "poca": [
@@ -121447,6 +121591,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-60",
       "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
     ]
   ],
   "postergara": [
@@ -124893,6 +125043,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "pocos": [
@@ -127023,6 +127179,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "pozoblanco": [
@@ -127463,6 +127625,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-102",
       "Artículo 102. Docencia."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-43",
+      "Artículo 43. Actividades de docencia e investigación."
     ]
   ],
   "potenciadores": [
@@ -127655,6 +127823,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-35",
       "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección y colaboración."
     ]
   ],
   "postre": [
@@ -130327,6 +130501,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "podologo": [
@@ -131425,6 +131611,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-41",
+      "Artículo 41. Publicaciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "postproduccion": [
@@ -132875,6 +133085,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-30",
       "Artículo 30. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-39",
+      "Artículo 39. Actividades prohibidas a los niños y adole"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "podcast": [
@@ -137207,6 +137429,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-62",
       "Artículo 62. Docencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-64",
+      "Artículo 64. De la formación en drogodependencias y otr"
     ]
   ],
   "posesores": [
@@ -139067,6 +139295,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "podios": [
@@ -139684,6 +139918,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
   "pozuel": [
     [
       "BOE-A-2003-8227",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

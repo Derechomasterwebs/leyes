@@ -2005,6 +2005,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-71",
       "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-47",
+      "Artículo 47. Conservación del dominio público viario."
     ]
   ],
   "dragados": [
@@ -4387,6 +4393,138 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-47",
       "Artículo 47. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title8",
+      "art-14",
+      "Artículo 14. Del alcance de la potestad reglamentaria n"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-21",
+      "Artículo 21. Inserción social y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-23",
+      "Artículo 23. Niveles asistenciales y de inserción socia"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-24",
+      "Artículo 24. Primer nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-26",
+      "Artículo 26. Tercer nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-61",
+      "Artículo 61. Ámbitos de actuación de la iniciativa priv"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-64",
+      "Artículo 64. De la formación en drogodependencias y otr"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencias del Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-68",
+      "Artículo 68. Competencias de la Consejería a la que cor"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-70",
+      "Artículo 70. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
     ]
   ],
   "droga": [
@@ -4551,6 +4689,60 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-29",
+      "Artículo 29. Observatorio Riojano sobre Drogas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuaciones en materia de publicidad ilíci"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-51",
+      "Artículo 51. Elaboración y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-54",
+      "Artículo 54. Estructuras de coordinación y propuesta."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-56",
+      "Artículo 56. Comisionado Regional para la Droga."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-58",
+      "Artículo 58. Comisión de Coordinación de Planes Municip"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-66",
+      "Artículo 66. Competencias del Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
     ]
   ],
   "drv": [
@@ -5053,6 +5245,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-17",
       "Artículo 17. Centros específicos para menores y jóvenes"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencias de la Consejería a la que le "
     ]
   ],
   "drogadiccion": [
@@ -5151,6 +5367,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-68",
+      "Artículo 68. Competencias de la Consejería a la que cor"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "dragonera": [
@@ -5483,6 +5717,66 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-24",
       "Artículo 24. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-5",
+      "Artículo 5. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-22",
+      "Artículo 22. Características generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-23",
+      "Artículo 23. Niveles asistenciales y de inserción socia"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-60",
+      "Artículo 60. Iniciativa."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-62",
+      "Artículo 62. Voluntariado."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-64",
+      "Artículo 64. De la formación en drogodependencias y otr"
     ]
   ],
   "dramaturgia": [

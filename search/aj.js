@@ -4349,6 +4349,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-54",
       "Artículo 54. Objeto."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de intervención de la Administraci"
     ]
   ],
   "ajena": [
@@ -16933,6 +16939,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
     ]
   ],
   "ajustarla": [
@@ -17529,6 +17565,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-52",
       "Artículo 52. Vigencia y revisión."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-9",
+      "Artículo 9. Capital social mínimo."
     ]
   ],
   "ajardinada": [

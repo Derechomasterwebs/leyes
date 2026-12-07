@@ -4989,6 +4989,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-8",
       "Artículo 8. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-15",
+      "Artículo 15. Inscripción."
     ]
   ],
   "ilegalidades": [
@@ -8549,6 +8555,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-45",
       "Artículo 45. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-44",
+      "Artículo 44. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "ilicitud": [
@@ -10429,6 +10447,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de investigación e inspección."
     ]
   ],
   "ilmo": [
@@ -10963,6 +10993,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
     ]
   ],
   "ilevadas": [
@@ -11033,6 +11069,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "iluminadas": [
@@ -11870,6 +11912,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
     ],
     [
       "BOE-A-2005-8460",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
       "title2",
       "art-6",
       "Artículo 6. Limitaciones y prohibiciones."

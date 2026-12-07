@@ -12269,6 +12269,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-46",
       "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
     ]
   ],
   "psicotropicos": [
@@ -13919,6 +13925,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-24",
       "Artículo 24. Control de medicamentos, estupefacientes y"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "psa": [
@@ -14193,6 +14205,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-51",
       "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
     ]
   ],
   "psiquiatria": [
@@ -14339,6 +14369,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-51",
       "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
     ]
   ],
   "psicopedagogico": [
@@ -14665,6 +14701,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-69",
+      "Artículo 69. Los acogimientos residenciales especiales."
     ]
   ],
   "psics": [
@@ -15109,6 +15151,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-38",
       "Artículo 38. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-41",
+      "Artículo 41. Control e inspección."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-43",
+      "Artículo 43. Control de la prescripción y dispensación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
     ]
   ],
   "psitacidas": [
@@ -15539,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-56",
       "Artículo 56. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-48",
+      "Artículo 48. Sobre el control de la publicidad de susta"
     ]
   ],
   "psicotecnia": [
@@ -15761,6 +15839,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-5",
+      "Artículo 5. La figura del mediador."
     ]
   ],
   "psicotecnico": [
@@ -16021,6 +16111,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-35",
       "Artículo 35. Información."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "psicotropas": [
@@ -16047,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-43",
+      "Artículo 43. Control de la prescripción y dispensación."
     ]
   ],
   "psilas": [
@@ -16105,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "psl": [
@@ -16977,6 +17097,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "psicofisiologicas": [
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

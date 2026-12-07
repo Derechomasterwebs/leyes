@@ -4813,6 +4813,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejercicio de la función contenciosa."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-51",
+      "Artículo 51. Tutela."
     ]
   ],
   "avalada": [
@@ -16557,6 +16563,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-16",
       "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones de los ciudadanos y deber de "
     ]
   ],
   "avalistas": [
@@ -19999,6 +20011,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación de la Comisión Regional de Ordenac"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-46",
+      "Artículo 46. Principios generales."
     ]
   ],
   "avanzan": [
@@ -20920,6 +20944,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23925",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23928",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23929",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -22699,6 +22753,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-53",
+      "Artículo 53. Empresas de turismo activo."
     ]
   ],
   "avalan": [

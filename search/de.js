@@ -23101,6 +23101,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-63",
       "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-99",
+      "Artículo 99. Adjudicación del haber social."
     ]
   ],
   "designaran": [
@@ -42291,6 +42297,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Requisitos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-54",
+      "Artículo 54. Estructuras de coordinación y propuesta."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-52",
+      "Artículo 52. Venta a domicilio."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "desarrollada": [
@@ -71339,6 +71375,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos, competencias y funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-30",
+      "Artículo 30. Empresas de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
     ]
   ],
   "deberes": [
@@ -95399,6 +95447,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-125",
       "Artículo 125. Segregaciones o divisiones de fincas."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "definicion": [
@@ -104231,6 +104285,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-75",
       "Artículo 75. De los precios y de las ayudas a jóvenes a"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-26",
+      "Artículo 26. Determinación de los excedentes."
     ]
   ],
   "devengadas": [
@@ -105309,6 +105369,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-96",
       "Artículo 96. Extinción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-101",
+      "Artículo 101. Escritura pública de extinción y cancelac"
     ]
   ],
   "decrete": [
@@ -106249,6 +106315,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "detencion": [
@@ -117503,6 +117575,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-68",
       "Artículo 68. Tipificación."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
     ]
   ],
   "deliberacion": [
@@ -129663,6 +129741,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Señalización de terrenos cerrados a efecto"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración."
     ]
   ],
   "desempleados": [
@@ -148573,6 +148663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Dictámenes facultativos."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento, control y evaluación de la me"
     ]
   ],
   "despiece": [
@@ -154645,6 +154741,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-121",
       "Artículo 121. Espacios Naturales Protegidos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42-bis",
+      "Artículo 42 bis. Viviendas de uso turístico."
     ]
   ],
   "destete": [
@@ -156461,6 +156563,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-139",
       "Artículo 139. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-18",
+      "Artículo 18. Inscripción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-141",
+      "Artículo 141. Sanciones y procedimiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
     ]
   ],
   "deroga": [
@@ -196793,6 +196919,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-22",
+      "Artículo 22. Admisión a trámite de la solicitud de auto"
     ]
   ],
   "desestimatoria": [
@@ -207565,6 +207697,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal laboral."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
     ]
   ],
   "desempenadas": [
@@ -215283,6 +215421,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-22",
       "Artículo 22. Multas coercitivas y reparación de los dañ"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
     ]
   ],
   "dedicacion": [
@@ -224803,6 +224947,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-30",
       "Artículo 30. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "deniegue": [
@@ -229739,6 +229889,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-62",
       "Artículo 62. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-75",
+      "Artículo 75. Normativa general y sectorial aplicable."
     ]
   ],
   "dejados": [
@@ -232939,6 +233095,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-95",
+      "Artículo 95. La reactivación de la cooperativa."
     ]
   ],
   "definitivamente": [
@@ -242477,6 +242639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Reconocimiento de los consejos reguladores"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-21",
+      "Artículo 21. Adquisición de la condición de socio."
     ]
   ],
   "denegaciones": [
@@ -246179,6 +246347,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-19",
       "Artículo 19. Admisión de nuevos socios."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-62",
+      "Artículo 62. Autorizaciones."
     ]
   ],
   "desconcentracion": [
@@ -249097,6 +249271,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Las direcciones generales."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-47",
+      "Artículo 47. Desconcentración."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-61",
+      "Artículo 61. Fin de la vía administrativa."
     ]
   ],
   "determinantes": [
@@ -251341,6 +251527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-17",
       "Artículo 17. Delegación."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48",
+      "Artículo 48. Delegación."
     ]
   ],
   "delegarse": [
@@ -255135,6 +255327,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "desestimacion": [
@@ -273903,6 +274101,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14-quinquies",
       "Artículo 14 quinquies. Transformación de cajas de ahorr"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-40",
+      "Artículo 40. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
     ]
   ],
   "desembolsos": [
@@ -274361,6 +274571,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-9",
+      "Artículo 9. Capital social mínimo."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-25",
+      "Artículo 25. Reducción del capital social."
     ]
   ],
   "deliberar": [
@@ -280667,6 +280895,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-24",
       "Artículo 24. Publicaciones y audiovisuales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los juegos y material de jueg"
     ]
   ],
   "desproporcionada": [
@@ -282743,6 +282989,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-31",
       "Artículo 31. Acción popular."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-32",
+      "Artículo 32. Denuncia de hechos presuntamente delictivo"
     ]
   ],
   "degradantes": [
@@ -284847,6 +285099,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-53",
       "Artículo 53. Programas de actuación especializada."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-26",
+      "Artículo 26. Tercer nivel."
     ]
   ],
   "definira": [
@@ -292679,6 +292955,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-32",
+      "Artículo 32. Denuncia de hechos presuntamente delictivo"
     ]
   ],
   "detenidos": [
@@ -311055,6 +311337,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
     ]
   ],
   "descentralizadas": [
@@ -312915,6 +313233,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-17",
       "Artículo 17. Jornadas y horarios de atención al público"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los archivos comarcales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-50",
+      "Artículo 50. Atención de urgencias y emergencias."
     ]
   ],
   "des": [
@@ -317489,6 +317819,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias sobre centros y titulaciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-25",
+      "Artículo 25. Desadscripción y mutación en el fin."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-26",
+      "Artículo 26. Discrepancias en la afectación o adscripci"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-39",
+      "Artículo 39. Adquisición de bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title4",
+      "art-64",
+      "Artículo 64. Patrimonio propio y adscrito."
     ]
   ],
   "densidad": [
@@ -321991,6 +322345,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-135",
       "Artículo 135. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-76-bis",
+      "Artículo 76 bis. Tramitación urgente."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-138",
+      "Artículo 138. Medidas de fomento."
     ]
   ],
   "desestimar": [
@@ -327749,6 +328115,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-35",
       "Artículo 35. Definición y organización."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares."
     ]
   ],
   "determinandose": [
@@ -333491,6 +333863,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese."
     ]
   ],
   "deducidas": [
@@ -344623,6 +345001,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-119",
       "Artículo 119. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-121",
+      "Artículo 121. Construcciones por fases o promociones."
     ]
   ],
   "desglosados": [
@@ -345219,6 +345603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-ter",
+      "Artículo 10 ter. Memoria anual."
     ]
   ],
   "destinatario": [
@@ -346555,6 +346945,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-60",
       "Artículo 60. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48",
+      "Artículo 48. Delegación."
     ]
   ],
   "delimitador": [
@@ -349019,6 +349415,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-27",
       "Artículo 27. Requisitos para la autorización."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-30",
+      "Artículo 30. Proyecto de trazado."
     ]
   ],
   "desvirtue": [
@@ -351001,6 +351403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-53",
       "Artículo 53. Programas de actuación especializada."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Comprobación administrativa."
     ]
   ],
   "designando": [
@@ -351639,6 +352047,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-53",
       "Artículo 53. Asamblea general de Delegados."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos de gobierno de los clubes."
     ]
   ],
   "describen": [
@@ -352987,6 +353401,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Excepciones a la exigencia del consentimie"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-75",
+      "Artículo 75. De la adopción internacional."
     ]
   ],
   "desgloses": [
@@ -360481,6 +360901,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-61",
       "Artículo 61. Resolución del recurso de revisión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "decidiendo": [
@@ -360873,6 +361299,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-79",
       "Artículo 79. Reglas generales en materia de decomisos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-125",
+      "Artículo 125. Naturaleza."
     ]
   ],
   "desestimara": [
@@ -362127,6 +362565,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título oneroso."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-62",
+      "Artículo 62. Explotación mediante contrato."
     ]
   ],
   "dejado": [
@@ -366597,6 +367047,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Informe y evaluación anual."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
     ]
   ],
   "determinable": [
@@ -375837,6 +376293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-74",
       "Artículo 74. Obras de interés agrícola privado."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
     ]
   ],
   "decreciente": [
@@ -378069,6 +378531,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de autorización de apertura."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-51",
+      "Artículo 51. Enajenación de bienes muebles."
     ]
   ],
   "decaer": [
@@ -378077,6 +378545,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-150",
       "Artículo 150. Clasificación de las ofertas y adjudicaci"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title4",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "declararse": [
@@ -381053,6 +381527,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-22",
       "Artículo 22. Presupuesto del Consejo Social."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-5",
+      "Artículo 5. La planificación territorial y urbanística,"
     ]
   ],
   "desproporcionadas": [
@@ -386071,6 +386557,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-53",
       "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-119",
+      "Artículo 119. Objeto y ámbito."
     ]
   ],
   "destrozos": [
@@ -387093,6 +387585,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-30",
       "Artículo 30. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorizaciones."
     ]
   ],
   "desahucio": [
@@ -390913,6 +391411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-87",
       "Artículo 87. Modalidades de escisión."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y definición de las llamad"
     ]
   ],
   "desistir": [
@@ -396747,6 +397251,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-50",
+      "Artículo 50. Enajenación de bienes inmuebles y derechos"
     ]
   ],
   "decidiese": [
@@ -397049,6 +397559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-71",
       "Artículo 71. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones."
     ]
   ],
   "desplegada": [
@@ -399731,6 +400247,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-124",
       "Artículo 124. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-64",
+      "Artículo 64. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
     ]
   ],
   "descontados": [
@@ -400451,6 +400979,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
     ]
   ],
   "destinarlos": [
@@ -401125,6 +401659,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "desafecten": [
@@ -404235,6 +404775,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias de la Administración de la Gen"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-79",
+      "Artículo 79. De la prevención y reinserción."
     ]
   ],
   "derruidas": [
@@ -404817,6 +405369,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración Regional."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
     ]
   ],
   "dedicada": [
@@ -407439,6 +408021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-71",
       "Artículo 71. Afectación tácita."
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
     ]
   ],
   "demostraciones": [
@@ -415733,6 +416321,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico",
       "Artículo Único."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "deducirlas": [
@@ -417817,6 +418411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro vitícola."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligaciones básicas frente a los consumid"
     ]
   ],
   "deterioradas": [
@@ -426523,6 +427123,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-46",
       "Artículo 46. Estructura territorial."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-37",
+      "Artículo 37. Órganos Directivos Centrales."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-42",
+      "Artículo 42. Delegaciones Territoriales."
     ]
   ],
   "defendera": [
@@ -426627,6 +427239,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-29",
       "Artículo 29. Principios generales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para garantizar el ejercicio de los"
     ]
   ],
   "debatir": [
@@ -427743,6 +428361,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones."
     ]
   ],
   "deliberante": [
@@ -431183,6 +431807,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-119",
       "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "denegado": [
@@ -433639,6 +434269,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-22",
       "Artículo 22. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-11",
+      "Artículo 11. Autorización para la integración, transfor"
     ]
   ],
   "dele": [
@@ -434937,6 +435573,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-73",
       "Artículo 73. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
     ]
   ],
   "descontado": [
@@ -443799,6 +444441,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto personal del Diputado del Común."
     ]
   ],
   "determinaron": [
@@ -449637,6 +450291,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "declinar": [
@@ -450067,6 +450727,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-46",
       "Artículo 46. Protector o Protectora del Misteri d’Elx."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-31",
+      "Artículo 31. Comunicación al afectado y a la Administra"
     ]
   ],
   "desapariciones": [
@@ -450425,6 +451091,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
     ]
   ],
   "declinando": [
@@ -451449,6 +452121,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-84",
       "Artículo 84. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-88",
+      "Artículo 88. Derecho de oposición de los acreedores."
     ]
   ],
   "desagregarse": [
@@ -452109,6 +452787,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-10",
+      "Artículo 10. Inembargabilidad, gravamen, transacciones "
     ]
   ],
   "decretado": [
@@ -452691,6 +453375,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-90",
       "Artículo 90. Cesiones gratuitas de propiedad de bienes "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-55",
+      "Artículo 55. Cesiones gratuitas de propiedad de bienes "
     ]
   ],
   "declinara": [
@@ -454619,6 +455309,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-38",
       "Artículo 38. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones."
     ]
   ],
   "decisoria": [
@@ -454925,6 +455621,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-21",
       "Artículo 21. Mecanismos de coordinación y control de la"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title9",
+      "art-17",
+      "Artículo 17. Mecanismos de coordinación y control de la"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-10",
+      "Artículo 10. Proceso de constitución."
     ]
   ],
   "debiere": [
@@ -455535,6 +456243,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-37",
       "Artículo 37. Medidas especiales ante los servicios de l"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-31",
+      "Artículo 31. De la promoción de la adecuada utilización"
     ]
   ],
   "decaidos": [
@@ -456385,6 +457105,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-43",
       "Artículo 43. Segunda actividad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-127",
+      "Artículo 127. Composición y régimen de funcionamiento."
     ]
   ],
   "denegare": [
@@ -459335,6 +460067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-97",
       "Artículo 97. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido y naturaleza."
     ]
   ],
   "deberian": [
@@ -460615,6 +461353,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-18",
       "Artículo 18. Solicitud y otorgamiento."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-22",
+      "Artículo 22. Afectación por expropiación."
     ]
   ],
   "determino": [
@@ -462993,6 +463737,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "definiendo": [
@@ -464407,6 +465157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimientos de ayudas, pensiones y subve"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación del establecim"
     ]
   ],
   "deja": [
@@ -470329,6 +471085,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-20",
       "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title4",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title4",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title4",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title4",
+      "art-20",
+      "Artículo 20. Sesiones."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title4",
+      "art-20",
+      "Artículo 20. Sesiones."
     ]
   ],
   "demaniales": [
@@ -471623,6 +472409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de la institución."
     ]
   ],
   "deliberantes": [
@@ -471679,6 +472471,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismos de colaboración y cooperación in"
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title2",
+      "art-18",
+      "Artículo 18. El Consejo del Fuego del Principado de Ast"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title9",
+      "art-16",
+      "Artículo 16. Mecanismos de colaboración e información m"
     ]
   ],
   "depuracion": [
@@ -473219,6 +474023,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-43",
       "Artículo 43. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-37",
+      "Artículo 37. Convocatoria de la Asamblea."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "descentralizarse": [
@@ -473475,6 +474291,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-83",
       "Artículo 83. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-50",
+      "Artículo 50. Enajenación de bienes inmuebles y derechos"
     ]
   ],
   "desempenarlos": [
@@ -478003,6 +478825,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-14",
+      "Artículo 14. Inspección del Sistema de Lectura Pública "
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "declarante": [
@@ -481063,6 +481897,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-258",
       "Artículo 258. Actas de inspección urbanística."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "descriptiva": [
@@ -483027,6 +483867,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias en materia de coordinación."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
     ]
   ],
   "demandan": [
@@ -484133,6 +484985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen económico, patrimonial y documenta"
     ]
   ],
   "describan": [
@@ -486347,6 +487205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Concepto."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-30",
+      "Artículo 30. Empresas de alojamiento turístico."
     ]
   ],
   "dediquen": [
@@ -489541,6 +490405,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-31",
+      "Artículo 31. Socios colaboradores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-63",
+      "Artículo 63. Aportaciones voluntarias al capital social"
     ]
   ],
   "descensos": [
@@ -490585,6 +491467,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-48",
       "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "desatendiendo": [
@@ -491099,6 +491993,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones por la comisión de infracciones"
     ]
   ],
   "desaparecieran": [
@@ -491203,6 +492103,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-46",
+      "Artículo 46. Revocación del reconocimiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-47",
+      "Artículo 47. Reconocimiento de modalidades y especialid"
     ]
   ],
   "deferir": [
@@ -493527,6 +494439,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-80",
       "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "demostrables": [
@@ -496271,6 +497195,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-23",
       "Artículo 23. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
     ]
   ],
   "deseados": [
@@ -499275,6 +500205,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-43",
       "Artículo 43. Principios generales."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y principios inspiradores."
     ]
   ],
   "democratizar": [
@@ -503605,6 +504541,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-46",
+      "Artículo 46. Sustancias estimulantes en el deporte."
     ]
   ],
   "desembalsar": [
@@ -507485,6 +508427,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los consumidores"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "demanio": [
@@ -509249,6 +510203,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-61",
+      "Artículo 61. Dirección del Servicio Extremeño de Salud."
     ]
   ],
   "descendiente": [
@@ -512139,6 +513099,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-72",
       "Artículo 72. Finalización de la actuación protectora."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-18",
+      "Artículo 18. Fianzas."
     ]
   ],
   "decimonovena": [
@@ -521717,6 +522689,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-51",
+      "Artículo 51. Evaluación de la situación."
     ]
   ],
   "descubriere": [
@@ -525079,6 +526057,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-27",
+      "Artículo 27. Infracciones administrativas."
     ]
   ],
   "denuncie": [
@@ -529099,6 +530083,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-18",
+      "Artículo 18. Inscripción."
     ]
   ],
   "despachara": [
@@ -529591,6 +530581,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
     ]
   ],
   "decidirse": [
@@ -530567,6 +531563,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "despojado": [
@@ -531779,6 +532781,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-69",
       "Artículo 69. Pérdida de la condición de demanial."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de la condición demanial."
     ]
   ],
   "deslealtad": [
@@ -532019,6 +533027,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-40",
       "Artículo 40. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título oneroso."
     ]
   ],
   "desahucios": [
@@ -535265,6 +536279,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-11",
+      "Artículo 11. Excepción y límites del consentimiento inf"
     ]
   ],
   "devolverle": [
@@ -535945,6 +536965,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-26",
       "Artículo 26. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios turísticos."
     ]
   ],
   "desperfectos": [
@@ -538159,6 +539185,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Denominación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
     ]
   ],
   "desvio": [
@@ -538599,6 +539631,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
     ]
   ],
   "desviar": [
@@ -542427,6 +543465,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "desmontables": [
@@ -543469,6 +544513,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-36",
+      "Artículo 36. Prevención ambiental."
     ]
   ],
   "destituciones": [
@@ -544871,6 +545921,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "decidieren": [
@@ -545783,6 +546839,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-30",
       "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "descargador": [
@@ -550605,6 +551673,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-30",
       "Artículo 30. De las funciones."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10",
+      "Artículo 10. Deontología profesional."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-20",
+      "Artículo 20. Órgano plenario."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
     ]
   ],
   "desabastecimiento": [
@@ -552823,6 +553909,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-55",
+      "Artículo 55. Publicidad."
     ]
   ],
   "destituidos": [
@@ -556483,6 +557575,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-23",
       "Artículo 23. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-21",
+      "Artículo 21. Medidas cautelares."
     ]
   ],
   "desconectada": [
@@ -559475,6 +560573,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidades de los titulares de docu"
     ]
   ],
   "depositarlos": [
@@ -559633,6 +560737,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-62",
       "Artículo 62. Depósito de documentos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-14",
+      "Artículo 14. Depósito de documentos privados en archivo"
     ]
   ],
   "depositarlas": [
@@ -566561,6 +567671,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Zona farmacéutica."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
     ]
   ],
   "decisora": [
@@ -568951,6 +570067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Descubierto tácito."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-51",
+      "Artículo 51. Tutela."
     ]
   ],
   "destituyan": [
@@ -570291,6 +571413,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-54",
       "Artículo 54. Alojamiento y personal."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "desconocia": [
@@ -570703,6 +571837,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-10",
+      "Artículo 10. Proceso de constitución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-11",
+      "Artículo 11. La Cooperativa en período de constitución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-26",
+      "Artículo 26. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-66",
+      "Artículo 66. Transmisión de las aportaciones."
     ]
   ],
   "destacables": [
@@ -571399,6 +572557,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-41",
       "Artículo 41. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "determinase": [
@@ -572717,6 +573881,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-119",
       "Artículo 119. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-121",
+      "Artículo 121. Construcciones por fases o promociones."
     ]
   ],
   "desafectaciones": [
@@ -573287,6 +574457,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-67",
       "Artículo 67. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-27",
+      "Artículo 27. Responsabilidad de los socios."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
     ]
   ],
   "detracciones": [
@@ -575359,6 +576547,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-232",
       "Artículo 232."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios generales de protección del med"
     ]
   ],
   "demarcadas": [
@@ -576281,6 +577475,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Deontología profesional."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10",
+      "Artículo 10. Deontología profesional."
     ]
   ],
   "debatira": [
@@ -577389,6 +578589,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-19",
+      "Artículo 19. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "demorada": [
@@ -579747,6 +580965,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria."
     ]
   ],
   "desigual": [
@@ -580471,6 +581695,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-123",
       "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2001-16692",
+      "title1",
+      "art-3",
+      "Artículo 3. El pacto de acogida."
     ]
   ],
   "descubrirse": [
@@ -582299,6 +583529,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Conceptos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-8",
+      "Artículo 8. Comerciante."
     ]
   ],
   "desalentar": [
@@ -582963,6 +584199,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "desconozcan": [
@@ -583043,6 +584291,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "decesos": [
@@ -585239,6 +586493,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-37",
       "Artículo 37. El Adjunto al Defensor del Pueblo Riojano."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11",
+      "Artículo 11. Carácter, requisitos, prerrogativas y func"
     ]
   ],
   "desembarcarse": [
@@ -585473,6 +586733,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-ter",
+      "Artículo 129 ter. Cooperativas de vivienda en cesión de"
     ]
   ],
   "decreto1494": [
@@ -585675,6 +586941,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "destilados": [
@@ -586035,6 +587331,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-99",
+      "Artículo 99. Adjudicación del haber social."
     ]
   ],
   "desvinculadas": [
@@ -587057,6 +588365,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-26",
       "Artículo 26. Objetivos de la Promoción Turística."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de las directrices sectoriales d"
     ]
   ],
   "degradaciones": [
@@ -590267,6 +591587,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-54",
       "Artículo 54. Incorporación por supresión del organismo."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-10",
+      "Artículo 10. Traspaso de funciones entre Administracion"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-11",
+      "Artículo 11. Privatización de Entidades Públicas."
     ]
   ],
   "declaratorias": [
@@ -590757,6 +592089,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "detenida": [
@@ -593567,6 +594905,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-110",
       "Artículo 110. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-19",
+      "Artículo 19. De la relación del Diputado del Común con "
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-34",
+      "Artículo 34. Falta de colaboración."
     ]
   ],
   "desempleada": [
@@ -593781,6 +595131,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones."
     ]
   ],
   "desprofesionalizacion": [
@@ -594511,6 +595867,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-95",
       "Artículo 95. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-25",
+      "Artículo 25. Derecho de información."
     ]
   ],
   "desenvolver": [
@@ -597973,6 +599335,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "detrayendo": [
@@ -599765,6 +601133,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-62",
       "Artículo 62. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-39",
+      "Artículo 39. Casas de aldea."
     ]
   ],
   "desayunos": [
@@ -607609,6 +608983,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "desembarcarlos": [
@@ -610027,6 +611407,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-35",
       "Artículo 35. Divulgación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "desincentive": [
@@ -611227,6 +612613,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "deslizante": [
@@ -611789,6 +613187,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Creación del Consejo Asesor Regional de Ac"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Propuesta de candidatos y elección del Dipu"
     ]
   ],
   "desatendida": [
@@ -612075,6 +613479,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-10",
+      "Artículo 10. Proceso de constitución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-64",
+      "Artículo 64. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "desustancias": [
@@ -612541,6 +613963,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "desfilaran": [
@@ -613105,6 +614533,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-31",
+      "Artículo 31. Limitación de la promoción del consumo de "
     ]
   ],
   "declararlos": [
@@ -613307,6 +614741,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-187",
       "Artículo 187. Medida cautelar de suspensión."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-22",
+      "Artículo 22. Admisión a trámite de la solicitud de auto"
     ]
   ],
   "descaste": [
@@ -614873,6 +616313,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title7",
+      "art-94",
+      "Artículo 94. Procedimiento para la habilitación."
     ]
   ],
   "deteriora": [
@@ -616553,6 +617999,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-122",
       "Artículo 122. Propuesta para la modificación de las med"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones leves."
     ]
   ],
   "degenerativas": [
@@ -617387,6 +618839,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-36",
       "Artículo 36. Actuaciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería responsable e"
     ]
   ],
   "deshacen": [
@@ -617921,6 +619385,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-59",
       "Artículo 59. Derechos específicos de grupos especiales "
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "default": [
@@ -619571,6 +621041,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-26",
+      "Artículo 26. Tercer nivel."
     ]
   ],
   "desacreditacion": [
@@ -620057,6 +621551,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-60",
       "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "desguazar": [
@@ -623441,6 +624941,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-36",
       "Artículo 36. Subvenciones a la explotación de servicios"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen económico, patrimonial y documenta"
     ]
   ],
   "degustar": [
@@ -630155,6 +631661,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-32",
       "Artículo 32. Directoras Generales o Directores Generale"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-38",
+      "Artículo 38. El Viceconsejero."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-39",
+      "Artículo 39. El Secretario general."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-40",
+      "Artículo 40. El Director general."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-43",
+      "Artículo 43. El Delegado territorial."
     ]
   ],
   "dentada": [
@@ -630397,6 +631927,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "dente": [
@@ -631653,6 +633189,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-286",
       "Artículo 286. Supuestos de rescisión de los contratos e"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desprotejan": [
@@ -632429,6 +633971,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones leves."
     ]
   ],
   "denominandose": [
@@ -632815,6 +634363,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Acciones formativas y de apoyo a la formac"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los archivos comarcales."
     ]
   ],
   "detallandolos": [
@@ -635063,11 +636617,23 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-109",
       "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
     ]
   ],
   "desadaptado": [
     [
       "BOE-A-2005-9061",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -635245,6 +636811,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-19",
       "Artículo 19. Admisión en calidad de socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-21",
+      "Artículo 21. Adquisición de la condición de socio."
     ]
   ],
   "determinenreglamentariamente": [
@@ -635977,6 +637549,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-28",
+      "Artículo 28. Anteproyecto."
     ]
   ],
   "desplazandose": [
@@ -636403,6 +637981,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidades de los titulares de docu"
     ]
   ],
   "delimitiran": [
@@ -640425,6 +642009,54 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-61",
       "Artículo 61. Actuaciones de apoyo."
+    ]
+  ],
+  "decorador": [
+    [
+      "BOE-A-2001-20280",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligatoriedad de colegiación."
+    ]
+  ],
+  "desintoxicaciones": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-24",
+      "Artículo 24. Primer nivel."
+    ]
+  ],
+  "deshabituaciones": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-24",
+      "Artículo 24. Primer nivel."
+    ]
+  ],
+  "desamortizacion": [
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ]
+  ],
+  "desarraigada": [
+    [
+      "BOE-A-2001-16692",
+      "title1",
+      "art-3",
+      "Artículo 3. El pacto de acogida."
+    ]
+  ],
+  "deportivamente": [
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
     ]
   ]
 };

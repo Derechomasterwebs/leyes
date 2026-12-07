@@ -28711,6 +28711,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-30",
       "Artículo 30. Los Archivos Centrales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-29",
+      "Artículo 29. Expulsión."
     ]
   ],
   "opere": [
@@ -34445,6 +34451,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "oportunamente": [
@@ -38327,6 +38339,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-73",
+      "Artículo 73. Acogimiento provisional."
     ]
   ],
   "opusiere": [
@@ -49209,6 +49227,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
     ]
   ],
   "opi": [
@@ -49671,6 +49695,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
     ]
   ],
   "optimiza": [
@@ -51003,6 +51045,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-36",
       "Artículo 36. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-88",
+      "Artículo 88. Derecho de oposición de los acreedores."
     ]
   ],
   "optimacion": [

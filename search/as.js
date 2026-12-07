@@ -42145,6 +42145,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-104",
       "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-110",
+      "Artículo 110. Contratación de trabajadores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "asumiendo": [
@@ -58131,6 +58155,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-16",
+      "Artículo 16. Atribuciones."
     ]
   ],
   "asistenciales": [
@@ -65927,6 +65957,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-23",
       "Artículo 23. Archivos territoriales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y funciones."
     ]
   ],
   "asesoria": [
@@ -82061,6 +82097,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "aseguradores": [
@@ -84675,6 +84717,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-47",
       "Artículo 47. Establecimientos de cultivos marinos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "asistidos": [
@@ -85253,6 +85301,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-29",
       "Artículo 29. Miembros."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-9",
+      "Artículo 9. Competencias, funciones y servicios que se "
     ]
   ],
   "asegurables": [
@@ -92075,6 +92129,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Convocatorias públicas de ayuda a la I+D+i"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "asilado": [
@@ -95339,6 +95399,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-199",
       "Artículo 199. Endeudamiento de las restantes entidades "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "asciendan": [
@@ -97763,6 +97829,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "asumiendolas": [
@@ -100437,6 +100515,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Operaciones accesorias al endeudamiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-67",
+      "Artículo 67. Seguros."
     ]
   ],
   "asistente": [
@@ -103471,6 +103555,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-100",
       "Artículo 100. Normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
     ]
   ],
   "aseguraba": [
@@ -106377,6 +106467,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Constitución."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-114",
+      "Artículo 114. Objeto y ámbito."
     ]
   ],
   "asociase": [
@@ -113247,6 +113349,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "aspiracion": [
@@ -113619,6 +113727,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-127",
+      "Artículo 127. Objeto y normas aplicables."
     ]
   ],
   "asilvestrado": [
@@ -114117,6 +114231,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-127",
+      "Artículo 127. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-133",
+      "Artículo 133. Funciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-134",
+      "Artículo 134. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "asesoraran": [
@@ -115449,6 +115593,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición y organización."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-22",
+      "Artículo 22. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-38",
+      "Artículo 38. Hoteles rurales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-39",
+      "Artículo 39. Casas de aldea."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-40",
+      "Artículo 40. Apartamentos rurales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "asturianos": [
@@ -115841,6 +116027,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-58",
+      "Artículo 58. La promoción turística."
     ]
   ],
   "asturianas": [
@@ -118859,6 +119051,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-114",
+      "Artículo 114. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-119",
+      "Artículo 119. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-123",
+      "Artículo 123. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-136",
+      "Artículo 136. Constitución e inscripción."
     ]
   ],
   "asesorias": [
@@ -121683,6 +121923,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Zonificación."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "assistance": [
@@ -123535,6 +123781,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-30",
       "Artículo 30. Prohibición del derecho de baja voluntaria"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-68",
+      "Artículo 68. Centro de observación y acogida."
     ]
   ],
   "astilla": [
@@ -123811,6 +124063,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-41",
+      "Artículo 41. Publicación de la convocatoria."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Asamblea General de Delegados."
     ]
   ],
   "asignase": [
@@ -124215,6 +124479,20 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ]
+  ],
+  "aspirando": [
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
     ]
   ]
 };

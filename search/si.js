@@ -11991,6 +11991,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-51",
+      "Artículo 51. Agencias de viaje."
     ]
   ],
   "sindical": [
@@ -17385,6 +17391,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividad comercial."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title11",
+      "art-78",
+      "Artículo 78. Concepto."
     ]
   ],
   "significar": [
@@ -36995,6 +37013,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-57",
+      "Artículo 57. Funciones del Secretario."
     ]
   ],
   "sindicato": [
@@ -37855,6 +37879,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Retribuciones e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de incompatibilidades."
     ]
   ],
   "sindicacion": [
@@ -42705,6 +42735,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudio informativo."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-48",
+      "Artículo 48. Seguridad vial."
     ]
   ],
   "significativas": [
@@ -45797,6 +45839,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios de Funcionamiento de la Adminis"
     ]
   ],
   "siendole": [
@@ -46345,6 +46399,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-6",
+      "Artículo 6. Operaciones con terceros."
     ]
   ],
   "similares": [
@@ -53599,6 +53659,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "signatario": [
@@ -72109,6 +72175,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibición de la venta con pérdida."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
     ]
   ],
   "sistemicos": [
@@ -77223,6 +77295,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias sobre centros y titulaciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las administraciones insula"
     ]
   ],
   "sirvieren": [
@@ -77533,6 +77611,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-53",
+      "Artículo 53. Empresas de turismo activo."
     ]
   ],
   "singularizados": [
@@ -79647,6 +79731,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "simplificada": [
@@ -82117,6 +82213,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-112",
       "Artículo 112. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-126",
+      "Artículo 126. Objeto y normas aplicables."
     ]
   ],
   "significa": [
@@ -86459,6 +86561,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-15",
+      "Artículo 15. Segregación."
     ]
   ],
   "siguiere": [
@@ -86757,6 +86865,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-77",
+      "Artículo 77. Solicitantes."
     ]
   ],
   "simultaneas": [
@@ -87595,6 +87709,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-27",
       "Artículo 27. El estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-26",
+      "Artículo 26. Estudio de planeamiento."
     ]
   ],
   "sips": [
@@ -89539,6 +89659,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "sincrona": [
@@ -91011,6 +91137,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-43",
       "Artículo 43. Acceso a datos protegidos sin consentimien"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "simplifiquen": [
@@ -91723,6 +91855,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Juventud y Salud."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
     ]
   ],
   "sincronizacion": [
@@ -95087,6 +95225,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-77",
+      "Artículo 77. Prevención de riesgos."
     ]
   ],
   "sistematizar": [
@@ -95447,6 +95591,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "siente": [
@@ -96456,6 +96606,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -99021,6 +99183,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-34",
       "Artículo 34. Servidumbre administrativa de señalización"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-40",
+      "Artículo 40. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
     ]
   ],
   "sirde": [
@@ -99925,6 +100099,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "sinopsis": [
@@ -101711,6 +101891,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-95",
       "Artículo 95. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-100",
+      "Artículo 100. Balance final."
     ]
   ],
   "silenciadores": [
@@ -103561,6 +103747,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-181",
       "Artículo 181. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-76",
+      "Artículo 76. Procedimiento."
     ]
   ],
   "sintetizan": [
@@ -106015,6 +106207,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de ejercicio."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sionales": [
@@ -106667,6 +106865,52 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sidrerias": [
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-48",
+      "Artículo 48. Categorías."
+    ]
+  ],
+  "sidiaria": [
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ]
+  ],
+  "sidencia": [
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ]
+  ],
+  "sisamon": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sindicadas": [
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-9",
+      "Artículo 9. Capital social mínimo."
     ]
   ]
 };

@@ -3175,6 +3175,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gozar": [
@@ -14447,6 +14453,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-5",
       "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "golpeara": [
@@ -15323,6 +15341,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-20",
       "Artículo 20. Integración en el Instituto Madrileño de l"
+    ]
+  ],
+  "godojos": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

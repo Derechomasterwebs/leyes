@@ -2079,6 +2079,18 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "ahorradoras": [

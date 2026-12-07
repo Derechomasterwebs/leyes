@@ -27065,6 +27065,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones relativas al registro de entidade"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-80",
+      "Artículo 80. Inscripción, cancelación y publicidad de l"
     ]
   ],
   "anuncio": [
@@ -28239,6 +28251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-45",
       "Artículo 45. Gestión de los canales de Televisión Local"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
     ]
   ],
   "anulados": [
@@ -37223,6 +37241,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "analogica": [
@@ -37983,6 +38007,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-3",
+      "Artículo 3. Usos privativos."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-81",
+      "Artículo 81. Régimen de la responsabilidad patrimonial."
     ]
   ],
   "anualidades": [
@@ -58323,6 +58359,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-49",
       "Artículo 49. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-2001-14560",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia para la revisión de actos admin"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-64",
+      "Artículo 64. Declaración de lesividad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-44",
+      "Artículo 44. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "anormalmente": [
@@ -59365,6 +59425,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-18",
       "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-38",
+      "Artículo 38. Forma y contenido de la convocatoria de la"
     ]
   ],
   "anadido": [
@@ -62649,6 +62715,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Deber de información."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-44",
+      "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "anunciado": [
@@ -63251,6 +63329,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
     ]
   ],
   "antecedente": [
@@ -64359,6 +64443,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-45",
       "Artículo 45. Derechos especiales de los menores protegi"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title4",
+      "art-51",
+      "Artículo 51. Anonimato de los interesados."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones de los ciudadanos y deber de "
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-16",
+      "Artículo 16. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "anualizado": [
@@ -71447,6 +71555,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "andorra": [
@@ -75859,6 +75979,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-48",
+      "Artículo 48. Sobre el control de la publicidad de susta"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "anexion": [
@@ -83253,6 +83391,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido del documento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-67",
+      "Artículo 67. Seguros."
     ]
   ],
   "anatomica": [
@@ -84057,6 +84201,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "anonimizar": [
@@ -84935,6 +85091,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
     ]
   ],
   "anclados": [
@@ -86463,6 +86625,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-132",
       "Artículo 132. Personal interino que desempeñe cargos el"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-14",
+      "Artículo 14. Disolución y liquidación."
     ]
   ],
   "antieconomicos": [
@@ -89125,6 +89293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso físico a la cultura."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "antedicho": [
@@ -89771,6 +89945,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-55",
+      "Artículo 55. Publicidad."
     ]
   ],
   "anunciadores": [
@@ -90221,6 +90401,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-53",
       "Artículo 53. Personas responsables."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-75",
+      "Artículo 75. Responsabilidad administrativa."
     ]
   ],
   "anexas": [
@@ -92877,6 +93063,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "analizandolos": [
@@ -94233,6 +94425,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de las Corporaciones Locales en "
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-14",
+      "Artículo 14. Uso compartido de las infraestructuras."
     ]
   ],
   "anilla": [
@@ -94607,6 +94811,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
     ]
   ],
   "antidiscriminatorio": [
@@ -99369,6 +99579,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-20",
       "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-70",
+      "Artículo 70. Infracciones leves."
     ]
   ],
   "anada": [
@@ -107485,6 +107701,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "antefirma": [
@@ -111669,6 +111891,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "antas": [
@@ -113783,6 +114011,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "ancianas": [
@@ -114403,6 +114637,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-65",
       "Artículo 65. Actas de inspección."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
     ]
   ],
   "anticonceptivo": [
@@ -115114,6 +115354,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
   "anento": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "antitabaquicos": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ]
+  ],
+  "antialcoholicos": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ]
+  ],
+  "anon": [
+    [
+      "BOE-A-2001-15559",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

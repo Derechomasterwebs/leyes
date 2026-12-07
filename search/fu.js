@@ -29039,6 +29039,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-35",
       "Artículo 35. Municipios que funcionan en Concejo Abiert"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones de aplicación."
     ]
   ],
   "fundacion": [
@@ -31665,6 +31677,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-85",
       "Artículo 85. Fusión especial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-83",
+      "Artículo 83. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-12",
+      "Artículo 12. Informe para la integración, transformació"
     ]
   ],
   "futuros": [
@@ -35805,6 +35835,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-34",
+      "Artículo 34. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "fumadores": [
@@ -35963,6 +36005,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-34",
       "Artículo 34. Derecho preferente."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "fumar": [
@@ -40105,6 +40159,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-24",
       "Artículo 24. La Comisión de Protección Civil de Andaluc"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "fundacional": [
@@ -41453,6 +41513,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
     ]
   ],
   "funcionaria": [
@@ -49435,6 +49501,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para obtener y conservar la auto"
     ]
   ],
   "fundicion": [
@@ -55409,6 +55481,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-82",
       "Artículo 82. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-83",
+      "Artículo 83. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-85",
+      "Artículo 85. Acuerdo de fusión."
     ]
   ],
   "funcionen": [
@@ -56957,6 +57041,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Del Inventario General de Bienes y Derecho"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-8",
+      "Artículo 8. Inventario General de Bienes y Derechos."
     ]
   ],
   "fusiones": [
@@ -57781,6 +57871,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-85",
       "Artículo 85. Fusión especial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
     ]
   ],
   "funcionariado": [
@@ -61759,6 +61855,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-84",
       "Artículo 84. Clubes privados de personas fumadoras."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
     ]
   ],
   "furgonetas": [
@@ -64447,6 +64549,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-85",
       "Artículo 85. Fusión especial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura de fusión."
     ]
   ],
   "funcione": [
@@ -66343,6 +66451,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "fundan": [
@@ -68271,6 +68385,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "funcionas": [
@@ -68489,6 +68609,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Ámbito del proceso de funcionarización del"
+    ]
+  ],
+  "fuendejalon": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

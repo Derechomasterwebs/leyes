@@ -1199,6 +1199,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "xenofobas": [

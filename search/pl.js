@@ -21891,6 +21891,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-80",
       "Artículo 80. Financiación."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-26",
+      "Artículo 26. Asuntos pendientes de resolución judicial."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de iniciación."
     ]
   ],
   "plantearse": [
@@ -27697,6 +27709,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-104",
       "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "plenaria": [
@@ -33693,6 +33723,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos de los escritos de queja."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-28",
+      "Artículo 28. Anteproyecto."
     ]
   ],
   "planos": [
@@ -43947,6 +43989,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-35",
       "Artículo 35. Normas aplicables."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia en el ámbito laboral."
     ]
   ],
   "pluripatologias": [
@@ -53615,6 +53663,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-64",
       "Artículo 64. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-65",
+      "Artículo 65. Regularización de balances y actualización"
     ]
   ],
   "playa": [
@@ -54253,6 +54307,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "plastica": [
@@ -57689,6 +57749,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-103",
       "Artículo 103. Enajenación de bienes litigiosos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-49",
+      "Artículo 49. Enajenación de bienes y derechos a título "
     ]
   ],
   "plantadas": [
@@ -58867,6 +58933,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
     ]
   ],
   "platica": [
@@ -59835,6 +59907,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "plimiento": [
@@ -60509,6 +60587,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "pluridisciplinares": [
@@ -60571,6 +60655,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-97",
       "Artículo 97. De las entidades que realicen funciones de"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title7",
+      "art-93",
+      "Artículo 93. Requisitos."
     ]
   ],
   "plastificado": [
@@ -61027,6 +61117,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución del Proyecto Supramunicipal."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiario de la expropiación."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones de la Administración de la Comun"
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Ejercicio de potestades administrativas"
     ]
   ],
   "pluviometrica": [

@@ -107979,6 +107979,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
     ]
   ],
   "especificadas": [
@@ -109893,6 +109905,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-26",
       "Artículo 26. Planes comarcales de aprovechamiento cineg"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-37",
+      "Artículo 37. Concesión de servicio público y demanial."
     ]
   ],
   "escision": [
@@ -125765,6 +125783,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Los programas anuales de estadística."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-32",
+      "Artículo 32. Medios instrumentales."
     ]
   ],
   "estatutaria": [
@@ -130907,6 +130931,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-7",
       "Artículo 7. Superficie útil de exposición y venta al pú"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
     ]
   ],
   "estarlo": [
@@ -132753,6 +132783,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Uniformidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-26",
+      "Artículo 26. De la denominación y elementos distintivos"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-28",
+      "Artículo 28. Selecciones de Navarra."
     ]
   ],
   "estrellas": [
@@ -132983,6 +133025,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-33",
+      "Artículo 33. Categorías."
     ]
   ],
   "escanos": [
@@ -144059,6 +144107,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-27",
+      "Artículo 27. Sobre la autorización y acreditación de ce"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-31",
+      "Artículo 31. Limitación de la promoción del consumo de "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "estipulado": [
@@ -148547,6 +148613,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Estructura orgánica básica."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-42",
+      "Artículo 42. Delegaciones Territoriales."
     ]
   ],
   "estimarse": [
@@ -149305,6 +149383,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-74",
+      "Artículo 74. Concurrencia de infracción penal."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "estipulada": [
@@ -155489,6 +155579,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-88",
       "Artículo 88. Procedimiento de la escisión."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-13",
+      "Artículo 13. Creación por escisión de sección de crédit"
     ]
   ],
   "estuvieren": [
@@ -159185,6 +159281,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-73",
+      "Artículo 73. Régimen de personal."
     ]
   ],
   "esteticas": [
@@ -162613,6 +162715,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Consentimiento informado de los donantes."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de las directrices sectoriales d"
     ]
   ],
   "estimulando": [
@@ -168207,6 +168315,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-47",
       "Artículo 47. De los ayunta mientos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a ser oído."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-48",
+      "Artículo 48. De los derechos de los menores protegidos."
     ]
   ],
   "escorias": [
@@ -180251,6 +180371,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-55",
       "Artículo 55. Formación académica y profesional."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
     ]
   ],
   "esperas": [
@@ -181299,6 +181425,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-49",
       "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-31",
+      "Artículo 31. Uso común especial."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "estimulen": [
@@ -181589,6 +181727,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Servicio Andaluz de Empleo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de las directrices sectoriales d"
     ]
   ],
   "estampillado": [
@@ -183967,6 +184111,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-117",
       "Artículo 117. Funciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
     ]
   ],
   "estamental": [
@@ -184157,6 +184307,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
     ]
   ],
   "especificarse": [
@@ -189409,6 +189565,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-145",
       "Artículo 145. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-11",
+      "Artículo 11. Actividad deportiva para todos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-36",
+      "Artículo 36. Clases de asambleas."
     ]
   ],
   "estribo": [
@@ -193549,6 +193717,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "espontaneos": [
@@ -194003,6 +194177,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-95",
+      "Artículo 95. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-117",
+      "Artículo 117. Criterios de proporcionalidad."
     ]
   ],
   "estimarla": [
@@ -195225,6 +195411,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Otorgamiento del consentimiento por sustit"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento del consentimiento por sustitu"
     ]
   ],
   "estimo": [
@@ -197605,6 +197797,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-20",
       "Artículo 20. Deber de respetar las normas y a los profe"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-11",
+      "Artículo 11. La prevención de las drogodependencias en "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencias de la Consejería a la que le "
     ]
   ],
   "esfuercen": [
@@ -198615,6 +198819,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-46",
+      "Artículo 46. Sustancias estimulantes en el deporte."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
     ]
   ],
   "estilo": [
@@ -200673,6 +200889,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Aprobación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-26",
+      "Artículo 26. Estudio de planeamiento."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-27",
+      "Artículo 27. Estudio informativo."
     ]
   ],
   "estipular": [
@@ -202807,6 +203035,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. Deducciones de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-8",
+      "Artículo 8. Obras de reforma y renovación."
     ]
   ],
   "escolarizarse": [
@@ -203849,6 +204083,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "estudiados": [
@@ -206003,6 +206243,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos, competencias y funciones."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
     ]
   ],
   "estrategicamente": [
@@ -207650,6 +207902,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2003-10531",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-16538",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -210309,6 +210567,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "estructurandose": [
@@ -210971,6 +211235,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-87",
+      "Artículo 87. Derecho de separación del socio."
     ]
   ],
   "especulativo": [
@@ -212509,6 +212779,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-8",
+      "Artículo 8. Características de la información previa al"
     ]
   ],
   "estimarlo": [
@@ -212705,6 +212981,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Período transitorio."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-39",
+      "Artículo 39. Convocatoria, quórum y votación."
     ]
   ],
   "esperada": [
@@ -214441,6 +214723,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "escenica": [
@@ -216125,6 +216413,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22. Emisiones fugitivas y difusas en operacion"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-25",
+      "Artículo 25. Estudios de carreteras."
     ]
   ],
   "estimativa": [
@@ -216623,6 +216917,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-109",
       "Artículo 109. Enajenación de derechos de propiedad inco"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "estopa": [
@@ -217155,6 +217455,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-83",
       "Artículo 83. Jubilación."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-8",
+      "Artículo 8. Competencias, funciones y servicios que se "
     ]
   ],
   "escrupuloso": [
@@ -218693,6 +218999,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-22",
       "Artículo 22. Objetivos del Plan director urbanístico me"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación del establecim"
     ]
   ],
   "escasamente": [
@@ -219073,6 +219385,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-141",
       "Artículo 141. Servicio de transporte escolar."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
     ]
   ],
   "especulativos": [
@@ -220539,6 +220857,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "estiercoles": [
@@ -222775,6 +223105,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-43",
       "Artículo 43. Fomento de la competitividad, la calidad y"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "espesantes": [
@@ -223043,6 +223379,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "estocolmo": [
@@ -223375,6 +223717,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title9",
+      "art-107",
+      "Artículo 107. Efecto de la inscripción."
     ]
   ],
   "estanquidad": [
@@ -224033,6 +224381,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "escombrera": [
@@ -228557,6 +228911,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-88",
       "Artículo 88. Procedimiento de la escisión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-12",
+      "Artículo 12. Informe para la integración, transformació"
     ]
   ],
   "escindidas": [
@@ -235901,6 +236267,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-33",
+      "Artículo 33. Categorías."
     ]
   ],
   "esmaltadas": [
@@ -241845,6 +242217,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ]
+  ],
+  "escanciado": [
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ]
 };

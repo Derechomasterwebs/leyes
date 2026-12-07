@@ -871,6 +871,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-114",
       "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración Pública d"
     ]
   ],
   "clasificacion": [
@@ -3205,6 +3211,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Responsabilidades."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-76",
+      "Artículo 76. Criterios para la graduación de las sancio"
     ]
   ],
   "clausulas": [
@@ -7093,6 +7117,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los juegos y material de jueg"
     ]
   ],
   "cliente": [
@@ -17967,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Entrega de palomos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-36",
+      "Artículo 36. Reconocimiento."
     ]
   ],
   "climatica": [
@@ -32517,6 +32553,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-114",
       "Artículo 114. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-113",
+      "Artículo 113. Sanciones por la comisión de infracciones"
     ]
   ],
   "climaticas": [
@@ -35047,6 +35095,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Estructura del Cuerpo de Agentes Forestales"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
     ]
   ],
   "clasifiquen": [
@@ -35421,6 +35475,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones del Texto Refundido del régi"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-24",
+      "Artículo 24. Clases de empresas turísticas."
     ]
   ],
   "clasifique": [
@@ -37297,6 +37357,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-6",
       "Artículo 6. Transporte de los animales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-50",
+      "Artículo 50. Atención de urgencias y emergencias."
     ]
   ],
   "clarificar": [
@@ -38725,6 +38791,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-65",
+      "Artículo 65. Funciones de la inspección turística."
     ]
   ],
   "clausurar": [
@@ -39395,6 +39467,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-37",
       "Artículo 37. Regulación estatutaria."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto y régimen jurídico."
     ]
   ],
   "climas": [
@@ -40693,6 +40771,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-64",
+      "Artículo 64. Inspección."
     ]
   ],
   "claren": [
@@ -42249,6 +42333,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ]
+  ],
+  "clares": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

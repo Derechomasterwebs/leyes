@@ -17657,6 +17657,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "tir": [
@@ -19121,6 +19133,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-44",
+      "Artículo 44. Categorías."
     ]
   ],
   "tiendan": [
@@ -22587,6 +22611,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-38",
+      "Artículo 38. Libertad de pactos, competencia y capacida"
     ]
   ],
   "tic": [
@@ -23281,6 +23317,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-62",
       "Artículo 62. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-80",
+      "Artículo 80. Órganos competentes para resolver."
     ]
   ],
   "titulizar": [
@@ -29701,6 +29749,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-10",
+      "Artículo 10. La prevención a través del ocio y la utili"
     ]
   ],
   "tipologicas": [
@@ -30695,6 +30749,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "titularidades": [
@@ -31435,6 +31501,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de investigación e inspección."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-15",
+      "Artículo 15. Contratos de obras en inmuebles de la Comu"
     ]
   ],
   "tireostatico": [
@@ -33319,6 +33397,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-19",
       "Artículo 19. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Asamblea General de Delegados."
     ]
   ],
   "tipograficamente": [
@@ -35923,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-12",
       "Artículo 12. Competencias."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "tinguiendo": [

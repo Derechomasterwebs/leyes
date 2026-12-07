@@ -7265,6 +7265,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-52",
       "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "tareas": [
@@ -12571,6 +12577,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "tasacion": [
@@ -14587,6 +14623,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-21",
       "Artículo 21. Modificación del título VII del texto refu"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
     ]
   ],
   "taxis": [
@@ -34837,6 +34885,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "talar": [
@@ -35161,6 +35215,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "tardiamente": [
@@ -42503,6 +42563,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "tabala": [
@@ -46383,6 +46515,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tabuenca": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "talamantes": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "taza": [
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-48",
+      "Artículo 48. Categorías."
     ]
   ]
 };

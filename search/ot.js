@@ -7303,6 +7303,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes de los ciudadanos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones."
     ]
   ],
   "otorgue": [
@@ -11167,6 +11173,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "otorgante": [
@@ -12359,6 +12371,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-49",
       "Artículo 49. Caducidad."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-22",
+      "Artículo 22. Admisión a trámite de la solicitud de auto"
     ]
   ],
   "otorgantes": [
@@ -17621,6 +17639,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-21-bis",
       "Artículo 21 bis. Vivienda habitual."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-22",
+      "Artículo 22. Admisión a trámite de la solicitud de auto"
     ]
   ],
   "otorgaba": [
@@ -17695,6 +17719,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-46",
       "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "otor": [

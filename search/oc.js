@@ -25003,6 +25003,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación."
     ]
   ],
   "oculten": [
@@ -28227,6 +28233,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "occitano": [
@@ -29077,6 +29107,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-83",
       "Artículo 83. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "ocde": [
@@ -30851,6 +30887,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "octiesdecies": [
@@ -35311,6 +35353,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-41",
       "Artículo 41. Del procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "ocurrira": [

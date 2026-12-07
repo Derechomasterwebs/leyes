@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
     ]
   ],
   "ferroviarias": [
@@ -5087,6 +5093,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-23",
       "Artículo 23. De la integración social."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-28",
+      "Artículo 28. Información."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-65",
+      "Artículo 65. De la investigación y documentación."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "fermentacion": [
@@ -9823,6 +9847,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-26",
       "Artículo 26. Federaciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-15",
+      "Artículo 15. Clubes Deportivos Escolares."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-28",
+      "Artículo 28. Selecciones de Navarra."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-55",
+      "Artículo 55. Publicidad."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-70",
+      "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-71",
+      "Artículo 71. Órganos sociales."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title5",
+      "art-75",
+      "Artículo 75. Formas, organización y funciones."
     ]
   ],
   "federacion": [
@@ -15579,6 +15639,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-6",
+      "Artículo 6. Enumeración de los documentos públicos."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ferial": [
@@ -19385,6 +19457,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-21",
+      "Artículo 21. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-48",
+      "Artículo 48. Cese."
     ]
   ],
   "federal": [
@@ -22929,6 +23013,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Control de las competiciones y concursos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-54",
+      "Artículo 54. Licencia federativa."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-92",
+      "Artículo 92. Sanciones por infracciones muy graves en m"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-93",
+      "Artículo 93. Sanciones por infracciones graves en mater"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-110",
+      "Artículo 110. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-112",
+      "Artículo 112. Sanciones por la comisión de infracciones"
     ]
   ],
   "fes": [
@@ -24899,6 +25025,78 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación del artículo 92."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-40",
+      "Artículo 40. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-44",
+      "Artículo 44. Reconocimiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-51",
+      "Artículo 51. Tutela."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-55",
+      "Artículo 55. Publicidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-103",
+      "Artículo 103. Régimen disciplinario interno de los club"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-116",
+      "Artículo 116. Régimen y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-126",
+      "Artículo 126. Competencias."
     ]
   ],
   "federada": [
@@ -25261,6 +25459,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-31",
       "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-67",
+      "Artículo 67. Seguros."
     ]
   ],
   "federativo": [
@@ -25497,6 +25701,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-39",
       "Artículo 39. Resolución de conflictos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-128",
+      "Artículo 128. Ámbito federativo."
     ]
   ],
   "federado": [
@@ -26153,6 +26369,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-56",
+      "Artículo 56. Organización del deporte federado."
     ]
   ],
   "federados": [
@@ -26563,6 +26791,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-30",
       "Artículo 30. De los cotos sociales de pesca fluvial."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-28",
+      "Artículo 28. Selecciones de Navarra."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "federatario": [
@@ -28503,6 +28743,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "ferreas": [
@@ -32741,6 +32987,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-38",
+      "Artículo 38. Limitaciones del consumo de bebidas alcohó"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "fein": [
@@ -39159,6 +39417,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "feriantes": [

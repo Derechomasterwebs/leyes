@@ -9433,6 +9433,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-48",
       "Artículo 48. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-ter",
+      "Artículo 129 ter. Cooperativas de vivienda en cesión de"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-21",
+      "Artículo 21. Titularidad, dirección y gestión de las ár"
     ]
   ],
   "luminica": [
@@ -9945,6 +9969,90 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. Calidad ambiental, atmosférica, acústica y"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de intervención de la Administraci"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-11",
+      "Artículo 11. Criterios para la contratación administrat"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-12",
+      "Artículo 12. Construcciones financiadas con fondos públ"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title4",
+      "art-13",
+      "Artículo 13. Fondo económico."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-24",
+      "Artículo 24. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen de inspección y control de las act"
     ]
   ],
   "lucrativamente": [
@@ -10889,6 +10997,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-20",
+      "Artículo 20. Graduación de las sanciones."
     ]
   ],
   "luminiscencia": [
@@ -11487,6 +11613,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Superficie útil de exposición y venta al pú"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-31",
+      "Artículo 31. De la promoción de la adecuada utilización"
     ]
   ],
   "lujo": [
@@ -11573,6 +11705,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-48",
+      "Artículo 48. Categorías."
     ]
   ],
   "luchando": [
@@ -11623,6 +11761,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividades de intervención social y activi"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-64",
+      "Artículo 64. Inspección."
     ]
   ],
   "luc": [
@@ -11897,6 +12041,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Nivel lumínico de referencia."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ludicos": [
@@ -12181,6 +12331,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "lucharan": [
@@ -12251,6 +12407,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "lutorio": [
@@ -12825,6 +12987,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "luchas": [
@@ -13329,6 +13515,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
     ]
   ],
   "lumbreras": [
@@ -13651,6 +13843,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "luminosa": [
@@ -13815,6 +14013,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "luminosamente": [
@@ -14209,6 +14413,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "luminiscente": [
@@ -14549,6 +14759,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "luacion": [
@@ -15517,6 +15733,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-89",
       "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ]
+  ],
+  "lumpiaque": [
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

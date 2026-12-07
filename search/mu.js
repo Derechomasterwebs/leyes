@@ -11903,6 +11903,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-113",
       "Artículo 113. Reducción de la multa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-25",
+      "Artículo 25. Derecho de información."
     ]
   ],
   "multidisciplinar": [
@@ -14029,6 +14035,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
     ]
   ],
   "mundial": [
@@ -44993,6 +45005,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Inviolabilidad y fuero judicial."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto personal del Diputado del Común."
     ]
   ],
   "muestran": [
@@ -56711,6 +56729,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-42",
       "Artículo 42. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-25",
+      "Artículo 25. Desadscripción y mutación en el fin."
     ]
   ],
   "mutilado": [
@@ -59729,6 +59753,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-37",
       "Artículo 37. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-24",
+      "Artículo 24. Adscripción y transferencia de titularidad"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-39",
+      "Artículo 39. Adquisición de bienes y derechos."
     ]
   ],
   "musicas": [
@@ -63391,6 +63427,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuota tributaria y base de reparto."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuota y base de reparto."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-39",
+      "Artículo 39. Cuota y base de reparto."
     ]
   ],
   "multiejes": [
@@ -63699,6 +63747,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de gravamen del canon de aducción y "
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "multiusuarios": [
@@ -66361,6 +66415,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ]
+  ],
+  "munebrega": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

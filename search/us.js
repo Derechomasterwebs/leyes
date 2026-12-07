@@ -8289,6 +8289,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-26",
+      "Artículo 26. Dotación y cualificación del personal."
     ]
   ],
   "usufructo": [
@@ -13243,6 +13249,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-111",
       "Artículo 111. Régimen económico."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-117",
+      "Artículo 117. Régimen económico."
     ]
   ],
   "usura": [
@@ -15031,6 +15043,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-6",
       "Artículo 6. Miembros."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "usufructuarias": [
@@ -15783,6 +15801,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-104",
       "Artículo 104. Sanciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "usurpados": [
@@ -15857,6 +15887,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "usucapion": [
@@ -16165,6 +16201,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-46",
       "Artículo 46. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-21",
+      "Artículo 21. Afectación."
     ]
   ],
   "usuj": [
@@ -16473,6 +16515,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-127",
       "Artículo 127. Infracciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "usucapir": [
@@ -16775,6 +16823,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-11",
       "Artículo 11. Recuperación de oficio."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "usurpadora": [
@@ -16807,6 +16861,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "usurparen": [
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ]
 };

@@ -17069,6 +17069,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
     ]
   ],
   "humedales": [

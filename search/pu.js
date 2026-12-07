@@ -21901,6 +21901,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-23",
       "Artículo 23. Registro de Derechos de Replantación de Vi"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-10",
+      "Artículo 10. Salones de Juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-11",
+      "Artículo 11. Salones recreativos."
     ]
   ],
   "publicitarias": [
@@ -26691,6 +26709,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-31",
+      "Artículo 31. Comunicación al afectado y a la Administra"
     ]
   ],
   "publicado": [
@@ -30889,6 +30913,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-36",
       "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "puntual": [
@@ -33627,6 +33657,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-24",
       "Artículo 24. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-18",
+      "Artículo 18. Deber de inscripción y comunicación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "publicaciones": [
@@ -42633,6 +42687,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales al servicio de la administrac"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
     ]
   ],
   "puentes": [
@@ -43271,6 +43337,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-33",
       "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-36",
+      "Artículo 36. Prevención ambiental."
     ]
   ],
   "publicitarios": [
@@ -50525,6 +50603,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "publicitados": [
@@ -51357,6 +51441,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-113",
+      "Artículo 113. Sanciones por la comisión de infracciones"
     ]
   ],
   "publicitadas": [
@@ -51911,6 +52013,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-141",
       "Artículo 141. Descalificación de la sociedad cooperativ"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-21",
+      "Artículo 21. Adquisición de la condición de socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
     ]
   ],
   "purificado": [
@@ -55767,6 +55881,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
     ]
   ],
   "pusieren": [
@@ -58105,6 +58225,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "publicitarse": [

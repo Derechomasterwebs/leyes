@@ -32771,6 +32771,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-46",
       "Artículo 46. La actividad inspectora de Consumo."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-38",
+      "Artículo 38. Adopción de medidas por parte de la Admini"
     ]
   ],
   "adoptarse": [
@@ -43523,6 +43529,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-29",
       "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "adicion": [
@@ -47657,6 +47675,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "adoptara": [
@@ -54417,6 +54441,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-26",
       "Artículo 26. Estatutos."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "adquiridos": [
@@ -62751,6 +62781,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-27",
       "Artículo 27. Firmeza administrativa."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-24",
+      "Artículo 24. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-45",
+      "Artículo 45. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-5",
+      "Artículo 5. Dominio privado."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-23",
+      "Artículo 23. Desafectación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "adoptado": [
@@ -67101,6 +67161,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones de los ciudadanos y deber de "
     ]
   ],
   "adquirido": [
@@ -69645,6 +69711,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-84",
+      "Artículo 84. Utilización de la vía de apremio."
     ]
   ],
   "adeuden": [
@@ -72961,6 +73033,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title7",
+      "art-84",
+      "Artículo 84. Promoción de la formación."
     ]
   ],
   "adjudicara": [
@@ -73845,6 +73929,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-94",
       "Artículo 94. Adjudicación del Haber social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-99",
+      "Artículo 99. Adjudicación del haber social."
     ]
   ],
   "adjudicacion": [
@@ -76197,6 +76287,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-38",
       "Artículo 38. Procedimiento de ingreso."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-67",
+      "Artículo 67. Características de los centros de protecci"
     ]
   ],
   "adaptarlos": [
@@ -81767,6 +81863,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-122",
       "Artículo 122. Sometimiento a la legislación administrat"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "adjudicadores": [
@@ -82615,6 +82717,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomiendas de gestión a las empresas públi"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "adjudicados": [
@@ -92295,6 +92403,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-136",
       "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-64",
+      "Artículo 64. De la formación en drogodependencias y otr"
     ]
   ],
   "adquieren": [
@@ -98263,6 +98407,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-69",
+      "Artículo 69. Aportaciones que no forman parte del capit"
     ]
   ],
   "advirtiendole": [
@@ -101789,6 +101945,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-28",
       "Artículo 28. Arbitraje y sistemas de resolución extraju"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-27",
+      "Artículo 27. Obligaciones de los titulares."
     ]
   ],
   "adecue": [
@@ -102343,6 +102505,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-35",
       "Artículo 35. Subsanación de defectos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-44",
+      "Artículo 44. Actividades de formación."
     ]
   ],
   "administran": [
@@ -102621,6 +102789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-ter",
+      "Artículo 129 ter. Cooperativas de vivienda en cesión de"
     ]
   ],
   "administren": [
@@ -104169,6 +104343,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-61",
       "Artículo 61. Multas coercitivas y ejecución subsidiaria"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-38",
+      "Artículo 38. Adopción de medidas por parte de la Admini"
     ]
   ],
   "adscribir": [
@@ -114057,6 +114237,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-45",
+      "Artículo 45. Adjudicación y dación en pago de bienes o "
     ]
   ],
   "adjudicar": [
@@ -121295,6 +121481,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "adjuntara": [
@@ -127001,6 +127205,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-49",
       "Artículo 49. Advertencias obligatorias."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "adjudicandose": [
@@ -129083,6 +129293,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-69",
       "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "adaptadores": [
@@ -142161,6 +142377,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de aprobación del establecim"
     ]
   ],
   "adiciones": [
@@ -143497,6 +143719,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-43",
       "Artículo 43. Distribución."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11",
+      "Artículo 11. Carácter, requisitos, prerrogativas y func"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. De la Adjuntía especial de igualdad en"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-13",
+      "Artículo 13. Cese."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-15",
+      "Artículo 15. De la Junta Asesora."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligación de colaborar."
     ]
   ],
   "aducidos": [
@@ -143839,6 +144091,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-130",
       "Artículo 130. Prescripción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
     ]
   ],
   "adquirio": [
@@ -144099,6 +144357,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-227",
       "Artículo 227. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-43",
+      "Artículo 43. Duración de las promociones."
     ]
   ],
   "adjudico": [
@@ -145291,6 +145555,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-19",
       "Artículo 19. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-17",
+      "Artículo 17. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "adjuntas": [
@@ -145661,6 +145931,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-17",
       "Artículo 17. Tesorero o tesorera."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-61",
+      "Artículo 61. Tutela."
     ]
   ],
   "adoptarlo": [
@@ -146265,6 +146541,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-63",
       "Artículo 63. Obligación de aviso."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-25",
+      "Artículo 25. Admisión de las quejas."
     ]
   ],
   "aducidas": [
@@ -150697,6 +150979,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "adhiera": [
@@ -156085,6 +156373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-30",
       "Artículo 30. Medios de pago."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
     ]
   ],
   "adelantadas": [
@@ -157301,6 +157595,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-145",
       "Artículo 145. Transmisión de fincas y deberes urbanísti"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
     ]
   ],
   "aditivo": [
@@ -157989,6 +158289,36 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-48",
+      "Artículo 48. Sobre el control de la publicidad de susta"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "adictivo": [
@@ -158225,6 +158555,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "adhesiva": [
@@ -158539,6 +158881,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "adr": [
@@ -163403,6 +163769,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-11",
       "Artículo 11. Enseñanzas."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición de servicios de bibliotecas."
     ]
   ],
   "adverbios": [
@@ -163625,6 +163997,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-36",
+      "Artículo 36. Adquisición preferente."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "adiprem": [
@@ -164455,6 +164839,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación para la salud."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
     ]
   ],
   "administrando": [
@@ -167391,6 +167787,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-137",
       "Artículo 137. Registro de Atención y Protección a la In"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-77",
+      "Artículo 77. Solicitantes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title9",
+      "art-106",
+      "Artículo 106. Características y contenido."
     ]
   ],
   "administrada": [
@@ -170125,6 +170533,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-11",
       "Artículo 11. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-2",
+      "Artículo 2. Dominio público viario."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-53",
+      "Artículo 53. Zonas de protección de las carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-63",
+      "Artículo 63. Uso de la zona de dominio público adyacent"
     ]
   ],
   "adeudables": [
@@ -175895,6 +176339,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-102",
       "Artículo 102. La actuación administrativa."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones de los ciudadanos y deber de "
     ]
   ],
   "adventistas": [
@@ -177303,6 +177753,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-60",
       "Artículo 60. Informes y monografías sobre igualdad de g"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. De la Adjuntía especial de igualdad en"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-12",
+      "Artículo 12. Nombramiento."
     ]
   ],
   "adel": [
@@ -177521,6 +177983,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-133",
       "Artículo 133. Programas de Actuación."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-85",
+      "Artículo 85. La Administración Institucional."
     ]
   ],
   "adi": [
@@ -180243,6 +180711,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-63",
       "Artículo 63. Funciones del Consejo Regional de la Trans"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-12",
+      "Artículo 12. Nombramiento."
     ]
   ],
   "adelgazar": [
@@ -180577,6 +181051,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto y régimen jurídico."
     ]
   ],
   "administrandolos": [

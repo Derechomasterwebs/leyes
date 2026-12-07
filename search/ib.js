@@ -3462,5 +3462,13 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-35",
       "Artículo 35. Promoción interna de la escala de guardas "
     ]
+  ],
+  "ibdes": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

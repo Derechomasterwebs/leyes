@@ -4945,6 +4945,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-57",
       "Artículo 57. Certificado de niveles de exposición radio"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "issb": [
@@ -5859,6 +5865,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "isotropa": [
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ]
 };

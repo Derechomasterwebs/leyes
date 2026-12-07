@@ -14975,6 +14975,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-68",
       "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "dados": [
@@ -16479,6 +16485,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-47",
       "Artículo 47. De los ayunta mientos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Gestión de residuos."
     ]
   ],
   "dacion": [
@@ -17057,6 +17069,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-7",
       "Artículo 7. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-45",
+      "Artículo 45. Adjudicación y dación en pago de bienes o "
     ]
   ],
   "danosa": [
@@ -18307,6 +18325,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-28",
       "Artículo 28. Restauración."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "danando": [
@@ -24773,6 +24797,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "damasquinado": [

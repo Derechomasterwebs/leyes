@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-6",
       "Artículo 6. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "globales": [

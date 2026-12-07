@@ -6061,6 +6061,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-26",
       "Artículo 26. Grupos de separación interior."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones."
     ]
   ],
   "bellas": [
@@ -7475,6 +7481,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-48",
       "Artículo 48. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
     ]
   ],
   "benefico": [
@@ -13577,6 +13589,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-54",
       "Artículo 54. Control de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "belico": [
@@ -15779,6 +15803,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-22",
       "Artículo 22. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -18285,6 +18315,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title13",
       "art-145",
       "Artículo 145. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información."
     ]
   ],
   "beneficiosas": [
@@ -19351,6 +19387,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
     ]
   ],
   "beneficiaren": [
@@ -19477,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-18",
       "Artículo 18. Conservación de otras medidas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
     ]
   ],
   "betillas": [
@@ -19855,6 +19903,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-61",
+      "Artículo 61. Tutela."
     ]
   ],
   "beneficiase": [
@@ -20118,6 +20172,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
     ],
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -20951,6 +21011,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "benissanet": [
@@ -23626,6 +23692,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
   "berbegal": [
     [
       "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "berdejo": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

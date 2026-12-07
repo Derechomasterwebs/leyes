@@ -4691,6 +4691,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios del Sistema Público de Protecció"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "numeracion": [
@@ -16239,6 +16245,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de los requisitos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-15",
+      "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
     ]
   ],
   "numismatico": [
@@ -20525,6 +20537,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title13",
       "art-140",
       "Artículo 140. Inspección."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-12",
+      "Artículo 12. Nombramiento."
     ]
   ],
   "num": [
@@ -26147,6 +26165,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "numerandolos": [
@@ -28535,6 +28559,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "nupcialidad": [
@@ -28707,6 +28737,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-14",
       "Artículo 14. Base de datos meteorológicos de Cataluña."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title4",
+      "art-13",
+      "Artículo 13. Fondo económico."
     ]
   ],
   "nucleido": [
@@ -29094,6 +29130,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
   "nueno": [
     [
       "BOE-A-2002-24537",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "nuevalos": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

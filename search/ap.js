@@ -1743,6 +1743,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-50",
+      "Artículo 50. Contenido del Plan Riojano de Drogodepende"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-32",
+      "Artículo 32. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
     ]
   ],
   "apoyado": [
@@ -16363,6 +16381,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-55",
       "Artículo 55. Del Director."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-39",
+      "Artículo 39. Convocatoria, quórum y votación."
     ]
   ],
   "aprecie": [
@@ -28191,6 +28221,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-60",
       "Artículo 60. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-79",
+      "Artículo 79. Órganos competentes para la imposición de "
     ]
   ],
   "apoyen": [
@@ -28607,6 +28643,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad y fines."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-79",
+      "Artículo 79. De la prevención y reinserción."
     ]
   ],
   "aprendizaje": [
@@ -41453,6 +41501,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-24",
+      "Artículo 24. Los Usuarios."
     ]
   ],
   "apreciara": [
@@ -63355,6 +63427,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-31",
       "Artículo 31. Selección del procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-18",
+      "Artículo 18. Deber de inscripción y comunicación."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-28",
+      "Artículo 28. Estatutos."
     ]
   ],
   "aparta": [
@@ -67431,6 +67515,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-49",
       "Artículo 49. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-46",
+      "Artículo 46. Ejercicio de la representación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-53",
+      "Artículo 53. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title7",
+      "art-85",
+      "Artículo 85. Apoderado y Director."
     ]
   ],
   "aplicandolos": [
@@ -69461,6 +69563,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-119",
       "Artículo 119. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-109",
+      "Artículo 109. Cuestiones contenciosas."
     ]
   ],
   "aportado": [
@@ -86555,6 +86663,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-41",
       "Artículo 41. Composición."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-46",
+      "Artículo 46. Ejercicio de la representación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-39",
+      "Artículo 39. Convocatoria, quórum y votación."
     ]
   ],
   "aparejador": [
@@ -87159,6 +87279,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-21",
       "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-35",
+      "Artículo 35. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-40",
+      "Artículo 40. Apartamentos rurales."
     ]
   ],
   "apartamento": [
@@ -87293,6 +87437,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-18",
       "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
     ]
   ],
   "apreciadas": [
@@ -88135,6 +88291,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-50",
+      "Artículo 50. Órganos Centrales."
     ]
   ],
   "aprovisionamiento": [
@@ -104513,6 +104675,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-28",
       "Artículo 28. Respeto a las decisiones adoptadas sobre l"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-31",
+      "Artículo 31. Limitación de la promoción del consumo de "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso de las restantes zonas de protección."
     ]
   ],
   "aproxime": [
@@ -105495,6 +105675,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-35",
       "Artículo 35. Definición y organización."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "aporofobia": [
@@ -109067,6 +109253,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes técnicos de gestión."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-39-bis",
+      "Artículo 39 bis. Gestión de residuos."
     ]
   ],
   "apeo": [
@@ -115165,6 +115357,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-22",
       "Artículo 22. Multas coercitivas y reparación de los dañ"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-22",
+      "Artículo 22. Multas coercitivas y reparación de los dañ"
     ]
   ],
   "aprobarlas": [
@@ -119917,6 +120115,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes provinciales de carreteras."
     ]
   ],
   "apicola": [
@@ -122425,6 +122629,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Objeto."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
     ]
   ],
   "aplazara": [
@@ -123067,6 +123277,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-60",
       "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "aprovecharse": [
@@ -126853,6 +127069,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
     ]
   ],
   "apurada": [
@@ -127549,6 +127771,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-24",
+      "Artículo 24. Los Usuarios."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "apostante": [
@@ -128767,6 +129007,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-28",
       "Artículo 28. Requisitos previos."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficinas."
     ]
   ],
   "apm": [
@@ -130035,6 +130281,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
     ]
   ],
   "aproximandose": [
@@ -131497,6 +131749,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-56",
       "Artículo 56. Constancia notarial y advertencias legales"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-114",
+      "Artículo 114. Objeto y ámbito."
     ]
   ],
   "aplicandolas": [
@@ -131701,6 +131959,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "apagada": [
@@ -133883,6 +134147,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "apantallada": [
@@ -134999,6 +135269,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-45",
       "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de promoción de la actividad dep"
     ]
   ],
   "aplanar": [
@@ -135223,6 +135499,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "aprenderlo": [
@@ -135439,6 +135721,20 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-34",
       "Artículo 34. Funciones."
+    ]
+  ],
+  "aparentando": [
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-89",
+      "Artículo 89. Infracciones muy graves en materia deporti"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
     ]
   ]
 };

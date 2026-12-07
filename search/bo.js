@@ -10827,6 +10827,78 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "bolsillo": [
@@ -15975,6 +16047,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14",
       "Artículo 14. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "bombas": [
@@ -17341,6 +17425,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-23",
       "Artículo 23. Garantía de devolución de cantidades antic"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-66",
+      "Artículo 66. Reclamaciones previas."
     ]
   ],
   "bovino": [
@@ -21213,6 +21303,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-14",
+      "Artículo 14. Boletos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "bocadillos": [
@@ -21239,6 +21359,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "botulismo": [
@@ -25083,6 +25209,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "borgona": [
@@ -26439,6 +26571,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "bocaminas": [
@@ -26780,6 +26918,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
   "bonansa": [
     [
       "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "boxeo": [
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
+    ]
+  ],
+  "bordalba": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

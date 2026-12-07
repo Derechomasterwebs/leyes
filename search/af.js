@@ -16109,6 +16109,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-24",
       "Artículo 24. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-16",
+      "Artículo 16. Aseguramiento de bienes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-29",
+      "Artículo 29. Expulsión."
     ]
   ],
   "afiliado": [
@@ -18707,6 +18719,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-43",
       "Artículo 43. Principios generales."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "afectarles": [
@@ -19069,6 +19087,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-64",
+      "Artículo 64. Régimen patrimonial."
     ]
   ],
   "afronta": [
@@ -21641,6 +21665,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-8",
       "Artículo 8. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-67",
+      "Artículo 67. Características de los centros de protecci"
     ]
   ],
   "afloren": [
@@ -27083,6 +27113,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Promoción."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "aficion": [
@@ -27363,6 +27399,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-39",
       "Artículo 39. Derechos colectivos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-19",
+      "Artículo 19. Colaboración."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-105",
+      "Artículo 105. Seguridad Social."
     ]
   ],
   "afrontarse": [
@@ -27913,6 +27961,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-61",
+      "Artículo 61. Control de la demanda de tráfico."
     ]
   ],
   "afecciones": [
@@ -32449,6 +32503,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-90",
       "Artículo 90. Organización de los centros de acogimiento"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad y fines."
     ]
   ],
   "afianzando": [
@@ -33101,6 +33161,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-106",
       "Artículo 106. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-109",
+      "Artículo 109. Cuestiones contenciosas."
     ]
   ],
   "afectaria": [

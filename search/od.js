@@ -397,6 +397,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "odio": [

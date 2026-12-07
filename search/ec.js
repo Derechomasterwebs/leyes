@@ -12701,6 +12701,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión de Carreteras de Andalucía."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-49",
+      "Artículo 49. Comisión de Seguridad Vial de Andalucía."
     ]
   ],
   "ecodiseno": [
@@ -19991,6 +20003,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-30",
       "Artículo 30. Creación, fines y participación."
+    ]
+  ],
+  "economicidad": [
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ]
 };

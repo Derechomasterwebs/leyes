@@ -12219,6 +12219,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-53",
       "Artículo 53. Asamblea general de Delegados."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-27",
+      "Artículo 27. Sucesión de órganos y organismos."
     ]
   ],
   "motivo": [
@@ -21959,6 +21965,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Salud Laboral."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-28",
+      "Artículo 28. Información."
     ]
   ],
   "monitorizacion": [
@@ -33767,6 +33779,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "motivaran": [
@@ -37679,6 +37697,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-20",
       "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones del Presidente."
     ]
   ],
   "motivar": [
@@ -40379,6 +40403,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-205",
       "Artículo 205. Plazo para edificar o rehabilitar."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-37",
+      "Artículo 37. Sugerencias, advertencias, recomendaciones"
     ]
   ],
   "montante": [
@@ -48825,6 +48855,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Protectorado público."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y principios inspiradores."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title6",
+      "art-79",
+      "Artículo 79. Intervención y sustitución."
     ]
   ],
   "moral": [
@@ -53409,6 +53451,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-49",
       "Artículo 49. Advertencias obligatorias."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "mobiliarios": [
@@ -56017,6 +56065,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-58",
       "Artículo 58. Centro de asistencia ciudadana."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
     ]
   ],
   "movilizado": [
@@ -60327,6 +60381,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-168",
       "Artículo 168. Potestades de la Administración."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-62",
+      "Artículo 62. Del cese de la tutela."
     ]
   ],
   "monte": [
@@ -66817,6 +66877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-39",
       "Artículo 39. Formas de prestación de los servicios port"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-12",
+      "Artículo 12. Deberes de los promotores y operadores."
     ]
   ],
   "monasterio": [
@@ -68591,6 +68657,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligaciones formales."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "monitor": [
@@ -69115,6 +69187,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "monitoras": [
@@ -74341,6 +74419,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "moratorias": [
@@ -76377,6 +76461,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-55",
       "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-28",
+      "Artículo 28. Información."
     ]
   ],
   "monoparental": [
@@ -79193,6 +79283,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-60",
       "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "moderacion": [
@@ -83563,6 +83659,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
     ]
   ],
   "montera": [
@@ -89533,6 +89635,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-51",
       "Artículo 51. Sujetos de la obligación de cotizar."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "motivandose": [
@@ -92555,6 +92663,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-137",
       "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería responsable e"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las Corporaciones Locales e"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "moderado": [
@@ -93031,6 +93157,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "motociclismo": [
@@ -100765,6 +100903,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-22",
+      "Artículo 22. Contenido del Plan General de Carreteras d"
     ]
   ],
   "mop": [
@@ -102241,6 +102385,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación de las Actividades Feriales."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición de servicios de bibliotecas."
     ]
   ],
   "moderniza": [
@@ -103303,6 +103453,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "montellano": [
@@ -103331,6 +103493,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "mocejon": [
@@ -106117,6 +106285,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "monocromaticos": [
@@ -106321,6 +106495,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "monteagudo": [
@@ -106422,6 +106602,96 @@ window.BOE_SEARCH_SHARDS["mo"] = {
   "mosqueruela": [
     [
       "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "moncayo": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "mores": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "moros": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

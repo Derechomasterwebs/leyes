@@ -15587,6 +15587,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "ampliaciones": [
@@ -17329,6 +17335,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. La Junta de Seguridad de Navarra."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-21",
+      "Artículo 21. Actividad deportiva de alto nivel de ámbit"
     ]
   ],
   "amplien": [
@@ -27183,6 +27195,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-22",
       "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42-bis",
+      "Artículo 42 bis. Viviendas de uso turístico."
     ]
   ],
   "ambulatoria": [
@@ -27515,6 +27533,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-52",
       "Artículo 52. De la atención especializada."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
     ]
   ],
   "amparado": [
@@ -30623,6 +30647,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-62",
       "Artículo 62. Zonas de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2001-16692",
+      "title1",
+      "art-3",
+      "Artículo 3. El pacto de acogida."
     ]
   ],
   "amojonamiento": [
@@ -31249,6 +31279,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-71",
       "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "amarres": [
@@ -35569,6 +35605,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-62",
       "Artículo 62. Reversión de terrenos e instalaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "amparadas": [
@@ -37285,6 +37327,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalidad de la intervención en medio abie"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "amistosos": [
@@ -37607,6 +37667,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
     ]
   ],
   "ambulantes": [
@@ -37849,6 +37915,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-53",
       "Artículo 53. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "amparar": [
@@ -38559,6 +38631,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "amenace": [
@@ -42049,6 +42127,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Administración del Servicio M"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "amistosas": [
@@ -43885,6 +43969,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-91",
       "Artículo 91. Acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-69",
+      "Artículo 69. Los acogimientos residenciales especiales."
     ]
   ],
   "amarras": [
@@ -44401,6 +44497,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "ambientalmente": [
@@ -47543,6 +47645,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-242-bis",
       "Artículo 242 bis. Proyecto de deslinde y resolución del"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "amieva": [
@@ -47695,6 +47803,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. La Estrategia Foral de Juventud."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-67",
+      "Artículo 67. Medidas a adoptar por la Administración."
     ]
   ],
   "amortizandose": [
@@ -49265,6 +49379,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
     ]
   ],
   "amorebieta": [
@@ -51335,6 +51455,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Del trazado como consecuencia de nueva ord"
+    ]
+  ],
+  "ambel": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ambientados": [
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ]
 };

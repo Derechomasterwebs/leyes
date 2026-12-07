@@ -3795,6 +3795,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-11",
+      "Artículo 11. Privatización de Entidades Públicas."
     ]
   ],
   "pierdan": [
@@ -4367,6 +4373,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-21",
       "Artículo 21. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de la condición demanial."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorizaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria."
     ]
   ],
   "piden": [
@@ -6077,6 +6101,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios y centros que integran el sistem"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-35",
+      "Artículo 35. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42",
+      "Artículo 42. Viviendas vacacionales."
     ]
   ],
   "pignoraticios": [
@@ -10173,6 +10209,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "pirineos": [
@@ -16369,6 +16411,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-72",
       "Artículo 72. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de formación y promoción."
     ]
   ],
   "pidiere": [
@@ -18753,6 +18801,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "pignorado": [
@@ -19633,6 +19687,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-109",
       "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
     ]
   ],
   "pidiendo": [
@@ -26061,6 +26121,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-55",
+      "Artículo 55. Venta en cadena o pirámide."
     ]
   ],
   "picos": [
@@ -29003,6 +29069,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "piramides": [
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-55",
+      "Artículo 55. Venta en cadena o pirámide."
     ]
   ]
 };

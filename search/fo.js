@@ -28283,6 +28283,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-49",
       "Artículo 49. Colección local de las bibliotecas pública"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "formados": [
@@ -47095,6 +47107,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-38",
       "Artículo 38. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-35",
+      "Artículo 35. Informes dirigidos al personal al servicio"
     ]
   ],
   "formadas": [
@@ -56159,6 +56177,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "forense": [
@@ -62549,6 +62597,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. La comisión local de pastos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-24",
+      "Artículo 24. Planes provinciales de carreteras."
     ]
   ],
   "fotografias": [
@@ -67267,6 +67321,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-39",
       "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones relativas al registro de entidade"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "forzoso": [
@@ -72833,6 +72899,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-29",
       "Artículo 29. Clases de traslados."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares."
     ]
   ],
   "formalizando": [
@@ -77187,6 +77265,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-81",
       "Artículo 81. Actuaciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-63",
+      "Artículo 63. Fomento de los estudios turísticos."
     ]
   ],
   "fotogrametria": [
@@ -81519,6 +81603,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "forrajes": [

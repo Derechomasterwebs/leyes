@@ -9011,6 +9011,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "francas": [
@@ -10001,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-31",
       "Artículo 31. Derechos de las organizaciones o asociacio"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-73",
+      "Artículo 73. Medidas cautelares."
     ]
   ],
   "fraudes": [
@@ -10363,6 +10375,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-9",
       "Artículo 9. Verificación y control."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios rectores de la actividad de jue"
     ]
   ],
   "frecuencia": [
@@ -11657,6 +11675,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-38",
+      "Artículo 38. De la promoción de un entorno urbano adecu"
     ]
   ],
   "fraccionadas": [
@@ -12839,6 +12875,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-8",
+      "Artículo 8. Características de la información previa al"
     ]
   ],
   "francesa": [
@@ -13045,6 +13087,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "francia": [
@@ -19711,6 +19759,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-14",
       "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "fronterizas": [
@@ -22793,6 +22847,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-54",
       "Artículo 54. Pagos fraccionados a cuenta."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-41",
+      "Artículo 41. Derecho de voto."
     ]
   ],
   "franjas": [
@@ -23671,6 +23731,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
     ]
   ],
   "frustrar": [
@@ -23811,6 +23895,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para garantizar el ejercicio de los"
     ]
   ],
   "fraccionamiento": [
@@ -24887,6 +24977,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "fraccionar": [
@@ -26101,6 +26197,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-38",
       "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-25",
+      "Artículo 25. Atención infantil en guarderías y otros ce"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
     ]
   ],
   "framework": [
@@ -31273,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Otras informaciones."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-28",
+      "Artículo 28. Los archivos centrales administrativos."
     ]
   ],
   "fraccionandose": [
@@ -35275,6 +35395,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "fractura": [
@@ -37230,6 +37362,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
   "freixneda": [
     [
       "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "frescano": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fracasen": [
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración de los centros escolares."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-35",
+      "Artículo 35. Colaboración con las instituciones protect"
+    ]
+  ],
+  "frasno": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T07:06:00.379652+00:00",
-  "totalNormas": 5480,
+  "actualizado": "2026-12-07T08:06:59.703395+00:00",
+  "totalNormas": 5530,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -729601,6 +729601,6984 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "5/2001"
+      ]
+    },
+    "BOE-A-2001-23924": {
+      "idBoe": "BOE-A-2001-23924",
+      "titulo": "Ley 9/2001, de 27 de septiembre, de Creación del Colegio Profesional de Logopedas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010927",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011010",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2001/09/27/9",
+      "indiceScript": "leyes/BOE-A-2001-23924/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23924 (vigencia 2001-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23924 (vigencia 2001-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2001-23924 (vigencia 2001-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2001-23924 (vigencia 2001-10-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2001-23924 (vigencia 2001-10-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2001"
+      ]
+    },
+    "BOE-A-2001-23925": {
+      "idBoe": "BOE-A-2001-23925",
+      "titulo": "Ley 6/2001, de 22 de noviembre, de Creación del Consejo de Colegios Profesionales de Peritos e Ingenieros Técnicos Industriales de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011122",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/11/22/6",
+      "indiceScript": "leyes/BOE-A-2001-23925/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23925 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23925 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2001-23925 (vigencia 2001-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2001"
+      ]
+    },
+    "BOE-A-2001-23926": {
+      "idBoe": "BOE-A-2001-23926",
+      "titulo": "Ley 7/2001, de 22 de noviembre, de Creación del Consejo de Colegios Profesionales de Veterinarios de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011122",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/11/22/7",
+      "indiceScript": "leyes/BOE-A-2001-23926/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23926 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23926 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2001-23926 (vigencia 2001-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2001"
+      ]
+    },
+    "BOE-A-2001-23927": {
+      "idBoe": "BOE-A-2001-23927",
+      "titulo": "Ley 8/2001, de 22 de noviembre, de Creación del Consejo de Colegios Profesionales de Médicos de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011122",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/11/22/8",
+      "indiceScript": "leyes/BOE-A-2001-23927/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23927 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23927 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2001-23927 (vigencia 2001-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2001"
+      ]
+    },
+    "BOE-A-2001-23928": {
+      "idBoe": "BOE-A-2001-23928",
+      "titulo": "Ley 9/2001, de 22 de noviembre, de Creación del Consejo de Colegios Profesionales de Diplomados en Trabajo Social y Asistentes Sociales de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011122",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/11/22/9",
+      "indiceScript": "leyes/BOE-A-2001-23928/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23928 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23928 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2001-23928 (vigencia 2001-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2001"
+      ]
+    },
+    "BOE-A-2001-23929": {
+      "idBoe": "BOE-A-2001-23929",
+      "titulo": "Ley 10/2001, de 22 de noviembre, de Creación del Consejo de Colegios Profesionales de Mediadores de Seguros Titulados de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011122",
+      "fechaPublicacion": "20011218",
+      "fechaActualizacionBoe": "20251218T190605Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/11/22/10",
+      "indiceScript": "leyes/BOE-A-2001-23929/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2001-23929 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-23929 (vigencia 2001-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Relaciones con la Administración Autonómica.",
+          "nota": "Ref. BOE-A-2001-23929 (vigencia 2001-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2001"
+      ]
+    },
+    "BOE-A-2001-22767": {
+      "idBoe": "BOE-A-2001-22767",
+      "titulo": "Ley 8/2001, de 15 de octubre, de regulación del Servicio Público de Atención de Llamadas de Urgencia y de Creación de la Entidad Pública \"112 Asturias\".",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011015",
+      "fechaPublicacion": "20011205",
+      "fechaActualizacionBoe": "20251218T190603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011021",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2001/10/15/8",
+      "indiceScript": "leyes/BOE-A-2001-22767/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición del servicio.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones del servicio.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Centro de atención de llamadas de urgencia.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Gestión del servicio.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Deberes de colaboración e información.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Convenios de colaboración.",
+          "nota": "Ref. BOE-A-2001-22767 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por el apartado a) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2001"
+      ]
+    },
+    "BOE-A-2001-22768": {
+      "idBoe": "BOE-A-2001-22768",
+      "titulo": "Ley 9/2001, de 15 de octubre, de creación de la entidad pública «Bomberos del Principado de Asturias».",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011015",
+      "fechaPublicacion": "20011205",
+      "fechaActualizacionBoe": "20251218T190603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011021",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2001/10/15/9",
+      "indiceScript": "leyes/BOE-A-2001-22768/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 3,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de actuación.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias locales.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligación de colaboración de los ciudadanos.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Obligación de promoción del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Servicios de extinción de incendios y salvamentos del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza.",
+          "nota": "Se deroga por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Régimen jurídico.",
+          "nota": "Se deroga por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Funciones.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Consejo del Fuego del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Funciones del Consejo del Fuego del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2001-22768 (vigencia 2001-10-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Se derogan por el apartado b) de la disposición derogatoria de la Ley autonómica 1/2013, de 24 de mayo. Ref. BOE-A-2013-8930.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2001"
+      ]
+    },
+    "BOE-A-2001-22769": {
+      "idBoe": "BOE-A-2001-22769",
+      "titulo": "Ley 18/2001, de 19 de noviembre, de creación de la Comarca de Campo de Borja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011119",
+      "fechaPublicacion": "20011205",
+      "fechaActualizacionBoe": "20251218T190603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011124",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/11/19/18",
+      "indiceScript": "leyes/BOE-A-2001-22769/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros comarcales.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2001-22769 (vigencia 2001-11-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2001"
+      ]
+    },
+    "BOE-A-2001-22770": {
+      "idBoe": "BOE-A-2001-22770",
+      "titulo": "Ley 11/2001, de 10 de octubre, de creación del Instituto de la Mujer de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011010",
+      "fechaPublicacion": "20011205",
+      "fechaActualizacionBoe": "20251218T190603Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011109",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/10/10/11",
+      "indiceScript": "leyes/BOE-A-2001-22770/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2001-22770 (vigencia 2001-11-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2001"
+      ]
+    },
+    "BOE-A-2001-22048": {
+      "idBoe": "BOE-A-2001-22048",
+      "titulo": "Ley 14/2001, de 29 de octubre, de atribución de competencias a los Consejos Insulares en materia de Servicios Sociales y Seguridad Social.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011029",
+      "fechaPublicacion": "20011127",
+      "fechaActualizacionBoe": "20251218T190601Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011111",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2001/10/29/14",
+      "indiceScript": "leyes/BOE-A-2001-22048/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 13,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competenciasy funciones que se transfieren a los consejos insulares en materia de control administrativo de entidades, servicios y centros de servicios sociales.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones relativas a las autorizaciones administrativas de entidades, servicios y centros de servicios sociales.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones relativas al registro de entidades, servicios y centros de servicios sociales.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funciones relativas a la potestad inspectora y sancionadora en materia de servicios sociales.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias que se atribuyen a los consejos insulares por lo que respecta a la ampliación y a la adaptación de las funciones transferidas por la Ley 12/1993, de 20 de diciembre.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Servicios y centros cuya titularidad se traspasa a los consejos insulares.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias, funciones y servicios que se atribuyen a los consejos insulares en materia de gestión de las prestaciones y servicios sociales del Sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias, funciones y servicios que se transfieren a los consejos insulares en materia de gestión de las prestaciones y servicios sociales del Sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Centros y servicios respecto de los cuales los consejos insulares se subrogan para el ejercicio de las competencias transferidas.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Potestades genéricas que se reservan el Gobierno y la Administración de las Illes Balears.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Potestades específicas que se reservan el Gobierno y la administración de las Illes Balears.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De la potestad reglamentaria normativa del Gobierno de las Illes Balears.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Del alcance de la potestad reglamentaria normativa que se atribuye a los consejos insulares.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Mecanismos de colaboración e información mutua.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Mecanismos de coordinación y control de las competencias transferidas.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Delegación a los ayuntamientos y/o a las mancomunidades.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Coste efectivo.",
+          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 3/2014, de 17 de junio. Ref. BOE-A-2014-7535#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Medios personales adscritos a los servicios y a las instituciones que se traspasan.",
+          "nota": "Téngase en cuenta, que este artículo se deja sin efecto, en lo que se refiere al Consejo Insular de Mallorca, según establece la disposición adicional 25.1 de la Ley 10/2003, de 22 de diciembre. Ref. BOE-A-2004-1741",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Bienes, derechos y obligaciones que se traspasan.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Bienes, derechos y obligaciones en los cuales se subrogan los consejos insulares.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Calificación jurídica de los bienes y derechos en los cuales se subrogan los consejos insulares.",
+          "nota": "Ref. BOE-A-2001-22048 (vigencia 2001-11-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2001"
+      ]
+    },
+    "BOE-A-2001-21720": {
+      "idBoe": "BOE-A-2001-21720",
+      "titulo": "Ley 16/2001, de 29 de octubre, de Creación de la Comarca de Valdejalón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011029",
+      "fechaPublicacion": "20011121",
+      "fechaActualizacionBoe": "20251218T190600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/10/29/16",
+      "indiceScript": "leyes/BOE-A-2001-21720/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros comarcales.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2001-21720 (vigencia 2001-11-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2001"
+      ]
+    },
+    "BOE-A-2001-21721": {
+      "idBoe": "BOE-A-2001-21721",
+      "titulo": "Ley 17/2001, de 29 de octubre, sobre la Plataforma Logística de Zaragoza.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011029",
+      "fechaPublicacion": "20011121",
+      "fechaActualizacionBoe": "20251218T190600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011106",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/10/29/17",
+      "indiceScript": "leyes/BOE-A-2001-21721/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito.",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Colaboración interadministrativa.",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejecución del Proyecto Supramunicipal.",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Declaración de utilidad pública e interés social.",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Beneficiario de la expropiación.",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones de la Administración de la Comunidad Autónoma con «Plataforma Logística de Zaragoza, PLA-ZA, Sociedad Anónima».",
+          "nota": "Ref. BOE-A-2001-21721 (vigencia 2001-11-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorización administrativa del departamento de tutela.",
+          "nota": "Se modifica, con efectos desde el 27 de agosto de 2022, por el art. 16 de la Ley 2/2022, de 19 de mayo. Ref. BOE-A-2022-9438#a1-8",
+          "derogado": false
+        },
+        {
+          "slug": "art-7-bis",
+          "titulo": "Artículo 7 bis. Ejercicio de potestades administrativas.",
+          "nota": "Se añade por el art. 25.2 de la Ley 2/2016, de 28 de enero. Ref. BOE-A-2016-2408",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conservación de la urbanización.",
+          "nota": "Se añade por el art. único.1 de la Ley 14/2003, de 24 de marzo. Ref. BOE-A-2003-8724",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2001"
+      ]
+    },
+    "BOE-A-2001-21722": {
+      "idBoe": "BOE-A-2001-21722",
+      "titulo": "Ley 13/2001, de 8 de octubre, de creación del Colegio Profesional de Logopedas de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011008",
+      "fechaPublicacion": "20011121",
+      "fechaActualizacionBoe": "20251218T190600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011014",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2001/10/08/13",
+      "indiceScript": "leyes/BOE-A-2001-21722/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2001-21722 (vigencia 2001-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2001-21722 (vigencia 2001-10-14)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2001-21722 (vigencia 2001-10-14)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2001"
+      ]
+    },
+    "BOE-A-2001-20280": {
+      "idBoe": "BOE-A-2001-20280",
+      "titulo": "Ley 15/2001, de 3 de octubre, de creación, por segregación, del Colegio Profesional de Decoradores de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011003",
+      "fechaPublicacion": "20011031",
+      "fechaActualizacionBoe": "20251218T190558Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011104",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/10/03/15",
+      "indiceScript": "leyes/BOE-A-2001-20280/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2001-20280 (vigencia 2001-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-20280 (vigencia 2001-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligatoriedad de colegiación.",
+          "nota": "Ref. BOE-A-2001-20280 (vigencia 2001-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derecho de colegiación.",
+          "nota": "Ref. BOE-A-2001-20280 (vigencia 2001-11-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2001-20280 (vigencia 2001-11-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2001"
+      ]
+    },
+    "BOE-A-2001-20624": {
+      "idBoe": "BOE-A-2001-20624",
+      "titulo": "Ley 5/2001, de 17 de octubre, sobre drogodependencias y otras adicciones.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20011017",
+      "fechaPublicacion": "20011106",
+      "fechaActualizacionBoe": "20251218T190544Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011112",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2001/10/17/5",
+      "indiceScript": "leyes/BOE-A-2001-20624/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 84,
+      "totalBloques": 9,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 84,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de las personas drogodependientes.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Garantías de los derechos.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medidas preventivas generales.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Actuaciones prioritarias.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Criterios de actuación en la prevención de los trastornos por drogodependencias y otras adicciones.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. La prevención en la familia.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La prevención a través del ocio y la utilización del tiempo libre.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La prevención de las drogodependencias en el medio escolar.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La prevención en el medio laboral.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La prevención desde el medio sanitario.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La prevención desde los servicios sociales.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas generales para la asistencia e inserción social.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Criterios de actuación en la asistencia a los trastornos por drogodependencias y otras adicciones.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia y programas específicos.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia en los ámbitos judicial y penitenciario.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Asistencia en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Criterios de actuación en la inserción social de las personas con drogodependencias.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inserción social y programas específicos.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Características generales.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Niveles asistenciales y de inserción social.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Primer nivel.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Segundo nivel.",
+          "nota": "Ref. BOE-A-2001-20624 (vigencia 2001-11-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2001"
+      ]
+    },
+    "BOE-A-2001-19609": {
+      "idBoe": "BOE-A-2001-19609",
+      "titulo": "Ley 11/2001, de 18 de septiembre, de Colegios Profesionales de la Comunidad Autónoma de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010918",
+      "fechaPublicacion": "20011022",
+      "fechaActualizacionBoe": "20251218T190543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011018",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2001/09/18/11",
+      "indiceScript": "leyes/BOE-A-2001-19609/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 5,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ejercicio de las profesiones.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado, en la redacción dada por la Ley 1/2010, de 11 de febrero, por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Profesionales al servicio de la administración.",
+          "nota": "Se declara la inconstitucionalidad y nulidad del apartado 2, en la redacción dada por la Ley 1/2010, de 11 de febrero, por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Estructura interna y régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con la Administración autonómica.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Ejercicio de competencias y colaboración con la Administración.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fines.",
+          "nota": "Se modifica el párrafo primero del apartado 1 por el art. 2.3 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones.",
+          "nota": "Se declara la inconstitucionalidad y nulidad de la letra i), en la redacción dada por la Ley 1/2010, de 11 de febrero, por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Deontología profesional.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-bis",
+          "titulo": "Artículo 10 bis. Ventanilla única.",
+          "nota": "Se añade por el art. 2.7 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-ter",
+          "titulo": "Artículo 10 ter. Memoria anual.",
+          "nota": "Se añade por el art. 2.8 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-quater",
+          "titulo": "Artículo 10 quáter. Servicio de atención a los consumidores o usuarios y colegiados.",
+          "nota": "Se añade por el art. 2.9 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-quinquies",
+          "titulo": "Artículo 10 quinquies. Visado.",
+          "nota": "Téngase en cuenta que, se declara que el apartado 1, en la redacción dada por el art. 2.10 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665, es conforme con el orden constitucional de distribución de competencias interpretado en los términos del fundamento jurídico 7 ii), por Sentencia del TC 62/2017, de 25 de mayo. Ref. BOE-A-2017-7638",
+          "derogado": false
+        },
+        {
+          "slug": "art-10-sexies",
+          "titulo": "Artículo 10 sexies. Limitaciones a las recomendaciones sobre honorarios.",
+          "nota": "Se añade por el art. 2.11 de la Ley 1/2010, de 11 de febrero. Ref. BOE-A-2010-5665.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Constitución.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Personalidad jurídica.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Denominación.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fusión.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Segregación.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elaboración y aprobación.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deber de inscripción y comunicación.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Organización mínima.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Órgano plenario.",
+          "nota": "Ref. BOE-A-2001-19609 (vigencia 2001-10-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2001"
+      ]
+    },
+    "BOE-A-2001-19610": {
+      "idBoe": "BOE-A-2001-19610",
+      "titulo": "Ley 3/2001, de 25 de septiembre, de Bibliotecas de Cantabria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010925",
+      "fechaPublicacion": "20011022",
+      "fechaActualizacionBoe": "20251218T190543Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011203",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2001/09/25/3",
+      "indiceScript": "leyes/BOE-A-2001-19610/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 31,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 31,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de biblioteca.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de colección.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acceso a la información bibliográfica.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Principio de colaboración.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización del Sistema de Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias administrativas.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de las bibliotecas integrantes del Sistema de Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Integración de una biblioteca en el Sistema de Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Efectos y obligaciones de la pertenencia al Sistema de Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fondos locales.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Inspección del Sistema de Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Mapa de la Lectura Pública de Cantabria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Definición y funciones.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estructura.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Definición de servicios de bibliotecas.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Distribución de los servicios bibliotecarios.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Acceso a los fondos.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Extensión bibliotecaria.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Convenios y préstamo interbibliotecario.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Protección de los fondos.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Definición.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Funciones.",
+          "nota": "Ref. BOE-A-2001-19610 (vigencia 2001-12-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2001"
+      ]
+    },
+    "BOE-A-2001-18798": {
+      "idBoe": "BOE-A-2001-18798",
+      "titulo": "Ley 2/2001, de 2 de julio, de creación del Colegio Profesional de Protésicos Dentales de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010702",
+      "fechaPublicacion": "20011010",
+      "fechaActualizacionBoe": "20251218T190541Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010720",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2001/07/02/2",
+      "indiceScript": "leyes/BOE-A-2001-18798/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-18798 (vigencia 2001-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-18798 (vigencia 2001-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Profesionales que agrupa el Colegio.",
+          "nota": "Ref. BOE-A-2001-18798 (vigencia 2001-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración Regional.",
+          "nota": "Ref. BOE-A-2001-18798 (vigencia 2001-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-18798 (vigencia 2001-07-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2001"
+      ]
+    },
+    "BOE-A-2001-17845": {
+      "idBoe": "BOE-A-2001-17845",
+      "titulo": "Ley 8/2001, de 28 de junio, para la Ordenación de las Instalaciones de Radiocomunicación en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010628",
+      "fechaPublicacion": "20010921",
+      "fechaActualizacionBoe": "20251218T190538Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010730",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2001/06/28/8",
+      "indiceScript": "leyes/BOE-A-2001-17845/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se suspende la vigencia y aplicación del apartado 2.2 desde el 7 de mayo de 2002 para las partes en el proceso y desde el 21 de mayo de 2002 para los terceros, por providencia del TC de 7 de mayo de 2002, que admite a trámite el recurso de inconstitucionalidad nº 2194/2002. Ref. BOE-A-2002-9666",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales de las instalaciones y funcionamiento de las actividades.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección de la salud ante la exposición de los ciudadanos a campos electromagnéticos.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Normasdeprotecciónambiental.Prohibicionesylimitacionesalasinstalaciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Conservación y revisión.",
+          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo primero y la constitucionalidad en todo lo demás, en los terminos señalados en el fundamento jurídico 7 y del fallo, por Sentencia de TC 8/2012, de 18 de enero. Ref. BOE-A-2012-2145",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ordenación de los emplazamientos.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligación de presentar el Plan Territorial de Despliegue de Red.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido del Plan Territorial de Despliegue de Red.",
+          "nota": "Tengase en cuenta que se declara la desestimación del recurso de inconstitucionalidad nº 2194/2002 por Sentencia del TC 8/2012, de 18 de enero. Ref. BOE-A-2012-2145",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comisión de Redes de Radiocomunicación.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aprobación del Plan Territorial de Despliegue de Red.",
+          "nota": "Tengase en cuenta que se declara la desestimación del recurso de inconstitucionalidad nº 2194/2002 por Sentencia del TC 8/2012, de 18 de enero. Ref. BOE-A-2012-2145",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actualización y modificación del Plan Territorial de Despliegue de Red.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Uso compartido de las infraestructuras.",
+          "nota": "Se suspende la vigencia y aplicación de este artículo desde el 7 de mayo de 2002 para las partes en el proceso y desde el 21 de mayo de 2002 para los terceros, por providencia del TC de 7 de mayo de 2002, que admite a trámite el recurso de inconstitucionalidad nº 2194/2002. Ref. BOE-A-2002-9666",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control e inspección periódica de las instalaciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones leves.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones graves.",
+          "nota": "Se declara la inconstitucionalidad y nulidad del apartado 2, y la desestimación en todo lo demás, por Sentencia del TC 8/2012, de 18 de enero. Ref. BOE-A-2012-2145",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones muy graves.",
+          "nota": "Tengase en cuenta que se declara la desestimación del recurso de inconstitucionalidad nº 2194/2002 por Sentencia del TC 8/2012, de 18 de enero. Ref. BOE-A-2012-2145",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Sanciones administrativas.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Suspensión del funcionamiento de la instalación.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Competencia para la imposición de las sanciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Criterios para la graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2001-17845 (vigencia 2001-07-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2001"
+      ]
+    },
+    "BOE-A-2001-16727": {
+      "idBoe": "BOE-A-2001-16727",
+      "titulo": "Ley 7/2001, de 31 de julio, del Diputado del Común.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010731",
+      "fechaPublicacion": "20010829",
+      "fechaActualizacionBoe": "20251218T190535Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2001/07/31/7",
+      "indiceScript": "leyes/BOE-A-2001-16727/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Del Diputado del Común.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Elección.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Propuesta de candidatos y elección del Diputado del Común.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Publicación del nombramiento y toma de posesión.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Relaciones con los órganos del Parlamento.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estatuto personal del Diputado del Común.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen de incompatibilidades.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Causas de cese.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Suplencia.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Carácter, requisitos, prerrogativas y funciones.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11-bis",
+          "titulo": "Artículo 11 bis. De la Adjuntía especial de igualdad entre mujeres y hombres y violencia de género.",
+          "nota": "Se añade por la disposición adicional 4.2 de la Ley 1/2010, de 26 de febrero. Ref. BOE-A-2010-4518.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Nombramiento.",
+          "nota": "Se modifica por el art. 5 de la Ley 7/2019, de 9 de abril. Ref. BOE-A-2019-6775",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cese.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De la Secretaría General.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De la Junta Asesora.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ámbito de supervisión de la Administración.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Coordinación con el Defensor del Pueblo y otras Instituciones similares.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De la relación del Diputado del Común con la Administración de Justicia.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Exigencia de responsabilidad a autoridades y funcionarios.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Recursos ante el Tribunal Constitucional.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Inicio de actuaciones.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Continuidad de las funciones.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Requisitos de los escritos de queja.",
+          "nota": "Ref. BOE-A-2001-16727 (vigencia 2001-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2001"
+      ]
+    },
+    "BOE-A-2001-16538": {
+      "idBoe": "BOE-A-2001-16538",
+      "titulo": "Ley 7/2001, de 22 de junio, de Turismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010622",
+      "fechaPublicacion": "20010824",
+      "fechaActualizacionBoe": "20251218T190534Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2001/06/22/7",
+      "indiceScript": "leyes/BOE-A-2001-16538/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 90,
+      "totalBloques": 8,
+      "articulosConHistorial": 30,
+      "modificadosUltimaPasada": 90,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios básicos.",
+          "nota": "Se modifica la letra c) por el art. único.1 de la Ley autonómica 10/2010, de 17 de diciembre. Ref. BOE-A-2011-2622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias de la Administración del Principado de Asturias.",
+          "nota": "Se modifica la letra b) del apartado 1 por el art. único.1 de la Ley 6/2024, de 13 de noviembre. Ref. BOE-A-2024-25052",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de los Concejos.",
+          "nota": "Se modifica la letra c) por el art. único.3 de la Ley autonómica 10/2010, de 17 de diciembre. Ref. BOE-A-2011-2622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Las relaciones interadministrativas.",
+          "nota": "Se añade el apartado 3 por el art. único.4 de la Ley autonómica 10/2010, de 17 de diciembre. Ref. BOE-A-2011-2622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza y funciones.",
+          "nota": "Se modifica por la disposición adicional 1.2 de la Ley 1/2004, de 21 de octubre. Ref. BOE-A-2004-19794#daprimera",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Composición y organización.",
+          "nota": "Se modifica por la disposición adicional 1.2 de la Ley 1/2004, de 21 de octubre. Ref. BOE-A-2004-19794#daprimera",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Principios generales de protección del medio ambiente, del patrimonio cultural y de los recursos naturales.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Disposiciones sobre la ordenación turística en la franja costera.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Disposiciones sobre la protección del paisaje.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Disposiciones sobre la implantación de establecimientos turísticos en suelo no urbanizable.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Disposiciones sobre los campamentos de turismo.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Directrices sectoriales de ordenación de los recursos turísticos.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Objetivos de las directrices sectoriales de ordenación de los recursos turísticos.",
+          "nota": "Se añade la letra h) por el art. único.5 de la Ley autonómica 10/2010, de 17 de diciembre. Ref. BOE-A-2011-2622.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Contenido de las directrices sectoriales de ordenación de los recursos turísticos.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Instrumentos de desarrollo de las directrices sectoriales de ordenación de los recursos turísticos.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Zonas turísticas protegidas.",
+          "nota": "Se modifica por el art. único.2 de la Ley 6/2024, de 13 de noviembre. Ref. BOE-A-2024-25052",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Derechos de los usuarios turísticos.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de los usuarios turísticos.",
+          "nota": "Se numera el texto actual como apartado 1 y se añade un apartado 2 por el art. único.3 de la Ley 6/2024, de 13 de noviembre. Ref. BOE-A-2024-25052",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Derechos de las empresas turísticas.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Obligaciones de las empresas turísticas.",
+          "nota": "Se añaden las letras l) y m) por el art. único.4 de la Ley 6/2024, de 13 de noviembre. Ref. BOE-A-2024-25052",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Clases de empresas turísticas.",
+          "nota": "Ref. BOE-A-2001-16538 (vigencia 2001-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Inicio de la actividad turística.",
+          "nota": "Se modifica por el art. único.5 de la Ley 6/2024, de 13 de noviembre. Ref. BOE-A-2024-25052",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2001"
+      ]
+    },
+    "BOE-A-2001-16691": {
+      "idBoe": "BOE-A-2001-16691",
+      "titulo": "Ley 10/2001, de 13 de julio, de Archivos y Documentos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010713",
+      "fechaPublicacion": "20010828",
+      "fechaActualizacionBoe": "20251218T190534Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010813",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2001/07/13/10",
+      "indiceScript": "leyes/BOE-A-2001-16691/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 41,
+      "totalBloques": 5,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 41,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Conceptos.",
+          "nota": "Se modifica la letra e) por el art. 1 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Coordinación y colaboración.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Promoción del uso de las tecnologías.",
+          "nota": "Se modifica por el art. 2 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Enumeración de los documentos públicos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Responsabilidades de los titulares de documentos públicos.",
+          "nota": "Se modifica el apartado 1 por el art. 3 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gestión de los documentos públicos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluación de los documentos públicos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Traspaso de funciones entre Administraciones y cargos públicos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Privatización de Entidades Públicas.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inalienabilidad, inembargabilidad e imprescriptibilidad.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Responsabilidades de los titulares de documentos privados integrantes del patrimonio documental.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Depósito de documentos privados en archivos públicos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Archivos de entidades.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Definición y estructura.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones del Departamento de Cultura.",
+          "nota": "Se modifican las letras e) y f) del apartado 1 por el art. 4 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Consejo Nacional de Archivos y Gestión Documental.",
+          "nota": "Se modifica por el art. 5 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisión Nacional de Acceso, Evaluación y Selección Documental.",
+          "nota": "Se modifica por el art. 6 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Archivos que integran el Sistema de Archivos de Cataluña.",
+          "nota": "Téngase en cuenta que se declara la desestimación del recurso de inconstitucionalidad 2521/2002. Ref. BOE-A-2002-10709. por Sentencia 14/2013, de 31 de enero. Ref. BOE-A-2013-2164.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Requisitos y efectos de la pertenencia al Sistema de Archivos de Cataluña.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El personal.",
+          "nota": "Se modifica el apartado 1 por el art. 7 de la Ley 20/2015, de 13 de julio. Ref. BOE-A-2015-9679.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Coordinación en la custodia de documentos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Inventario y Registro de Archivos.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. El Mapa de Archivos de Cataluña.",
+          "nota": "Ref. BOE-A-2001-16691 (vigencia 2001-08-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2001"
+      ]
+    },
+    "BOE-A-2001-16692": {
+      "idBoe": "BOE-A-2001-16692",
+      "titulo": "Ley 11/2001, de 13 de julio, de Acogida Familiar para Personas Mayores.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010713",
+      "fechaPublicacion": "20010828",
+      "fechaActualizacionBoe": "20251218T190534Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010813",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2001/07/13/11",
+      "indiceScript": "leyes/BOE-A-2001-16692/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. La acogida como servicio social.",
+          "nota": "Ref. BOE-A-2001-16692 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Administración competente en materia de servicios sociales.",
+          "nota": "Ref. BOE-A-2001-16692 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. El pacto de acogida.",
+          "nota": "Ref. BOE-A-2001-16692 (vigencia 2001-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Registro de Acogida Familiar de Personas Mayores.",
+          "nota": "Ref. BOE-A-2001-16692 (vigencia 2001-08-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2001"
+      ]
+    },
+    "BOE-A-2001-15779": {
+      "idBoe": "BOE-A-2001-15779",
+      "titulo": "Ley Foral 17/2001, de 12 de julio, reguladora del comercio en Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010712",
+      "fechaPublicacion": "20010810",
+      "fechaActualizacionBoe": "20251218T190532Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010717",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2001/07/12/17",
+      "indiceScript": "leyes/BOE-A-2001-15779/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 80,
+      "totalBloques": 11,
+      "articulosConHistorial": 37,
+      "modificadosUltimaPasada": 80,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios rectores.",
+          "nota": "Se modifica por el art. 7.1 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ejercicio simultáneo de actividad comercial minorista y de producción o distribución mayorista.",
+          "nota": "Se modifica por el art. 7.2 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Entidades cooperativas y formas jurídicas análogas.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prohibiciones y restricciones al comercio.",
+          "nota": "Se deroga el apartado 2 por la disposición derogatora única.a) de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Comerciante.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Promotor.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Operador comercial.",
+          "nota": "Se modifica por el art. 7.3 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de los promotores y operadores.",
+          "nota": "Ref. BOE-A-2001-15779 (vigencia 2001-07-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes de los promotores y operadores.",
+          "nota": "Se modifica por el art. 7.4 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Concepto General.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Clasificación general.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Establecimientos comerciales colectivos.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Principios que rigen la instalación de los establecimientos comerciales.",
+          "nota": "Se añade la letra j) por el art. 1.2 de la Ley Foral 7/2013, de 25 de febrero. Ref. BOE-A-2013-2820.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Planes de Ordenación Territorial.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Planes Generales Municipales.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Autorización e implantación de establecimientos comerciales mediante un Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Solicitud de autorización de establecimiento comercial mediante un Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Documentación a adjuntar a la solicitud de autorización de establecimiento comercial mediante un Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se añade la letra e bis) al apartado 3 por el art. 1.3 de la Ley Foral 7/2013, de 25 de febrero. Ref. BOE-A-2013-2820.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Admisión a trámite de la solicitud de autorización de establecimiento comercial mediante un Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Contenido del Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Procedimiento de elaboración y aprobación de los Planes Sectoriales de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Criterios para la aprobación del Plan Sectorial de Incidencia Supramunicipal.",
+          "nota": "Se modifica por el art. 7.5 de la Ley Foral 6/2010, de 6 de abril. Ref. BOE-A-2010-8422.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2001"
+      ]
+    },
+    "BOE-A-2001-15675": {
+      "idBoe": "BOE-A-2001-15675",
+      "titulo": "Ley Foral 15/2001, de 5 de julio, del Deporte de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010705",
+      "fechaPublicacion": "20010809",
+      "fechaActualizacionBoe": "20251218T190530Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2001/07/05/15",
+      "indiceScript": "leyes/BOE-A-2001-15675/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 129,
+      "totalBloques": 9,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 129,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios básicos.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos de política deportiva.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principio de colaboración.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias del Gobierno de Navarra.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de la Administración deportiva de la Comunidad Foral.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de los municipios y concejos de Navarra.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza y funciones.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Organización y funcionamiento.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Definición de deporte.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Actividad deportiva para todos.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Calidad de vida de las personas con discapacidad.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actividad deportiva escolar.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Programas de promoción de la actividad deportiva en edad escolar.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Clubes Deportivos Escolares.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Control médico y sanitario.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Protección y colaboración.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actividad deportiva universitaria.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Colaboración.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Actividad deportiva de alto nivel.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Actividad deportiva de alto nivel de ámbito navarro.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Promoción de la actividad deportiva de alto nivel de Navarra.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. De la actividad deportiva en el medio natural.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Clasificación de las competiciones deportivas.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. De las competiciones deportivas oficiales de ámbito navarro.",
+          "nota": "Ref. BOE-A-2001-15675 (vigencia 2001-08-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2001"
+      ]
+    },
+    "BOE-A-2001-15557": {
+      "idBoe": "BOE-A-2001-15557",
+      "titulo": "Ley 12/2001, de 2 de julio, de la Infancia y la Adolescencia en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010702",
+      "fechaPublicacion": "20010808",
+      "fechaActualizacionBoe": "20251218T190529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010809",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/07/02/12",
+      "indiceScript": "leyes/BOE-A-2001-15557/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 108,
+      "totalBloques": 9,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 108,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de actuación.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Interpretación de la Ley.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prioridad presupuestaria.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derechos de la infancia y la adolescencia.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Prioridad y fines.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas para garantizar el ejercicio de los derechos.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a ser bien tratado.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho a la identificación.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho al honor, a la intimidad y a la propia imagen.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a la información.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a ser oído.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho a la libertad ideológica.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho de participación, asociación y reunión.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho a la libertad de expresión.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a la integración.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Derechos económicos y laborales.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derechos civiles y políticos.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El derecho a la educación.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Obligaciones de los padres.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Del apoyo a la familia.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Formación de los padres.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Prestaciones económicas y apoyo técnico.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Atención infantil en guarderías y otros centros.",
+          "nota": "Ref. BOE-A-2001-15557 (vigencia 2001-08-09)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2001"
+      ]
+    },
+    "BOE-A-2001-15558": {
+      "idBoe": "BOE-A-2001-15558",
+      "titulo": "Ley 13/2001, de 2 de julio, de Creación de la Comarca del Alto Gállego.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010702",
+      "fechaPublicacion": "20010808",
+      "fechaActualizacionBoe": "20251218T190529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010827",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/07/02/13",
+      "indiceScript": "leyes/BOE-A-2001-15558/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros comarcales.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2001-15558 (vigencia 2001-08-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2001"
+      ]
+    },
+    "BOE-A-2001-15559": {
+      "idBoe": "BOE-A-2001-15559",
+      "titulo": "Ley 14/2001, de 2 de julio, de Creación de la Comarca de Tarazona y el Moncayo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010702",
+      "fechaPublicacion": "20010808",
+      "fechaActualizacionBoe": "20251218T190529Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010830",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/07/02/14",
+      "indiceScript": "leyes/BOE-A-2001-15559/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros comarcales.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2001-15559 (vigencia 2001-08-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2001"
+      ]
+    },
+    "BOE-A-2001-15384": {
+      "idBoe": "BOE-A-2001-15384",
+      "titulo": "Ley 8/2001, de 12 de julio, de Carreteras de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010712",
+      "fechaPublicacion": "20010807",
+      "fechaActualizacionBoe": "20251218T190528Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20011026",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2001/07/12/8",
+      "indiceScript": "leyes/BOE-A-2001-15384/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 84,
+      "totalBloques": 4,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 84,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Dominio público viario.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Red de Carreteras de Andalucía.",
+          "nota": "Se modifica el apartado 2 por la disposición adicional 9 de la Ley 2/2003, de 12 de mayo. Ref. BOE-A-2003-12100#da-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Redes de especial interés.",
+          "nota": "Se modifica por la disposición adicional 9 de la Ley 2/2003, de 12 de mayo. Ref. BOE-A-2003-12100#da-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Titularidad del dominio público viario.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Comisión de Carreteras de Andalucía.",
+          "nota": "Se modifica el apartado 3 por el art. 114.1 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tramos urbanos, travesías, redes arteriales y vías urbanas.",
+          "nota": "Se suprime el último párrafo el apartado 1 por la disposición adicional 9 de la Ley 2/2003, de 12 de mayo. Ref. BOE-A-2003-12100#da-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Vías de servicio.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Zonas funcionales de las carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Zona de dominio público adyacente.",
+          "nota": "Se modifica el apartado 2 por el art. 60.1 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a6-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Áreas de servicio de las carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Zonas de servicio.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Clasificación de las carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Actuaciones en las carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Concepto y régimen jurídico.",
+          "nota": "Se modifica por la disposición adicional 9 de la Ley 2/2003, de 12 de mayo. Ref. BOE-A-2003-12100#da-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Adquisición de la condición de carretera.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Pérdida de la condición de carretera.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Planificación viaria.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Plan General de Carreteras de Andalucía.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Contenido del Plan General de Carreteras de Andalucía.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Planes sectoriales y planes territoriales de carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Planes provinciales de carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Estudios de carreteras.",
+          "nota": "Ref. BOE-A-2001-15384 (vigencia 2001-10-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2001"
+      ]
+    },
+    "BOE-A-2001-14644": {
+      "idBoe": "BOE-A-2001-14644",
+      "titulo": "Ley 3/2001, de 21 de junio, de Patrimonio de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010621",
+      "fechaPublicacion": "20010727",
+      "fechaActualizacionBoe": "20251218T190525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010903",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2001/06/21/3",
+      "indiceScript": "leyes/BOE-A-2001-14644/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 69,
+      "totalBloques": 4,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 69,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Patrimonio de la Comunidad de Madrid.",
+          "nota": "Se modifica el apartado 3 por la disposición final 1 de la Ley 8/2015, de 28 de diciembre. Ref. BOE-A-2016-2871#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Dominio público.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Dominio privado.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Funciones dominicales.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Inventario General de Bienes y Derechos.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Principios del dominio público.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inembargabilidad, gravamen, transacciones y arbitraje.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Recuperación posesoria.",
+          "nota": "Se añaden los apartados 7 y 8 por el art. 8 de la Ley 10/2009, de 23 de diciembre. Ref. BOE-A-2010-4183.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Potestad de investigación e inspección.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Potestad de deslinde.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otorgamiento de escrituras públicas y formalización de inscripciones registrales.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Contratos de obras en inmuebles de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Aseguramiento de bienes.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Rendimientos del patrimonio y custodia de valores.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deber de gestión, conservación y colaboración.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento sancionador y prescripción.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Afectación.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Afectación por expropiación.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Desafectación.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Adscripción y transferencia de titularidad.",
+          "nota": "Se modifica por el art. 9.1 de la Ley 4/2006, de 22 de diciembre. Ref. BOE-A-2007-9769.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Desadscripción y mutación en el fin.",
+          "nota": "Ref. BOE-A-2001-14644 (vigencia 2001-09-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2001"
+      ]
+    },
+    "BOE-A-2001-14647": {
+      "idBoe": "BOE-A-2001-14647",
+      "titulo": "Ley 6/2001, de 3 de julio, del juego en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010703",
+      "fechaPublicacion": "20010727",
+      "fechaActualizacionBoe": "20251218T190525Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010705",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2001/07/03/6",
+      "indiceScript": "leyes/BOE-A-2001-14647/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 5,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias.",
+          "nota": "Se modifica la letra a) del apartado 1 por el art. 15.1 de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Catálogo de Juegos y Apuestas.",
+          "nota": "Se modifica el apartado 1 por el art. 18.2 de la Ley 9/2015, de 28 de diciembre. Ref. BOE-A-2016-4510#a18.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Autorizaciones.",
+          "nota": "Se modifica el apartado 1 por el art. 7.2 de la Ley 4/2014, de 22 de diciembre. Ref. BOE-A-2015-1956.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Publicidad, promoción y patrocinio.",
+          "nota": "Se modifica por el art. 15.2 de la Ley 11/2022, de 21 de diciembre. Ref. BOE-A-2023-7343",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Requisitos de los juegos y material de juego.",
+          "nota": "Se modifica el apartado 2 por el art. 18.3 de la Ley 9/2015, de 28 de diciembre. Ref. BOE-A-2016-4510#a18.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Establecimientos de juego.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1 de la Ley 3/2021, de 22 de diciembre. Ref. BOE-A-2022-1193",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Casinos de Juego.",
+          "nota": "Se modifica el apartado 3 por el art. 21.3 de la Ley 6/2013, de 23 de diciembre. Ref. BOE-A-2014-3254.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Establecimientos de Juegos Colectivos de Dinero y Azar.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Salones de Juego.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Salones recreativos.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Locales de Apuestas.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Máquinas recreativas y de Juego.",
+          "nota": "Se modifica el apartado 5 por el art. 7.4 de la Ley 4/2014, de 22 de diciembre. Ref. BOE-A-2015-1956.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Boletos.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Loterías.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Del ejercicio empresarial de actividades relacionadas con el juego.",
+          "nota": "Se modifica el apartado 1 por el art. 18.5 de la Ley 9/2015, de 28 de diciembre. Ref. BOE-A-2016-4510#a18.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Fianzas.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Autorizaciones de las Empresas de Juego.",
+          "nota": "Se modifica el apartado 1 por el art. 18.6 de la Ley 9/2015, de 28 de diciembre. Ref. BOE-A-2016-4510#a18.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Empresas titulares de Casinos.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Empresas titulares de Juegos Colectivos de Dinero y Azar.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Empresas titulares de Salones.",
+          "nota": "Se modifica por el art. 26.4 de la Ley 3/2008, de 29 de diciembre. Ref. BOE-A-2009-4514.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Empresas operadoras de máquinas de juego.",
+          "nota": "Se modifica por el art. 18.7 de la Ley 9/2015, de 28 de diciembre. Ref. BOE-A-2016-4510#a18.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Los Usuarios.",
+          "nota": "Se modifica el apartado 4 por el art. 6.2 de la Ley 8/2012, de 28 de diciembre. Ref. BOE-A-2013-2685.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Inspección del juego y de las apuestas.",
+          "nota": "Ref. BOE-A-2001-14647 (vigencia 2001-07-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2001"
+      ]
+    },
+    "BOE-A-2001-14418": {
+      "idBoe": "BOE-A-2001-14418",
+      "titulo": "Ley 10/2001, de 28 de junio, de Salud de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010628",
+      "fechaPublicacion": "20010725",
+      "fechaActualizacionBoe": "20251218T190524Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/06/28/10",
+      "indiceScript": "leyes/BOE-A-2001-14418/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 82,
+      "totalBloques": 6,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 82,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios rectores.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Concepto.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Prestaciones del Sistema Sanitario Público de Extremadura.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribuciones de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Junta de Extremadura con relación al Sistema Sanitario Público de Extremadura.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de la Consejería responsable en materia de sanidad con relación al Sistema Sanitario Público de Extremadura.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Competencias de las Corporaciones Locales en relación con el Sistema Sanitario Público.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Titulares de los derechos y deberes.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos.",
+          "nota": "Se derogan los apartados 1, letras g), h), j), k), y m), y 5 por la disposición derogatoria única de la Ley 3/2005, de 8 de julio. Ref. BOE-A-2005-13470.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Deberes.",
+          "nota": "Se deroga la letra d) por la disposición derogatoria única de la Ley 3/2005, de 8 de julio. Ref. BOE-A-2005-13470.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Consejo Extremeño de Salud.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Consejo Regional de Pacientes de Extremadura.",
+          "nota": "Se añade por la disposición final 1.2 de la Ley 7/2011, de 23 de marzo. Ref. BOE-A-2011-6650.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consejos de Salud de Área y Zona.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Otros órganos de participación.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. El Defensor de los Usuarios.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Designación.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actuaciones.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Fuentes de financiación del Sistema.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Otras fuentes de financiación.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Precios públicos.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Definición.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Elaboración.",
+          "nota": "Ref. BOE-A-2001-14418 (vigencia 2001-07-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2001"
+      ]
+    },
+    "BOE-A-2001-14559": {
+      "idBoe": "BOE-A-2001-14559",
+      "titulo": "Ley 5/2001, de 28 de junio, de Régimen Jurídico de las Concesiones en la isla de Ons.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010628",
+      "fechaPublicacion": "20010726",
+      "fechaActualizacionBoe": "20251218T190524Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010911",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2001/06/28/5",
+      "indiceScript": "leyes/BOE-A-2001-14559/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 2,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Carácter demanial.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Declaración de utilidad pública e interés social.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Usos privativos.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Titulares.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Plazo.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Usos.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cesión de uso.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Obras de reforma y renovación.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Tasa por la utilización privativa del dominio público.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 14/2010, de 27 de diciembre. Ref. BOE-A-2011-2545",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Extinción.",
+          "nota": "Ref. BOE-A-2001-14559 (vigencia 2001-09-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2001"
+      ]
+    },
+    "BOE-A-2001-14560": {
+      "idBoe": "BOE-A-2001-14560",
+      "titulo": "Ley 6/2001, de 29 de junio, de adecuación de la normativa de la Comunidad Autónoma de Galicia a la Ley 4/1999, de 13 de enero, de modificación de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010629",
+      "fechaPublicacion": "20010726",
+      "fechaActualizacionBoe": "20251218T190524Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010713",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2001/06/29/6",
+      "indiceScript": "leyes/BOE-A-2001-14560/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Plazo máximo de duración de los procedimientos.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Silencio administrativo.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencia para la revisión de actos administrativos.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fin de la vía administrativa.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Responsabilidad patrimonial.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Reclamación previa a la vía judicial civil.",
+          "nota": "Ref. BOE-A-2001-14560 (vigencia 2001-07-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "6/2001",
+        "4/1999",
+        "30/1992"
+      ]
+    },
+    "BOE-A-2001-14278": {
+      "idBoe": "BOE-A-2001-14278",
+      "titulo": "Ley 3/2001, de 26 de junio, de Artesanía de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010626",
+      "fechaPublicacion": "20010724",
+      "fechaActualizacionBoe": "20251218T190523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010906",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2001/06/26/3",
+      "indiceScript": "leyes/BOE-A-2001-14278/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación de las actividades artesanas.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Marcas de calidad y distintivos de procedencia.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administraciones Públicas con competencias en materia de artesanía.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de la Administración Pública de la Comunidad Autónoma de Canarias.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de las administraciones insulares.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisión Canaria de la Artesanía.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro de Artesanía de Canarias.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Documento de calificación de empresa artesana y carné de artesano.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Monitor artesano o maestro artesano.",
+          "nota": "Se modifica por el art. único de la Ley 10/2009, de 30 de septiembre. Ref. BOE-A-2009-16774.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Sanciones.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Graduación de las sanciones.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2001-14278 (vigencia 2001-09-06)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2001"
+      ]
+    },
+    "BOE-A-2001-14415": {
+      "idBoe": "BOE-A-2001-14415",
+      "titulo": "Ley 7/2001, de 14 de junio, de creación del Servicio Extremeño Público de Empleo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010614",
+      "fechaPublicacion": "20010725",
+      "fechaActualizacionBoe": "20251218T190523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/06/14/7",
+      "indiceScript": "leyes/BOE-A-2001-14415/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza y régimen jurídico.",
+          "nota": "Se modifica el apartado 2 por la disposición adicional 2.1 de la Ley 1/2008, de 22 de mayo. Ref. BOE-A-2008-10058",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Funciones.",
+          "nota": "Ref. BOE-A-2001-14415 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias de la Junta de Extremadura.",
+          "nota": "Ref. BOE-A-2001-14415 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Organización.",
+          "nota": "Se modifica el apartado 1 por la disposición adicional 2.2 de la Ley 1/2008, de 22 de mayo. Ref. BOE-A-2008-10058",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personal.",
+          "nota": "Ref. BOE-A-2001-14415 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen económico-financiero.",
+          "nota": "Ref. BOE-A-2001-14415 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen de intervención.",
+          "nota": "Ref. BOE-A-2001-14415 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tesorería.",
+          "nota": "Se modifica por la disposición adicional 2.3 de la Ley 1/2008, de 22 de mayo. Ref. BOE-A-2008-10058",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2001"
+      ]
+    },
+    "BOE-A-2001-14416": {
+      "idBoe": "BOE-A-2001-14416",
+      "titulo": "Ley 8/2001, de 14 de junio, por la que se regulan los Consejos Escolares de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010614",
+      "fechaPublicacion": "20010725",
+      "fechaActualizacionBoe": "20251218T190523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/06/14/8",
+      "indiceScript": "leyes/BOE-A-2001-14416/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se añade la letra n) al apartado 2 por la disposición final 1 de la Ley 4/2011, de 7 de marzo. Ref. BOE-A-2011-5297#dfprimera",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se modifica la letra a) por la disposición adicional 4 de la Ley 3/2020, de 29 de octubre. Ref. BOE-A-2020-14051#da-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2001-14416 (vigencia 2001-07-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2001"
+      ]
+    },
+    "BOE-A-2001-14417": {
+      "idBoe": "BOE-A-2001-14417",
+      "titulo": "Ley 9/2001, de 28 de junio, de creación del Colegio Profesional de Fisioterapeutas de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010628",
+      "fechaPublicacion": "20010725",
+      "fechaActualizacionBoe": "20251218T190523Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010704",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/06/28/9",
+      "indiceScript": "leyes/BOE-A-2001-14417/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-14417 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito personal.",
+          "nota": "Ref. BOE-A-2001-14417 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-14417 (vigencia 2001-07-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2001-14417 (vigencia 2001-07-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2001"
+      ]
+    },
+    "BOE-A-2001-14243": {
+      "idBoe": "BOE-A-2001-14243",
+      "titulo": "Ley 3/2001, de 3 de julio, del Gobierno y de la Administración de la Comunidad de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010703",
+      "fechaPublicacion": "20010723",
+      "fechaActualizacionBoe": "20251218T190522Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010726",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/07/03/3",
+      "indiceScript": "leyes/BOE-A-2001-14243/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 99,
+      "totalBloques": 8,
+      "articulosConHistorial": 17,
+      "modificadosUltimaPasada": 99,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. La Junta de Castilla y León.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Administración de la Comunidad.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Presidente.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Atribuciones básicas.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Otras atribuciones.",
+          "nota": "Se deroga la mención a \"empresas públicas\" del apartado 10 por la disposición derogatoria de la Ley 11/2006, de 26 de octubre. Ref. BOE-A-2006-21908.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Gabinete del Presidente.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delegación de atribuciones del Presidente.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protocolo y retribuciones.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cese.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Suplencia.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de los ex Presidentes.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición.",
+          "nota": "Se modifica por el art. 1 de la Ley 5/2011, de 19 de septiembre. Ref. BOE-A-2011-15817.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Atribuciones.",
+          "nota": "Se modifica la letra j) por el art. 14.1 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Régimen de actuación.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. El Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisiones Delegadas.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comisión de Secretarios Generales.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Control de la acción política.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Cese.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Los Consejeros.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Designación.",
+          "nota": "Ref. BOE-A-2001-14243 (vigencia 2001-07-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2001"
+      ]
+    },
+    "BOE-A-2001-14244": {
+      "idBoe": "BOE-A-2001-14244",
+      "titulo": "Ley 4/2001, de 4 de julio, reguladora de la Iniciativa Legislativa Popular y de los Ayuntamientos de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010704",
+      "fechaPublicacion": "20010723",
+      "fechaActualizacionBoe": "20251218T190522Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2001/07/04/4",
+      "indiceScript": "leyes/BOE-A-2001-14244/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 9,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se modifica por la disposición final 3.1 de la Ley 3/2016, de 30 de noviembre. Ref. BOE-A-2016-12435#df-3.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se suprime la letra e) pasando f) y g) a ser e) y f) por el art. único.3 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifica por la disposición final 3.2 de la Ley 3/2016, de 30 de noviembre. Ref. BOE-A-2016-12435#df-3.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se introduce el apartado 1 y se añaden apartados 4 y 5 por el art. único.5, 6, 7 y 8 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se modifica el párrafo 1 del apartado 1 por el art. único.9 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se modifica el apartado 1 por el art. único.10 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se modifica por el art. único.11 de la Ley 3/2012, de 5 de julio. Ref. BOE-A-2012-10157.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se modifica por la disposición final 3.3 de la Ley 3/2016, de 30 de noviembre. Ref. BOE-A-2016-12435#df-3.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2001-14244 (vigencia 2001-07-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2001"
+      ]
+    },
+    "BOE-A-2001-13944": {
+      "idBoe": "BOE-A-2001-13944",
+      "titulo": "Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010702",
+      "fechaPublicacion": "20010719",
+      "fechaActualizacionBoe": "20251218T190520Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010910",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2001/07/02/4",
+      "indiceScript": "leyes/BOE-A-2001-13944/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 146,
+      "totalBloques": 3,
+      "articulosConHistorial": 29,
+      "modificadosUltimaPasada": 146,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Concepto.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añade el segundo párrafo por el art. 37.1 de la Ley 13/2013, de 23 de diciembre. Ref. BOE-A-2014-404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Denominación.",
+          "nota": "Se modifica el apartado 2 por el art. 36.1 de la Ley 6/2009, de 15 de diciembre. Ref. BOE-A-2010-657.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Domicilio social.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Número mínimo de socios.",
+          "nota": "Se modifica por el art. 46.2 de la Ley 5/2008, de 23 de diciembre. Ref. BOE-A-2009-1262.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Operaciones con terceros.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Secciones.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Clases de cooperativas.",
+          "nota": "Se modifica el apartado 1 por el art. 7.1 de la Ley 1/2019, de 4 de marzo. Ref. BOE-A-2019-3643",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Personalidad jurídica.",
+          "nota": "Se modifica por el art. 46.3 de la Ley 5/2008, de 23 de diciembre. Ref. BOE-A-2009-1262.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Proceso de constitución.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. La Cooperativa en período de constitución.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contenido mínimo de los Estatutos sociales.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Calificación previa de los Estatutos sociales.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Escritura de constitución.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inscripción.",
+          "nota": "Se modifica el apartado 2 por el art. 37.2 de la Ley 13/2013, de 23 de diciembre. Ref. BOE-A-2014-404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organización y eficacia.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funciones del Registro.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Inscripción.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Derecho supletorio y normas complementarias.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De la condición de socio.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Adquisición de la condición de socio.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Baja voluntaria.",
+          "nota": "Se modifica el párrafo segundo del apartado 5.a) por el art. 49.1 de la Ley 7/2014, de 23 de diciembre. Ref. BOE-A-2015-352.",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Baja obligatoria.",
+          "nota": "Se modifica por el art. 37.4 de la Ley 13/2013, de 23 de diciembre. Ref. BOE-A-2014-404.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Derechos de los socios.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derecho de información.",
+          "nota": "Ref. BOE-A-2001-13944 (vigencia 2001-09-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2001"
+      ]
+    },
+    "BOE-A-2001-13272": {
+      "idBoe": "BOE-A-2001-13272",
+      "titulo": "Ley 9/2001, de 18 de junio, de Creación de la Comarca de la Comunidad de Calatayud.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010618",
+      "fechaPublicacion": "20010710",
+      "fechaActualizacionBoe": "20251218T190518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010816",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/06/18/9",
+      "indiceScript": "leyes/BOE-A-2001-13272/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 6,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y denominación.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Capitalidad.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Personalidad y potestades.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la comarca.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias propias.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Asistencia y cooperación con los municipios.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias transferidas y delegadas.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Encomienda de gestión.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ejercicio de las competencias.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Órganos.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Elección y proclamación de los Consejeros.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Estatuto de los Consejeros comarcales.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Elección del Presidente.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Competencias del Presidente y del Consejo Comarcal.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Comisión de Gobierno.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Principios generales.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sesiones.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Principios generales.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funcionarios con habilitación de carácter nacional.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Gerente comarcal.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ingresos.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen presupuestario y contable.",
+          "nota": "Ref. BOE-A-2001-13272 (vigencia 2001-08-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2001"
+      ]
+    },
+    "BOE-A-2001-13274": {
+      "idBoe": "BOE-A-2001-13274",
+      "titulo": "Ley 11/2001, de 18 de junio, de Creación del Colegio Profesional de Terapeutas Ocupacionales de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010618",
+      "fechaPublicacion": "20010710",
+      "fechaActualizacionBoe": "20251218T190518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010628",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2001/06/18/11",
+      "indiceScript": "leyes/BOE-A-2001-13274/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación, naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-13274 (vigencia 2001-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-13274 (vigencia 2001-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2001-13274 (vigencia 2001-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2001-13274 (vigencia 2001-06-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2001-13274 (vigencia 2001-06-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2001"
+      ]
+    },
+    "BOE-A-2001-13275": {
+      "idBoe": "BOE-A-2001-13275",
+      "titulo": "Ley 5/2001, de 10 de mayo, de Crédito Cooperativo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010510",
+      "fechaPublicacion": "20010710",
+      "fechaActualizacionBoe": "20251218T190518Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010608",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2001/05/10/5",
+      "indiceScript": "leyes/BOE-A-2001-13275/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 89,
+      "totalBloques": 7,
+      "articulosConHistorial": 19,
+      "modificadosUltimaPasada": 89,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y denominación.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Operaciones.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Tutela y principios inspiradores.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación y autorización.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Informe sobre creación.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para obtener y conservar la autorización.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Capital social mínimo.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Inscripción.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Autorización para la integración, transformación, fusión, escisión y otras operaciones.",
+          "nota": "Se modifica por el art. único.2 de la Ley 5/2014, de 7 de julio. Ref. BOE-A-2014-7885.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informe para la integración, transformación, fusión, escisión y otras operaciones.",
+          "nota": "Se modifica el apartado 1 por el art. 62 de la Ley 1/2015, de 10 de febrero. Ref. BOE-A-2015-2340.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Creación por escisión de sección de crédito.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Disolución y liquidación.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Publicación.",
+          "nota": "Se modifica por el art. único.4 de la Ley 5/2014, de 7 de julio. Ref. BOE-A-2014-7885.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Registro de Cooperativas de Crédito.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Aportaciones de los socios.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Mantenimiento de la condición de socio.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Reembolso y aplicación de las aportaciones.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Inversiones y participaciones.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Oficinas.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Protección a la clientela.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Publicidad.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Información sobre actividad y gestión.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reducción del capital social.",
+          "nota": "Ref. BOE-A-2001-13275 (vigencia 2001-06-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2001"
+      ]
+    },
+    "BOE-A-2001-12771": {
+      "idBoe": "BOE-A-2001-12771",
+      "titulo": "Ley 5/2001, de 4 de junio, por la que se regulan las áreas de transporte de mercancías en la Comunidad Autónoma de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010604",
+      "fechaPublicacion": "20010703",
+      "fechaActualizacionBoe": "20251218T190515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010709",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2001/06/04/5",
+      "indiceScript": "leyes/BOE-A-2001-12771/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 22,
+      "totalBloques": 4,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 22,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Relaciones interadministrativas",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cooperación y participación municipal.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Participación de la iniciativa privada.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La planificación territorial y urbanística, referencia espacial para el establecimiento de áreas de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Clases de áreas de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Concepto.",
+          "nota": "Se modifica el apartado 2 por el art. 59.1 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a5-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Clases: Centros de transporte de mercancía de interés autonómico y de interés local.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Concepto.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la promoción de las áreas de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Procedimiento de aprobación del establecimiento de los centros de transporte de mercancías.",
+          "nota": "Se modifican los apartados 5 y 6 por el art. 59.2 del Decreto-ley 26/2021, de 14 de diciembre. Ref. BOJA-b-2021-90434#a5-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento de aprobación del establecimiento de estaciones de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cooperación para el establecimiento de las áreas de transporte de mercancías de interés local.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planificación de las áreas de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La planificación urbanística de los centros de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De la calificación urbanística de las estaciones de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De la gestión del suelo de los centros de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De la gestión del suelo de las estaciones de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De la gestión del suelo de los centros de transporte de mercancías de interés autonómico.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Titularidad, dirección y gestión de las áreas de transporte de mercancías.",
+          "nota": "Ref. BOE-A-2001-12771 (vigencia 2001-07-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Titularidad, dirección y gestión de los centros de transporte de mercancías de interés autonómico.",
+          "nota": "Se modifica por la disposición final 4 de la Ley 1/2022, de 27 de diciembre. Ref. BOE-A-2023-1604",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2001"
+      ]
+    },
+    "BOE-A-2001-12956": {
+      "idBoe": "BOE-A-2001-12956",
+      "titulo": "Ley 1/2001, de 21 de mayo, sobre construcción de edificios aptos para la utilización de energía solar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010521",
+      "fechaPublicacion": "20010705",
+      "fechaActualizacionBoe": "20251218T190515Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010531",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2001/05/21/1",
+      "indiceScript": "leyes/BOE-A-2001-12956/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley y definición de las llamadas preinstalaciones para energía solar.",
+          "nota": "Ref. BOE-A-2001-12956 (vigencia 2001-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación. Exclusiones.",
+          "nota": "Ref. BOE-A-2001-12956 (vigencia 2001-05-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Limitación de autorizaciones administrativas.",
+          "nota": "Ref. BOE-A-2001-12956 (vigencia 2001-05-31)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2001"
+      ]
+    },
+    "BOE-A-2001-12716": {
+      "idBoe": "BOE-A-2001-12716",
+      "titulo": "Ley 4/2001, de 31 de mayo, reguladora de la Mediación Familiar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010531",
+      "fechaPublicacion": "20010702",
+      "fechaActualizacionBoe": "20251218T190514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20020318",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2001/05/31/4",
+      "indiceScript": "leyes/BOE-A-2001-12716/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de mediación.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad de la mediación.",
+          "nota": "Se modifica el apartado 1 por la disposición adicional 1.1 de la Ley 11/2007, de 27 de julio. Ref. BOE-A-2007-16611.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Formas de iniciación.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La figura del mediador.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito.",
+          "nota": "Se modifica el apartado 4 por la disposición adicional 1.2 de la Ley 11/2007, de 27 de julio. Ref. BOE-A-2007-16611.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de la institución.",
+          "nota": "Se añade el apartado 2 bis por la disposición adicional 1.3 de la Ley 11/2007, de 27 de julio. Ref. BOE-A-2007-16611.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Principios informadores.",
+          "nota": "Se añade el apartado 4 por la disposición adicional 1.4 de la Ley 11/2007, de 27 de julio. Ref. BOE-A-2007-16611.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Gratuidad de la prestación.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Colaboración de las partes.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Deber de secreto y confidencialidad.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Iniciación del proceso.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Desarrollo del proceso.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Duración del proceso.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Formas de terminación.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Deber de comunicación.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Seguimiento, control y evaluación de la mediación familiar.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Registro de Mediadores.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Infracciones.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Infracciones graves.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Infracciones leves.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Sanciones.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2001-12716 (vigencia 2002-03-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2001"
+      ]
+    },
+    "BOE-A-2001-12770": {
+      "idBoe": "BOE-A-2001-12770",
+      "titulo": "Ley 3/2001, de 28 de mayo, reguladora del consentimiento informado y de la historia clínica de los pacientes.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010528",
+      "fechaPublicacion": "20010703",
+      "fechaActualizacionBoe": "20251218T190514Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010708",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2001/05/28/3",
+      "indiceScript": "leyes/BOE-A-2001-12770/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 3,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica por el art. único.1 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definición.",
+          "nota": "Se modifica por el art. único.2 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prestación del consentimiento.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instrucciones previas.",
+          "nota": "Se modifican los apartados 1 a 4 y se añaden el 5 y 6 por el art. único.3 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otorgamiento del consentimiento por sustitución.",
+          "nota": "Se modifica por el art. único.4 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Restricción de la información en interés del paciente.",
+          "nota": "Se modifica por el art. único.5 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Características de la información previa al consentimiento.",
+          "nota": "Se modifican los apartados 1, 2 y 5 por el art. único.6 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Responsabilidad de la información previa al consentimiento.",
+          "nota": "Se modifica por el art. único.7 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido del documento formulario.",
+          "nota": "Se modifica el apartado 1 por el art. único.8 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Excepción y límites del consentimiento informado.",
+          "nota": "Se modifica por el art. único.9 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comisión de Consentimiento Informado.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Definición.",
+          "nota": "Se modifica por el art. único.10 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Soporte.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Contenido.",
+          "nota": "Se modifica por el art. único.11 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Requisitos.",
+          "nota": "Se modifica por el art. único.12 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Propiedad y custodia.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acceso.",
+          "nota": "Se modifica por el art. único.13 de la Ley 3/2005, de 7 de marzo. Ref. BOE-A-2005-6226.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Conservación.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2001-12770 (vigencia 2001-07-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2001"
+      ]
+    },
+    "BOE-A-2001-11962": {
+      "idBoe": "BOE-A-2001-11962",
+      "titulo": "Ley 6/2001, de 31 de mayo, de Ordenación Ambiental del Alumbrado para la Protección del Medio Nocturno.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20010531",
+      "fechaPublicacion": "20010622",
+      "fechaActualizacionBoe": "20251218T190510Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010912",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2001/05/31/6",
+      "indiceScript": "leyes/BOE-A-2001-11962/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 5,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exenciones de aplicación.",
+          "nota": "Se añade el apartado 1.g) por el art. 3 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Zonificación.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Limitaciones y prohibiciones.",
+          "nota": "Se modifica el apartado 6.e) por el art. 79.1 de la Ley 3/2015, de 11 de marzo. Ref. BOE-A-2015-3637.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Características de las instalaciones y los aparatos de iluminación.",
+          "nota": "Se modifica el apartado 5 por el art. 169.1 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen estacional y horario de usos del alumbrado.",
+          "nota": "Se modifica el apartado 3 por el art. 4 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Obligaciones de las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de intervención de la Administración ambiental.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Criterios para la contratación administrativa.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Construcciones financiadas con fondos públicos.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fondo económico.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Régimen de ayudas.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracciones sancionables.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tipificación de las infracciones.",
+          "nota": "Se derogan las letras c) y d) del apartado 2, se modifica el apartado1 y se añade la letra c) al apartado 3 por el art. 67 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Responsabilidad.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cuantía de las sanciones.",
+          "nota": "Se modifica por el art. 74.2 de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Graduación de las sanciones.",
+          "nota": "Se modifica la letra d) por el art. 74.3 de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Medidas cautelares.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Multas coercitivas y reparación de los daños.",
+          "nota": "Se modifica el aparado 1 por el art. 74.4 de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Potestad sancionadora y órganos competentes.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Potestad de inspección y control.",
+          "nota": "Ref. BOE-A-2001-11962 (vigencia 2001-09-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen de inspección y control de las actividades sometidas a la normativa de prevención y control ambiental.",
+          "nota": "Se añade por el art. 79.2 de la Ley 3/2015, de 11 de marzo. Ref. BOE-A-2015-3637.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2001"
       ]
     }
   }

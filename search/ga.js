@@ -27539,6 +27539,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-25",
       "Artículo 25. Venta con obsequio."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "gasolinas": [
@@ -30799,6 +30805,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "gaseosas": [
@@ -34315,6 +34327,84 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura interna y régimen de funcionamie"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-13",
+      "Artículo 13. Denominación."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusión."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-24",
+      "Artículo 24. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-25",
+      "Artículo 25. Fines."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-29",
+      "Artículo 29. Extinción."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-30",
+      "Artículo 30. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-31",
+      "Artículo 31. Recursos."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-32",
+      "Artículo 32. Medios instrumentales."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title5",
+      "art-33",
+      "Artículo 33. Registro."
     ]
   ],
   "gallegas": [
@@ -35767,6 +35857,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-45",
+      "Artículo 45. Creación, modificación o supresión."
     ]
   ],
   "garantista": [
@@ -36353,6 +36449,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-19",
       "Artículo 19. Proyectos de ampliación de puertos e insta"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "gama": [
@@ -37407,6 +37509,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-4",
+      "Artículo 4. Titulares."
     ]
   ],
   "gastronomia": [
@@ -39505,6 +39613,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "gaseoso": [
@@ -45615,6 +45729,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-50",
+      "Artículo 50. Obligaciones de los ciudadanos y deber de "
     ]
   ],
   "gasogenos": [
@@ -45811,6 +45931,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "gasteiz": [

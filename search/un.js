@@ -2465,6 +2465,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-51",
       "Artículo 51. Extinción y revocación de las autorizacion"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "uniformes": [
@@ -15179,6 +15185,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-52",
       "Artículo 52. Registro de fundaciones."
+    ],
+    [
+      "BOE-A-2001-14415",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen económico-financiero."
     ]
   ],
   "unilateral": [
@@ -16917,6 +16929,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-14",
       "Artículo 14. Actas."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-58",
+      "Artículo 58. Actas."
     ]
   ],
   "uniones": [
@@ -19181,6 +19199,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-48",
+      "Artículo 48. De los derechos de los menores protegidos."
     ]
   ],
   "unanimidad": [
@@ -27657,6 +27681,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Pareja estable."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes de Ordenación Territorial."
     ]
   ],
   "unido": [
@@ -28385,6 +28427,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-28",
       "Artículo 28. Procedimiento de aprobación del gasto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "unipersonales": [
@@ -35021,6 +35069,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "uniran": [
@@ -35341,6 +35395,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-6",
       "Artículo 6. Procedimiento de nombramiento de los vocale"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "uniforme": [
@@ -38543,6 +38603,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-75",
       "Artículo 75. De los contratos de explotación de bienes "
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "unidos": [
@@ -42839,6 +42905,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios Rectores."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "uns": [

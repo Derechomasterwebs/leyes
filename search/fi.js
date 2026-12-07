@@ -53405,6 +53405,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-38",
       "Artículo 38. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-42",
+      "Artículo 42. Acta de la Asamblea General."
     ]
   ],
   "fijo": [
@@ -56623,6 +56629,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y excepciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "finalizara": [
@@ -66917,6 +66935,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-14",
       "Artículo 14. Actas."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación del nombramiento y toma de pose"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-58",
+      "Artículo 58. Actas."
     ]
   ],
   "financieramente": [
@@ -67327,6 +67357,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-20",
       "Artículo 20. Las autoridades territoriales de la movili"
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-7",
+      "Artículo 7. Convenios de colaboración."
     ]
   ],
   "firmante": [
@@ -68175,6 +68211,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-128",
       "Artículo 128. Acuerdos intercooperativos."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-131",
+      "Artículo 131. Otras formas de colaboración económica."
     ]
   ],
   "fiscalizacion": [
@@ -72305,6 +72353,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-20",
       "Artículo 20. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-32",
+      "Artículo 32. Medios instrumentales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-58",
+      "Artículo 58. Funciones."
     ]
   ],
   "filosoficas": [
@@ -72939,6 +72999,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-64",
+      "Artículo 64. Inspección."
     ]
   ],
   "figuras": [
@@ -83263,6 +83329,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Ámbito material del deber de secreto estad"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-39",
+      "Artículo 39. Exhibición de precios."
     ]
   ],
   "fidelizacion": [
@@ -98593,6 +98665,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-33",
       "Artículo 33. Provisiones técnicas, margen de solvencia,"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-71",
+      "Artículo 71. Determinación de resultados."
     ]
   ],
   "fiscalice": [
@@ -98667,6 +98745,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-92",
       "Artículo 92. Intervención de la liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-97",
+      "Artículo 97. Intervención de la liquidación."
     ]
   ],
   "fiscalizara": [
@@ -99797,6 +99881,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencia y procedimiento de autorizació"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-98",
+      "Artículo 98. Funciones de los liquidadores."
     ]
   ],
   "fijase": [
@@ -107619,6 +107709,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "fine": [
@@ -112387,6 +112483,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-58",
       "Artículo 58. Remuneración."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-51",
+      "Artículo 51. Remuneración."
     ]
   ],
   "firmandola": [
@@ -113899,6 +114001,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "financiandose": [
@@ -115843,6 +115951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "firmarlas": [
@@ -117035,6 +117149,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "filantropicas": [
@@ -120939,6 +121071,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ]
+  ],
+  "firmamento": [
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

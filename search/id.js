@@ -32803,6 +32803,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la libertad ideológica."
     ]
   ],
   "ideologia": [
@@ -33675,6 +33681,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-40",
       "Artículo 40. Plazos de acceso a la documentación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "identificarlas": [
@@ -34005,6 +34023,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-16",
       "Artículo 16. Identificación."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-5",
+      "Artículo 5. Marcas de calidad y distintivos de proceden"
     ]
   ],
   "ideacion": [

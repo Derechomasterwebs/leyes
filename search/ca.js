@@ -34809,6 +34809,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-64",
       "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "causa": [
@@ -37835,6 +37841,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title13",
       "art-148",
       "Artículo 148. Otras medidas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-86",
+      "Artículo 86. Caducidad."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-81",
+      "Artículo 81. Procedimiento."
     ]
   ],
   "causen": [
@@ -56833,6 +56851,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Cancelación de las inscripciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura de fusión."
     ]
   ],
   "categoria": [
@@ -67719,6 +67743,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-51",
       "Artículo 51. De la atención primaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-48",
+      "Artículo 48. Atención primaria."
     ]
   ],
   "calendario": [
@@ -82009,6 +82039,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-124",
       "Artículo 124. Usos para vivienda."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "causadas": [
@@ -101293,6 +101329,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Apoyo a redes e iniciativas del denominado"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-34",
+      "Artículo 34. Otras formas de publicidad."
     ]
   ],
   "camara": [
@@ -125383,6 +125425,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-110",
       "Artículo 110. Resolución de clasificación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "calculen": [
@@ -129039,6 +129087,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-21",
       "Artículo 21. Baja obligatoria del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria."
     ]
   ],
   "campana": [
@@ -131097,6 +131151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-28",
+      "Artículo 28. Fondos de Educación y Promoción."
     ]
   ],
   "canalizado": [
@@ -140607,6 +140667,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "caracterizacion": [
@@ -141769,6 +141841,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "causales": [
@@ -143637,6 +143715,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen sancionador en materia de costas."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y definición de las llamad"
     ]
   ],
   "cableado": [
@@ -145389,6 +145473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-55",
       "Artículo 55. De la atención a la dependencia."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-5",
+      "Artículo 5. Marcas de calidad y distintivos de proceden"
     ]
   ],
   "cancelen": [
@@ -147107,6 +147197,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Contenido de los mapas acústicos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
     ]
   ],
   "cargaderos": [
@@ -153185,6 +153281,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones sobre los campamentos de tur"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25",
+      "Artículo 25. Inicio de la actividad turística."
     ]
   ],
   "carpinteria": [
@@ -154003,6 +154111,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
     ]
   ],
   "camping": [
@@ -155667,6 +155781,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. Espectáculos ecuestres."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "cama": [
@@ -161945,6 +162065,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "calcularse": [
@@ -163415,6 +163547,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "caldera": [
@@ -164497,6 +164635,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-48",
+      "Artículo 48. Categorías."
     ]
   ],
   "cadiz": [
@@ -169745,6 +169907,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22. De los criterios generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
     ]
   ],
   "caduque": [
@@ -169849,6 +170017,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-122",
+      "Artículo 122. El procedimiento extraordinario."
     ]
   ],
   "casuistica": [
@@ -172867,6 +173041,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de las infracciones."
     ]
   ],
   "castigado": [
@@ -178329,6 +178515,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los archivos comarcales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
     ]
   ],
   "cautelas": [
@@ -178871,6 +179081,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "carecera": [
@@ -184019,6 +184235,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-234",
       "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-33",
+      "Artículo 33. Caducidad."
     ]
   ],
   "caudal": [
@@ -191605,6 +191833,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-222",
       "Artículo 222. Obligaciones de los propietarios afectado"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "campeonato": [
@@ -192275,6 +192509,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-21",
       "Artículo 21. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "cantado": [
@@ -193849,6 +194089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Caducidad y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
     ]
   ],
   "caducado": [
@@ -195391,6 +195637,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización del comienzo de actividades."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-15",
+      "Artículo 15. Archivos de entidades."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-20",
+      "Artículo 20. Archivos que integran el Sistema de Archiv"
     ]
   ],
   "catedraticas": [
@@ -195857,6 +196115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "captaciones": [
@@ -202597,6 +202861,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-44",
       "Artículo 44. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyecto de construcción."
     ]
   ],
   "canto": [
@@ -206703,6 +206973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-32",
+      "Artículo 32. Promoción y protección de la salud."
     ]
   ],
   "camiones": [
@@ -214037,6 +214313,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "cajetillas": [
@@ -214629,6 +214911,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de estética."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y definición de las llamad"
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación. Exclusiones."
     ]
   ],
   "cannabidiol": [
@@ -215243,6 +215537,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "carril": [
@@ -225437,6 +225737,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calientes": [
@@ -230943,6 +231249,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-36",
       "Artículo 36. Declaración de zonas protegidas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "casillas": [
@@ -231369,6 +231681,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-9",
+      "Artículo 9. Establecimientos de Juegos Colectivos de Di"
     ]
   ],
   "cabia": [
@@ -233430,6 +233754,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -236107,6 +236437,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-20",
       "Artículo 20. Las autoridades territoriales de la movili"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-38",
+      "Artículo 38. De la promoción de un entorno urbano adecu"
     ]
   ],
   "canalizarse": [
@@ -237177,6 +237513,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-8",
       "Artículo 8. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "carecieren": [
@@ -240313,6 +240655,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-14",
       "Artículo 14. Competencias del Consejo de Casas de Canta"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-16",
+      "Artículo 16. Definición y funciones."
     ]
   ],
   "cantabras": [
@@ -249613,6 +249961,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "caberle": [
@@ -250273,6 +250627,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la comarca."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "cangas": [
@@ -250947,6 +251373,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
     ]
   ],
   "capitalizada": [
@@ -256313,6 +256745,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "caliza": [
@@ -257501,6 +257939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "cavidades": [
@@ -258899,6 +259343,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes Generales Municipales."
     ]
   ],
   "cabana": [
@@ -264699,6 +265149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-24",
       "Artículo 24. Personas que pueden ser socios."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-20",
+      "Artículo 20. De la condición de socio."
     ]
   ],
   "capacitarlo": [
@@ -265705,6 +266161,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "castropol": [
@@ -266055,6 +266517,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-41",
       "Artículo 41. Instalaciones acogidas al ámbito de aplica"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
     ]
   ],
   "catolico": [
@@ -270157,6 +270625,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación de la Ley 6/1986, de 28 de no"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-20",
+      "Artículo 20. Archivos que integran el Sistema de Archiv"
     ]
   ],
   "carmesies": [
@@ -271555,6 +272029,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Especialidades en la comercialización y rep"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-25",
+      "Artículo 25. De las competiciones deportivas oficiales "
     ]
   ],
   "categorizaran": [
@@ -272137,6 +272617,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-36",
       "Artículo 36. Canódromos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "caiss": [
@@ -273399,6 +273891,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "cardedeu": [
@@ -274068,6 +274566,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
     ],
     [
       "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -275809,6 +276313,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-54",
       "Artículo 54. Medio ambiente."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-37",
+      "Artículo 37. De la promoción de un medio ambiente natur"
     ]
   ],
   "calumniado": [
@@ -279425,6 +279935,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "capitaneen": [
@@ -281930,6 +282446,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
   "camarena": [
     [
       "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "caldearenas": [
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "calmarza": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cabolafuente": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

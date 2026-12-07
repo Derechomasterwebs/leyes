@@ -15969,6 +15969,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-227",
       "Artículo 227. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-65",
+      "Artículo 65. De la investigación y documentación."
     ]
   ],
   "doctorado": [
@@ -24761,6 +24767,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Artículo 14. Horarios de apertura y cierre."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-33",
+      "Artículo 33. Apertura en domingos y festivos."
     ]
   ],
   "domingo": [
@@ -25159,6 +25171,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "domiciliario": [
@@ -25845,6 +25863,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-52",
       "Artículo 52. De la atención especializada."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "dotados": [
@@ -36495,6 +36525,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-68",
       "Artículo 68. Información."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-52",
+      "Artículo 52. Venta a domicilio."
     ]
   ],
   "domiciliada": [
@@ -45349,6 +45385,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-29",
+      "Artículo 29. Otras aportaciones económicas."
     ]
   ],
   "documenten": [
@@ -49653,6 +49695,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-52",
       "Artículo 52. Incentivos a la participación."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y definición de las llamad"
     ]
   ],
   "dotado": [
@@ -52067,6 +52115,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-122",
       "Artículo 122. Expropiación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-45",
+      "Artículo 45. Colaboración de los particulares."
     ]
   ],
   "dominada": [
@@ -56633,6 +56687,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-20",
       "Artículo 20. Determinación de la situación jurídica de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio de la Comunidad de Madrid."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones dominicales."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
     ]
   ],
   "documentes": [
@@ -57235,6 +57307,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "documentandose": [
@@ -61467,6 +61545,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-28",
       "Artículo 28. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-21",
+      "Artículo 21. Inserción social y programas específicos."
     ]
   ],
   "dor": [
@@ -63603,6 +63687,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación del establecim"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title3",
+      "art-16",
+      "Artículo 16. La planificación urbanística de los centro"
     ]
   ],
   "dorado": [
@@ -67131,6 +67233,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-83",
       "Artículo 83. Otros responsables."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "dominacion": [
@@ -70867,6 +70975,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Programación universitaria, su formación y "
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "donarse": [
@@ -70913,6 +71033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "documentando": [

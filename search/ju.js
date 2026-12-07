@@ -23801,6 +23801,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-15",
+      "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-16",
+      "Artículo 16. Loterías."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "jugadores": [
@@ -44849,6 +44867,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Nombramiento."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación del nombramiento y toma de pose"
     ]
   ],
   "juventud": [
@@ -49853,6 +49877,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-20",
       "Artículo 20. Selección."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
     ]
   ],
   "justificante": [
@@ -57279,6 +57309,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-106",
       "Artículo 106. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-6",
+      "Artículo 6. Atribuciones de las Administraciones Públic"
     ]
   ],
   "juezas": [
@@ -60685,6 +60721,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-44",
       "Artículo 44. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "juzgar": [
@@ -61681,6 +61723,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-22",
       "Artículo 22. Documentos que deberán facilitarse al Cons"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-67",
+      "Artículo 67. Régimen financiero."
     ]
   ],
   "juzguen": [
@@ -63058,6 +63106,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
     ],
     [
       "BOE-A-2002-7202",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-22769",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -64447,6 +64501,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-31",
+      "Artículo 31. De la promoción de la adecuada utilización"
     ]
   ],
   "justos": [
@@ -67709,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Juego responsable."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "junior": [
@@ -68377,6 +68443,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Prohibición de recomendaciones sobre honor"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-sexies",
+      "Artículo 10 sexies. Limitaciones a las recomendaciones "
     ]
   ],
   "juantegui": [
@@ -69051,6 +69123,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-35",
+      "Artículo 35. Órganos competentes en el procedimiento sa"
     ]
   ],
   "judicializados": [
@@ -69119,6 +69197,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "juvenils": [

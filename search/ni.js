@@ -5101,6 +5101,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "ninos": [
@@ -12471,6 +12477,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "nieguen": [
@@ -16163,6 +16181,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-116",
       "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "ninera": [
@@ -16439,6 +16469,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-61",
       "Artículo 61. Funciones."
+    ]
+  ],
+  "niguella": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

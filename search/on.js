@@ -4325,6 +4325,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-5",
       "Artículo 5. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "onr": [
@@ -5227,6 +5239,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-43",
       "Artículo 43. Programas en régimen de gestión indirecta."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "ondeara": [
@@ -5963,6 +5987,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1. Arán."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-1",
+      "Artículo 1. Carácter demanial."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de utilidad pública e interés s"
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-8",
+      "Artículo 8. Obras de reforma y renovación."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-9",
+      "Artículo 9. Tasa por la utilización privativa del domin"
     ]
   ],
   "onza": [
@@ -5989,6 +6037,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title13",
       "art-91",
       "Artículo 91. Ámbito de aplicación y concepto de oro de "
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-1",
+      "Artículo 1. Carácter demanial."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-2",
+      "Artículo 2. Declaración de utilidad pública e interés s"
     ]
   ],
   "onomastico": [

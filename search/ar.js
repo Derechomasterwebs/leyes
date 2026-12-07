@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-69",
+      "Artículo 69. Lista de sustancias y métodos de dopaje de"
     ]
   ],
   "artificiales": [
@@ -18441,6 +18447,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-24",
       "Artículo 24. Las ONGD."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "articularan": [
@@ -27375,6 +27387,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-24",
       "Artículo 24. Funciones del Directorio vasco de redes de"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "articularse": [
@@ -27959,6 +27977,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-36",
       "Artículo 36. Impugnación de las resoluciones de acceso "
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-11",
+      "Artículo 11. De la promoción de las áreas de transporte"
     ]
   ],
   "aras": [
@@ -37715,6 +37739,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-74",
       "Artículo 74. Revalorización de la producción."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-5",
+      "Artículo 5. Marcas de calidad y distintivos de proceden"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las administraciones insula"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title4",
+      "art-13",
+      "Artículo 13. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title4",
+      "art-15",
+      "Artículo 15. Graduación de las sanciones."
     ]
   ],
   "archiveros": [
@@ -39805,6 +39859,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-39",
       "Artículo 39. Funciones públicas de los colegios profesi"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-138",
+      "Artículo 138. Medidas de fomento."
     ]
   ],
   "arbitrarse": [
@@ -42093,6 +42153,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-103",
+      "Artículo 103. Régimen disciplinario interno de los club"
     ]
   ],
   "armonizada": [
@@ -44481,6 +44547,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54",
       "Artículo 54. Rectificación de errores."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-39",
+      "Artículo 39. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2001-14560",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia para la revisión de actos admin"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-65",
+      "Artículo 65. Revocación y rectificación."
     ]
   ],
   "armamento": [
@@ -56517,6 +56601,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "argumento": [
@@ -63653,6 +63743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-77",
       "Artículo 77. Prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-15",
+      "Artículo 15. Inscripción."
     ]
   ],
   "arbitrariedad": [
@@ -63817,6 +63913,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-35",
+      "Artículo 35. Informes dirigidos al personal al servicio"
     ]
   ],
   "armonizandolas": [
@@ -65071,6 +65173,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las actividades artesanas."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las administraciones insula"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de Artesanía de Canarias."
     ]
   ],
   "archipielagos": [
@@ -73003,6 +73147,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de promoción de la actividad dep"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-20",
+      "Artículo 20. El derecho a la educación."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios del Plan de Salud."
     ]
   ],
   "arroje": [
@@ -82037,6 +82211,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-49",
       "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "arrendaticia": [
@@ -83381,6 +83561,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "arrojan": [
@@ -84787,6 +84973,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-28",
       "Artículo 28. Zona de afección."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "arista": [
@@ -85197,6 +85401,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "armonizados": [
@@ -89739,6 +89949,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-34",
       "Artículo 34. Control veterinario de los animales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
     ]
   ],
   "artis": [
@@ -89849,6 +90065,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "articulados": [
@@ -91615,6 +91837,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-118",
       "Artículo 118. Normas generales."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-119",
+      "Artículo 119. Objeto y ámbito."
     ]
   ],
   "arrendando": [
@@ -97707,6 +97941,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-150",
       "Artículo 150. Consumo y venta de bebidas alcohólicas y "
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "arrojado": [
@@ -98519,6 +98759,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las actividades artesanas."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-5",
+      "Artículo 5. Marcas de calidad y distintivos de proceden"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de Artesanía de Canarias."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "arreglistas": [
@@ -98953,6 +99247,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
     ]
   ],
   "arriesgadas": [
@@ -99525,6 +99825,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-10",
+      "Artículo 10. Registro de Artesanía de Canarias."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-11",
+      "Artículo 11. Documento de calificación de empresa artes"
     ]
   ],
   "arredramiento": [
@@ -100669,6 +100993,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "arrendarse": [
@@ -101265,6 +101595,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "arbitrarias": [
@@ -101877,6 +102219,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-15",
       "Artículo 15. Consejo de Archivos de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Departamento de Cultura."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-18",
+      "Artículo 18. El Consejo Nacional de Archivos y Gestión "
     ]
   ],
   "archivisticos": [
@@ -108043,6 +108397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-49",
       "Artículo 49. Arrendamientos de bienes inmuebles por la "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "arinaga": [
@@ -109085,6 +109445,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicio de atención a los colegiados y a "
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-quater",
+      "Artículo 10 quáter. Servicio de atención a los consumid"
     ]
   ],
   "armads": [
@@ -111141,6 +111507,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las administraciones insula"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-9",
+      "Artículo 9. Comisión Canaria de la Artesanía."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-11",
+      "Artículo 11. Documento de calificación de empresa artes"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "aromatizado": [
@@ -112579,6 +112987,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-67",
       "Artículo 67. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-95",
+      "Artículo 95. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-117",
+      "Artículo 117. Criterios de proporcionalidad."
     ]
   ],
   "aramidica": [
@@ -112811,6 +113231,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "arjona": [
@@ -113077,6 +113503,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Expropiaciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-26",
+      "Artículo 26. Estudio de planeamiento."
     ]
   ],
   "aroclor": [
@@ -113431,6 +113869,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
     ]
   ],
   "articularlas": [
@@ -113673,6 +114117,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
     ]
   ],
   "artigarla": [
@@ -114599,6 +115055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-20",
       "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "artificializacio": [
@@ -115185,6 +115647,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-20",
       "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-5",
+      "Artículo 5. Marcas de calidad y distintivos de proceden"
     ]
   ],
   "arrendamien": [
@@ -116369,11 +116837,41 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "arens": [
     [
       "BOE-A-2002-9668",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "armonizarlas": [
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ]
+  ],
+  "archivisticamente": [
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-14",
+      "Artículo 14. Depósito de documentos privados en archivo"
+    ]
+  ],
+  "arandiga": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -17419,6 +17419,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "urbanisticamente": [
@@ -18411,6 +18417,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-118",
       "Artículo 118. Normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-119",
+      "Artículo 119. Objeto y ámbito."
     ]
   ],
   "urbanizador": [
@@ -20473,6 +20485,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-202",
       "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejecución del Proyecto Supramunicipal."
     ]
   ],
   "urgel": [
@@ -21898,6 +21916,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
   "urrea": [
     [
       "BOE-A-2003-6601",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

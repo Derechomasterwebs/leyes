@@ -1335,6 +1335,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-3",
       "Artículo 3. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "yacente": [

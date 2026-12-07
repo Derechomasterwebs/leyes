@@ -19889,6 +19889,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-208",
       "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-13",
+      "Artículo 13. Disposiciones sobre la implantación de est"
     ]
   ],
   "edificatorio": [
@@ -23511,6 +23517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-8",
+      "Artículo 8. Conservación de la urbanización."
     ]
   ],
   "edifica": [
@@ -24494,6 +24506,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
     ],
     [
       "BOE-A-2002-14844",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2001-20624",
       "title2",
       "art-6",
       "Artículo 6. Medidas preventivas generales."
@@ -25719,6 +25737,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-26",
       "Artículo 26. Aprobación del acuerdo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "edifact": [
@@ -27729,6 +27753,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de perro de asistencia."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-25",
+      "Artículo 25. Atención infantil en guarderías y otros ce"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-32",
+      "Artículo 32. Promoción y protección de la salud."
     ]
   ],
   "edadismo": [
@@ -28101,6 +28137,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-67",
+      "Artículo 67. Características de los centros de protecci"
     ]
   ],
   "edifi": [

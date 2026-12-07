@@ -14407,6 +14407,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-66",
       "Artículo 66. Plan de Caso."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-87",
+      "Artículo 87. Ley de creación."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-91",
+      "Artículo 91. Ley de creación."
     ]
   ],
   "llegasen": [
@@ -15943,6 +15955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-95",
+      "Artículo 95. La reactivación de la cooperativa."
     ]
   ],
   "llegado": [
@@ -21863,6 +21881,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-27",
       "Artículo 27. Los servicios operativos."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title3",
+      "art-45",
+      "Artículo 45. Indemnización a particulares."
     ]
   ],
   "llamando": [
@@ -25489,6 +25513,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-25",
       "Artículo 25. Socio de trabajo."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-61",
+      "Artículo 61. Explotación de los bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-107",
+      "Artículo 107. Socios en situación de prueba."
     ]
   ],
   "llano": [
@@ -26169,6 +26205,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. El procedimiento de desahucio administrati"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
     ]
   ],
   "llevo": [
@@ -26805,6 +26847,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-45",
       "Artículo 45. Supuestos."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-36",
+      "Artículo 36. Propuestas de modificación de normas o de "
     ]
   ],
   "llegarse": [
@@ -27373,6 +27421,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "llubi": [
@@ -28141,6 +28219,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias municipales."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
     ]
   ],
   "lleida": [

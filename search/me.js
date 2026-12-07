@@ -43447,6 +43447,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-9",
       "Artículo 9. Medición de vibraciones."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "metodologicas": [
@@ -52289,6 +52295,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-105",
       "Artículo 105. Jornada, descanso semanal, fiestas, vacac"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "meteorologico": [
@@ -57537,6 +57549,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-15",
+      "Artículo 15. Formas de terminación."
     ]
   ],
   "meras": [
@@ -77813,6 +77831,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-20",
+      "Artículo 20. Exigencia de responsabilidad a autoridades"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "mediando": [
@@ -79165,6 +79195,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-22",
       "Artículo 22. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "merma": [
@@ -82301,6 +82337,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-64",
       "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-35",
+      "Artículo 35. Actuaciones en materia de publicidad ilíci"
     ]
   ],
   "medicamentos": [
@@ -83877,6 +83919,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-38",
       "Artículo 38. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "mentalmente": [
@@ -86761,6 +86815,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Derechos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "mezclados": [
@@ -89663,6 +89723,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-45",
+      "Artículo 45. Doble precio."
     ]
   ],
   "mencione": [
@@ -96209,6 +96275,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-14",
       "Artículo 14. Ordenación territorial y urbanística de lo"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad y fines."
     ]
   ],
   "medioambiente": [
@@ -99025,6 +99097,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-40",
       "Artículo 40. Asociaciones pesqueras de carácter comerci"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "mejoraran": [
@@ -100741,6 +100819,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-125",
       "Artículo 125. Plan de Actuación para la Formación y la "
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "mediatica": [
@@ -100947,6 +101031,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-58",
       "Artículo 58. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de actuación en la prevención de "
     ]
   ],
   "medallistas": [
@@ -102499,6 +102589,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-29",
+      "Artículo 29. Extinción."
     ]
   ],
   "mecanizacion": [
@@ -105891,6 +105987,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-37",
       "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-ter",
+      "Artículo 129 ter. Cooperativas de vivienda en cesión de"
     ]
   ],
   "metilico": [
@@ -108615,6 +108717,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-84",
       "Artículo 84. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-88",
+      "Artículo 88. Derecho de oposición de los acreedores."
     ]
   ],
   "meros": [
@@ -109025,6 +109133,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-37",
       "Artículo 37. De la creación."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title5",
+      "art-33",
+      "Artículo 33. Registro."
     ]
   ],
   "menoscabara": [
@@ -110065,6 +110179,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-42",
       "Artículo 42. Trabajos con empleo de maquinaria."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones sobre los campamentos de tur"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "metodologico": [
@@ -111549,6 +111693,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-42",
       "Artículo 42. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-76",
+      "Artículo 76. Objetivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas de apoyo."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "mencionando": [
@@ -111743,6 +111911,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-27",
       "Artículo 27. Información para la venta en primera trans"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-38",
+      "Artículo 38. Adopción de medidas por parte de la Admini"
     ]
   ],
   "mejorarla": [
@@ -115309,6 +115483,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-35",
       "Artículo 35. Medidas específicas en el ámbito educativo"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "medible": [
@@ -115513,6 +115693,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-35",
       "Artículo 35. Registro de asociaciones y organizaciones "
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso de las restantes zonas de protección."
     ]
   ],
   "merecedores": [
@@ -116869,6 +117055,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-48",
       "Artículo 48. Funciones del Consejo Valenciano de Transp"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligación de colaborar."
     ]
   ],
   "mereciere": [
@@ -118357,6 +118549,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Instalaciones de tratamiento previo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42-bis",
+      "Artículo 42 bis. Viviendas de uso turístico."
     ]
   ],
   "mejoramiento": [
@@ -118737,6 +118935,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-116",
       "Artículo 116. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-123",
+      "Artículo 123. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-124",
+      "Artículo 124. Objeto y ámbito."
     ]
   ],
   "mezcladas": [
@@ -119002,6 +119218,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2005-8460",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
@@ -119927,6 +120149,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-35",
       "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "mejorandolas": [
@@ -120165,6 +120393,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "medina": [
@@ -121623,6 +121857,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-16",
+      "Artículo 16. Deber de comunicación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento, control y evaluación de la me"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title3",
+      "art-19",
+      "Artículo 19. Potestad sancionadora."
     ]
   ],
   "mecanicamente": [
@@ -121775,6 +122033,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-18",
       "Artículo 18. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "metanfetaminas": [
@@ -124037,6 +124301,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "meteoritos": [
@@ -125325,6 +125595,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "megafonia": [
@@ -125459,6 +125735,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-41",
       "Artículo 41. Actuaciones en la vía pública."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "menoscabos": [
@@ -127851,6 +128133,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-49",
       "Artículo 49. Zonas acústicamente saturadas (ZAS)."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-50",
+      "Artículo 50. Contenido del Plan Riojano de Drogodepende"
     ]
   ],
   "mediadas": [
@@ -128035,6 +128323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "mendaz": [
@@ -130445,6 +130739,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "mentariamente": [
@@ -130849,6 +131149,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
     ]
   ],
   "memorable": [
@@ -131891,6 +132197,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "mediavilla": [
@@ -132043,6 +132355,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-57",
       "Artículo 57. Asistencia sanitaria."
+    ]
+  ],
+  "menjador": [
+    [
+      "BOE-A-2001-22048",
+      "title4",
+      "art-7",
+      "Artículo 7. Servicios y centros cuya titularidad se tra"
     ]
   ]
 };

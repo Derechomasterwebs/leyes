@@ -3221,6 +3221,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-27",
       "Artículo 27. Coordinación y cooperación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-33",
+      "Artículo 33. Información pública y de las Administracio"
     ]
   ],
   "duplicidad": [
@@ -13727,6 +13733,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Garantía de los bienes duraderos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligaciones básicas frente a los consumid"
     ]
   ],
   "dudar": [
@@ -15941,6 +15953,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-104",
       "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "dura": [
@@ -17395,6 +17413,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-21",
       "Artículo 21. Otras estadísticas."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-16",
+      "Artículo 16. Actuaciones en las carreteras."
     ]
   ],
   "duros": [

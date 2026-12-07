@@ -8299,6 +8299,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "nombrara": [
@@ -28785,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
     ]
   ],
   "noventa": [
@@ -46517,6 +46529,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
     ]
   ],
   "notablemente": [
@@ -48997,6 +49015,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. De los criterios generales."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "nominados": [
@@ -54419,6 +54443,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-15",
       "Artículo 15. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-17",
+      "Artículo 17. Aportaciones de los socios."
     ]
   ],
   "noniesdecies": [
@@ -61075,6 +61105,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
     ]
   ],
   "normalizadoras": [
@@ -61107,6 +61143,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-21",
+      "Artículo 21. Inserción social y programas específicos."
     ]
   ],
   "normalizarla": [
@@ -63459,6 +63501,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-76",
       "Artículo 76. Notificación de reacciones adversas y debe"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-bis",
+      "Artículo 25 bis. Comprobación administrativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-15",
+      "Artículo 15. Inscripción."
     ]
   ],
   "notificarla": [
@@ -65247,6 +65307,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-24",
       "Artículo 24. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
     ]
   ],
   "notificante": [
@@ -66507,6 +66573,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-24",
       "Artículo 24. Subrogación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-27",
+      "Artículo 27. Sucesión de órganos y organismos."
     ]
   ],
   "notoriedad": [
@@ -66851,6 +66923,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "nobiliarios": [
@@ -68589,6 +68667,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-38",
       "Artículo 38. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-82",
+      "Artículo 82. Cambio de domicilio."
     ]
   ],
   "notificase": [
@@ -69155,6 +69239,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "novedosos": [
@@ -69629,6 +69725,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-39",
+      "Artículo 39. Actividades prohibidas a los niños y adole"
     ]
   ],
   "nociva": [
@@ -70383,6 +70485,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-39",
       "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-44",
+      "Artículo 44. Protección ante el consumo."
     ]
   ],
   "novedad": [
@@ -70739,6 +70847,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-53",
+      "Artículo 53. Notificación y comunicación al Ministerio "
     ]
   ],
   "novedosas": [
@@ -71189,6 +71303,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-24",
       "Artículo 24. Definición de centros de asistencia e inte"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "notificarselo": [
@@ -71707,6 +71827,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "novatorios": [
@@ -72931,6 +73057,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitación en la publicidad exterior e int"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "novedosa": [
@@ -73395,6 +73533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-38",
       "Artículo 38. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-66",
+      "Artículo 66. Actuaciones concurrentes."
     ]
   ],
   "notificadora": [
@@ -73537,6 +73681,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-60",
       "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "no2": [
@@ -73723,6 +73879,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "novillas": [
@@ -73791,6 +73959,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-50",
       "Artículo 50. Requisitos."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "nodriza": [
@@ -76471,6 +76645,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-89",
       "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "noain": [
@@ -76545,6 +76725,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "nonaspe": [
@@ -77065,6 +77251,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-131",
       "Artículo 131. Planes de infraestructuras y servicios."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "nogales": [
@@ -77391,6 +77583,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "normasdeproteccionambiental": [
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ]
+  ],
+  "nocido": [
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ]
 };

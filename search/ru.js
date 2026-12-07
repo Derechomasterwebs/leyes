@@ -3363,6 +3363,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-56",
+      "Artículo 56. Funciones de los miembros."
     ]
   ],
   "rubrica": [
@@ -7801,6 +7807,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios de la actividad de los centros."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
     ]
   ],
   "ruinosas": [
@@ -15355,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "rutina": [
@@ -15723,6 +15753,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "rutinaria": [
@@ -16727,6 +16763,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "ruesca": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

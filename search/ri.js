@@ -16693,6 +16693,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-9",
       "Artículo 9. Verificación y control."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-36",
+      "Artículo 36. Propuestas de modificación de normas o de "
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-137",
+      "Artículo 137. Fomento del cooperativismo."
     ]
   ],
   "ritmos": [
@@ -18539,6 +18551,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. De las cooperativas de consumidores y usuar"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades cooperativas y formas jurídicas a"
     ]
   ],
   "rina": [
@@ -19959,6 +19977,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-21",
       "Artículo 21. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-15",
+      "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
     ]
   ],
   "rindio": [
@@ -24611,6 +24635,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "riells": [
@@ -25685,6 +25715,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ]
+  ],
+  "ribota": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -5989,6 +5989,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-42",
       "Artículo 42. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-55",
+      "Artículo 55. Actuaciones públicas."
     ]
   ],
   "libremente": [
@@ -22053,6 +22059,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "liderazgo": [
@@ -31411,6 +31423,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-203",
       "Artículo 203. Ocupación directa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-109",
+      "Artículo 109. Cuestiones contenciosas."
     ]
   ],
   "licenciados": [
@@ -32115,6 +32133,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-127",
+      "Artículo 127. Composición y régimen de funcionamiento."
     ]
   ],
   "limiten": [
@@ -33541,6 +33565,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-91",
       "Artículo 91. Liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación."
     ]
   ],
   "liquidables": [
@@ -34511,6 +34541,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-133",
       "Artículo 133. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
     ]
   ],
   "limitativo": [
@@ -36947,6 +36983,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "liquidar": [
@@ -48505,6 +48547,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-42",
       "Artículo 42. Elección."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title7",
+      "art-81",
+      "Artículo 81. Naturaleza y denominación."
     ]
   ],
   "licitacion": [
@@ -55435,6 +55483,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. De las atribuciones del Consejo de Gobiern"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-126",
+      "Artículo 126. Competencias."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-128",
+      "Artículo 128. Ámbito federativo."
     ]
   ],
   "licitadoras": [
@@ -57259,6 +57319,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "liberatorios": [
@@ -68013,6 +68079,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Deber de cumplimiento de los requerimientos"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas turísticas protegidas."
     ]
   ],
   "liquidatorios": [
@@ -68509,6 +68581,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-27",
       "Artículo 27. De la asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-22",
+      "Artículo 22. Cese."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-64",
+      "Artículo 64. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "litigar": [
@@ -68783,6 +68873,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-81",
       "Artículo 81. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-49",
+      "Artículo 49. Enajenación de bienes y derechos a título "
     ]
   ],
   "litispendencia": [
@@ -74945,6 +75041,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-37",
+      "Artículo 37. De la promoción de un medio ambiente natur"
     ]
   ],
   "limpio": [
@@ -79979,6 +80081,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-81",
       "Artículo 81. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-49",
+      "Artículo 49. Enajenación de bienes y derechos a título "
     ]
   ],
   "librador": [
@@ -82457,6 +82565,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Revocación de la autorización."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-14",
+      "Artículo 14. Disolución y liquidación."
     ]
   ],
   "libren": [
@@ -89521,6 +89635,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del sistema de servicio"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "licenciatario": [
@@ -91473,6 +91593,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
     ]
   ],
   "liberase": [
@@ -93121,6 +93247,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
     ]
   ],
   "listadas": [
@@ -94717,6 +94849,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de incompatibilidades."
     ]
   ],
   "liquidando": [
@@ -101213,6 +101351,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "lietor": [
@@ -101351,6 +101495,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-39",
       "Artículo 39. Inspección y reconocimiento en puertos ext"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "lindl": [
@@ -103079,6 +103229,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "lidon": [
@@ -103127,6 +103307,38 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lismi": [
+    [
+      "BOE-A-2001-22048",
+      "title7",
+      "art-12",
+      "Artículo 12. Potestades específicas que se reservan el "
+    ]
+  ],
+  "lituenigo": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "litago": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "litados": [
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ]
 };

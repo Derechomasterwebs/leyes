@@ -9785,6 +9785,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-24",
       "Artículo 24. Requisitos para la obtención de la licenci"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición."
     ]
   ],
   "quinientos": [
@@ -10489,6 +10495,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-52",
       "Artículo 52. Sanciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-19",
+      "Artículo 19. Distribución de los servicios bibliotecari"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
     ]
   ],
   "quorum": [
@@ -15837,6 +15855,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-37",
       "Artículo 37. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Propuesta de candidatos y elección del Dipu"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de cese."
     ]
   ],
   "queja": [
@@ -18619,6 +18649,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-27",
       "Artículo 27. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-39",
+      "Artículo 39. Convocatoria, quórum y votación."
     ]
   ],
   "quieran": [
@@ -19801,6 +19837,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-48",
       "Artículo 48. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-19",
+      "Artículo 19. Autorizaciones de las Empresas de Juego."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-52",
+      "Artículo 52. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "quedase": [
@@ -20271,6 +20325,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-43",
       "Artículo 43. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-62",
+      "Artículo 62. Aportaciones obligatorias al capital socia"
     ]
   ],
   "quedado": [
@@ -25379,6 +25451,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "querella": [
@@ -27137,6 +27215,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-80",
       "Artículo 80. Promoción interna vertical."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-50",
+      "Artículo 50. Enajenación de bienes inmuebles y derechos"
     ]
   ],
   "quorums": [
@@ -29715,6 +29799,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-93",
       "Artículo 93. Funciones de los Liquidadores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-93",
+      "Artículo 93. Causas de disolución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-95",
+      "Artículo 95. La reactivación de la cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-98",
+      "Artículo 98. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-102",
+      "Artículo 102. Suspensión de pagos y quiebra."
     ]
   ],
   "quieres": [
@@ -30441,6 +30549,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-145",
       "Artículo 145. Sanciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias del régimen sancionador."
     ]
   ],
   "quincena": [
@@ -31273,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "quirurgicas": [
@@ -32269,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "quisiere": [
@@ -32605,6 +32731,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas sobre los terrenos integrantes de l"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-51",
+      "Artículo 51. Enajenación de bienes muebles."
     ]
   ],
   "quita": [
@@ -33693,6 +33825,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Libre elección."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "quemador": [
@@ -35703,6 +35841,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-75",
       "Artículo 75. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-47",
+      "Artículo 47. Reelección, renovación y vacantes."
     ]
   ],
   "queso": [
@@ -37679,6 +37835,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-44",
       "Artículo 44. Derecho de voto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-41",
+      "Artículo 41. Derecho de voto."
     ]
   ],
   "quijote": [

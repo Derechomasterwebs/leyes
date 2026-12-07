@@ -10093,6 +10093,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen sancionador en materia de costas."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-95",
+      "Artículo 95. Criterios de proporcionalidad."
     ]
   ],
   "atender": [
@@ -38851,6 +38857,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias del régimen sancionador."
     ]
   ],
   "atenuando": [
@@ -40115,6 +40127,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-92",
       "Artículo 92. Funciones del Gerente del Servicio Riojano"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-68",
+      "Artículo 68. Competencias de la Consejería a la que cor"
     ]
   ],
   "atmosferas": [
@@ -42739,6 +42757,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "atraviesen": [
@@ -45935,6 +45959,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-59",
+      "Artículo 59. Declaración de bienes y actividades de int"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas de apoyo."
     ]
   ],
   "atraer": [
@@ -46705,6 +46741,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitación en la publicidad exterior e int"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-45",
+      "Artículo 45. Limitaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "atenuacion": [
@@ -47825,6 +47879,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-34",
       "Artículo 34. Consumo y comercio."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
     ]
   ],
   "atendiendose": [
@@ -49379,6 +49439,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "atuneros": [
@@ -51407,6 +51473,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-42",
       "Artículo 42. Formas de participación juvenil."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "atracar": [
@@ -52403,6 +52475,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-38",
+      "Artículo 38. Libertad de pactos, competencia y capacida"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-26",
+      "Artículo 26. Determinación de los excedentes."
     ]
   ],
   "atentados": [
@@ -54941,6 +55025,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Mapa de cargas y niveles críticos de Galic"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
     ]
   ],
   "atomos": [
@@ -55291,6 +55387,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-34",
       "Artículo 34. Autorización provisional de las entidades "
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-31",
+      "Artículo 31. Principios de Funcionamiento de la Adminis"
     ]
   ],
   "atc5": [
@@ -55355,6 +55457,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de las directrices sectoriales d"
     ]
   ],
   "atropello": [
@@ -55873,6 +55981,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-50",
       "Artículo 50. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "atravesase": [
@@ -55985,6 +56105,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title1",
+      "art-1",
+      "Artículo 1. Carácter demanial."
     ]
   ],
   "atada": [
@@ -57841,6 +57967,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "atracadero": [
@@ -58033,6 +58165,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas para garantizar el ejercicio de los"
     ]
   ],
   "atpc": [

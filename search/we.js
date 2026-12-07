@@ -1185,6 +1185,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad de los resultados sintéticos y "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "western": [

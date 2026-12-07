@@ -6645,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-8",
       "Artículo 8. Presidente del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
     ]
   ],
   "elaborando": [
@@ -18091,6 +18097,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de emergencia interior o de autopro"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-51",
+      "Artículo 51. Agencias de viaje."
     ]
   ],
   "eliminar": [
@@ -28903,6 +28915,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-23",
+      "Artículo 23. Baja obligatoria."
     ]
   ],
   "elegiran": [
@@ -38851,6 +38869,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-90",
       "Artículo 90. Disolución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-95",
+      "Artículo 95. La reactivación de la cooperativa."
     ]
   ],
   "eluda": [
@@ -39217,6 +39241,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "elabora": [
@@ -45261,6 +45297,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-22",
       "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-24",
+      "Artículo 24. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "elevaran": [
@@ -47837,6 +47891,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-34",
       "Artículo 34. Constitución y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-39",
+      "Artículo 39. Constitución."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-51",
+      "Artículo 51. Presidente, Vicepresidente y Secretario."
     ]
   ],
   "electivos": [
@@ -51361,6 +51427,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de la salud ante la exposición d"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de la salud ante la exposición d"
     ]
   ],
   "eludan": [
@@ -54299,6 +54371,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-129",
       "Artículo 129. Procedimiento y aprobación del Programa."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de incompatibilidades."
     ]
   ],
   "electas": [
@@ -55137,6 +55215,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de incompatibilidades."
     ]
   ],
   "eliminatorias": [
@@ -58729,6 +58813,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-17",
       "Artículo 17. Accesibilidad."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "elegibilidad": [
@@ -62375,6 +62465,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-130",
       "Artículo 130. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión Nacional de Acceso, Evaluación y "
     ]
   ],
   "electrificado": [
@@ -63085,6 +63181,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Espacios sin humo de tabaco."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación de los documentos públicos."
     ]
   ],
   "elor": [
@@ -64983,6 +65085,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "elaboradores": [
@@ -69229,6 +69337,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-61",
       "Artículo 61. Obligaciones de los propietarios y poseedo"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidades de los titulares de docu"
     ]
   ],
   "eludirlo": [
@@ -69929,6 +70043,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-122",
       "Artículo 122. Duración de los contratos de explotación "
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-19",
+      "Artículo 19. De la relación del Diputado del Común con "
     ]
   ],
   "elevador": [

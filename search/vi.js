@@ -25829,6 +25829,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-55",
       "Artículo 55. Del Director."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
     ]
   ],
   "virtuales": [
@@ -44699,6 +44705,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la libertad ideológica."
     ]
   ],
   "vinieran": [
@@ -47475,6 +47487,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-44",
       "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "viene": [
@@ -55633,6 +55651,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-35",
       "Artículo 35. Deberes de los menores."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones."
     ]
   ],
   "vitalicias": [
@@ -62395,6 +62419,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Toma de posesión."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-23",
+      "Artículo 23. Planes sectoriales y planes territoriales "
     ]
   ],
   "visitas": [
@@ -66133,6 +66163,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-36",
+      "Artículo 36. Prevención ambiental."
     ]
   ],
   "viajes": [
@@ -72529,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "vidrio": [
@@ -83905,6 +83953,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-30",
       "Artículo 30. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-39",
+      "Artículo 39. Actividades prohibidas a los niños y adole"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "virus": [
@@ -89543,6 +89603,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "victimizacion": [
@@ -90929,6 +90995,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "viera": [
@@ -91335,6 +91407,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-90",
       "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-76",
+      "Artículo 76. Procedimiento."
     ]
   ],
   "vitalicios": [
@@ -98919,6 +98997,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-22",
       "Artículo 22. Provisión de los órganos de dirección de l"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vivero": [
@@ -102079,6 +102163,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
     ]
   ],
   "visor": [
@@ -102867,6 +102957,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-53",
       "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title3",
+      "art-16",
+      "Artículo 16. La planificación urbanística de los centro"
     ]
   ],
   "vigesimocuarta": [
@@ -103929,6 +104031,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Garantías de los derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-34",
+      "Artículo 34. Concepto."
     ]
   ],
   "violento": [
@@ -109831,6 +109939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos de la integración."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-58",
+      "Artículo 58. La promoción turística."
     ]
   ],
   "viceconsejeria": [
@@ -110283,6 +110397,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-60",
+      "Artículo 60. Recurso de alzada."
     ]
   ],
   "visceras": [
@@ -115351,6 +115471,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "villafranca": [
@@ -116757,6 +116883,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-12",
       "Artículo 12. Servicio Social Integral y Especializado e"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-27",
+      "Artículo 27. Garantías de la competición."
     ]
   ],
   "violando": [
@@ -120687,6 +120819,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición y funcionamiento del Consejo Re"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-38",
+      "Artículo 38. El Viceconsejero."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-40",
+      "Artículo 40. El Director general."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-66",
+      "Artículo 66. Reclamaciones previas."
     ]
   ],
   "viroides": [
@@ -120947,6 +121097,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los padres."
     ]
   ],
   "vivieren": [
@@ -121959,6 +122115,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-35",
+      "Artículo 35. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-45",
+      "Artículo 45. Núcleos, ciudades, clubes o villas vacacio"
     ]
   ],
   "virica": [
@@ -125765,6 +125945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "vilamajor": [
@@ -127523,6 +127709,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10-ter",
       "Artículo 10 ter. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras atribuciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-37",
+      "Artículo 37. Órganos Directivos Centrales."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-45",
+      "Artículo 45. Creación, modificación o supresión."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48",
+      "Artículo 48. Delegación."
     ]
   ],
   "vividas": [
@@ -127831,6 +128041,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Superficie de exposición y venta al públic"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "visarlos": [
@@ -128157,6 +128373,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-60",
+      "Artículo 60. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-61",
+      "Artículo 61. Fin de la vía administrativa."
     ]
   ],
   "viajera": [
@@ -128487,6 +128715,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "visitarse": [
@@ -129309,6 +129543,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "villadoz": [
@@ -129394,6 +129634,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
   "vilella": [
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villalengua": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "villafeliche": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "viluena": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

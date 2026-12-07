@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones: clasificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-83",
+      "Artículo 83. Obligaciones de restitución, reparación e "
     ]
   ],
   "iran": [
@@ -4659,6 +4665,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Informes de fiscalización."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "irregularidades": [
@@ -8361,6 +8373,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-87",
       "Artículo 87. Prescripción de las infracciones y caducid"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "irroguen": [
@@ -9687,6 +9705,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen económico, patrimonial y documenta"
     ]
   ],
   "irrogarian": [
@@ -10561,6 +10585,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación. Exclusiones."
     ]
   ],
   "irrogados": [
@@ -11533,6 +11563,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-13",
       "Artículo 13. Excepciones a la exigencia del consentimie"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "irrecuperable": [
@@ -12885,6 +12921,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-74",
       "Artículo 74. Aplicación de excedentes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-75",
+      "Artículo 75. Fondo de reserva obligatorio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de formación y promoción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "iris": [
@@ -13079,6 +13145,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-44",
       "Artículo 44. Utilización adecuada de los recursos y las"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios rectores de la actividad de jue"
     ]
   ],
   "irrepartibles": [
@@ -13165,6 +13237,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-13",
       "Artículo 13. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "irreemplazable": [
@@ -13599,6 +13677,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "irrespetuoso": [

@@ -5539,6 +5539,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18",
       "Artículo 18. Reducción de las tasas y los plazos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-89",
+      "Artículo 89. Infracciones muy graves en materia deporti"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
     ]
   ],
   "oficinas": [
@@ -13839,6 +13851,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Concepto."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "ofrecerse": [
@@ -14519,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
     ]
   ],
   "ofertadas": [
@@ -15807,6 +15837,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-17",
       "Artículo 17. Modificación parcial de la Ley 11/1998, de"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title4",
+      "art-26",
+      "Artículo 26. Dotación y cualificación del personal."
     ]
   ],
   "ofertar": [
@@ -17871,6 +17907,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -20777,6 +20819,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-164",
       "Artículo 164. Procedimiento de aprobación de los Proyec"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-ter",
+      "Artículo 25 ter. Modificación de datos y condiciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-quater",
+      "Artículo 25 quater. Cese de actividad."
     ]
   ],
   "ofrecera": [
@@ -22413,6 +22467,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-18",
       "Artículo 18. Constancia de la reducción de precios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
     ]
   ],
   "ofreceran": [
@@ -25401,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-49",
+      "Artículo 49. Enajenación de bienes y derechos a título "
     ]
   ],
   "ofendida": [
@@ -28329,6 +28401,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-49",
       "Artículo 49. Advertencias obligatorias."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25",
+      "Artículo 25. Inicio de la actividad turística."
     ]
   ],
   "ofreciese": [
@@ -29247,6 +29325,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -29707,6 +29803,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-52",
       "Artículo 52. De la atención especializada."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-11",
+      "Artículo 11. Actividad deportiva para todos."
     ]
   ],
   "ofrecerles": [
@@ -29949,6 +30057,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones de los Servicios Sociales de bas"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación."
     ]
   ],
   "ofenda": [

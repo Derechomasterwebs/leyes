@@ -6585,6 +6585,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-11",
       "Artículo 11. De los derechos del cargo."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto personal del Diputado del Común."
     ]
   ],
   "fluvial": [

@@ -4853,6 +4853,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-70",
       "Artículo 70. Adquisición preferente."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-36",
+      "Artículo 36. Adquisición preferente."
     ]
   ],
   "erupciones": [
@@ -6545,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-83",
       "Artículo 83. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-87",
+      "Artículo 87. Derecho de separación del socio."
     ]
   ],
   "erasmus": [
@@ -9941,6 +9953,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
     ]
   ],
   "erosionables": [

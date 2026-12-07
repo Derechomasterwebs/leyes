@@ -34327,6 +34327,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-27",
+      "Artículo 27. Sobre la autorización y acreditación de ce"
     ]
   ],
   "empleado": [
@@ -43753,6 +43759,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-53",
       "Artículo 53. Programas de actuación especializada."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "embriaguez": [
@@ -56613,6 +56631,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-53",
       "Artículo 53. Prescripción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-28",
+      "Artículo 28. Normas de disciplina social."
     ]
   ],
   "emiten": [
@@ -57059,6 +57083,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "embargables": [
@@ -63905,6 +63935,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-44",
+      "Artículo 44. Medidas preventivas."
     ]
   ],
   "empotrados": [
@@ -64903,6 +64939,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-15",
       "Artículo 15. Finalidad de la actividad de los centros."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-67",
+      "Artículo 67. Características de los centros de protecci"
     ]
   ],
   "emprestitos": [
@@ -71415,6 +71457,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-147",
       "Artículo 147. Acuerdo de delegación y controles autonóm"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección a la clientela."
     ]
   ],
   "emanada": [
@@ -71597,6 +71645,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title9",
+      "art-15",
+      "Artículo 15. Normativa reguladora."
     ]
   ],
   "emitiera": [
@@ -73065,6 +73119,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "emblema": [
@@ -79843,6 +79903,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento del consentimiento por sustitu"
     ]
   ],
   "emplazando": [
@@ -82361,6 +82427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-24",
       "Artículo 24. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "embarazos": [
@@ -84201,6 +84273,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Otorgamiento del consentimiento por sustit"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento del consentimiento por sustitu"
     ]
   ],
   "empatica": [
@@ -87377,6 +87455,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de ampliación de la zona de s"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "embalados": [
@@ -89353,6 +89437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Prohibición de los graffitis y pintadas en"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes Generales Municipales."
     ]
   ],
   "embellecido": [
@@ -90049,6 +90139,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "embar": [
@@ -91343,6 +91439,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-51",
       "Artículo 51. Normas generales de procedimiento para la "
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-35",
+      "Artículo 35. Informe de los instrumentos de planeamient"
     ]
   ],
   "emues": [
@@ -93071,6 +93173,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-61",
+      "Artículo 61. El desarrollo turístico."
     ]
   ],
   "empriu": [
@@ -94087,6 +94195,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ]
+  ],
+  "embid": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

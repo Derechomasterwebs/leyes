@@ -32863,6 +32863,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-141",
       "Artículo 141. Medios traspasados en general."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-ter",
+      "Artículo 129 ter. Cooperativas de vivienda en cesión de"
     ]
   ],
   "transcurrido": [
@@ -56703,6 +56709,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-37",
       "Artículo 37. Solicitud del informe comercial."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-21",
+      "Artículo 21. Titularidad, dirección y gestión de las ár"
     ]
   ],
   "transcurridos": [
@@ -74101,6 +74113,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-88",
       "Artículo 88. Procedimiento de la escisión."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidades de los titulares de docum"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-11",
+      "Artículo 11. Privatización de Entidades Públicas."
     ]
   ],
   "trasladen": [
@@ -74613,6 +74637,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-ter",
+      "Artículo 25 ter. Modificación de datos y condiciones."
     ]
   ],
   "tradicion": [
@@ -83215,6 +83245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-16",
+      "Artículo 16. Organización y eficacia."
     ]
   ],
   "tramitaran": [
@@ -87431,6 +87467,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-58",
+      "Artículo 58. Actas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-42",
+      "Artículo 42. Acta de la Asamblea General."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-78",
+      "Artículo 78. Documentación social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
     ]
   ],
   "transmitan": [
@@ -92851,6 +92917,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-89",
       "Artículo 89. Transformación de cooperativas en otro tip"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-12",
+      "Artículo 12. Informe para la integración, transformació"
     ]
   ],
   "transformaciones": [
@@ -94199,6 +94289,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
     ]
   ],
   "trienal": [
@@ -99315,6 +99417,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "transfiera": [
@@ -99929,6 +100043,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-35",
       "Artículo 35. Recursos humanos del Sistema Público de Sa"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-73",
+      "Artículo 73. Régimen de personal."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-99",
+      "Artículo 99. Adjudicación del haber social."
     ]
   ],
   "tradicional": [
@@ -102269,6 +102395,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-8",
+      "Artículo 8. Conservación de la urbanización."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-67",
+      "Artículo 67. Régimen financiero."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de las administraciones insula"
+    ],
+    [
+      "BOE-A-2001-14415",
+      "title1",
+      "art-6",
+      "Artículo 6. Régimen económico-financiero."
     ]
   ],
   "transitorias": [
@@ -120859,6 +121009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-49",
       "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-130",
+      "Artículo 130. Cooperativas de segundo grado."
     ]
   ],
   "transformarlo": [
@@ -121619,6 +121775,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-46",
       "Artículo 46. Traslado de derechos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-25-ter",
+      "Artículo 25 ter. Modificación de datos y condiciones."
     ]
   ],
   "trayectorias": [
@@ -126263,6 +126425,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-47",
       "Artículo 47. Tramitación y aprobación."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "trazado": [
@@ -127683,6 +127851,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "traspasa": [
@@ -127805,6 +127979,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title4",
+      "art-7",
+      "Artículo 7. Servicios y centros cuya titularidad se tra"
     ]
   ],
   "transmitente": [
@@ -129597,6 +129777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-66",
+      "Artículo 66. Transmisión de las aportaciones."
     ]
   ],
   "tributacion": [
@@ -134533,6 +134719,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
     ]
   ],
   "tratantes": [
@@ -134957,6 +135149,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-19",
       "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-24",
+      "Artículo 24. Adscripción y transferencia de titularidad"
     ]
   ],
   "trofeos": [
@@ -143091,6 +143289,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Expedientes en tramitación."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title12",
+      "art-20",
+      "Artículo 20. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title13",
+      "art-21",
+      "Artículo 21. Bienes, derechos y obligaciones que se tra"
     ]
   ],
   "traspasado": [
@@ -143309,6 +143519,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Decretos de traspasos."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title12",
+      "art-20",
+      "Artículo 20. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-10",
+      "Artículo 10. Traspaso de funciones entre Administracion"
     ]
   ],
   "tributaran": [
@@ -153235,6 +153457,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-76",
       "Artículo 76. Responsabilidad penal."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración del Princ"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-34",
+      "Artículo 34. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-35",
+      "Artículo 35. Informe de los instrumentos de planeamient"
     ]
   ],
   "trienio": [
@@ -155527,6 +155767,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-91",
       "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro de atención de llamadas de urgencia."
     ]
   ],
   "traigan": [
@@ -160701,6 +160947,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-145",
       "Artículo 145. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-101",
+      "Artículo 101. Criterios de determinación de sanciones."
     ]
   ],
   "transforman": [
@@ -161017,6 +161269,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "trimestrales": [
@@ -162903,6 +163161,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-149",
       "Artículo 149. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
     ]
   ],
   "transpuesto": [
@@ -164567,6 +164831,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Rehabilitación de la condición de personal"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
     ]
   ],
   "transdisciplinar": [
@@ -167807,6 +168077,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal de los centros."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-18",
+      "Artículo 18. Propiedad y custodia."
     ]
   ],
   "transcritas": [
@@ -168299,6 +168575,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-86",
       "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-13",
+      "Artículo 13. La prevención desde el medio sanitario."
     ]
   ],
   "trb": [
@@ -170385,6 +170667,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de carretera."
     ]
   ],
   "tranquilo": [
@@ -171277,6 +171571,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
     ]
   ],
   "tranvias": [
@@ -172043,6 +172349,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "transcurren": [
@@ -176573,6 +176885,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-16",
+      "Artículo 16. Actuaciones en las carreteras."
     ]
   ],
   "trenes": [
@@ -177453,6 +177771,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Clases de carreteras según sus característi"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "transportan": [
@@ -184345,6 +184669,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "transmitirla": [
@@ -184515,6 +184845,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-27",
       "Artículo 27. Transmisión «mortis causa»."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a ser oído."
     ]
   ],
   "traducciones": [
@@ -191869,6 +192205,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-2",
+      "Artículo 2. Competenciasy funciones que se transfieren "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-9",
+      "Artículo 9. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title12",
+      "art-20",
+      "Artículo 20. Medios personales adscritos a los servicio"
     ]
   ],
   "transformara": [
@@ -195921,6 +196275,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-67",
       "Artículo 67. Cesión de carreteras a los Concejos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-65",
+      "Artículo 65. Utilización de las carreteras en tramos ur"
     ]
   ],
   "tractor": [
@@ -199097,6 +199481,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-145",
       "Artículo 145. Sanciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias del régimen sancionador."
     ]
   ],
   "trla": [
@@ -203611,6 +204001,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-87",
       "Artículo 87. Modalidades de escisión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
     ]
   ],
   "trituradores": [
@@ -203701,6 +204097,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-119",
       "Artículo 119. Obligación de explotación del dominio pri"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-85",
+      "Artículo 85. La Administración Institucional."
     ]
   ],
   "triculacion": [
@@ -204105,6 +204507,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribución competencial."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-24",
+      "Artículo 24. Adscripción y transferencia de titularidad"
     ]
   ],
   "transijan": [
@@ -207693,6 +208101,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Entrega de bienes y documentación, y subro"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
     ]
   ],
   "translucidas": [
@@ -208461,6 +208875,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-39",
       "Artículo 39. Escisión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "trativa": [
@@ -210371,6 +210791,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "trasportes": [
@@ -211693,6 +212119,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-40",
       "Artículo 40. Deportes autóctonos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "trinchera": [
@@ -213709,6 +214141,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-74",
       "Artículo 74. Aplicación de excedentes."
+    ]
+  ],
+  "transeunts": [
+    [
+      "BOE-A-2001-22048",
+      "title4",
+      "art-7",
+      "Artículo 7. Servicios y centros cuya titularidad se tra"
+    ]
+  ],
+  "trisqueles": [
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-39",
+      "Artículo 39. Casas de aldea."
+    ]
+  ],
+  "trasmoz": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

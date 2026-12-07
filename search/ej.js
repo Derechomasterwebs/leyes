@@ -11783,6 +11783,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "ejecuta": [
@@ -26453,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Órganos administrativos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los padres."
     ]
   ],
   "ejecutarse": [
@@ -41927,6 +41939,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-15",
       "Artículo 15. Asamblea constituyente."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-10",
+      "Artículo 10. Proceso de constitución."
     ]
   ],
   "ejercitada": [
@@ -42613,6 +42631,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ejerciten": [
@@ -43479,6 +43503,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al libre y pleno desarrollo de la "
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-30",
+      "Artículo 30. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-25",
+      "Artículo 25. Inspección del juego y de las apuestas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-89",
+      "Artículo 89. Fusión especial."
     ]
   ],
   "ejercerlo": [
@@ -44763,6 +44805,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Conservación y defensa."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "ejemplaridad": [
@@ -46955,6 +47003,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "ejercitasen": [
@@ -50501,6 +50555,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-31",
       "Artículo 31. Agencia de Salud Pública y Medio Ambiente "
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "ejecutor": [
@@ -51251,6 +51311,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-147",
       "Artículo 147. Personas trabajadoras de la sociedad coop"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "ejecutoras": [
@@ -54203,6 +54269,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14560",
+      "title1",
+      "art-4",
+      "Artículo 4. Fin de la vía administrativa."
     ]
   ],
   "ejeme": [

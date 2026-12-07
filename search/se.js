@@ -6993,6 +6993,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones tras el ingreso."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de los Concejos."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title3",
+      "art-23",
+      "Artículo 23. Infracciones leves."
     ]
   ],
   "sector": [
@@ -33501,6 +33513,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-20",
       "Artículo 20. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento, control y evaluación de la me"
     ]
   ],
   "sexies": [
@@ -60545,6 +60563,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-49",
       "Artículo 49. Horario mínimo."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-21",
+      "Artículo 21. Requisitos y efectos de la pertenencia al "
     ]
   ],
   "semestral": [
@@ -65569,6 +65593,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "seriamente": [
@@ -65835,6 +65865,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-42",
+      "Artículo 42. Prensa y medios audiovisuales."
     ]
   ],
   "senalen": [
@@ -87109,6 +87145,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-83",
       "Artículo 83. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-81",
+      "Artículo 81. Modificación de Estatutos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-87",
+      "Artículo 87. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "separase": [
@@ -89155,6 +89209,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "senalizada": [
@@ -98829,6 +98901,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-55",
       "Artículo 55. De la atención a la dependencia."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-34",
+      "Artículo 34. Tratamiento y rehabilitación."
     ]
   ],
   "sensorial": [
@@ -101475,6 +101553,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "serian": [
@@ -104051,6 +104135,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-99",
       "Artículo 99. Causas de denuncia o extinción del conveni"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-10",
+      "Artículo 10. Vías de servicio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y ámbito."
     ]
   ],
   "segregada": [
@@ -108001,6 +108097,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-34",
       "Artículo 34. Constitución y funcionamiento de la Asambl"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-18",
+      "Artículo 18. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-39",
+      "Artículo 39. Constitución."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-54",
+      "Artículo 54. Secreto profesional."
     ]
   ],
   "senalamiento": [
@@ -110683,6 +110797,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-164",
       "Artículo 164. Procedimiento de aprobación de los Proyec"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-76",
+      "Artículo 76. Propuesta de acogimiento y adopción."
     ]
   ],
   "seleccionara": [
@@ -113631,6 +113751,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Centros de gestión unificada."
     ]
   ],
   "seleccionadas": [
@@ -115743,6 +115869,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnizaciones por daños físicos o psíquic"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a ser bien tratado."
     ]
   ],
   "servirles": [
@@ -124173,6 +124305,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitud de autorización de establecimien"
     ]
   ],
   "seminaristas": [
@@ -129411,6 +129549,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Permanencia en el cargo de Senador."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title2",
+      "art-11",
+      "Artículo 11. Incompatibilidades."
     ]
   ],
   "severidad": [
@@ -130625,6 +130769,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-87",
       "Artículo 87. Modalidades de escisión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-90",
+      "Artículo 90. Escisión."
     ]
   ],
   "senorios": [
@@ -131405,6 +131555,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Actividades profesionales."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-26",
+      "Artículo 26. De la denominación y elementos distintivos"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-64",
+      "Artículo 64. Inscripciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves en materia deportiva."
     ]
   ],
   "sectorialmente": [
@@ -135027,6 +135195,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Planificación y gestión de los controles."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración deportiva"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-28",
+      "Artículo 28. Selecciones de Navarra."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-51",
+      "Artículo 51. Tutela."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves en materia deportiva."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "serofobia": [
@@ -136525,6 +136735,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-16",
+      "Artículo 16. Objetivos de las directrices sectoriales d"
     ]
   ],
   "sepa": [
@@ -141493,6 +141709,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "serias": [
@@ -145695,6 +145917,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-33",
       "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "sencillos": [
@@ -146069,6 +146297,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-33",
       "Artículo 33. Derecho a la información sobre la calidad "
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-39",
+      "Artículo 39. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
     ]
   ],
   "sensato": [
@@ -149853,6 +150093,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-60",
       "Artículo 60. Adquisición de suelo litoral."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "sepi": [
@@ -151777,6 +152023,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-12",
+      "Artículo 12. Nombramiento."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title3",
+      "art-42",
+      "Artículo 42. Selección de personal. Nombramiento de ase"
     ]
   ],
   "sebc": [
@@ -153437,6 +153695,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-60",
+      "Artículo 60. Limitaciones a la circulación."
     ]
   ],
   "semirremolque": [
@@ -153801,6 +154083,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "seve": [
@@ -155825,6 +156113,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23925",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23929",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "semaforico": [
@@ -156795,6 +157107,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-32",
       "Artículo 32. Autorizaciones para transportes especiales"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "senaladamente": [
@@ -157405,6 +157723,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-186",
       "Artículo 186. Situación de los fondos de los entes públ"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-26",
+      "Artículo 26. Estudio de planeamiento."
     ]
   ],
   "secuenciacion": [
@@ -157519,6 +157843,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "seriales": [
@@ -159409,6 +159745,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación y reclamaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
     ]
   ],
   "secaderos": [
@@ -160233,6 +160575,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-20",
       "Artículo 20. Juventud y Medio Ambiente."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-27",
+      "Artículo 27. Requisitos de los establecimientos turísti"
     ]
   ],
   "seguiria": [
@@ -165509,6 +165857,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición de servicios de bibliotecas."
     ]
   ],
   "serial": [
@@ -167001,6 +167355,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Tipos de regímenes de internamiento."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-80",
+      "Artículo 80. De la ejecución de las medidas judiciales."
     ]
   ],
   "sec": [
@@ -167783,6 +168143,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto General."
     ]
   ],
   "setiembre": [
@@ -171449,6 +171815,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-67",
       "Artículo 67. Adquisición de acciones, participaciones y"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "segu": [
@@ -172109,6 +172481,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-46",
       "Artículo 46. Organización y conservación de la document"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidades de los titulares de docum"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación de los documentos públicos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-27",
+      "Artículo 27. El Archivo Nacional de Cataluña."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-28",
+      "Artículo 28. Los archivos centrales administrativos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de los archivos comarcales."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-32",
+      "Artículo 32. Los archivos municipales."
     ]
   ],
   "senalarla": [
@@ -174233,6 +174647,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "sensacionalismo": [
@@ -175089,6 +175509,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-51",
       "Artículo 51. Programas de tratamiento y modelos de inte"
+    ]
+  ],
+  "senorial": [
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ]
+  ],
+  "sediles": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

@@ -33653,6 +33653,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Áreas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-16",
+      "Artículo 16. Loterías."
     ]
   ],
   "organizan": [
@@ -34543,6 +34549,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-51",
+      "Artículo 51. Agencias de viaje."
     ]
   ],
   "ordenando": [
@@ -44745,6 +44757,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-25",
       "Artículo 25. Pasos de peces."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-21",
+      "Artículo 21. Sanciones administrativas."
     ]
   ],
   "organiza": [
@@ -47951,6 +47969,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "organizaran": [
@@ -55609,6 +55633,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Documentación."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title4",
+      "art-48",
+      "Artículo 48. Presentación de los informes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la libertad de expresión."
     ]
   ],
   "oral": [
@@ -63663,6 +63699,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-75",
+      "Artículo 75. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "originalidad": [
@@ -65327,6 +65375,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-49",
       "Artículo 49. Estructuras operativas."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-47",
+      "Artículo 47. Niveles de atención."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-76",
+      "Artículo 76. Procedimiento."
     ]
   ],
   "ornamentacion": [
@@ -66953,6 +67013,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-45",
       "Artículo 45. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-79",
+      "Artículo 79. De la prevención y reinserción."
     ]
   ],
   "ortopedias": [
@@ -67491,6 +67557,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-142",
       "Artículo 142. Deberes legales de uso, conservación y re"
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-8",
+      "Artículo 8. Obras de reforma y renovación."
     ]
   ],
   "ornamental": [
@@ -67667,6 +67739,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-72",
       "Artículo 72. Controles fitosanitarios."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ortesis": [
@@ -70445,6 +70523,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema específico de acceso."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-43",
+      "Artículo 43. Duración de las promociones."
     ]
   ],
   "originadas": [
@@ -74157,6 +74241,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-60",
+      "Artículo 60. Limitaciones a la circulación."
     ]
   ],
   "organizadoras": [
@@ -78293,6 +78383,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-34",
       "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "ordeno": [
@@ -84283,6 +84379,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "orga": [
@@ -86895,6 +86997,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Contenido."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-sexies",
+      "Artículo 10 sexies. Limitaciones a las recomendaciones "
     ]
   ],
   "origenes": [
@@ -92203,6 +92311,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-9",
+      "Artículo 9. Promotor."
     ]
   ],
   "ordenarlo": [
@@ -93723,6 +93837,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-45",
       "Artículo 45. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
     ]
   ],
   "ordenandolo": [
@@ -95894,6 +96014,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
   "orcajo": [
     [
       "BOE-A-2002-17492",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "orera": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

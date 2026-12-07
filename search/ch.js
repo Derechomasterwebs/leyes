@@ -3527,6 +3527,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-22",
       "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-35",
+      "Artículo 35. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
     ]
   ],
   "chirivel": [
@@ -5431,6 +5443,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "chatelier": [
@@ -5658,6 +5676,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
   "chia": [
     [
       "BOE-A-2002-11910",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "chodes": [
+    [
+      "BOE-A-2001-21720",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

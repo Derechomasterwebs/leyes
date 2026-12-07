@@ -8129,6 +8129,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
     ]
   ],
   "buscador": [
@@ -11403,6 +11409,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Asistencia Sanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-48",
+      "Artículo 48. Atención primaria."
     ]
   ],
   "buscando": [
@@ -13336,6 +13354,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
     ],
     [
       "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23925",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23928",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23929",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -15951,6 +15999,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitación en la publicidad exterior e int"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "bubalus": [
@@ -17365,6 +17425,38 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-87-bis",
       "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ]
+  ],
+  "bureta": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bulbuente": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "buste": [
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bubierca": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

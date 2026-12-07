@@ -3139,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Dispositivos de acogida temporal."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "localizada": [
@@ -6883,6 +6889,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-34",
+      "Artículo 34. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "lotes": [
@@ -8921,6 +8939,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-39",
       "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "logicos": [
@@ -13823,6 +13847,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-9",
       "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
     ]
   ],
   "localizadas": [
@@ -15277,6 +15307,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-42",
       "Artículo 42. Áreas logísticas."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación del establecim"
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "logren": [
@@ -15447,6 +15501,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. La acción voluntaria y las actividades de i"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-11",
+      "Artículo 11. Actividad deportiva para todos."
     ]
   ],
   "loterias": [
@@ -16121,6 +16181,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-20",
       "Artículo 20. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-16",
+      "Artículo 16. Loterías."
     ]
   ],
   "logopedas": [
@@ -16411,6 +16489,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-21722",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-21722",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "log": [
@@ -17877,6 +17991,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-96",
       "Artículo 96. Lugar de comisión de la infracción."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-58",
+      "Artículo 58. Publicidad y carteles."
     ]
   ],
   "lograre": [
@@ -18265,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-50",
+      "Artículo 50. Funcionamiento."
     ]
   ],
   "longitudinal": [
@@ -19701,6 +19827,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-7",
       "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-50",
+      "Artículo 50. Órganos Centrales."
     ]
   ],
   "longitud": [
@@ -20701,6 +20833,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Estatus durante una suspensión de lice"
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
     ]
   ],
   "lograse": [
@@ -21257,6 +21395,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-51",
+      "Artículo 51. Órganos Periféricos."
     ]
   ],
   "losas": [
@@ -23253,6 +23397,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-63",
       "Artículo 63. Formas de gestión de puertos y dársenas de"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title4",
+      "art-35",
+      "Artículo 35. Publicidad activa y transparencia."
     ]
   ],
   "logo": [
@@ -26149,6 +26299,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-25",
       "Artículo 25. Salas de bingo."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-16",
+      "Artículo 16. Loterías."
     ]
   ],
   "locuciones": [
@@ -26461,6 +26617,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro de atención de llamadas de urgencia."
     ]
   ],
   "logias": [
@@ -26925,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "logopedia": [
@@ -27101,6 +27269,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-23924",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-21722",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "lorenzo": [
@@ -27965,6 +28145,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-90",
       "Artículo 90. Disolución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-94",
+      "Artículo 94. Eficacia de las causas de disolución."
     ]
   ],
   "loe": [

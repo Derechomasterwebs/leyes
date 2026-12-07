@@ -18939,6 +18939,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
     ]
   ],
   "hospitalaria": [
@@ -19963,6 +19969,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-25",
       "Artículo 25. Recursos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
     ]
   ],
   "homogeneas": [
@@ -22309,6 +22321,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición de coordinación."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas de apoyo."
     ]
   ],
   "hoteles": [
@@ -23109,6 +23127,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-137",
       "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-33",
+      "Artículo 33. Categorías."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-38",
+      "Artículo 38. Hoteles rurales."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-13",
+      "Artículo 13. Áreas de servicio de las carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-14",
+      "Artículo 14. Zonas de servicio."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las Corporaciones Locales e"
     ]
   ],
   "hostales": [
@@ -31347,6 +31413,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "homologada": [
@@ -31879,6 +31951,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
     ]
   ],
   "horticolas": [
@@ -33943,6 +34027,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-30",
+      "Artículo 30. Empresas de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
     ]
   ],
   "homologables": [
@@ -40753,6 +40849,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-37",
       "Artículo 37. Funciones de la Consejería competente en m"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los juegos y material de jueg"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-17",
+      "Artículo 17. Seguimiento, control y evaluación de la me"
     ]
   ],
   "homologarse": [
@@ -41741,6 +41855,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title2",
+      "art-14",
+      "Artículo 14. Régimen de los ex Presidentes."
     ]
   ],
   "honorifico": [
@@ -42103,6 +42223,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Retribuciones de los miembros de los órgan"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title2",
+      "art-9",
+      "Artículo 9. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-127",
+      "Artículo 127. Composición y régimen de funcionamiento."
     ]
   ],
   "horquillas": [
@@ -44485,6 +44617,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-39",
       "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-12956",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación. Exclusiones."
     ]
   ],
   "homogeneizados": [
@@ -45173,6 +45317,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Reservas en los sistemas de comunicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "hostilidad": [
@@ -49985,6 +50141,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "holandes": [
@@ -50772,6 +50934,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2002-7203",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-15558",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -14823,6 +14823,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-38",
       "Artículo 38. Acta de la Asamblea."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-42",
+      "Artículo 42. Acta de la Asamblea General."
     ]
   ],
   "lenguaje": [
@@ -17991,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "legitimados": [
@@ -29715,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-242",
       "Artículo 242. Suspensión y revisión de licencias ilegal"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
     ]
   ],
   "lenguas": [
@@ -32403,6 +32421,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "legitimos": [
@@ -36327,6 +36351,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen administrativo, financiero y conta"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-78",
+      "Artículo 78. Documentación social."
     ]
   ],
   "lege": [
@@ -38885,6 +38915,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Protección."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "legumbres": [
@@ -45699,6 +45735,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-5",
+      "Artículo 5. Tutela y principios inspiradores."
     ]
   ],
   "lesionen": [
@@ -46289,6 +46331,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-39",
       "Artículo 39. Impugnación de los acuerdos de la Asamblea"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-44",
+      "Artículo 44. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "legitime": [
@@ -48107,6 +48167,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-37",
       "Artículo 37. Beneficios y otras actuaciones en favor de"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-13",
+      "Artículo 13. Actividad deportiva escolar."
     ]
   ],
   "lesionan": [
@@ -49205,6 +49271,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-38",
       "Artículo 38. Derecho a la realización de pactos de conv"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones sobre los campamentos de tur"
     ]
   ],
   "leerse": [
@@ -49261,6 +49333,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-10",
       "Artículo 10. Cumplimiento de las condiciones de etiquet"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Departamento de Cultura."
     ]
   ],
   "leida": [
@@ -50203,6 +50281,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-63",
       "Artículo 63. Iniciación."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-68",
+      "Artículo 68. Actas de inspección."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-24",
+      "Artículo 24. Potestad de inspección y control."
     ]
   ],
   "legatarios": [
@@ -55007,6 +55097,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
     ]
   ],
   "legitiman": [
@@ -58293,6 +58413,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-71",
       "Artículo 71. Controles documentales y de identidad."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "lenguajes": [
@@ -59019,6 +59145,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "lecciones": [
@@ -59525,6 +59657,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "leidos": [
@@ -61409,6 +61547,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-241",
       "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-69",
+      "Artículo 69. Legalización, demolición de actuaciones no"
     ]
   ],
   "legalizables": [
@@ -62273,6 +62417,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-27",
       "Artículo 27. Régimen sancionador en materia de costas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-17",
+      "Artículo 17. Funciones del Registro."
     ]
   ],
   "lejona": [
@@ -63191,6 +63341,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de investigación e inspección."
     ]
   ],
   "lema": [
@@ -64987,6 +65143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-30",
       "Artículo 30. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-11",
+      "Artículo 11. Recuperación posesoria."
     ]
   ],
   "legionaria": [

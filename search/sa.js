@@ -33033,6 +33033,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-76",
       "Artículo 76. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10",
+      "Artículo 10. Deontología profesional."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-70",
+      "Artículo 70. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title6",
+      "art-77",
+      "Artículo 77. Responsabilidad."
     ]
   ],
   "satisfaga": [
@@ -40341,6 +40359,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección y colaboración."
     ]
   ],
   "sancionaran": [
@@ -43863,6 +43887,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-75",
       "Artículo 75. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -49179,6 +49209,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-43",
+      "Artículo 43. Duración de las promociones."
     ]
   ],
   "satisfagan": [
@@ -52901,6 +52937,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-30",
       "Artículo 30. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-10",
+      "Artículo 10. Salones de Juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-11",
+      "Artículo 11. Salones recreativos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-17",
+      "Artículo 17. Del ejercicio empresarial de actividades r"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title3",
+      "art-22",
+      "Artículo 22. Empresas titulares de Salones."
     ]
   ],
   "sabia": [
@@ -61053,6 +61143,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-43",
       "Artículo 43. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-15",
+      "Artículo 15. Infracciones sancionables."
     ]
   ],
   "salvado": [
@@ -61511,6 +61607,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-53",
+      "Artículo 53. Retribuciones."
     ]
   ],
   "saneen": [
@@ -66055,6 +66169,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
     ]
   ],
   "santidad": [
@@ -66635,6 +66761,120 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del servicio."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del servicio."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias locales."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligación de colaboración de los ciudadano"
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title1",
+      "art-6",
+      "Artículo 6. Obligación de promoción del Principado de A"
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title2",
+      "art-7",
+      "Artículo 7. Servicios de extinción de incendios y salva"
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title2",
+      "art-18",
+      "Artículo 18. El Consejo del Fuego del Principado de Ast"
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-31",
+      "Artículo 31. Hecho imponible."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-33",
+      "Artículo 33. Base imponible."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-34",
+      "Artículo 34. Cuota y base de reparto."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-35",
+      "Artículo 35. Devengo y pago."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-36",
+      "Artículo 36. Hecho imponible."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-38",
+      "Artículo 38. Base imponible."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-39",
+      "Artículo 39. Cuota y base de reparto."
+    ],
+    [
+      "BOE-A-2001-22768",
+      "title3",
+      "art-40",
+      "Artículo 40. Devengo y pago."
     ]
   ],
   "sacas": [
@@ -67795,6 +68035,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-21",
       "Artículo 21. Venta de saldos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "sacarse": [
@@ -69297,6 +69543,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title5",
+      "art-39",
+      "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-19",
+      "Artículo 19. Cuantía de las sanciones."
     ]
   ],
   "sanos": [
@@ -70449,6 +70707,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-48",
       "Artículo 48. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-6",
+      "Artículo 6. Atribuciones de las Administraciones Públic"
     ]
   ],
   "satisfacen": [
@@ -74125,6 +74389,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23925",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23928",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23929",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -76087,6 +76381,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-137",
       "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las Corporaciones Locales e"
     ]
   ],
   "saturados": [
@@ -76435,6 +76735,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. El Director."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración del Princ"
     ]
   ],
   "sancionatorio": [
@@ -81621,6 +81927,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "salda": [
@@ -83561,6 +83873,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "sada": [
@@ -83989,6 +84307,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "sariegos": [
@@ -86347,6 +86677,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "santed": [
@@ -86411,6 +86747,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-57",
       "Artículo 57. Asistencia sanitaria."
+    ]
+  ],
+  "savinan": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

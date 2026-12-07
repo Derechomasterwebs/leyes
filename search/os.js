@@ -8245,6 +8245,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "ostensibles": [
@@ -8277,6 +8289,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-20",
       "Artículo 20. De la calidad de los servicios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "oscuro": [
@@ -8771,6 +8789,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-55",
       "Artículo 55. Causas de inelegibilidad y de incompatibil"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "oscilar": [
@@ -9227,6 +9251,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-27",
       "Artículo 27. Deber de información."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
     ]
   ],
   "oscile": [

@@ -4071,6 +4071,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-17",
+      "Artículo 17. Concepto y régimen jurídico."
     ]
   ],
   "kilotonelada": [

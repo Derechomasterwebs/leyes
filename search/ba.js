@@ -5051,6 +5051,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-16",
+      "Artículo 16. Actuaciones en las carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-41",
+      "Artículo 41. Dirección e inspección de las obras de car"
     ]
   ],
   "bancarios": [
@@ -23753,6 +23765,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Acceso de menores a locales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "bancaria": [
@@ -25251,6 +25275,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-70",
       "Artículo 70. Cooperativas de crédito."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "barras": [
@@ -25787,6 +25817,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
     ]
   ],
   "barcelona": [
@@ -30215,6 +30251,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director o Directora del Servicio Meteor"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-65",
+      "Artículo 65. Regularización de balances y actualización"
     ]
   ],
   "bancarias": [
@@ -37589,6 +37631,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-33",
       "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-34",
+      "Artículo 34. Especialización."
     ]
   ],
   "bachiller": [
@@ -41121,6 +41169,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Formación y educación ambiental."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-31",
+      "Artículo 31. De la promoción de la adecuada utilización"
     ]
   ],
   "barrio": [
@@ -41495,6 +41549,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-41",
       "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-36",
+      "Artículo 36. El derecho a disfrutar de entornos saludab"
     ]
   ],
   "balear": [
@@ -44011,6 +44071,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-35",
       "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-53",
+      "Artículo 53. Empresas de turismo activo."
     ]
   ],
   "baile": [
@@ -44301,6 +44367,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-31",
       "Artículo 31. Acceso de menores a locales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-40",
+      "Artículo 40. Establecimientos y espectáculos."
     ]
   ],
   "bajos": [
@@ -44783,6 +44867,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-15",
+      "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-18",
+      "Artículo 18. Planes Generales Municipales."
     ]
   ],
   "bateas": [
@@ -56789,6 +56885,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "banderines": [
@@ -61115,6 +61217,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "barometros": [
@@ -61858,6 +61966,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
   "barboles": [
     [
       "BOE-A-2002-1222",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bardallur": [
+    [
+      "BOE-A-2001-21720",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

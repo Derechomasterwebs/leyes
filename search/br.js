@@ -7021,6 +7021,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-5",
       "Artículo 5. Zonificación."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonificación."
     ]
   ],
   "brechas": [

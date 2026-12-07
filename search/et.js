@@ -9973,6 +9973,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-15",
       "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-20",
+      "Artículo 20. Acceso a los fondos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
     ]
   ],
   "etilico": [
@@ -10883,6 +10895,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios generales de protección del med"
     ]
   ],
   "etias": [
@@ -13061,6 +13079,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-36",
+      "Artículo 36. Establecimientos dedicados exclusivamente "
     ]
   ],
   "etanol": [
@@ -14137,6 +14161,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información."
     ]
   ],
   "etnicos": [
@@ -17159,6 +17189,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Documentación e inventario del patrimonio c"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "etaria": [

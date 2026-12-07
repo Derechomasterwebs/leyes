@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2001-14560 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2001-14560"] = {
+  "idBoe": "BOE-A-2001-14560",
+  "titulo": "Ley 6/2001, de 29 de junio, de adecuación de la normativa de la Comunidad Autónoma de Galicia a la Ley 4/1999, de 13 de enero, de modificación de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20010629",
+  "fechaPublicacion": "20010726",
+  "fechaVigencia": "20010713",
+  "fechaActualizacionBoe": "20251218T190524Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ga/l/2001/06/29/6",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Plazo máximo de duración de los procedimientos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Silencio administrativo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Competencia para la revisión de actos administrativos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Fin de la vía administrativa.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Responsabilidad patrimonial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Reclamación previa a la vía judicial civil.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-14560/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

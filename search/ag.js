@@ -11157,6 +11157,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Equipos de personas mediadoras."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-69",
+      "Artículo 69. Naturaleza."
     ]
   ],
   "agroalimentaria": [
@@ -26853,6 +26859,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
     ]
   ],
   "agravamiento": [
@@ -28641,6 +28653,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-54",
       "Artículo 54. Desplazamientos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a ser bien tratado."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-49",
+      "Artículo 49. De la detección de las situaciones de ries"
     ]
   ],
   "agregadas": [
@@ -29749,6 +29773,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-14",
       "Artículo 14. Agilización de plazos en el sistema de act"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Centros de gestión unificada."
     ]
   ],
   "agrupa": [
@@ -30273,6 +30303,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-21722",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-6",
+      "Artículo 6. Operaciones con terceros."
     ]
   ],
   "agenda": [
@@ -32577,6 +32625,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "agraria": [
@@ -34265,6 +34319,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Clases de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto."
     ]
   ],
   "agricultores": [
@@ -35471,6 +35531,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-95",
       "Artículo 95. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-100",
+      "Artículo 100. Balance final."
     ]
   ],
   "agresor": [
@@ -44741,6 +44807,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-66",
       "Artículo 66. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-126",
+      "Artículo 126. Competencias."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-65",
+      "Artículo 65. Régimen de impugnación de actos."
     ]
   ],
   "agruparan": [
@@ -45063,6 +45141,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-75",
+      "Artículo 75. De la adopción internacional."
     ]
   ],
   "agraven": [
@@ -45627,6 +45711,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-47",
       "Artículo 47. Delimitación de la reincidencia."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "agotar": [
@@ -47549,6 +47645,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
     ]
   ],
   "agrupada": [
@@ -47977,6 +48079,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-130",
+      "Artículo 130. Cooperativas de segundo grado."
     ]
   ],
   "agraviada": [
@@ -52709,6 +52817,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-100",
       "Artículo 100. Clasificación económica de los ingresos."
+    ],
+    [
+      "BOE-A-2001-18798",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "age": [
@@ -62353,6 +62467,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Oferta de premios o regalos mediante sorte"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-56",
+      "Artículo 56. Oferta de premios o regalos mediante sorte"
     ]
   ],
   "aglutinadora": [
@@ -64486,6 +64606,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
   "aguaviva": [
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "agon": [
+    [
+      "BOE-A-2001-22769",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

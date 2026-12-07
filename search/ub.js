@@ -4431,6 +4431,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
     ]
   ],
   "ubicaciones": [
@@ -6759,6 +6765,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de local."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-45",
+      "Artículo 45. Núcleos, ciudades, clubes o villas vacacio"
     ]
   ],
   "ubicada": [
@@ -8121,6 +8133,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-48",
       "Artículo 48. Autorización de actividad."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los archivos comarcales."
     ]
   ],
   "ubicado": [
@@ -9331,6 +9349,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-79",
       "Artículo 79. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-50",
+      "Artículo 50. Órganos Centrales."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-51",
+      "Artículo 51. Órganos Periféricos."
     ]
   ],
   "ubicar": [
@@ -10277,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones acústicas."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
     ]
   ],
   "ubicuidad": [

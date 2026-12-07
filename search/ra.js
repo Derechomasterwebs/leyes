@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Cruce de vías pecuarias por infraestructur"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-50",
+      "Artículo 50. Órganos Centrales."
     ]
   ],
   "razon": [
@@ -10301,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Función docente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "ratificara": [
@@ -14285,6 +14297,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos de los escritos de queja."
     ]
   ],
   "racionalizacion": [
@@ -20503,6 +20521,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-102",
       "Artículo 102. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-28",
+      "Artículo 28. Estatutos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-108",
+      "Artículo 108. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-62",
+      "Artículo 62. Nombramiento y cese."
     ]
   ],
   "ratificar": [
@@ -21369,6 +21411,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería responsable e"
     ]
   ],
   "rastrojeras": [
@@ -28539,6 +28587,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "radiofonica": [
@@ -32199,6 +32259,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "raiz": [
@@ -34647,6 +34713,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-125",
+      "Artículo 125. Objeto y normas aplicables."
     ]
   ],
   "radiologicas": [
@@ -39293,6 +39365,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-33",
       "Artículo 33. Consejeros elegidos por el sector de los e"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-47",
+      "Artículo 47. Principios de actuación."
     ]
   ],
   "racionalidad": [
@@ -42390,6 +42468,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-13272",
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
@@ -46687,6 +46801,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-41",
       "Artículo 41. Interventores de cuentas."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-48",
+      "Artículo 48. Cese."
     ]
   ],
   "razone": [
@@ -50161,6 +50281,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "rastreo": [
@@ -50501,6 +50633,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones generales de las empresas dist"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "railes": [
@@ -52359,6 +52497,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-21",
       "Artículo 21. Deberes de los presentadores y directores "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicidad, promoción y patrocinio."
     ]
   ],
   "radicalizacion": [
@@ -52595,6 +52739,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-239-bis",
       "Artículo 239 bis."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-39",
+      "Artículo 39. Comunicación a los interesados."
     ]
   ],
   "raspaduras": [
@@ -56861,6 +57011,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Infraestructuras de telecomunicaciones en "
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "ralentizaran": [
@@ -57133,6 +57295,84 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-8",
+      "Artículo 8. Ordenación de los emplazamientos."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligación de presentar el Plan Territorial"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-11",
+      "Artículo 11. Comisión de Redes de Radiocomunicación."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-12",
+      "Artículo 12. Aprobación del Plan Territorial de Desplie"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-13",
+      "Artículo 13. Actualización y modificación del Plan Terr"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "radioaficionado": [
@@ -60153,6 +60393,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-47",
+      "Artículo 47. Clases de establecimientos."
     ]
   ],
   "racion": [
@@ -60281,6 +60527,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "radioinmunoensayo": [
@@ -64411,6 +64663,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-63",
       "Artículo 63. Tasas en materia de televisión terrenal di"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "radiotelevisivo": [
@@ -65173,6 +65431,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-27",
       "Artículo 27. Censo de entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "radiantes": [
@@ -65196,6 +65460,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2010-1397",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-17845",
       "title2",
       "art-7",
       "Artículo 7. Conservación y revisión."
@@ -67033,6 +67309,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "raton": [
@@ -67313,6 +67595,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "radiancia": [
@@ -67321,6 +67609,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-20",
+      "Artículo 20. Graduación de las sanciones."
     ]
   ],
   "radiation": [

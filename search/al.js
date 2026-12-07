@@ -52863,6 +52863,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-57",
+      "Artículo 57. Régimen económico, patrimonial y documenta"
     ]
   ],
   "alternativamente": [
@@ -56699,6 +56705,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-83",
       "Artículo 83. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-49",
+      "Artículo 49. Ventas con obsequio."
     ]
   ],
   "alzado": [
@@ -61943,6 +61955,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-4",
+      "Artículo 4. Dominio público."
     ]
   ],
   "alojados": [
@@ -64833,6 +64851,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-78",
       "Artículo 78. De las cooperativas de iniciativa social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
     ]
   ],
   "aleatorias": [
@@ -67349,6 +67373,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "alcoholicas": [
@@ -82067,6 +82097,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-72",
       "Artículo 72. Aldeas de turismo rural."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-39",
+      "Artículo 39. Casas de aldea."
     ]
   ],
   "alumbrado": [
@@ -84345,6 +84387,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-16",
+      "Artículo 16. Atribuciones."
     ]
   ],
   "altamente": [
@@ -84863,6 +84911,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-50",
+      "Artículo 50. Órganos Centrales."
     ]
   ],
   "alquilen": [
@@ -89449,6 +89509,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "almagro": [
@@ -90085,6 +90151,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-22",
       "Artículo 22. Sujetos obligados."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
     ]
   ],
   "aludidas": [
@@ -92197,6 +92269,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-41",
+      "Artículo 41. Albergues turísticos."
     ]
   ],
   "aljibes": [
@@ -93513,6 +93591,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "alquitranes": [
@@ -95923,6 +96013,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-26",
       "Artículo 26. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen estacional y horario de usos del al"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de intervención de la Administraci"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-24",
+      "Artículo 24. Potestad de inspección y control."
     ]
   ],
   "alquitran": [
@@ -95973,6 +96105,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Investigación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "alcaloides": [
@@ -100377,6 +100521,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-54",
       "Artículo 54. Control de sustancias prohibidas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-15",
+      "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
     ]
   ],
   "alineamiento": [
@@ -106459,6 +106609,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "alimenten": [
@@ -107377,6 +107533,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27. Contenido del documento específico de Cons"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del documento formulario."
     ]
   ],
   "aleatoriamente": [
@@ -109279,6 +109441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-1",
+      "Artículo 1. Concepto."
     ]
   ],
   "alzadamente": [
@@ -111803,6 +111971,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Instalaciones acogidas al ámbito de aplica"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
     ]
   ],
   "alcoholemia": [
@@ -116035,6 +116209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alzira": [
@@ -118633,6 +118813,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-110",
       "Artículo 110. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-50",
+      "Artículo 50. Enajenación de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-54",
+      "Artículo 54. Permuta de bienes y derechos."
     ]
   ],
   "alertar": [
@@ -120379,6 +120571,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "alamo": [
@@ -123413,6 +123611,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alumbro": [
@@ -123923,6 +124127,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "algarrobo": [
@@ -124139,6 +124349,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-181",
       "Artículo 181."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alternas": [
@@ -124441,6 +124657,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
     ]
   ],
   "alcubierre": [
@@ -124607,6 +124829,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "aldeanueva": [
@@ -125373,6 +125601,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-39",
+      "Artículo 39. Restricciones para el acceso de menores a "
     ]
   ],
   "almohadillas": [
@@ -126287,6 +126521,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido del documento formulario."
     ]
   ],
   "albaricoques": [
@@ -127607,6 +127847,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ],
   "alcocer": [
@@ -129041,6 +129293,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-105",
       "Artículo 105. Disposición sobre los bienes de los patri"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-12",
+      "Artículo 12. Inalienabilidad, inembargabilidad e impres"
     ]
   ],
   "alcoho": [
@@ -130725,6 +130983,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-28",
       "Artículo 28. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-8",
+      "Artículo 8. Características de la información previa al"
     ]
   ],
   "aljucen": [
@@ -130998,6 +131262,60 @@ window.BOE_SEARCH_SHARDS["al"] = {
   "albentosa": [
     [
       "BOE-A-2002-1223",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "albeta": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alpartir": [
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alcoholdependencias": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ]
+  ],
+  "alcoholdependencia": [
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
+    ]
+  ],
+  "alarba": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "alconchel": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

@@ -14279,6 +14279,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-34",
       "Artículo 34. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-22",
+      "Artículo 22. Promoción de la actividad deportiva de alt"
     ]
   ],
   "evidencia": [
@@ -21857,6 +21863,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-46",
       "Artículo 46. Renta garantizada de ciudadanía, ayudas ec"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
     ]
   ],
   "evacuados": [
@@ -28247,6 +28259,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. De la Adjuntía especial de igualdad en"
     ]
   ],
   "evasivas": [
@@ -31867,6 +31885,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación a adjuntar a la solicitud de"
     ]
   ],
   "evaluadoras": [
@@ -32895,6 +32919,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-39",
       "Artículo 39. Formas de prestación de los servicios port"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-75",
+      "Artículo 75. De la adopción internacional."
     ]
   ],
   "eventualidad": [
@@ -33355,6 +33385,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-35",
+      "Artículo 35. Informe de los instrumentos de planeamient"
     ]
   ],
   "evaluativa": [
@@ -35757,6 +35793,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a ser oído."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "evolucionen": [
@@ -36305,6 +36359,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
     ]
   ],
   "evaporaciones": [
@@ -36383,6 +36443,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-88",
       "Artículo 88. Funciones de la Inspección Turística."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title8",
+      "art-13",
+      "Artículo 13. De la potestad reglamentaria normativa del"
     ]
   ],
   "evacuarlos": [

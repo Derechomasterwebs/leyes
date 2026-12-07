@@ -11515,6 +11515,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-130",
       "Artículo 130. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-63",
+      "Artículo 63. Consejo de Dirección."
     ]
   ],
   "geograficos": [
@@ -24935,6 +24941,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "generalista": [
@@ -25839,6 +25851,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones que se atribuyen a los Consejos I"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title7",
+      "art-11",
+      "Artículo 11. Potestades genéricas que se reservan el Go"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones genéricas."
     ]
   ],
   "gestionado": [
@@ -30673,6 +30697,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. Innovación tecnológica y servicios público"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "generalizado": [
@@ -33223,6 +33253,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-49",
+      "Artículo 49. Funciones."
     ]
   ],
   "geotermicos": [
@@ -53633,6 +53669,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "generaria": [
@@ -61021,6 +61063,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Estudios de carreteras."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-28",
+      "Artículo 28. Anteproyecto."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-30",
+      "Artículo 30. Proyecto de trazado."
     ]
   ],
   "gestionarlos": [
@@ -61299,6 +61353,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-43",
+      "Artículo 43. El Delegado territorial."
     ]
   ],
   "generalist": [
@@ -62741,6 +62801,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title13",
       "art-143",
       "Artículo 143. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "generalizaran": [
@@ -63763,6 +63829,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-29",
+      "Artículo 29. Proyecto de construcción."
     ]
   ],
   "geotermica": [
@@ -66351,6 +66423,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "generalidades": [
@@ -69651,6 +69729,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
     ]
   ],
   "geomorfologia": [
@@ -73175,6 +73259,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-33",
+      "Artículo 33. Gestión de los archivos comarcales."
     ]
   ],
   "gec": [

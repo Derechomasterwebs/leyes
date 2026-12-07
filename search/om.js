@@ -3177,6 +3177,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "omitido": [
@@ -4853,6 +4859,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-18-quater",
       "Artículo 18 quater. Registro de Comunicaciones de los S"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-76",
+      "Artículo 76. Procedimiento."
     ]
   ],
   "omfn": [

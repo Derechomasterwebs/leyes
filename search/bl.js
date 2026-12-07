@@ -2675,6 +2675,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-22",
       "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-36",
+      "Artículo 36. Clasificación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-122",
+      "Artículo 122. Auditoría de cuentas."
     ]
   ],
   "bloqueada": [
@@ -6693,6 +6705,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "blaine": [

@@ -4351,6 +4351,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-26",
       "Artículo 26. De las infracciones."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
     ]
   ],
   "vulnerables": [
@@ -9294,6 +9300,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-14",
+      "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."

@@ -60705,6 +60705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-167",
       "Artículo 167. Relaciones entre el urbanizador y los pro"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "pagas": [
@@ -64611,6 +64617,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Calidad del suministro eléctrico."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "paliativos": [
@@ -86757,6 +86769,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-10",
+      "Artículo 10. Vías de servicio."
     ]
   ],
   "participa": [
@@ -104155,6 +104173,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-70",
       "Artículo 70. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-32",
+      "Artículo 32. Prescripción."
     ]
   ],
   "paraiso": [
@@ -111145,6 +111169,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "paralimpico": [
@@ -119491,6 +119521,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Personas que padecen trastornos psíquicos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "parada": [
@@ -122733,6 +122775,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Guarda y régimen de visitas de los menores."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de iniciación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "pasiva": [
@@ -123383,6 +123443,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-35",
       "Artículo 35. Medios de contención."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección a la clientela."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-24",
+      "Artículo 24. Información sobre actividad y gestión."
     ]
   ],
   "paternidad": [
@@ -127957,6 +128035,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-39",
       "Artículo 39. Juego patológico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-47",
+      "Artículo 47. Juego patológico y otros productos adictiv"
     ]
   ],
   "participasen": [
@@ -130825,6 +130909,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Sensibilización."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "padecer": [
@@ -131699,6 +131789,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-165",
       "Artículo 165. Tramitación paralela del planeamiento urb"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para obtener y conservar la auto"
     ]
   ],
   "parque": [
@@ -134119,6 +134215,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-17",
       "Artículo 17. Planes de seguridad."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
     ]
   ],
   "paciente": [
@@ -143375,6 +143477,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
     ]
   ],
   "pagara": [
@@ -144419,6 +144527,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-16",
+      "Artículo 16. Actuaciones en las carreteras."
     ]
   ],
   "palomillas": [
@@ -153029,6 +153143,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Jurado de Defensa de la Compe"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "paneles": [
@@ -156041,6 +156173,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-126",
       "Artículo 126. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-23",
+      "Artículo 23. Formación de los padres."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
     ]
   ],
   "paut": [
@@ -165043,6 +165187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-47",
+      "Artículo 47. Conservación del dominio público viario."
     ]
   ],
   "parece": [
@@ -165678,6 +165828,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
     ],
     [
       "BOE-A-2003-1917",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23925",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23926",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23927",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23928",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-23929",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
@@ -167187,6 +167367,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-8",
+      "Artículo 8. Casinos de Juego."
     ]
   ],
   "pano": [
@@ -169311,6 +169497,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-52",
       "Artículo 52. Forma de coordinación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-30",
+      "Artículo 30. Proyecto de trazado."
     ]
   ],
   "participare": [
@@ -173523,6 +173715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "patrocinadas": [
@@ -173635,6 +173833,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "partos": [
@@ -174539,6 +174743,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Distribución de lugares para la campaña el"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "paraestatal": [
@@ -178867,6 +179077,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "papeleria": [
@@ -180245,6 +180461,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
     ]
   ],
   "patrocino": [
@@ -181101,6 +181323,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-118",
       "Artículo 118. Normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-119",
+      "Artículo 119. Objeto y ámbito."
     ]
   ],
   "pandeo": [
@@ -184353,6 +184587,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad de bebidas alcohólicas en medio"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "padecieren": [
@@ -185033,6 +185279,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "palafolls": [
@@ -189371,6 +189623,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Medicamentos estupefacientes y psicotropos"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
     ]
   ],
   "paternales": [
@@ -190176,6 +190434,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
   "parras": [
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "panticosa": [
+    [
+      "BOE-A-2001-15558",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

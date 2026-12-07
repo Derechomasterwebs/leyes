@@ -8481,6 +8481,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-99",
       "Artículo 99. Comisión Interadministrativa de Cooperació"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-128",
+      "Artículo 128. Ámbito federativo."
     ]
   ],
   "lactancia": [
@@ -10257,6 +10263,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-14",
       "Artículo 14. Horarios de apertura y cierre."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-32",
+      "Artículo 32. Horario en días laborables."
     ]
   ],
   "laborable": [
@@ -24085,6 +24097,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "lavarse": [
@@ -26857,6 +26875,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-169",
       "Artículo 169. Modificación de la Ley 6/2001 (ordenación"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "laboralidad": [
@@ -29403,6 +29427,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-11",
       "Artículo 11. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "lavan": [

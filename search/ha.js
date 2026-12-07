@@ -15599,6 +15599,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-81",
       "Artículo 81. Bienes litigiosos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-66",
+      "Artículo 66. Acción inspectora."
     ]
   ],
   "hacerlo": [
@@ -29927,6 +29933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del Departamento de Cultura."
     ]
   ],
   "habilitados": [
@@ -31395,6 +31407,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22. De la potestad de deslinde."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "habilidades": [
@@ -34870,6 +34888,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
@@ -41029,6 +41077,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title13",
       "art-146",
       "Artículo 146. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-31",
+      "Artículo 31. Sanciones."
     ]
   ],
   "haberle": [
@@ -46473,6 +46527,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Centros residenciales para personas mayore"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-39",
+      "Artículo 39. Casas de aldea."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-41",
+      "Artículo 41. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42",
+      "Artículo 42. Viviendas vacacionales."
     ]
   ],
   "haciendas": [
@@ -52331,6 +52403,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-114",
       "Artículo 114. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-54",
+      "Artículo 54. De la no colaboración en la ejecución de l"
     ]
   ],
   "habersela": [
@@ -55913,6 +55991,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones tras el ingreso."
+    ],
+    [
+      "BOE-A-2001-16692",
+      "title1",
+      "art-3",
+      "Artículo 3. El pacto de acogida."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-15",
+      "Artículo 15. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-34",
+      "Artículo 34. Órganos de la Administración General."
     ]
   ],
   "hayanse": [
@@ -57067,6 +57163,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Conceptos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-30",
+      "Artículo 30. Empresas de alojamiento turístico."
     ]
   ],
   "habiendolos": [
@@ -57593,6 +57695,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-46",
       "Artículo 46. Memoria y plan anual de gestión."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-36",
+      "Artículo 36. Medidas cautelares."
     ]
   ],
   "habria": [
@@ -64503,6 +64611,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "habite": [
@@ -67551,6 +67665,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-20",
       "Artículo 20. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title6",
+      "art-10",
+      "Artículo 10. Centros y servicios respecto de los cuales"
     ]
   ],
   "habitacional": [
@@ -68821,6 +68941,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Miembros."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-8",
+      "Artículo 8. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title13",
+      "art-22",
+      "Artículo 22. Bienes, derechos y obligaciones en los cua"
     ]
   ],
   "habitando": [
@@ -69033,6 +69165,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Actas de la Inspección del Juego."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-35",
+      "Artículo 35. Informes dirigidos al personal al servicio"
     ]
   ],
   "habito": [
@@ -69527,6 +69665,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-31",
+      "Artículo 31. De la promoción de la adecuada utilización"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios rectores de la actividad de jue"
     ]
   ],
   "hacerle": [
@@ -70677,6 +70839,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-45",
       "Artículo 45. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "hallaba": [
@@ -71907,6 +72075,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Organización y normativa de funcionamiento"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen y publicidad de los precios."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-13",
+      "Artículo 13. Potestad de deslinde."
     ]
   ],
   "habilitarla": [
@@ -73693,6 +73873,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Definición de competencia municipal."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "hayase": [
@@ -76249,6 +76435,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la información."
     ]
   ],
   "hangares": [
@@ -76405,6 +76597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-88",
       "Artículo 88. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal."
     ]
   ],
   "haba": [

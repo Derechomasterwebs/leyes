@@ -12747,6 +12747,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "utilizadas": [
@@ -16325,6 +16331,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-24",
       "Artículo 24. Accesibilidad."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-76",
+      "Artículo 76. Prohibición de acceso."
     ]
   ],
   "utensilios": [
@@ -20189,6 +20201,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-28",
+      "Artículo 28. Destino de los bienes demaniales y su expl"
     ]
   ],
   "uti": [
@@ -20453,6 +20471,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-57",
       "Artículo 57. Coordinación Registro de la Riqueza Territ"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
   ],
   "utillaje": [

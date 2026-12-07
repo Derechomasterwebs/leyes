@@ -7672,5 +7672,13 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "art-1",
       "Artículo 1. Creación y denominación."
     ]
+  ],
+  "ainzon": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

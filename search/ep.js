@@ -535,6 +535,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones del Servicio Meteorológico de Cat"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito territorial."
     ]
   ],
   "epoca": [
@@ -5931,6 +5937,48 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-106",
       "Artículo 106. Con carácter específico."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-29",
+      "Artículo 29. Observatorio Riojano sobre Drogas."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-65",
+      "Artículo 65. De la investigación y documentación."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-45",
+      "Artículo 45. Actividades de salud laboral."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "epizootias": [
@@ -7097,6 +7145,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-48",
       "Artículo 48. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-15",
+      "Artículo 15. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido."
     ]
   ],
   "epidemiologia": [
@@ -7503,6 +7563,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-48",
       "Artículo 48. Zona de salud."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-50",
+      "Artículo 50. Atención de urgencias y emergencias."
     ]
   ],
   "epresa": [
@@ -9245,6 +9311,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "epoxipropil": [

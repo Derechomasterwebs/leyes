@@ -4855,6 +4855,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "iglesia": [
@@ -5685,6 +5691,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización del comienzo de actividades."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-15",
+      "Artículo 15. Archivos de entidades."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-20",
+      "Artículo 20. Archivos que integran el Sistema de Archiv"
     ]
   ],
   "ignorancia": [

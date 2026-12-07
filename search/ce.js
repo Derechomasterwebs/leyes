@@ -655,6 +655,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-35",
+      "Artículo 35. Libertad de horario."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "ceuta": [
@@ -19957,6 +19969,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-52",
+      "Artículo 52. Infracciones y sanciones."
     ]
   ],
   "certificara": [
@@ -20559,6 +20577,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-42",
+      "Artículo 42. Acta de la Asamblea General."
     ]
   ],
   "certificar": [
@@ -28341,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-90",
       "Artículo 90. Cesiones gratuitas de propiedad de bienes "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-55",
+      "Artículo 55. Cesiones gratuitas de propiedad de bienes "
     ]
   ],
   "celeridad": [
@@ -29989,6 +30025,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-124",
       "Artículo 124. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-11",
+      "Artículo 11. Autorización para la integración, transfor"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-12",
+      "Artículo 12. Informe para la integración, transformació"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-36",
+      "Artículo 36. Competencias."
     ]
   ],
   "cedente": [
@@ -31115,6 +31175,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-29",
       "Artículo 29. Cesión de animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesionario": [
@@ -34549,6 +34615,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. Nombramiento y separación de sus miembros."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title9",
+      "art-106",
+      "Artículo 106. Características y contenido."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-49",
+      "Artículo 49. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-66",
+      "Artículo 66. Inscripción."
     ]
   ],
   "cerradas": [
@@ -35361,6 +35445,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-42",
       "Artículo 42. Elección."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-46",
+      "Artículo 46. Elección."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "cerrado": [
@@ -39511,6 +39607,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-111",
       "Artículo 111. Régimen económico."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-41",
+      "Artículo 41. Derecho de voto."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-115",
+      "Artículo 115. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "cesionarias": [
@@ -43763,6 +43883,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-10",
+      "Artículo 10. Suplencia."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title2",
+      "art-12",
+      "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesa": [
@@ -48945,6 +49083,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-10",
+      "Artículo 10. Proceso de constitución."
     ]
   ],
   "certificarse": [
@@ -53097,6 +53241,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-47",
       "Artículo 47. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-35",
+      "Artículo 35. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "cedulas": [
@@ -56357,6 +56513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-34",
       "Artículo 34. Certificados de aislamiento acústico."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso de las restantes zonas de protección."
     ]
   ],
   "cerveza": [
@@ -57863,6 +58025,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-137",
       "Artículo 137. Competencias."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias de las Corporaciones Locales e"
     ]
   ],
   "centralicen": [
@@ -57913,6 +58081,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Domicilio social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-4",
+      "Artículo 4. Domicilio social."
     ]
   ],
   "cenizas": [
@@ -59803,6 +59977,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-56",
+      "Artículo 56. Cesiones gratuitas de uso de bienes inmueb"
     ]
   ],
   "cedan": [
@@ -60261,6 +60441,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-45",
+      "Artículo 45. Adjudicación y dación en pago de bienes o "
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-20",
+      "Artículo 20. Fuentes de financiación del Sistema."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-115",
+      "Artículo 115. Régimen de los socios."
     ]
   ],
   "cero": [
@@ -68405,6 +68603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "centrarse": [
@@ -69071,6 +69275,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. La junta directiva."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title4",
+      "art-29",
+      "Artículo 29. Cese."
     ]
   ],
   "centralizara": [
@@ -69217,6 +69427,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Rehabilitación."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-69",
+      "Artículo 69. Tesorería."
     ]
   ],
   "celulares": [
@@ -71273,6 +71489,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Materias susceptibles de transferencia o de"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-14",
+      "Artículo 14. Uso compartido de las infraestructuras."
     ]
   ],
   "cederse": [
@@ -72049,6 +72271,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-51",
       "Artículo 51. Creación y gestión del Registro de poblaci"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorizaciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-63",
+      "Artículo 63. Requisitos e incompatibilidades."
     ]
   ],
   "cercanas": [
@@ -79279,6 +79513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-16",
       "Artículo 16. La Comisión de Coordinación de Policías Lo"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-78",
+      "Artículo 78. Órganos de contratación."
     ]
   ],
   "cerrara": [
@@ -80585,6 +80825,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-34",
       "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-12",
+      "Artículo 12. Nombramiento."
     ]
   ],
   "cederlas": [
@@ -83425,6 +83671,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Iniciativa."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "cerqueros": [
@@ -86403,6 +86655,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-79",
       "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "centimetro": [
@@ -86521,6 +86779,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-43",
       "Artículo 43. Espacio digital de participación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-65",
+      "Artículo 65. De la investigación y documentación."
     ]
   ],
   "certifico": [
@@ -89479,6 +89743,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-95",
       "Artículo 95. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-100",
+      "Artículo 100. Balance final."
     ]
   ],
   "cesase": [
@@ -91841,6 +92111,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-28",
       "Artículo 28. De las prohibiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "certificarlos": [
@@ -92091,6 +92373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-108",
       "Artículo 108. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-114",
+      "Artículo 114. Objeto y ámbito."
     ]
   ],
   "centrar": [
@@ -98476,6 +98764,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
   "cerollera": [
     [
       "BOE-A-2002-10793",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cetina": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

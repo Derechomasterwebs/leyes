@@ -17877,6 +17877,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios y centros que integran el sistem"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-46",
+      "Artículo 46. Medidas de protección."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-55",
+      "Artículo 55. Asistencia y defensa letrada."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-64",
+      "Artículo 64. De la guarda."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title7",
+      "art-95",
+      "Artículo 95. Contenido de la habilitación."
     ]
   ],
   "turistico": [
@@ -19509,6 +19533,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-36",
+      "Artículo 36. Prevención ambiental."
     ]
   ],
   "turisticas": [
@@ -20915,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "turquesa": [
@@ -22179,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title8",
+      "art-14",
+      "Artículo 14. Del alcance de la potestad reglamentaria n"
     ]
   ],
   "tutelando": [
@@ -25031,6 +25079,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Condición de regresado o regresada."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "tutelante": [
@@ -29757,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
     ]
   ],
   "tupinambo": [
@@ -30071,6 +30131,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-17",
       "Artículo 17. Precios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
     ]
   ],
   "turia": [
@@ -30567,6 +30633,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-135",
       "Artículo 135. Registro de Tutelas y Guardas de Andalucí"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-53",
+      "Artículo 53. Notificación y comunicación al Ministerio "
     ]
   ],
   "tubulares": [

@@ -6161,6 +6161,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "roca": [
@@ -8161,6 +8167,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-58",
+      "Artículo 58. Publicidad y carteles."
     ]
   ],
   "rodadura": [
@@ -9655,6 +9673,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-8",
+      "Artículo 8. Carreteras."
     ]
   ],
   "rotulo": [
@@ -14079,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-109",
       "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
     ]
   ],
   "rocodromos": [
@@ -15859,6 +15889,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "romano": [

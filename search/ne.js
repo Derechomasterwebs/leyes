@@ -14865,6 +14865,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-59",
       "Artículo 59. Inmersión de especies acuícolas."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "negociados": [
@@ -24807,6 +24813,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-108",
       "Artículo 108. Procedimientos de solución extrajudicial "
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de secreto y confidencialidad."
     ]
   ],
   "necesitaran": [
@@ -26595,6 +26607,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-45",
       "Artículo 45. Promoción interna temporal."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title3",
+      "art-14",
+      "Artículo 14. Uso compartido de las infraestructuras."
     ]
   ],
   "negligentes": [
@@ -27061,6 +27079,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. De los deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-111",
+      "Artículo 111. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-113",
+      "Artículo 113. Sanciones por la comisión de infracciones"
     ]
   ],
   "negocian": [
@@ -35227,6 +35257,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-22",
       "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "negociable": [
@@ -38403,6 +38439,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-56",
       "Artículo 56. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-31",
+      "Artículo 31. Comunicación al afectado y a la Administra"
     ]
   ],
   "neutros": [
@@ -39807,6 +39849,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligación de colaborar."
     ]
   ],
   "neurodesarrollo": [
@@ -43599,6 +43647,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-100",
       "Artículo 100. Normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-110",
+      "Artículo 110. Contratación de trabajadores."
     ]
   ],
   "nerales": [
@@ -43697,6 +43751,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-46",
+      "Artículo 46. Arrendamiento de bienes."
     ]
   ],
   "nextgenerationeu": [
@@ -43871,6 +43931,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-30",
       "Artículo 30. Agrupaciones zoológicas de animales de fau"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "nectarina": [

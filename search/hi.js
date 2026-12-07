@@ -28363,6 +28363,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-96",
       "Artículo 96. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "hipotecado": [
@@ -32317,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-106",
       "Artículo 106. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-111",
+      "Artículo 111. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "hipocarbonicos": [
@@ -32935,6 +32947,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-61",
       "Artículo 61. Relaciones entre la empresa subastadora y "
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "higienicas": [
@@ -38269,6 +38287,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "hibridadas": [
@@ -42363,6 +42387,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-19",
       "Artículo 19. Historia clínica única."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-18",
+      "Artículo 18. Propiedad y custodia."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "hincapie": [
@@ -48911,6 +48959,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-44",
       "Artículo 44. Régimen comercial y de horarios."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-3",
+      "Artículo 3. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de Apuestas."
     ]
   ],
   "histidina": [
@@ -51007,6 +51067,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-48",
       "Artículo 48. Condiciones de sacrificio de los animales "
+    ]
+  ],
+  "historicoartisticos": [
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ]
 };

@@ -1085,6 +1085,66 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-9",
       "Artículo 9. Expedientes en tramitación."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-2",
+      "Artículo 2. Competenciasy funciones que se transfieren "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones relativas a las autorizaciones ad"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones relativas al registro de entidade"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones relativas a la potestad inspector"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title3",
+      "art-6",
+      "Artículo 6. Competencias que se atribuyen a los consejo"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-8",
+      "Artículo 8. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title5",
+      "art-9",
+      "Artículo 9. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title6",
+      "art-10",
+      "Artículo 10. Centros y servicios respecto de los cuales"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title8",
+      "art-14",
+      "Artículo 14. Del alcance de la potestad reglamentaria n"
     ]
   ],
   "einecs": [

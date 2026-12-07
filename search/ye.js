@@ -546,5 +546,21 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-12",
       "Artículo 12. Distribución sectorial del Consejo Escolar"
     ]
+  ],
+  "yesero": [
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "yebra": [
+    [
+      "BOE-A-2001-15558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

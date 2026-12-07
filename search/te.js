@@ -30279,6 +30279,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de actuación en la prevención de "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-19",
+      "Artículo 19. Asistencia en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-65",
+      "Artículo 65. Guarda a solicitud de los padres o de quie"
     ]
   ],
   "terrorismo": [
@@ -41519,6 +41537,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "telematico": [
@@ -45017,6 +45065,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Otros museos de titularidad pública."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-58",
+      "Artículo 58. La promoción turística."
     ]
   ],
   "tercio": [
@@ -54875,6 +54929,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-32",
+      "Artículo 32. Prescripción."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-116",
+      "Artículo 116. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "temas": [
@@ -57143,6 +57209,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-36",
       "Artículo 36. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-71",
+      "Artículo 71. Cuantía de las multas."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title3",
+      "art-22",
+      "Artículo 22. Cese."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-9",
+      "Artículo 9. Capital social mínimo."
     ]
   ],
   "testigo": [
@@ -58419,6 +58509,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-27",
+      "Artículo 27. El Archivo Nacional de Cataluña."
     ]
   ],
   "tecnologicos": [
@@ -61649,6 +61745,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "telefericos": [
@@ -61735,6 +61843,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones de aplicación."
     ]
   ],
   "telefonicas": [
@@ -69821,6 +69935,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "tenerse": [
@@ -82247,6 +82367,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-29",
+      "Artículo 29. La Red de Archivos Comarcales."
     ]
   ],
   "telegraficos": [
@@ -97837,6 +97963,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-99",
+      "Artículo 99. Adjudicación del haber social."
     ]
   ],
   "ternas": [
@@ -99711,6 +99849,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-12",
       "Artículo 12. Envíos de propaganda electoral."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
     ]
   ],
   "teletrabajo": [
@@ -106797,6 +106941,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title10",
       "art-119",
       "Artículo 119. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "tenderse": [
@@ -109377,6 +109527,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición del servicio."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del servicio."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-4",
+      "Artículo 4. Centro de atención de llamadas de urgencia."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión del servicio."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-7",
+      "Artículo 7. Convenios de colaboración."
     ]
   ],
   "temeraria": [
@@ -111081,6 +111273,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "terraplenes": [
@@ -111233,6 +111437,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-36",
+      "Artículo 36. Prevención ambiental."
     ]
   ],
   "tendidos": [
@@ -118455,6 +118665,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "telemandado": [
@@ -127053,6 +127269,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto General."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-92",
+      "Artículo 92. Sanciones por infracciones muy graves en m"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-110",
+      "Artículo 110. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-116",
+      "Artículo 116. Régimen y graduación de las sanciones."
     ]
   ],
   "telescopicas": [
@@ -127921,6 +128161,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-48",
       "Artículo 48. Estructuras de investigación."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
     ]
   ],
   "techos": [
@@ -129019,6 +129265,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "terremoto": [
@@ -132077,6 +132329,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de actuación en la prevención de "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "temporeros": [
@@ -132393,6 +132663,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Consejeros elegidos por el sector de Corpo"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "terraza": [
@@ -134601,6 +134877,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "tensores": [
@@ -135251,6 +135551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Valoración, selección y acceso a los docum"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-27",
+      "Artículo 27. El Archivo Nacional de Cataluña."
     ]
   ],
   "ten": [
@@ -139293,6 +139599,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-23",
       "Artículo 23. Garantía de devolución de cantidades antic"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-66",
+      "Artículo 66. Reclamaciones previas."
     ]
   ],
   "temperamentales": [
@@ -139435,6 +139747,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-11",
       "Artículo 11. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-17",
+      "Artículo 17. Rendimientos del patrimonio y custodia de "
     ]
   ],
   "temporalizado": [
@@ -140067,6 +140385,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejercicio Profesional."
+    ],
+    [
+      "BOE-A-2001-13274",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "temporeras": [
@@ -140771,6 +141095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones públic"
     ]
   ],
   "testatoria": [
@@ -141001,6 +141331,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-87-bis",
       "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ]
+  ],
+  "terrer": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

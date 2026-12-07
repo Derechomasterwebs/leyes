@@ -35819,6 +35819,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-35",
       "Artículo 35. Indicadores ambientales."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos de política deportiva."
     ]
   ],
   "impidan": [
@@ -44571,6 +44577,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-106",
       "Artículo 106. Con carácter específico."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title5",
+      "art-54",
+      "Artículo 54. Prescripción y caducidad."
     ]
   ],
   "implementarse": [
@@ -45157,6 +45169,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-122",
       "Artículo 122. Procedimientos de gestión coordinada."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "impulsado": [
@@ -51537,6 +51555,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-22",
+      "Artículo 22. Inicio de actuaciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "impagados": [
@@ -52917,6 +52947,42 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-29",
       "Artículo 29. Clases de traslados."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-93",
+      "Artículo 93. Causas de disolución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
     ]
   ],
   "impugnarla": [
@@ -61467,6 +61533,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-61",
       "Artículo 61. Archivo o continuación de las actuaciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-43-bis",
+      "Artículo 43 bis. Asamblea General de Delegados."
     ]
   ],
   "imparcialidad": [
@@ -72373,6 +72445,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Control e inspección de otras sustancias."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-41",
+      "Artículo 41. Control e inspección."
     ]
   ],
   "impusiere": [
@@ -72881,6 +72959,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-7",
       "Artículo 7. Promoción."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios básicos."
     ]
   ],
   "impugnables": [
@@ -73639,6 +73723,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen jurídico de los actos del Servicio "
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-7",
+      "Artículo 7. Secciones."
     ]
   ],
   "imperativo": [
@@ -74433,6 +74523,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-53",
       "Artículo 53. Asamblea general de Delegados."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto personal del Diputado del Común."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-16",
+      "Artículo 16. Organización y eficacia."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-35",
+      "Artículo 35. Competencia."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
     ]
   ],
   "implicito": [
@@ -87457,6 +87571,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-75",
       "Artículo 75. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ],
   "imputados": [
@@ -95135,6 +95255,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto."
     ]
   ],
   "imponen": [
@@ -95983,6 +96109,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-107",
+      "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "impresa": [
@@ -96603,6 +96741,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. La Biblioteca de Navarra."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la libertad de expresión."
     ]
   ],
   "importaciones": [
@@ -107835,6 +107985,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-22",
       "Artículo 22. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-24",
+      "Artículo 24. Adscripción y transferencia de titularidad"
     ]
   ],
   "implantadas": [
@@ -108805,6 +108961,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Caducidad y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-62",
+      "Artículo 62. Autorizaciones."
     ]
   ],
   "imprevistas": [
@@ -109229,6 +109391,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-123",
       "Artículo 123. Clases de usos en suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "imperio": [
@@ -110811,6 +110979,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-91",
       "Artículo 91. Liquidación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-57",
+      "Artículo 57. Nombramiento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación."
     ]
   ],
   "imputa": [
@@ -114169,6 +114349,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-66",
       "Artículo 66. Reembolso de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-67",
+      "Artículo 67. Reembolso de las aportaciones."
     ]
   ],
   "impulsan": [
@@ -114767,6 +114953,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-43",
       "Artículo 43. Documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios del dominio público."
     ]
   ],
   "imputan": [
@@ -115725,6 +115917,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-31",
       "Artículo 31. Alcance del régimen sancionador en materia"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-30",
+      "Artículo 30. Socios de trabajo."
     ]
   ],
   "imperiosas": [
@@ -116429,6 +116627,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas turísticas protegidas."
     ]
   ],
   "impidiendo": [
@@ -117669,6 +117873,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "implanten": [
@@ -118193,6 +118403,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-53",
       "Artículo 53. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-50",
+      "Artículo 50. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title3",
+      "art-17",
+      "Artículo 17. De la calificación urbanística de las esta"
     ]
   ],
   "implicitos": [
@@ -120841,6 +121063,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-138",
       "Artículo 138. Sanciones, reincidencia y descalificación"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-140",
+      "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-142",
+      "Artículo 142. Descalificación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title6",
+      "art-77",
+      "Artículo 77. Responsabilidad."
     ]
   ],
   "imputara": [
@@ -122023,6 +122263,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios relativos a los bienes y derecho"
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-12",
+      "Artículo 12. Inalienabilidad, inembargabilidad e impres"
     ]
   ],
   "imprescriptible": [
@@ -122771,6 +123017,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-10",
       "Artículo 10. Consejo Asesor del Libro."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "impositora": [
@@ -123527,6 +123779,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-73",
       "Artículo 73. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
     ]
   ],
   "imprevistos": [
@@ -123993,6 +124251,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-38",
       "Artículo 38. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
     ]
   ],
   "impugnabilidad": [
@@ -128779,6 +129043,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-66",
+      "Artículo 66. Acogimiento residencial en centro de prote"
     ]
   ],
   "impidiesen": [
@@ -130675,6 +130945,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-83",
       "Artículo 83. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "impagado": [
@@ -134177,6 +134453,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "imprimiendose": [
@@ -136993,6 +137281,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-50",
       "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "impericia": [
@@ -137649,6 +137943,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-26",
       "Artículo 26. Actuaciones incompatibles."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-90",
+      "Artículo 90. Infracciones graves en materia deportiva."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves en materia deportiva."
     ]
   ],
   "implantable": [
@@ -138147,6 +138453,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-88",
       "Artículo 88. Interrupción del plazo de prescripción."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-54",
+      "Artículo 54. De la no colaboración en la ejecución de l"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-9",
+      "Artículo 9. Gratuidad de la prestación."
     ]
   ],
   "imprevisibilidad": [
@@ -138515,6 +138833,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-73",
       "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-71",
+      "Artículo 71. Determinación de resultados."
     ]
   ],
   "imputarlas": [
@@ -139149,6 +139473,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios generales."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-75",
+      "Artículo 75. Concepto."
     ]
   ],
   "importantisimo": [
@@ -140375,6 +140705,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligación de suelo especifico comercial p"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios que rigen la instalación de los"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "impe": [
@@ -141105,6 +141447,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-35",
       "Artículo 35. La gestión pública de la Administración au"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-11",
+      "Artículo 11. La prevención de las drogodependencias en "
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-28",
+      "Artículo 28. Los archivos centrales administrativos."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-32",
+      "Artículo 32. Los archivos municipales."
     ]
   ],
   "impulsarla": [
@@ -141671,6 +142031,26 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Juventud y Medio Ambiente."
+    ]
+  ],
+  "imex": [
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ]
 };

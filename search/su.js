@@ -15445,6 +15445,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-49",
       "Artículo 49. Colaboración con los Servicios de Inspecci"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title2",
+      "art-10-ter",
+      "Artículo 10 ter. Memoria anual."
     ]
   ],
   "sustituido": [
@@ -32597,6 +32603,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. Junta Arbitral del Transporte de Navarra."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-13",
+      "Artículo 13. Desarrollo del proceso."
     ]
   ],
   "suspension": [
@@ -49589,6 +49601,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-44",
       "Artículo 44. Lista de asistentes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-47",
+      "Artículo 47. Principios de actuación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-80",
+      "Artículo 80. De la ejecución de las medidas judiciales."
     ]
   ],
   "subsanar": [
@@ -72619,6 +72643,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-40",
       "Artículo 40. Plazos de acceso a la documentación."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-19",
+      "Artículo 19. Acceso."
     ]
   ],
   "superarse": [
@@ -77481,6 +77511,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-56",
       "Artículo 56. Desplazamientos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "subsanaciones": [
@@ -90065,6 +90101,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-59",
       "Artículo 59. De la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-52",
+      "Artículo 52. Medidas provisionales."
     ]
   ],
   "suplidos": [
@@ -90673,6 +90715,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-49",
+      "Artículo 49. Suplencia."
     ]
   ],
   "subrogara": [
@@ -91353,6 +91401,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-33",
       "Artículo 33. Subrogación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-83",
+      "Artículo 83. Modalidades y efectos de la fusión."
     ]
   ],
   "subsidiario": [
@@ -107557,6 +107611,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-104",
       "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "sustituira": [
@@ -116069,6 +116129,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-bis",
+      "Artículo 48 bis. Encomiendas de gestión por la Administ"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-22",
+      "Artículo 22. Protección a la clientela."
     ]
   ],
   "supone": [
@@ -117495,6 +117567,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Interferencias y turnos de vuelo."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-126",
+      "Artículo 126. Competencias."
     ]
   ],
   "suplido": [
@@ -120397,6 +120475,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-55",
+      "Artículo 55. Funciones del Presidente."
     ]
   ],
   "sufran": [
@@ -147615,6 +147699,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-2",
       "Artículo 2. El Presidente."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title2",
+      "art-4",
+      "Artículo 4. El Presidente."
     ]
   ],
   "superficiales": [
@@ -150589,6 +150679,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-128",
+      "Artículo 128. Ámbito federativo."
     ]
   ],
   "supervisa": [
@@ -157957,6 +158053,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Del ejercicio de las profesiones colegiada"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title1",
+      "art-2",
+      "Artículo 2. Ejercicio de las profesiones."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "suplementarios": [
@@ -161029,6 +161137,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
     ]
   ],
   "supervivencia": [
@@ -162869,6 +162983,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-105",
       "Artículo 105. Acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-53",
+      "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-14",
+      "Artículo 14. Disolución y liquidación."
     ]
   ],
   "supraempresarial": [
@@ -167825,6 +167951,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-135",
       "Artículo 135. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-138",
+      "Artículo 138. Medidas de fomento."
     ]
   ],
   "suministrarse": [
@@ -168451,6 +168583,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-135",
       "Artículo 135. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title3",
+      "art-138",
+      "Artículo 138. Medidas de fomento."
     ]
   ],
   "subyacentes": [
@@ -170433,6 +170571,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-20",
+      "Artículo 20. Infracciones muy graves."
     ]
   ],
   "superavit": [
@@ -171098,6 +171242,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
@@ -177489,6 +177663,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-100",
       "Artículo 100. Normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-110",
+      "Artículo 110. Contratación de trabajadores."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "supusiesen": [
@@ -178831,6 +179017,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-70",
       "Artículo 70. Otras formas de financiación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-69",
+      "Artículo 69. Aportaciones que no forman parte del capit"
     ]
   ],
   "sustituidas": [
@@ -179691,6 +179883,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-157",
       "Artículo 157. Aprovechamiento correspondiente a los bie"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-66",
+      "Artículo 66. Procedimientos penales."
     ]
   ],
   "sustituirlos": [
@@ -183229,6 +183427,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-73",
       "Artículo 73. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-71",
+      "Artículo 71. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
     ]
   ],
   "subvencionado": [
@@ -188947,6 +189157,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-133",
+      "Artículo 133. Funciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "sustanciacion": [
@@ -192503,6 +192725,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-116",
       "Artículo 116. Subrogación por la Comunidad de Madrid en"
+    ],
+    [
+      "BOE-A-2001-16692",
+      "title1",
+      "art-3",
+      "Artículo 3. El pacto de acogida."
     ]
   ],
   "subcontratado": [
@@ -195677,6 +195905,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "subsistan": [
@@ -196539,6 +196773,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2001-14417",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "suministradores": [
@@ -200363,6 +200603,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-17",
       "Artículo 17. Centros específicos para menores y jóvenes"
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "suministrador": [
@@ -203651,6 +203897,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios informadores."
     ]
   ],
   "sucederles": [
@@ -207595,6 +207847,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Entrega de bienes y documentación, y subro"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title13",
+      "art-22",
+      "Artículo 22. Bienes, derechos y obligaciones en los cua"
     ]
   ],
   "subordinada": [
@@ -209397,6 +209655,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-69",
+      "Artículo 69. Aportaciones que no forman parte del capit"
     ]
   ],
   "sucesos": [
@@ -211569,6 +211833,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-8",
       "Artículo 8. Derechos individuales."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "supermercados": [
@@ -211625,6 +211895,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "surtidos": [
@@ -223523,6 +223805,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-74",
       "Artículo 74. Deber de secreto."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-29",
+      "Artículo 29. Impulso de las actuaciones."
     ]
   ],
   "supiera": [
@@ -224281,6 +224569,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-97",
       "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-103",
+      "Artículo 103. Régimen disciplinario interno de los club"
     ]
   ],
   "surja": [
@@ -226241,6 +226535,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-39",
+      "Artículo 39. Comunicación a los interesados."
     ]
   ],
   "sucesora": [
@@ -230275,6 +230575,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-49",
       "Artículo 49. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-15",
+      "Artículo 15. Inscripción."
     ]
   ],
   "sustituyendose": [
@@ -233671,6 +233977,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-22",
       "Artículo 22. Paneles ciudadanos."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-45",
+      "Artículo 45. Creación, modificación o supresión."
     ]
   ],
   "suspendan": [
@@ -234821,6 +235133,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. De las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quater",
+      "Artículo 129 quater. Aportaciones al capital y otras ap"
     ]
   ],
   "suprima": [
@@ -236599,6 +236917,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-18",
       "Artículo 18. De la potestad reglamentaria normativa."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones relativas al registro de entidade"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title7",
+      "art-12",
+      "Artículo 12. Potestades específicas que se reservan el "
     ]
   ],
   "sujetar": [
@@ -237369,6 +237699,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-26",
       "Artículo 26. Reclamaciones y sugerencias."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-37",
+      "Artículo 37. Sugerencias, advertencias, recomendaciones"
     ]
   ],
   "suspende": [
@@ -240087,6 +240423,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-86",
       "Artículo 86. Pérdida de la condición demanial de los bi"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de la condición demanial."
     ]
   ],
   "sumando": [
@@ -243137,6 +243479,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-18",
+      "Artículo 18. Asistencia en los ámbitos judicial y penit"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-25",
+      "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title7",
+      "art-67",
+      "Artículo 67. Competencias de la Consejería competente e"
     ]
   ],
   "sumariales": [
@@ -246907,6 +247267,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-131",
       "Artículo 131. Financiación y ejecución del Programa."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title4",
+      "art-68",
+      "Artículo 68. Asociacionismo temporal."
     ]
   ],
   "subgobernador": [
@@ -248109,6 +248475,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-9",
       "Artículo 9. Del Presidente del Consejo Escolar de La Ri"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "suministradora": [
@@ -249739,6 +250111,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-36",
+      "Artículo 36. Propuestas de modificación de normas o de "
     ]
   ],
   "subestimados": [
@@ -251151,6 +251547,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de conservación y gestión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-46",
+      "Artículo 46. Ejercicio de la representación."
     ]
   ],
   "supla": [
@@ -251799,6 +252201,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-25",
       "Artículo 25. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title6",
+      "art-75",
+      "Artículo 75. Normativa general y sectorial aplicable."
     ]
   ],
   "subida": [
@@ -254341,6 +254749,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-11",
       "Artículo 11. Tipos de áreas acústicas."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación de las actividades artesanas."
     ]
   ],
   "summit": [
@@ -254953,6 +255367,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "subcontratada": [
@@ -255973,6 +256393,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Publicaciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title3",
+      "art-26",
+      "Artículo 26. Deber de colaboración."
     ]
   ],
   "superpuestas": [
@@ -258747,6 +259173,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-80",
+      "Artículo 80. Auditoría externa."
     ]
   ],
   "subrogasen": [
@@ -261981,6 +262413,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-25",
       "Artículo 25. Venta con obsequio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
     ]
   ],
   "subalterno": [
@@ -267515,6 +267953,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestaciones y ramos."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-86",
+      "Artículo 86. Organismos autónomos."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-90",
+      "Artículo 90. Entes públicos de derecho privado."
     ]
   ],
   "superfluas": [
@@ -270363,6 +270813,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-84",
       "Artículo 84. Fines."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-15",
+      "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
     ]
   ],
   "superfluo": [
@@ -271069,6 +271525,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-9",
       "Artículo 9. Expedientes en tramitación."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title6",
+      "art-10",
+      "Artículo 10. Centros y servicios respecto de los cuales"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title13",
+      "art-22",
+      "Artículo 22. Bienes, derechos y obligaciones en los cua"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title13",
+      "art-23",
+      "Artículo 23. Calificación jurídica de los bienes y dere"
     ]
   ],
   "sujetando": [
@@ -271653,6 +272127,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title1",
+      "art-19",
+      "Artículo 19. Infracciones y sanciones."
     ]
   ],
   "subalternas": [
@@ -276111,6 +276591,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "subsistiesen": [
@@ -278733,6 +279219,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-76",
       "Artículo 76. Vinculación de la programación presupuesta"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "subir": [
@@ -280609,6 +281101,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-25",
       "Artículo 25. Archivos Históricos Provinciales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title7",
+      "art-66",
+      "Artículo 66. Reclamaciones previas."
     ]
   ],
   "subacuaticos": [
@@ -282937,6 +283441,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de secreto y confidencialidad."
     ]
   ],
   "subperiodos": [
@@ -287023,6 +287533,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-106",
       "Artículo 106. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-111",
+      "Artículo 111. Sucesión de empresas, contratas y concesi"
     ]
   ],
   "suspensivas": [
@@ -292943,6 +293459,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones relativas a las autorizaciones ad"
     ]
   ],
   "submarina": [
@@ -295609,6 +296131,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-40",
       "Artículo 40. Cauce orgánico."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title5",
+      "art-42",
+      "Artículo 42. Delegaciones Territoriales."
     ]
   ],
   "suburbios": [
@@ -301443,6 +301971,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-51",
+      "Artículo 51. Agencias de viaje."
     ]
   ],
   "subdito": [
@@ -303707,6 +304241,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-90",
       "Artículo 90. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-28",
+      "Artículo 28. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-122",
+      "Artículo 122. El procedimiento extraordinario."
     ]
   ],
   "subvencionara": [
@@ -305619,6 +306165,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Valores de la calidad del aire."
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-10",
+      "Artículo 10. Traspaso de funciones entre Administracion"
     ]
   ],
   "surmontada": [
@@ -306797,6 +307349,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido del Plan de Transporte Metropoli"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title8",
+      "art-63",
+      "Artículo 63. Constitución y composición del Consejo."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-76",
+      "Artículo 76. Objetivos."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento de aprobación del establecim"
     ]
   ],
   "suspenderla": [
@@ -311161,6 +311731,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-43",
       "Artículo 43. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-96",
+      "Artículo 96. Liquidación."
     ]
   ],
   "subordinando": [
@@ -313453,6 +314029,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-25",
+      "Artículo 25. Criterios para la aprobación del Plan Sect"
     ]
   ],
   "sulfonacion": [
@@ -315733,6 +316315,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-157",
       "Artículo 157. Otras modalidades de colaboración económi"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-31",
+      "Artículo 31. Socios colaboradores."
     ]
   ],
   "surgieron": [
@@ -318299,6 +318887,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-47",
       "Artículo 47. Del doble precio."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-45",
+      "Artículo 45. Doble precio."
     ]
   ],
   "sugestivas": [
@@ -323077,6 +323671,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title4",
+      "art-26",
+      "Artículo 26. Atribuciones."
     ]
   ],
   "sucintos": [
@@ -325403,6 +326003,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Potestades que se reservan el Gobierno y la"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title7",
+      "art-11",
+      "Artículo 11. Potestades genéricas que se reservan el Go"
     ]
   ],
   "subrepresentadas": [
@@ -325623,6 +326229,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "subinspectoras": [
@@ -326327,6 +326939,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "subsistiese": [
@@ -326817,6 +327441,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-18",
+      "Artículo 18. Instrumentos de desarrollo de las directri"
     ]
   ],
   "sujetarla": [

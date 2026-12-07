@@ -17805,6 +17805,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "nacidas": [
@@ -23443,6 +23449,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-11",
+      "Artículo 11. Actividad deportiva para todos."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-21",
+      "Artículo 21. Actividad deportiva de alto nivel de ámbit"
     ]
   ],
   "navarro": [
@@ -26409,6 +26433,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Prevención."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-58",
+      "Artículo 58. Publicidad y carteles."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-64",
+      "Artículo 64. Uso de las restantes zonas de protección."
     ]
   ],
   "nave": [
@@ -28117,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la identificación."
     ]
   ],
   "naturalmente": [
@@ -28857,6 +28899,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-62",
       "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title2",
+      "art-14",
+      "Artículo 14. Depósito de documentos privados en archivo"
     ]
   ],
   "narraran": [
@@ -31209,6 +31257,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-130",
       "Artículo 130. Usos agrícolas y ganaderos."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title4",
+      "art-22",
+      "Artículo 22. Titularidad, dirección y gestión de los ce"
     ]
   ],
   "nazantini": [

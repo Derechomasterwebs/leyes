@@ -19661,6 +19661,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-28",
       "Artículo 28. Del director gerente."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-53",
+      "Artículo 53. Planes Municipales sobre Drogas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-11",
+      "Artículo 11. La Cooperativa en período de constitución."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-33",
+      "Artículo 33. Órganos sociales."
     ]
   ],
   "maniobras": [
@@ -62157,6 +62175,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Aprobación de los dictámenes."
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-58",
+      "Artículo 58. Actas."
     ]
   ],
   "mandatarios": [
@@ -74111,6 +74135,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "magistrados": [
@@ -76381,6 +76411,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-13",
+      "Artículo 13. Desarrollo del proceso."
     ]
   ],
   "manifestado": [
@@ -78907,6 +78943,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a ser bien tratado."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-28",
+      "Artículo 28. Colaboración de los centros escolares."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-35",
+      "Artículo 35. Colaboración con las instituciones protect"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-59",
+      "Artículo 59. Situación de desamparo."
     ]
   ],
   "madres": [
@@ -91743,6 +91809,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-204",
       "Artículo 204. Deber de edificar los solares."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-76",
+      "Artículo 76. Fondo de formación y promoción."
     ]
   ],
   "marcan": [
@@ -95003,6 +95075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-39",
       "Artículo 39. Inspección."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-68",
+      "Artículo 68. Actas de inspección."
     ]
   ],
   "mandamientos": [
@@ -98878,6 +98956,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2023-9957",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14278",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -104371,6 +104455,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación para la salud."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-14",
+      "Artículo 14. La prevención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad y fines."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title4",
+      "art-79",
+      "Artículo 79. De la prevención y reinserción."
     ]
   ],
   "maltratadas": [
@@ -111169,6 +111283,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Instalaciones de tratamiento previo."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "mantenida": [
@@ -120015,6 +120135,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-197",
       "Artículo 197."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "marisquera": [
@@ -121111,6 +121237,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-11",
+      "Artículo 11. La Cooperativa en período de constitución."
     ]
   ],
   "materializaciones": [
@@ -125129,6 +125267,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
     ]
   ],
   "mandando": [
@@ -129327,6 +129471,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title3",
+      "art-12",
+      "Artículo 12. Monitor artesano o maestro artesano."
     ]
   ],
   "maestros": [
@@ -132395,6 +132545,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "marquista": [
@@ -137957,6 +138113,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-20",
+      "Artículo 20. Acceso a los fondos."
     ]
   ],
   "mandos": [
@@ -138891,6 +139059,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "mama": [
@@ -140837,6 +141011,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios de actuación en la prevención de "
     ]
   ],
   "maestras": [
@@ -142309,6 +142489,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "macroprudenciales": [
@@ -142483,6 +142675,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-22-2003-de-9-de-julio-",
       "Artículo único. Modificación de la Ley 22/2003, de 9 de"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-4",
+      "Artículo 4. Prestación del consentimiento."
     ]
   ],
   "materializaran": [
@@ -144653,6 +144851,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios generales."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "marea": [
@@ -145179,6 +145383,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramos urbanos, travesías, redes arteriales"
     ]
   ],
   "malletas": [
@@ -145729,6 +145939,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias del Gobierno de Navarra."
     ]
   ],
   "manto": [
@@ -150237,6 +150453,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-195",
       "Artículo 195."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-27",
+      "Artículo 27. Responsabilidad de los socios."
     ]
   ],
   "maltratarlos": [
@@ -151419,6 +151641,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la mediación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-4",
+      "Artículo 4. Formas de iniciación."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "malnutricion": [
@@ -151777,6 +152023,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "manantial": [
@@ -152909,6 +153167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "matea": [
@@ -154295,6 +154559,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-57",
       "Artículo 57. Depósito de las muestras."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "manuscrito": [
@@ -156853,6 +157123,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "maratones": [
@@ -158715,6 +158991,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-15",
       "Artículo 15. Ordenación de los suelos rústicos de asent"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-101",
+      "Artículo 101. Escritura pública de extinción y cancelac"
     ]
   ],
   "maquillaje": [
@@ -165527,6 +165809,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "manlleu": [
@@ -165575,6 +165863,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "margalida": [
@@ -169591,6 +169885,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-11",
       "Artículo 11. Derechos del ciudadano."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "mada": [
@@ -171155,6 +171455,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Análisis del riesgo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "matarifes": [
@@ -171317,6 +171629,38 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ]
+  ],
+  "malejan": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "magallon": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mallen": [
+    [
+      "BOE-A-2001-22769",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "malanquilla": [
+    [
+      "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

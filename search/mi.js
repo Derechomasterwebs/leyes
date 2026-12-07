@@ -26551,6 +26551,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-48",
       "Artículo 48. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2001-22048",
+      "title7",
+      "art-12",
+      "Artículo 12. Potestades específicas que se reservan el "
     ]
   ],
   "mineros": [
@@ -30937,6 +30943,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen de visitas."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-56",
+      "Artículo 56. Organización del deporte federado."
     ]
   ],
   "mitigacion": [
@@ -35363,6 +35375,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2001-19610",
+      "title2",
+      "art-20",
+      "Artículo 20. Acceso a los fondos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-112",
+      "Artículo 112. Calificación de la cooperativa de trabajo"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-46",
+      "Artículo 46. Elección."
     ]
   ],
   "microfilmes": [
@@ -45685,6 +45715,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Destinatarios y destinatarias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-9",
+      "Artículo 9. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-33",
+      "Artículo 33. Órganos sociales."
     ]
   ],
   "minimizacion": [
@@ -53533,6 +53581,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
     ]
   ],
   "minimizados": [
@@ -54229,6 +54289,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-50",
       "Artículo 50. Reforma de las estructuras comerciales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas turísticas protegidas."
     ]
   ],
   "micro": [
@@ -54423,6 +54489,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-16",
       "Artículo 16. Equipamientos comerciales (B)."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
     ]
   ],
   "minoritarias": [
@@ -55609,6 +55681,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-23",
       "Artículo 23. Señalización de terrenos cerrados a efecto"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-47",
+      "Artículo 47. Reelección, renovación y vacantes."
     ]
   ],
   "milimetro": [
@@ -64725,6 +64809,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-91",
       "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-76",
+      "Artículo 76. Graduación de las sanciones."
     ]
   ],
   "mincotur": [
@@ -65019,6 +65109,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-27",
+      "Artículo 27. Promoción y garantía del derecho a la educ"
     ]
   ],
   "minetur": [
@@ -68435,6 +68531,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-19",
+      "Artículo 19. Infracciones graves."
     ]
   ],
   "minusvalida": [
@@ -68618,6 +68726,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
   "mianos": [
     [
       "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "microreservas": [
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ]
+  ],
+  "miedes": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

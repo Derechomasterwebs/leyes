@@ -27699,6 +27699,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Segregación."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-103",
+      "Artículo 103. Objeto y ámbito."
     ]
   ],
   "versar": [
@@ -28367,6 +28373,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-33",
       "Artículo 33. Competencia."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-33",
+      "Artículo 33. Información pública y de las Administracio"
     ]
   ],
   "vendra": [
@@ -31951,6 +31963,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "veintidos": [
@@ -42821,6 +42839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. De las editoras."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-129-quinquies",
+      "Artículo 129 quinquies. Cooperativas de energía."
     ]
   ],
   "veraz": [
@@ -50619,6 +50643,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-8",
+      "Artículo 8. Características de la información previa al"
     ]
   ],
   "vencimientos": [
@@ -54831,6 +54861,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-83",
       "Artículo 83. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-41",
+      "Artículo 41. Adquisición a título oneroso."
     ]
   ],
   "venga": [
@@ -62865,6 +62901,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-40",
+      "Artículo 40. Concepto."
     ]
   ],
   "verbal": [
@@ -65529,6 +65571,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title3",
+      "art-50",
+      "Artículo 50. Incapacidad e incompatibilidades."
     ]
   ],
   "venzan": [
@@ -67807,6 +67855,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-45",
       "Artículo 45. De las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title3",
+      "art-35",
+      "Artículo 35. Libertad de horario."
     ]
   ],
   "vendidos": [
@@ -77217,6 +77277,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para obtener y conservar la auto"
     ]
   ],
   "veintiun": [
@@ -88337,6 +88403,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-41",
       "Artículo 41. Instalaciones acogidas al ámbito de aplica"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-56",
+      "Artículo 56. Situación de riesgo."
     ]
   ],
   "verazmente": [
@@ -89335,6 +89407,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-31",
       "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "vende": [
@@ -93969,6 +94053,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-62",
       "Artículo 62. Medidas de urgencia y procedimiento sumari"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
     ]
   ],
   "verla": [
@@ -94395,6 +94485,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-35",
       "Artículo 35. Condiciones generales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "venideras": [
@@ -96877,6 +96973,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
     ]
   ],
   "vertidas": [
@@ -97035,6 +97137,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Competencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-33",
+      "Artículo 33. Publicidad en medios de comunicación."
     ]
   ],
   "vedas": [
@@ -98347,6 +98455,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-69",
       "Artículo 69. Pérdida de la condición de demanial."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-35",
+      "Artículo 35. Pérdida de la condición demanial."
     ]
   ],
   "venden": [
@@ -98505,6 +98619,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-54",
       "Artículo 54. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-51",
+      "Artículo 51. Agencias de viaje."
     ]
   ],
   "vertices": [
@@ -108237,6 +108357,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title8",
+      "art-63",
+      "Artículo 63. Constitución y composición del Consejo."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title10",
+      "art-76",
+      "Artículo 76. Objetivos."
     ]
   ],
   "ventajosos": [
@@ -108382,6 +108514,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
     ],
     [
       "BOE-A-2002-13250",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
@@ -108697,6 +108835,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "vehicule": [
@@ -109791,6 +109941,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-48",
+      "Artículo 48. Ventas en liquidación."
     ]
   ],
   "vehicularidad": [

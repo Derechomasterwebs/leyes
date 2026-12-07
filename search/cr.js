@@ -13953,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-37",
       "Artículo 37. Administración Pública de la Xunta de Gali"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-50",
+      "Artículo 50. Atención de urgencias y emergencias."
     ]
   ],
   "creadas": [
@@ -22653,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title3",
+      "art-11",
+      "Artículo 11. Actividad deportiva para todos."
     ]
   ],
   "crueldad": [
@@ -29505,6 +29517,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-29",
       "Artículo 29. Cruce de las vías pecuarias por una vía pú"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "criminales": [
@@ -30141,6 +30159,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
     ]
   ],
   "criminalidad": [
@@ -31411,6 +31435,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros"
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "creaciones": [
@@ -31821,6 +31875,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-14278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "creibles": [
@@ -37809,6 +37869,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-48",
       "Artículo 48. Estructuras de investigación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a ser bien tratado."
     ]
   ],
   "creativa": [
@@ -38675,6 +38741,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-17",
+      "Artículo 17. Asistencia y programas específicos."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos."
     ]
   ],
   "crece": [
@@ -39075,6 +39153,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Atención prioritaria a la actividad escénic"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridad y fines."
     ]
   ],
   "cruzamientos": [
@@ -39985,6 +40069,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Prohibición de malos tratos."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-20",
+      "Artículo 20. El derecho a la educación."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de los padres."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-23",
+      "Artículo 23. Formación de los padres."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-25",
+      "Artículo 25. Atención infantil en guarderías y otros ce"
     ]
   ],
   "criminalizacion": [
@@ -40093,6 +40201,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de las personas drogodependientes."
     ]
   ],
   "creyentes": [
@@ -40395,6 +40509,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "cronologica": [
@@ -44957,6 +45077,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
     ]
   ],
   "creencia": [
@@ -47267,6 +47393,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Acción humanitaria."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-42",
+      "Artículo 42. Actividades de asistencia sanitaria."
     ]
   ],
   "cristianas": [
@@ -49785,6 +49917,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "crearlas": [
@@ -50767,6 +50905,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-106",
       "Artículo 106. La Red de centros de recuperación de anim"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "cronologias": [
@@ -50833,6 +50977,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-99",
       "Artículo 99. Definición, clasificación y denominación d"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "croem": [
@@ -50909,6 +51059,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "criarles": [
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ]
 };

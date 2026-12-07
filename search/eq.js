@@ -9201,6 +9201,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
     ]
   ],
   "equivalentes": [
@@ -19375,6 +19381,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-20",
       "Artículo 20. Equiparación fiscal y tributaria."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-6",
+      "Artículo 6. Operaciones con terceros."
     ]
   ],
   "equiparados": [
@@ -23789,6 +23801,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22",
       "Artículo 22. Apartamentos turísticos y viviendas turíst"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-42-bis",
+      "Artículo 42 bis. Viviendas de uso turístico."
     ]
   ],
   "equiparse": [
@@ -24045,6 +24063,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-9",
+      "Artículo 9. La prevención en la familia."
     ]
   ],
   "equidos": [
@@ -25929,6 +25953,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-29",
       "Artículo 29. Uso de bonos garantizados como activos en "
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title8",
+      "art-89",
+      "Artículo 89. Normativa supletoria."
     ]
   ],
   "equilibre": [
@@ -27024,6 +27054,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
     ],
     [
       "BOE-A-2023-13672",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2001-13944",
       "title1",
       "art-3",
       "Artículo 3. Denominación."

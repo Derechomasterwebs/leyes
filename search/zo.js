@@ -5009,6 +5009,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-55",
       "Artículo 55. Funciones."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-41",
+      "Artículo 41. Actividades de salud pública."
     ]
   ],
   "zootecnica": [

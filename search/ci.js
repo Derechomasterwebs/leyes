@@ -29027,6 +29027,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-38",
+      "Artículo 38. De la promoción de un entorno urbano adecu"
     ]
   ],
   "cine": [
@@ -31363,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "circunscripcion": [
@@ -47629,6 +47641,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-32",
+      "Artículo 32. Limitación en la publicidad exterior e int"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "cif": [
@@ -49371,6 +49395,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21",
       "Artículo 21. Niveles asistenciales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-23",
+      "Artículo 23. Niveles asistenciales y de inserción socia"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title5",
+      "art-50",
+      "Artículo 50. Contenido del Plan Riojano de Drogodepende"
     ]
   ],
   "circunstanciada": [
@@ -50109,6 +50145,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-13",
       "Artículo 13. Reparación de daños."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "cia": [
@@ -50655,6 +50697,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "cifrada": [
@@ -58813,6 +58873,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-14",
+      "Artículo 14. Disolución y liquidación."
     ]
   ],
   "circulados": [
@@ -61635,6 +61701,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-48",
       "Artículo 48. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposiciones sobre la protección del pais"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-6",
+      "Artículo 6. Atribuciones de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-21",
+      "Artículo 21. Oficinas."
     ]
   ],
   "ciemat": [
@@ -61965,6 +62049,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Resolución extrajudicial de conflictos de t"
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title3",
+      "art-23",
+      "Artículo 23. Constitución."
     ]
   ],
   "cil": [
@@ -64767,6 +64857,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-138",
       "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-13",
+      "Artículo 13. Disposiciones sobre la implantación de est"
     ]
   ],
   "cinematograficos": [
@@ -65741,6 +65837,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-165",
       "Artículo 165. Modificación del artículo 66 de la Ley 4/"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-48",
+      "Artículo 48. Seguridad vial."
     ]
   ],
   "citarle": [
@@ -66179,6 +66281,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27",
       "Artículo 27. De la asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. Otorgamiento del consentimiento por sustitu"
     ]
   ],
   "ciprian": [
@@ -66491,6 +66599,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "cinturones": [
@@ -68471,6 +68585,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
     ]
   ],
   "circunvalaciones": [
@@ -68873,6 +68993,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-87-bis",
       "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
     ]
   ],
   "cito": [
@@ -69915,6 +70041,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Art. 14."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-40",
+      "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "cisns": [
@@ -71621,6 +71759,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Zona de servicio de los «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas turísticas protegidas."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito."
     ]
   ],
   "cicera": [
@@ -72835,6 +72985,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-38",
       "Artículo 38. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
     ]
   ],
   "ciberamenaza": [
@@ -74877,6 +75033,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación de las Actividades Feriales."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-23",
+      "Artículo 23. Planes sectoriales y planes territoriales "
     ]
   ],
   "cifp": [
@@ -75820,6 +75982,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
   "cilia": [
     [
       "BOE-A-2002-10792",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cimballa": [
+    [
+      "BOE-A-2001-13272",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

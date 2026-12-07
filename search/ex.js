@@ -55377,6 +55377,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-106",
       "Artículo 106. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Fundaciones."
     ]
   ],
   "exigido": [
@@ -78667,6 +78673,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-44",
+      "Artículo 44. Colaboración de otras Administraciones Púb"
     ]
   ],
   "extracto": [
@@ -83743,6 +83755,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-42",
+      "Artículo 42. Adquisición de bienes inmuebles y derechos"
     ]
   ],
   "extremos": [
@@ -104015,6 +104033,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-35",
       "Artículo 35. Deber de fomento."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Limitaciones y prohibiciones."
     ]
   ],
   "excluida": [
@@ -118017,6 +118047,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-104",
       "Artículo 104. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "externalizaciones": [
@@ -122083,6 +122119,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-53",
       "Artículo 53. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-10",
+      "Artículo 10. Extinción."
     ]
   ],
   "extrapresupuestarias": [
@@ -139795,6 +139837,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-96",
       "Artículo 96. Extinción del organismo."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title4",
+      "art-68",
+      "Artículo 68. Extinción del organismo."
     ]
   ],
   "excluido": [
@@ -149465,6 +149513,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-20",
       "Artículo 20. Máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "expoliacion": [
@@ -152797,6 +152857,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-23",
       "Artículo 23. Eficacia extraterritorial."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-37",
+      "Artículo 37. Director de Salud de Área."
     ]
   ],
   "exhibicion": [
@@ -157753,6 +157819,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación."
+    ],
+    [
+      "BOE-A-2001-21721",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de utilidad pública e interés s"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title2",
+      "art-22",
+      "Artículo 22. Afectación por expropiación."
     ]
   ],
   "expuestas": [
@@ -162303,6 +162381,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-18",
       "Artículo 18. Director general del Instituto."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title9",
+      "art-128",
+      "Artículo 128. Ámbito federativo."
     ]
   ],
   "expedirse": [
@@ -163957,6 +164041,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-83",
       "Artículo 83. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-85",
+      "Artículo 85. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-87",
+      "Artículo 87. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-102",
+      "Artículo 102. Suspensión de pagos y quiebra."
     ]
   ],
   "expedidas": [
@@ -173605,6 +173707,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title1",
+      "art-4",
+      "Artículo 4. Operaciones."
     ]
   ],
   "excluyentes": [
@@ -176181,6 +176289,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-75",
       "Artículo 75. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-84",
+      "Artículo 84. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ],
   "externalizar": [
@@ -181959,6 +182079,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-32",
       "Artículo 32. Obligaciones de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios turísticos."
     ]
   ],
   "expida": [
@@ -185435,6 +185561,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-86",
       "Artículo 86. Transformación en sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-92",
+      "Artículo 92. Transformación de sociedades en cooperativ"
     ]
   ],
   "exceptuarse": [
@@ -188457,6 +188595,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-13272",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "excusion": [
@@ -190237,6 +190405,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Devengo y pago."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "excedido": [
@@ -191467,6 +191641,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-28",
       "Artículo 28. De las prohibiciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-38",
+      "Artículo 38. Aprobación de los estudios de carretera."
     ]
   ],
   "extendiendose": [
@@ -192769,6 +192949,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Informes o memorias de fiscalización."
+    ],
+    [
+      "BOE-A-2001-12716",
+      "title2",
+      "art-13",
+      "Artículo 13. Desarrollo del proceso."
     ]
   ],
   "explotados": [
@@ -193215,6 +193401,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-19",
       "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-51",
+      "Artículo 51. Gestión de la explotación."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-61",
+      "Artículo 61. Explotación de los bienes patrimoniales."
     ]
   ],
   "extraordinariamente": [
@@ -193831,6 +194029,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Instalaciones de tratamiento previo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-43",
+      "Artículo 43. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorizaciones."
     ]
   ],
   "expropiado": [
@@ -194175,6 +194385,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-43",
       "Artículo 43. Expropiaciones a favor del Fondo de Tierra"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-46",
+      "Artículo 46. Contribuciones especiales."
     ]
   ],
   "expirar": [
@@ -197985,6 +198201,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y funcionamiento del Jurado de "
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-23",
+      "Artículo 23. Continuidad de las funciones."
     ]
   ],
   "extraidos": [
@@ -200759,6 +200981,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Respeto a la intimidad del cuerpo."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-20",
+      "Artículo 20. Conservación."
     ]
   ],
   "exportador": [
@@ -205917,6 +206145,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29",
       "Artículo 29. El Plan de Estadística de la Comunidad Aut"
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-54",
+      "Artículo 54. Permuta de bienes y derechos."
     ]
   ],
   "exacciones": [
@@ -206717,6 +206951,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-35",
       "Artículo 35. Derechos del paciente relacionados con el "
+    ],
+    [
+      "BOE-A-2001-14559",
+      "title2",
+      "art-9",
+      "Artículo 9. Tasa por la utilización privativa del domin"
     ]
   ],
   "explanacion": [
@@ -207493,6 +207733,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-56",
       "Artículo 56. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-12",
+      "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
     ]
   ],
   "exhibidas": [
@@ -214837,6 +215095,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "explotadores": [
@@ -215379,6 +215643,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-93",
       "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title4",
+      "art-24",
+      "Artículo 24. Sujetos responsables."
     ]
   ],
   "expuesta": [
@@ -216221,6 +216491,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-32",
       "Artículo 32. Clases de Asamblea general y convocatoria."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-48",
+      "Artículo 48. Ventas en liquidación."
     ]
   ],
   "expulsada": [
@@ -218193,6 +218475,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-58",
       "Artículo 58. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto personal del Diputado del Común."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-74",
+      "Artículo 74. Prescripción de las infracciones."
     ]
   ],
   "expedientada": [
@@ -223653,6 +223947,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-76",
       "Artículo 76. Formación de los técnicos deportivos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-91",
+      "Artículo 91. Transformación de cooperativas en otras so"
     ]
   ],
   "exceptuen": [
@@ -225841,6 +226141,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-22",
       "Artículo 22. Régimen económico-presupuestario de la Uni"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-86",
+      "Artículo 86. Escritura de fusión."
     ]
   ],
   "expira": [
@@ -228125,6 +228431,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-48",
       "Artículo 48. Receta veterinaria."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-68",
+      "Artículo 68. Actas de inspección."
     ]
   ],
   "exigirlos": [
@@ -235279,6 +235591,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title26",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title6",
+      "art-61",
+      "Artículo 61. El desarrollo turístico."
     ]
   ],
   "explosion": [
@@ -237781,6 +238099,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "eximida": [
@@ -238591,6 +238915,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones que se atribuyen a los Consejos I"
+    ],
+    [
+      "BOE-A-2001-14243",
+      "title6",
+      "art-48-ter",
+      "Artículo 48 ter. Encargos a los medios propios personif"
     ]
   ],
   "exceden": [
@@ -238935,6 +239265,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-43",
       "Artículo 43. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "excesivos": [
@@ -239501,6 +239837,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Características de las instalaciones y los "
     ]
   ],
   "exigirsele": [
@@ -242045,6 +242387,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2001-22767",
+      "title1",
+      "art-6",
+      "Artículo 6. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
     ]
   ],
   "eximido": [
@@ -243205,6 +243559,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-32",
+      "Artículo 32. Socios excedentes."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-26",
+      "Artículo 26. Determinación de los excedentes."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-27",
+      "Artículo 27. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2001-13275",
+      "title2",
+      "art-29",
+      "Artículo 29. Autorización distribución de excedentes y "
     ]
   ],
   "extrapresupuestario": [
@@ -244821,6 +245205,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-41",
       "Artículo 41. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title4",
+      "art-21",
+      "Artículo 21. Obligaciones de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title4",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-37",
+      "Artículo 37. Principios rectores de la actividad de jue"
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title5",
+      "art-38",
+      "Artículo 38. Políticas de juego responsable."
     ]
   ],
   "expresivos": [
@@ -246395,6 +246803,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Creación y autorización de museos y colecci"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-19",
+      "Artículo 19. Autorización e implantación de establecimi"
     ]
   ],
   "examinarlos": [
@@ -247525,6 +247939,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-78",
       "Artículo 78. Comiso del beneficio."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas recreativas y de Juego."
     ]
   ],
   "expiro": [
@@ -248679,6 +249099,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-63",
       "Artículo 63. Procedimiento para la afectación de bienes"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title2",
+      "art-22",
+      "Artículo 22. Admisión a trámite de la solicitud de auto"
     ]
   ],
   "expidiera": [
@@ -251061,6 +251487,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-30",
+      "Artículo 30. Limitación de la publicidad del consumo de"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
     ]
   ],
   "excesivas": [
@@ -251925,6 +252363,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-71",
+      "Artículo 71. Infracciones graves."
     ]
   ],
   "exhiba": [
@@ -255599,6 +256043,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-14",
       "Artículo 14. Principios relacionados con el respeto a l"
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "excepcionalidad": [
@@ -256365,6 +256815,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
     ]
   ],
   "eximirla": [
@@ -262809,6 +263265,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-54",
+      "Artículo 54. Zona de servidumbre legal."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-55",
+      "Artículo 55. Zona de afección."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-56",
+      "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title3",
+      "art-57",
+      "Artículo 57. Accesos a las carreteras."
     ]
   ],
   "externalizaran": [
@@ -267669,6 +268149,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-10",
+      "Artículo 10. Salones de Juego."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-11",
+      "Artículo 11. Salones recreativos."
     ]
   ],
   "extendiendo": [
@@ -272869,6 +273361,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de los juegos y material de jueg"
     ]
   ],
   "explicada": [
@@ -273023,6 +273521,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-51",
       "Artículo 51. Creación y gestión del Registro de poblaci"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-43",
+      "Artículo 43. Publicidad dirigida a los niños y adolesce"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title2",
+      "art-51",
+      "Artículo 51. Gestión de la explotación."
     ]
   ],
   "explotaran": [
@@ -276179,6 +276689,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-125",
       "Artículo 125. Cooperativas de segundo grado."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-70",
+      "Artículo 70. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-71",
+      "Artículo 71. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-130",
+      "Artículo 130. Cooperativas de segundo grado."
     ]
   ],
   "expedito": [
@@ -277929,6 +278457,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-111",
       "Artículo 111. Habilitaciones federativas."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "exgibles": [
@@ -281429,6 +281963,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-7",
+      "Artículo 7. Actuaciones prioritarias."
     ]
   ],
   "extrapresupuestaria": [
@@ -282653,6 +283193,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Constitución de la empresa pública Sociedad"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title2",
+      "art-6",
+      "Artículo 6. Atribuciones de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "extraterritoriales": [
@@ -283527,6 +284091,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Principios y objetivos."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-22770",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "extremeno": [
@@ -287063,6 +287645,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos relacionados con la autonomía de l"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrucciones previas."
     ]
   ],
   "exitoso": [
@@ -287359,6 +287947,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-47",
+      "Artículo 47. Niveles de atención."
     ]
   ],
   "experimentos": [
@@ -291393,6 +291987,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-16",
+      "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title4",
+      "art-49",
+      "Artículo 49. Atención especializada."
     ]
   ],
   "expresarlas": [
@@ -292391,6 +292997,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-70",
       "Artículo 70. Personal inspector."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title7",
+      "art-66",
+      "Artículo 66. Acción inspectora."
     ]
   ],
   "expectante": [
@@ -292435,6 +293047,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "explotarla": [
@@ -293735,6 +294353,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-48",
       "Artículo 48. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "excitando": [
@@ -295011,6 +295635,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-111",
       "Artículo 111. Normas sancionadoras."
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title8",
+      "art-105",
+      "Artículo 105. Condiciones de las disposiciones discipli"
     ]
   ],
   "expidieren": [
@@ -298395,6 +299025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "extinguieron": [
@@ -298645,6 +299281,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-117",
       "Artículo 117. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-120",
+      "Artículo 120. Régimen del socio."
     ]
   ],
   "experticia": [
@@ -299665,6 +300307,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-72",
+      "Artículo 72. Distribución de los excedentes. El retorno"
     ]
   ],
   "exitus": [
@@ -300621,6 +301269,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Medicamentos estupefacientes y psicotropos"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-42",
+      "Artículo 42. Medicamentos estupefacientes y psicótropos"
     ]
   ],
   "excepcionalismo": [
@@ -300665,6 +301319,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-20",
       "Artículo 20. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión de Consentimiento Informado."
     ]
   ],
   "expolios": [
@@ -300881,6 +301541,14 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-30",
       "Artículo 30. Ámbito penitenciario y judicial."
+    ]
+  ],
+  "extracooperativa": [
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-73",
+      "Artículo 73. Imputación de pérdidas."
     ]
   ]
 };

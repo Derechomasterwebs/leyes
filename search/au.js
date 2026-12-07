@@ -36695,6 +36695,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de los requisitos."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "aulas": [
@@ -39065,6 +39071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-127",
       "Artículo 127. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title2",
+      "art-11",
+      "Artículo 11. La prevención de las drogodependencias en "
     ]
   ],
   "automaticas": [
@@ -39715,6 +39727,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-37",
+      "Artículo 37. Limitaciones en la venta y suministro de t"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-50",
+      "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-2001-14647",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
     ]
   ],
   "auxiliar": [
@@ -51329,6 +51371,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Consulta preceptiva."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "auditors": [
@@ -53587,6 +53635,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligación de información."
+    ],
+    [
+      "BOE-A-2001-19609",
+      "title4",
+      "art-32",
+      "Artículo 32. Medios instrumentales."
     ]
   ],
   "aumentar": [
@@ -55951,6 +56005,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-78",
       "Artículo 78. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-80",
+      "Artículo 80. Auditoría externa."
     ]
   ],
   "automoviles": [
@@ -65167,6 +65227,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de los requisitos."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "autorizase": [
@@ -65313,6 +65379,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2001-14644",
+      "title3",
+      "art-54",
+      "Artículo 54. Permuta de bienes y derechos."
     ]
   ],
   "autorizaran": [
@@ -68205,6 +68277,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección jurídica."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11",
+      "Artículo 11. Carácter, requisitos, prerrogativas y func"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-11-bis",
+      "Artículo 11 bis. De la Adjuntía especial de igualdad en"
     ]
   ],
   "auditiva": [
@@ -69947,6 +70031,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-59",
       "Artículo 59. Capital social."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-61",
+      "Artículo 61. Capital social."
     ]
   ],
   "autorizare": [
@@ -74891,6 +74981,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-102",
       "Artículo 102. Intervención de la Comunidad de Madrid en"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title9",
+      "art-84",
+      "Artículo 84. De la financiación de las Corporaciones Lo"
     ]
   ],
   "auditivas": [
@@ -76157,6 +76253,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 1/1983, de "
+    ],
+    [
+      "BOE-A-2001-16691",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisión Nacional de Acceso, Evaluación y "
+    ],
+    [
+      "BOE-A-2001-14418",
+      "title6",
+      "art-61",
+      "Artículo 61. Dirección del Servicio Extremeño de Salud."
     ]
   ],
   "autocartera": [
@@ -79571,6 +79679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-31",
+      "Artículo 31. Modalidades de la actividad de alojamiento"
     ]
   ],
   "autoliquidadas": [
@@ -81243,6 +81357,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-45",
       "Artículo 45. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-22",
+      "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-44",
+      "Artículo 44. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-54",
+      "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-55",
+      "Artículo 55. Impugnación de los acuerdos."
     ]
   ],
   "autoproductores": [
@@ -82189,6 +82327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title9",
+      "art-83",
+      "Artículo 83. De la financiación del Gobierno de La Rioj"
     ]
   ],
   "autenticos": [
@@ -85583,6 +85727,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-63",
       "Artículo 63. Expedientes personales de los menores y lo"
+    ],
+    [
+      "BOE-A-2001-12770",
+      "title3",
+      "art-14",
+      "Artículo 14. Soporte."
     ]
   ],
   "autocontratacion": [
@@ -88657,6 +88807,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Verificación de los requisitos."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-14244",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-82",
+      "Artículo 82. Cambio de domicilio."
     ]
   ],
   "autoliquidado": [
@@ -91513,6 +91687,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title4",
+      "art-36",
+      "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title8",
+      "art-72",
+      "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones de aplicación."
     ]
   ],
   "autopromocion": [
@@ -92751,6 +92949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-58",
       "Artículo 58. Definición."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "autopista": [
@@ -92903,6 +93107,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-15",
+      "Artículo 15. Clasificación de las carreteras."
     ]
   ],
   "audiciones": [
@@ -96371,6 +96581,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. La Secretaría General."
+    ],
+    [
+      "BOE-A-2001-14416",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "automotrices": [
@@ -96709,6 +96925,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-44",
       "Artículo 44. Financiación pública."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title5",
+      "art-28",
+      "Artículo 28. Acceso a los establecimientos."
     ]
   ],
   "automovilisticos": [
@@ -99195,6 +99417,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title4",
+      "art-71",
+      "Artículo 71. Infracciones leves."
     ]
   ],
   "audiodescritas": [
@@ -101749,6 +101977,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title3",
+      "art-24",
+      "Artículo 24. Primer nivel."
+    ],
+    [
+      "BOE-A-2001-20624",
+      "title6",
+      "art-64",
+      "Artículo 64. De la formación en drogodependencias y otr"
     ]
   ],
   "autocuidados": [
@@ -101887,6 +102127,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-46",
       "Artículo 46. Funcionamiento del Consejo Rector."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-50",
+      "Artículo 50. Funcionamiento."
     ]
   ],
   "auditase": [

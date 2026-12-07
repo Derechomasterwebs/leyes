@@ -21119,6 +21119,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-49",
+      "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "obtendra": [
@@ -30749,6 +30761,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-52",
       "Artículo 52. Participación de los menores y los jóvenes"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-20",
+      "Artículo 20. Exigencia de responsabilidad a autoridades"
     ]
   ],
   "obtenga": [
@@ -33443,6 +33461,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-144",
       "Artículo 144. Normas comunes a las Uniones, Federacione"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title4",
+      "art-47",
+      "Artículo 47. Contenido del informe."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-136",
+      "Artículo 136. Constitución e inscripción."
     ]
   ],
   "obrantes": [
@@ -37527,6 +37557,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-64",
       "Artículo 64. Entrevistas y otras pruebas."
+    ],
+    [
+      "BOE-A-2001-15384",
+      "title1",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de carretera."
     ]
   ],
   "objetividad": [
@@ -49629,6 +49665,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación del Servicio Meteorológico de Cata"
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de participación, asociación y reu"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-53",
+      "Artículo 53. Conflicto de intereses."
     ]
   ],
   "objeciones": [
@@ -53167,6 +53215,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-53",
       "Artículo 53. Declaración-liquidación y cuota diferencia"
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title1",
+      "art-4",
+      "Artículo 4. Propuesta de candidatos y elección del Dipu"
     ]
   ],
   "obtiene": [
@@ -60691,6 +60745,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-33",
+      "Artículo 33. Hospitalización de niños y adolescentes."
     ]
   ],
   "obrase": [
@@ -60803,6 +60863,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-14",
+      "Artículo 14. Escritura de constitución."
     ]
   ],
   "obtuvieron": [
@@ -61833,6 +61899,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-45",
+      "Artículo 45. Doble precio."
     ]
   ],
   "obstaculizada": [
@@ -63261,6 +63333,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-49",
+      "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title6",
+      "art-56",
+      "Artículo 56. Oferta de premios o regalos mediante sorte"
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title9",
+      "art-69",
+      "Artículo 69. Clasificación y tipificación de las infrac"
     ]
   ],
   "obligandose": [
@@ -63467,6 +63557,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2001-17845",
+      "title2",
+      "art-6",
+      "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
     ]
   ],
   "obsolescencia": [
@@ -64075,6 +64171,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-47",
+      "Artículo 47. Saldos."
     ]
   ],
   "obliterados": [
@@ -68965,6 +69067,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-50",
       "Artículo 50. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-69",
+      "Artículo 69. Aportaciones que no forman parte del capit"
     ]
   ],
   "obraran": [
@@ -69143,6 +69251,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-105",
       "Artículo 105. Baja obligatoria por causas económicas, t"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title2",
+      "art-106",
+      "Artículo 106. Régimen de prestación de trabajo."
     ]
   ],
   "obtenciones": [
@@ -69996,6 +70110,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
     ],
     [
       "BOE-A-2002-1223",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-22769",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-21720",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-15558",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-15559",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-13272",
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de las competencias."
@@ -71891,6 +72035,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. Red de Equipamientos Meteorológicos de la "
+    ],
+    [
+      "BOE-A-2001-15675",
+      "title4",
+      "art-51",
+      "Artículo 51. Tutela."
     ]
   ],
   "obste": [
@@ -74589,6 +74739,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-11962",
+      "title5",
+      "art-16",
+      "Artículo 16. Tipificación de las infracciones."
     ]
   ],
   "observadora": [
@@ -77577,6 +77739,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2001-13944",
+      "title1",
+      "art-98",
+      "Artículo 98. Funciones de los liquidadores."
     ]
   ],
   "observo": [
@@ -78271,6 +78439,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen de autorización previa."
+    ],
+    [
+      "BOE-A-2001-16538",
+      "title8",
+      "art-77",
+      "Artículo 77. Sanciones."
     ]
   ],
   "observador": [
@@ -78761,6 +78935,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-85",
       "Artículo 85. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-46",
+      "Artículo 46. Venta en rebajas."
     ]
   ],
   "obvio": [
@@ -79133,6 +79313,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title2",
+      "art-20",
+      "Artículo 20. El derecho a la educación."
+    ],
+    [
+      "BOE-A-2001-12771",
+      "title2",
+      "art-9",
+      "Artículo 9. Clases: Centros de transporte de mercancía "
     ]
   ],
   "obstruyan": [
@@ -81213,6 +81405,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-47",
       "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-16727",
+      "title2",
+      "art-34",
+      "Artículo 34. Falta de colaboración."
     ]
   ],
   "obvie": [
@@ -81725,6 +81923,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-71",
       "Artículo 71. Discapacidad."
+    ],
+    [
+      "BOE-A-2001-15557",
+      "title3",
+      "art-56",
+      "Artículo 56. Situación de riesgo."
     ]
   ],
   "objetan": [
@@ -81791,6 +81995,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "obsequia": [
+    [
+      "BOE-A-2001-15779",
+      "title5",
+      "art-49",
+      "Artículo 49. Ventas con obsequio."
     ]
   ]
 };
