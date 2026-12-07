@@ -1,12 +1,13 @@
-const CORE_CACHE = 'lex-core-v2';
-const CONTENT_CACHE = 'lex-content-v2';
-const META_CACHE = 'lex-meta-v2';
+const CORE_CACHE = 'lex-core-v3';
+const CONTENT_CACHE = 'lex-content-v3';
+const META_CACHE = 'lex-meta-v3';
 const ACTIVE_CACHES = new Set([CORE_CACHE, CONTENT_CACHE, META_CACHE]);
 
 const ORIGIN = self.location.origin;
 
 const CORE_STATIC_PATHS = [
   '/index.html',
+  '/404.html',
   '/styles.css',
   '/app.js',
   '/app-pwa.js',

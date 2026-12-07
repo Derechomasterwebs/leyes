@@ -1433,7 +1433,6 @@
             window.removeEventListener("afterprint", cleanup);
           };
           window.addEventListener("afterprint", cleanup);
-          setTimeout(cleanup, 60000);
           window.print();
         } catch (err) {
           alert("No se pudo generar el PDF completo: " + (err && err.message ? err.message : err));

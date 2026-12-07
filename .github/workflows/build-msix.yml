@@ -37,7 +37,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path build_pkg\Assets, build_pkg\app | Out-Null
           New-Item -ItemType Directory -Force -Path lab_site | Out-Null
 
-          git archive --format=tar --output=lab_site.tar HEAD -- . ':(exclude).github/**' ':(exclude)store/**' ':(exclude)leyes/**' ':(exclude)l/**' ':(exclude)api/**' ':(exclude)search/**'
+          git archive --format=tar --output=lab_site.tar HEAD -- . ':(exclude).github/**' ':(exclude)store/**' ':(exclude)leyes/BOE-*/**' ':(exclude)l/**' ':(exclude)api/**' ':(exclude)search/**'
           if ($LASTEXITCODE -ne 0) { throw "Error preparando la copia local del sitio" }
           tar -xf lab_site.tar -C lab_site
           if ($LASTEXITCODE -ne 0) { throw "Error extrayendo la copia local del sitio" }
