@@ -12623,6 +12623,66 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-19",
       "Artículo 19. Corralizas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "higiene": [
@@ -30247,6 +30307,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-33",
       "Artículo 33. Creación."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "hitos": [
@@ -37299,6 +37365,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-39",
       "Artículo 39. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Director de Saneamiento y Depuración."
     ]
   ],
   "hidroelectricas": [
@@ -41555,6 +41627,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-42",
       "Artículo 42. Residuos de origen animal."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "hidrogeno": [
@@ -42749,6 +42827,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-37",
       "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "hito": [
@@ -45927,6 +46011,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "higienizarse": [

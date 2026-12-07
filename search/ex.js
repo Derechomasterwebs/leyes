@@ -61711,6 +61711,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-128",
       "Artículo 128. Actividades, equipamientos o dotaciones d"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "externo": [
@@ -72045,6 +72051,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-39",
       "Artículo 39. Condiciones de manejo."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de preferencia."
     ]
   ],
   "expresion": [
@@ -74451,6 +74463,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-39",
       "Artículo 39. Fomento."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-28",
+      "Artículo 28. Distancia y capacidad productiva máxima."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
     ]
   ],
   "examinar": [
@@ -119715,6 +119739,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-90",
       "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipificación."
     ]
   ],
   "existiendo": [
@@ -124997,6 +125027,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-30",
       "Artículo 30. Disolución."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-31",
+      "Artículo 31. Extinción de las concesiones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "expondra": [
@@ -140981,6 +141023,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-45",
       "Artículo 45. Personal encargado del transporte."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-42",
+      "Artículo 42. Deber de declarar y autoliquidación."
     ]
   ],
   "extingue": [
@@ -143603,6 +143651,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "examinarse": [
@@ -162019,6 +162073,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Solicitud de la calificación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-59",
+      "Artículo 59. Presidencia y Secretaría."
     ]
   ],
   "extrajudicialmente": [
@@ -175547,6 +175607,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-36",
       "Artículo 36. Impugnación de las resoluciones de acceso "
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-19",
+      "Artículo 19. Agentes de la Cooperación."
     ]
   ],
   "extremaran": [
@@ -176301,6 +176367,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "externalizar": [
@@ -188625,6 +188703,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "excusion": [
@@ -189349,6 +189433,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-33",
       "Artículo 33. Otras formas de convocatoria."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
     ]
   ],
   "externalidades": [
@@ -191647,6 +191737,36 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-38",
       "Artículo 38. Aprobación de los estudios de carretera."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "extendiendose": [
@@ -193413,6 +193533,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-61",
       "Artículo 61. Explotación de los bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-25",
+      "Artículo 25. Plan General de Turismo de La Rioja."
     ]
   ],
   "extraordinariamente": [
@@ -194041,6 +194167,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorizaciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-38",
+      "Artículo 38. Concentración por explotaciones agrarias."
     ]
   ],
   "expropiado": [
@@ -196955,6 +197087,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-15",
       "Artículo 15. Memoria anual."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title3",
+      "art-13",
+      "Artículo 13. Memorias."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación."
     ]
   ],
   "excluyente": [
@@ -198207,6 +198351,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-23",
       "Artículo 23. Continuidad de las funciones."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-3",
+      "Artículo 3. Nombramiento y duración."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title2",
+      "art-6",
+      "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "extraidos": [
@@ -206957,6 +207119,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Tasa por la utilización privativa del domin"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "explanacion": [
@@ -211939,6 +212119,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "extravio": [
@@ -216503,6 +216695,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-48",
       "Artículo 48. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación y reclamaciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotación agraria prioritaria de carácter"
     ]
   ],
   "expulsada": [
@@ -218645,6 +218849,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-126",
       "Artículo 126. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-21",
+      "Artículo 21. Atenuación de las sanciones."
     ]
   ],
   "existido": [
@@ -226147,6 +226357,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-86",
       "Artículo 86. Escritura de fusión."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "expira": [
@@ -228437,6 +228653,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-68",
       "Artículo 68. Actas de inspección."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-26",
+      "Artículo 26. Votación y escrutinio."
     ]
   ],
   "exigirlos": [
@@ -235597,6 +235819,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-61",
       "Artículo 61. El desarrollo turístico."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la Ley."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos y límites."
     ]
   ],
   "explosion": [
@@ -236867,6 +237107,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Poderes inquisitivos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "expone": [
@@ -243589,6 +243835,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29",
       "Artículo 29. Autorización distribución de excedentes y "
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "extrapresupuestario": [
@@ -248433,6 +248685,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Convocatoria."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-9",
+      "Artículo 9. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Convocatoria."
     ]
   ],
   "extemporaneas": [
@@ -250903,6 +251167,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
     ]
   ],
   "excesivo": [
@@ -251499,6 +251769,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "excesivas": [
@@ -255341,6 +255617,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-24",
       "Artículo 24. Procedimiento de sacrificio."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title3",
+      "art-13",
+      "Artículo 13. Otras medidas de apoyo y fomento."
     ]
   ],
   "extremadamente": [
@@ -255493,6 +255775,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-44",
       "Artículo 44. Conducciones y obras subterráneas."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "expresase": [
@@ -257805,6 +258093,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title4",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "expropiatorio": [
@@ -263979,6 +264273,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. De la habilitación del pescador."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 2/1998, de 13 de mar"
     ]
   ],
   "exponen": [
@@ -264981,6 +265281,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-27",
       "Artículo 27. Extinción de las academias."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-24",
+      "Artículo 24. Entidades fundadoras."
     ]
   ],
   "experimentadas": [
@@ -267425,6 +267737,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-106",
       "Artículo 106. Desadscripción por incumplimiento del fin"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-62",
+      "Artículo 62. Reversión."
     ]
   ],
   "expoliado": [
@@ -267869,6 +268187,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "excusar": [
@@ -268161,6 +268485,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-11",
       "Artículo 11. Salones recreativos."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "extendiendo": [
@@ -272753,6 +273083,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-59",
       "Artículo 59. Anteproyectos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Departamento de atención al cliente."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76-ter",
+      "Artículo 76 ter. Organización y funcionamiento."
     ]
   ],
   "excusarles": [
@@ -273533,6 +273875,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-51",
       "Artículo 51. Gestión de la explotación."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "explotaran": [
@@ -277505,6 +277853,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Declaraciones de cosecha."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-42",
+      "Artículo 42. Deber de declarar y autoliquidación."
     ]
   ],
   "excombatientes": [
@@ -287681,6 +288035,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
     ]
   ],
   "extinto": [
@@ -287773,6 +288133,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-62",
       "Artículo 62. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "extintas": [
@@ -290443,6 +290809,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-57",
+      "Artículo 57. Tanteo y retracto de colindantes."
     ]
   ],
   "expolio": [
@@ -293003,6 +293375,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-66",
       "Artículo 66. Acción inspectora."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-34",
+      "Artículo 34. Facultades y deberes."
     ]
   ],
   "expectante": [
@@ -295205,6 +295583,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-25",
       "Artículo 25. Personal de la Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title6",
+      "art-27",
+      "Artículo 27. Personal voluntario expatriado."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title7",
+      "art-30",
+      "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "explicarla": [
@@ -301379,6 +301775,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Poderes inquisitivos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "exlehendakaris": [

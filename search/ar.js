@@ -14203,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la cooperación para el des"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades."
     ]
   ],
   "articule": [
@@ -18453,6 +18465,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "articularan": [
@@ -27983,6 +28001,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. De la promoción de las áreas de transporte"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-46",
+      "Artículo 46. Explotación encomendada a particulares."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-4",
+      "Artículo 4. Prioridades de la cooperación al desarrollo"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
     ]
   ],
   "aras": [
@@ -37769,6 +37805,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés general comunitario."
     ]
   ],
   "archiveros": [
@@ -39329,6 +39371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-89",
       "Artículo 89. Actividad."
+    ],
+    [
+      "BOE-A-2001-11963",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones y régimen jurídico."
     ]
   ],
   "aranceles": [
@@ -40721,6 +40769,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-52",
       "Artículo 52. Incentivos a la participación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-38",
+      "Artículo 38. Concentración por explotaciones agrarias."
     ]
   ],
   "armonizadas": [
@@ -42159,6 +42213,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-103",
       "Artículo 103. Régimen disciplinario interno de los club"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos."
     ]
   ],
   "armonizada": [
@@ -46419,6 +46479,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-27",
       "Artículo 27. Derechos de los ciudadanos en relación con"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-39",
+      "Artículo 39. Ordenación."
     ]
   ],
   "arquitectura": [
@@ -51071,6 +51137,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "arriendo": [
@@ -54935,6 +55007,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-67",
+      "Artículo 67. Resolución voluntaria del contrato."
     ]
   ],
   "arquitectonicas": [
@@ -62393,6 +62471,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-39",
       "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección y control."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "archivarse": [
@@ -63919,6 +64009,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-35",
       "Artículo 35. Informes dirigidos al personal al servicio"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "armonizandolas": [
@@ -69511,6 +69607,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title2",
+      "art-5",
+      "Artículo 5. Modalidades de la cooperación para el desar"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones del Consejo de las Comunidades A"
     ]
   ],
   "aragonesas": [
@@ -71935,6 +72067,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-97",
       "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "armonizado": [
@@ -72587,6 +72731,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-55",
       "Artículo 55. De la atención a la dependencia."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title4",
+      "art-26",
+      "Artículo 26. Competencias del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-49",
+      "Artículo 49. Delegación de facultades."
     ]
   ],
   "armonico": [
@@ -73177,6 +73333,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-27",
       "Artículo 27. Principios del Plan de Salud."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-14",
+      "Artículo 14. Medios de actuación."
     ]
   ],
   "arroje": [
@@ -75035,6 +75197,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Infracciones."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "arbustiva": [
@@ -81853,6 +82021,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-229",
       "Artículo 229. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "articulo134": [
@@ -91849,6 +92029,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-119",
       "Artículo 119. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-65",
+      "Artículo 65. Forma de concertación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-13-2",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "arrendando": [
@@ -94657,6 +94849,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades, obligaciones y derechos"
     ]
   ],
   "archivistas": [
@@ -100853,6 +101051,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-14",
+      "Artículo 14. Vertidos prohibidos y tolerados."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
     ]
   ],
   "artificio": [
@@ -101607,6 +101817,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "arbitrarias": [
@@ -104005,6 +104221,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-57",
       "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "arriar": [
@@ -104472,6 +104694,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
@@ -105615,6 +105843,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31",
       "Artículo 31. Usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "arboreo": [
@@ -108485,6 +108719,78 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-3",
+      "Artículo 3. Personalidad y potestades."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias de la Comarca."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias propias."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias transferidas y delegadas."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-8",
+      "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title6",
+      "art-24",
+      "Artículo 24. Ingresos."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
     ]
   ],
   "archivase": [
@@ -108711,6 +109017,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "aridez": [
@@ -110255,6 +110567,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "arnes": [
@@ -113045,6 +113363,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "arroyomolinos": [
@@ -113113,6 +113437,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "argentona": [
@@ -113165,6 +113495,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "arjonilla": [
@@ -116091,6 +116427,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "arboricultura": [
@@ -116875,6 +117217,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "arraigamiento": [
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades."
+    ]
+  ],
+  "aragonesidad": [
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Miembros de las comunidades aragonesas del "
     ]
   ]
 };

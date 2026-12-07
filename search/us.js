@@ -15813,6 +15813,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-14",
+      "Artículo 14. Potestad de recuperación de oficio de la p"
     ]
   ],
   "usurpados": [
@@ -16207,6 +16213,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-21",
       "Artículo 21. Afectación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-34",
+      "Artículo 34. Formas y efectos de la afectación."
     ]
   ],
   "usuj": [

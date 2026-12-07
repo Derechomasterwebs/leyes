@@ -9529,6 +9529,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "anteriormente": [
@@ -37247,6 +37253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Artículo 50. Incapacidad e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "analogica": [
@@ -59431,6 +59443,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-38",
       "Artículo 38. Forma y contenido de la convocatoria de la"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación y reclamaciones."
     ]
   ],
   "anadido": [
@@ -61907,6 +61925,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-115",
       "Artículo 115. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "anunciados": [
@@ -75791,6 +75815,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "anuncie": [
@@ -75997,6 +76027,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-28",
       "Artículo 28. Acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
     ]
   ],
   "anexion": [
@@ -81991,6 +82027,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-24",
       "Artículo 24. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-17",
+      "Artículo 17. Establecimiento de campañas de vacunación "
     ]
   ],
   "anotado": [
@@ -84559,6 +84601,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-38",
+      "Artículo 38. Reposición de ganado en explotaciones cali"
     ]
   ],
   "anticipaciones": [
@@ -89951,6 +89999,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-55",
       "Artículo 55. Publicidad."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-56",
+      "Artículo 56. Enajenación de derechos reales."
     ]
   ],
   "anunciadores": [
@@ -99841,6 +99901,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-58",
       "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "anglosajon": [
@@ -102597,6 +102663,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-452-4",
       "Artículo 452-4. Reclamación y pago de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title6",
+      "art-84",
+      "Artículo 84. Comunicación al Inventario."
     ]
   ],
   "anonimizado": [
@@ -107421,6 +107493,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
     ]
   ],
   "anticipare": [
@@ -108587,6 +108665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos."
     ]
   ],
   "analizan": [
@@ -111963,6 +112047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "anoeta": [
@@ -113235,6 +113325,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "anabolizantes": [
@@ -113267,6 +113363,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-38",
       "Artículo 38. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "antiinfecciosas": [
@@ -113287,6 +113389,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "antiinflamatorias": [
@@ -113307,6 +113415,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "anticompetitivos": [
@@ -115037,6 +115151,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-65",
       "Artículo 65. Apoderamientos generales. Gerentes y Direc"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-28",
+      "Artículo 28. Sanciones y reparación del daño e indemniz"
     ]
   ],
   "antracita": [
@@ -115381,6 +115501,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ancin": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ]
 };

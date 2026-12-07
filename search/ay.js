@@ -3037,6 +3037,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificaciones de la Ley 3/1985, de 26 de d"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones generales."
     ]
   ],
   "ayudar": [
@@ -6647,6 +6653,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "ayudara": [
@@ -7169,6 +7181,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-19",
+      "Artículo 19. Personal auxiliar técnico farmacéutico."
     ]
   ],
   "ayudase": [

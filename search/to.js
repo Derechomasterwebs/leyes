@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-37",
       "Artículo 37. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "totalidad": [
@@ -24983,6 +24989,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-46",
       "Artículo 46. Plazos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-38",
+      "Artículo 38. Base imponible."
     ]
   ],
   "toxicos": [
@@ -33825,6 +33837,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "torrevieja": [
@@ -35521,6 +35539,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-14",
+      "Artículo 14. Vertidos prohibidos y tolerados."
     ]
   ],
   "toleradas": [
@@ -37847,6 +37871,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "torica": [
@@ -39015,6 +39045,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tojos": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "toranzo": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

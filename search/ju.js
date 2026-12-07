@@ -32813,6 +32813,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-53-bis",
       "Artículo 53 bis. De las declaraciones responsables."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "juntas": [
@@ -44873,6 +44879,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicación del nombramiento y toma de pose"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-7",
+      "Artículo 7. Denuncias."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "juventud": [
@@ -46299,6 +46323,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-3",
+      "Artículo 3. Nombramiento y duración."
     ]
   ],
   "jurisdiccionalmente": [
@@ -49883,6 +49913,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-20",
       "Artículo 20. Solicitud de autorización de establecimien"
+    ],
+    [
+      "BOE-A-2001-476",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
     ]
   ],
   "justificante": [
@@ -58479,6 +58515,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-13-bis",
       "Artículo 13 bis. Consulta potestativa previa de adecuac"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "juicios": [
@@ -60727,6 +60769,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-50",
       "Artículo 50. Incapacidad e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos."
     ]
   ],
   "juzgar": [
@@ -61729,6 +61777,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-67",
       "Artículo 67. Régimen financiero."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Designación."
     ]
   ],
   "juzguen": [
@@ -62933,6 +62987,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-56",
       "Artículo 56. Guarda jurado de caza."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "juan": [
@@ -69057,6 +69117,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-77",
       "Artículo 77. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "juri": [

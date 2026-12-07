@@ -2929,6 +2929,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title7",
       "art-64",
       "Artículo 64. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración."
     ]
   ],
   "glp": [

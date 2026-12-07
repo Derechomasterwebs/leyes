@@ -47113,6 +47113,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-35",
       "Artículo 35. Informes dirigidos al personal al servicio"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "formadas": [
@@ -51017,6 +51029,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "fomente": [
@@ -56204,6 +56222,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2001-13272",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-2504",
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
@@ -70487,6 +70511,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Acreditación."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-16",
+      "Artículo 16. Acreditación del derecho de sufragio."
     ]
   ],
   "formulase": [
@@ -75049,6 +75079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimientos con silencio desestimatorio."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-15",
+      "Artículo 15. Incoación del expediente de concesión."
     ]
   ],
   "fotocopia": [
@@ -78255,6 +78291,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Red general de vigilancia de la calidad del"
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-16",
+      "Artículo 16. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "fotovoltaicas": [
@@ -80153,6 +80201,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-22",
       "Artículo 22. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "forjado": [
@@ -83965,6 +84019,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-33",
       "Artículo 33. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones complementarias en extinción de f"
     ]
   ],
   "foco": [
@@ -84555,6 +84615,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "fortaleciendo": [
@@ -84947,6 +85037,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "forzosamente": [
@@ -86019,6 +86121,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad de la regulación."
     ]
   ],
   "forestadas": [
@@ -87199,6 +87307,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "fonograficas": [
@@ -90209,6 +90323,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-20",
       "Artículo 20. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "fotogramas": [

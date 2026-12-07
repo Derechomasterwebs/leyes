@@ -8119,6 +8119,84 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-31",
       "Artículo 31. Asociaciones de protección y defensa."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos básicos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-32",
+      "Artículo 32. Memoria, balance y cuenta de resultados."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-37",
+      "Artículo 37. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-66",
+      "Artículo 66. Supervisión y control."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-72",
+      "Artículo 72. Fines benéfico-sociales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-73",
+      "Artículo 73. Dotación y financiación de las obras benéf"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-75",
+      "Artículo 75. Comisión de Obra Social."
     ]
   ],
   "becas": [
@@ -16949,6 +17027,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "becarios": [
@@ -17403,6 +17493,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-92",
       "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "belicismo": [
@@ -19185,6 +19281,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-23",
       "Artículo 23. Becas de investigación."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "bev": [
@@ -22499,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "belalcazar": [
@@ -23703,6 +23817,20 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bejes": [
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ]
 };

@@ -5874,5 +5874,21 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-10",
       "Artículo 10. Contenido del Plan Territorial de Desplieg"
     ]
+  ],
+  "isaba": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "isuela": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
   ]
 };

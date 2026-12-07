@@ -10537,6 +10537,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-41",
+      "Artículo 41. Repercusión."
     ]
   ],
   "facultativo": [
@@ -45719,6 +45725,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-48-bis",
       "Artículo 48 bis. Prórroga de las concesiones otorgadas."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title3",
+      "art-9",
+      "Artículo 9. Las Entidades Locales de Navarra."
     ]
   ],
   "facilitarles": [
@@ -49239,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-23",
       "Artículo 23. Obligaciones de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "favoritismo": [
@@ -54457,6 +54475,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuerpo electoral."
     ]
   ],
   "favorecera": [
@@ -55871,6 +55895,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "fabricado": [
@@ -73181,6 +73211,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligaciones de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación."
     ]
   ],
   "facilitan": [
@@ -73771,6 +73807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Conceptos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-45",
+      "Artículo 45. Almacenes de distribución."
     ]
   ],
   "favorecen": [
@@ -75703,6 +75745,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-41",
       "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-52",
+      "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
     ]
   ],
   "falseen": [
@@ -83233,6 +83287,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-63",
       "Artículo 63. Prohibiciones y regulación de supuestos ex"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-27",
+      "Artículo 27. Abastecimientos no medidos por contador."
     ]
   ],
   "facturando": [
@@ -83357,6 +83423,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-42",
+      "Artículo 42. Deber de declarar y autoliquidación."
     ]
   ],
   "facturadas": [
@@ -83515,6 +83587,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-20",
       "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones y sanciones."
     ]
   ],
   "facturado": [
@@ -84731,6 +84809,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "factible": [
@@ -85483,6 +85567,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-31",
       "Artículo 31. Proyecto de restauración paisajística."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "fabrique": [
@@ -89685,6 +89781,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-46",
       "Artículo 46. Sustancias estimulantes en el deporte."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "favorecedora": [
@@ -90173,6 +90281,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "factoria": [
@@ -90587,6 +90701,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-64",
       "Artículo 64. Deber de confidencialidad y reserva."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "facilitarle": [
@@ -91539,6 +91659,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-20",
+      "Artículo 20. Libro de Honor de La Rioja."
     ]
   ],
   "favorecerse": [
@@ -92779,6 +92905,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-63",
       "Artículo 63. Obligaciones y derechos de los inspecciona"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title7",
+      "art-50",
+      "Artículo 50. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
     ]
   ],
   "facto": [
@@ -93167,6 +93305,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "falaz": [
@@ -94423,6 +94567,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "fallecieran": [
@@ -97687,6 +97837,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "farmacoeconomica": [
@@ -98565,6 +98721,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-25",
       "Artículo 25. Venta con obsequio."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios."
     ]
   ],
   "fabrico": [
@@ -99179,6 +99341,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-72-sexies",
       "Artículo 72 sexies. Derecho de información."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-sexies",
+      "Artículo 61 sexies. Derecho de información."
     ]
   ],
   "faltaron": [
@@ -99315,6 +99483,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "favorecieren": [
@@ -99849,6 +100023,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones."
     ]
   ],
   "fas": [
@@ -100009,6 +100195,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-82",
       "Artículo 82. Hecho imponible."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "facilitase": [

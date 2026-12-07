@@ -38317,6 +38317,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-8",
+      "Artículo 8. Previsión de riesgos sobre las cosas."
     ]
   ],
   "garantizarlo": [
@@ -42203,6 +42215,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
     ]
   ],
   "gancho": [
@@ -45135,6 +45153,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "galgas": [
@@ -47301,6 +47325,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición."
     ]
   ],
   "gastadores": [

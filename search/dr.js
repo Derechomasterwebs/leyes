@@ -4525,6 +4525,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-42",
       "Artículo 42. Actividades de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización de la atención."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-22",
+      "Artículo 22. Los centros de atención a las drogodepende"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbitos judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-25",
+      "Artículo 25. Ámbito laboral."
     ]
   ],
   "droga": [
@@ -5269,6 +5317,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-69",
       "Artículo 69. Competencias de la Consejería a la que le "
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
     ]
   ],
   "drogadiccion": [
@@ -5777,6 +5837,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title6",
       "art-64",
       "Artículo 64. De la formación en drogodependencias y otr"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-25",
+      "Artículo 25. Ámbito laboral."
     ]
   ],
   "dramaturgia": [
@@ -6209,6 +6293,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "drogadas": [

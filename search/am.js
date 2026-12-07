@@ -17341,6 +17341,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Actividad deportiva de alto nivel de ámbit"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "amplien": [
@@ -17631,6 +17655,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-125",
       "Artículo 125. Medios materiales y humanos en los centro"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "amarillo": [
@@ -18667,6 +18697,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido y ámbito del secreto estadístico."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
     ]
   ],
   "ampliarse": [
@@ -27539,6 +27575,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-25",
       "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "amparado": [
@@ -31285,6 +31333,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de deslinde y de amojonamiento."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones int"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-6",
+      "Artículo 6. Amojonar los límites."
     ]
   ],
   "amarres": [
@@ -33401,6 +33473,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-45",
       "Artículo 45. Tipificación de las infracciones cometidas"
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-5",
+      "Artículo 5. Limitaciones a las transferencias de crédit"
     ]
   ],
   "amateur": [
@@ -38637,6 +38715,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "amenace": [
@@ -42133,6 +42217,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-37",
+      "Artículo 37. Naturaleza y funciones."
     ]
   ],
   "amistosas": [
@@ -48249,6 +48339,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "amc": [
@@ -49471,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "amarillos": [
@@ -49673,6 +49775,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-55",
       "Artículo 55. Mejoras y fondo de mejoras."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación."
     ]
   ],
   "amoldarlo": [
@@ -50527,6 +50635,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title13",
       "art-192",
       "Artículo 192. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de deslinde y de amojonamiento."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-6",
+      "Artículo 6. Amojonar los límites."
     ]
   ],
   "amenizacion": [
@@ -51471,6 +51591,22 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ]
+  ],
+  "amojonarse": [
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
+    ]
+  ],
+  "amescoas": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ]
 };

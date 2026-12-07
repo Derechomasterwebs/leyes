@@ -5111,6 +5111,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-6",
+      "Artículo 6. Investigación."
     ]
   ],
   "fermentacion": [
@@ -16333,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-30",
       "Artículo 30. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-19",
+      "Artículo 19. Documentación para el traslado. Guía de or"
     ]
   ],
   "ferroviarios": [
@@ -19469,6 +19487,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-48",
       "Artículo 48. Cese."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciativa."
     ]
   ],
   "federal": [
@@ -36159,6 +36183,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-24",
+      "Artículo 24. Uso de la bandera durante las honras fúneb"
     ]
   ],
   "feldsher": [
@@ -38285,6 +38315,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "fernan": [

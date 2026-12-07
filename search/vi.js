@@ -25835,6 +25835,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de colaboración e información."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Asuntos objeto de la consulta popular local"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title6",
+      "art-27",
+      "Artículo 27. Personal voluntario expatriado."
     ]
   ],
   "virtuales": [
@@ -29377,6 +29389,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-19",
       "Artículo 19. Control de gatos errantes que vivan en gru"
+    ],
+    [
+      "BOE-A-2000-16373",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen fiscal."
     ]
   ],
   "viceversa": [
@@ -55439,6 +55457,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-9",
+      "Artículo 9. Iniciación."
     ]
   ],
   "viniendo": [
@@ -56851,6 +56875,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Defensor o defensora del mutualista."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-17",
+      "Artículo 17. Las normas territoriales cautelares."
     ]
   ],
   "vital": [
@@ -81023,6 +81053,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23. Requisitos."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-22",
+      "Artículo 22. Papeletas, sobres y actas."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos."
     ]
   ],
   "vinculaciones": [
@@ -81361,6 +81403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-66",
       "Artículo 66. Vinculaciones al orden jurisdiccional pena"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido."
     ]
   ],
   "vinculandose": [
@@ -92571,6 +92619,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vierte": [
@@ -93407,6 +93461,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de los honores y de las distincion"
     ]
   ],
   "videollamada": [
@@ -106439,6 +106499,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "viticola": [
@@ -110403,6 +110469,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-60",
       "Artículo 60. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección y control."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-36",
+      "Artículo 36. Competencia."
     ]
   ],
   "visceras": [
@@ -110585,6 +110675,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "vianda": [
@@ -111793,6 +111889,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-46",
       "Artículo 46. Traslado de derechos."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-11",
+      "Artículo 11. Sanciones."
     ]
   ],
   "vinilos": [
@@ -113901,6 +114003,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Indicaciones relativas a las característica"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-71",
+      "Artículo 71. Bienes obsoletos, de aprovechamiento impos"
     ]
   ],
   "vigilada": [
@@ -114997,6 +115105,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-133",
       "Artículo 133. Participación de la ciudadanía en el proc"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones interadministrativas."
     ]
   ],
   "vigesimoseptima": [
@@ -115383,6 +115497,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vilafranca": [
@@ -116509,6 +116629,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "violenta": [
@@ -117913,6 +118039,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Autocontrol de vertidos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-31",
+      "Artículo 31. Financiación."
     ]
   ],
   "visitable": [
@@ -118231,6 +118363,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "virginales": [
@@ -118841,6 +118979,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-17",
+      "Artículo 17. Infracciones a la producción agraria ecoló"
     ]
   ],
   "victorias": [
@@ -120837,6 +120993,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-66",
       "Artículo 66. Reclamaciones previas."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "viroides": [
@@ -122625,6 +122787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-21",
+      "Artículo 21. Libro de Oro de La Rioja."
     ]
   ],
   "visitadas": [
@@ -125051,6 +125219,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Sistema de asignación variable."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "vinateros": [
@@ -125711,6 +125885,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "visbreaking": [
@@ -125967,6 +126147,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "viator": [
@@ -126217,6 +126403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "villadecanes": [
@@ -126299,6 +126491,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "villaescusa": [
@@ -126319,6 +126517,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "villacarriedo": [
@@ -126327,6 +126531,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "villaconejos": [
@@ -128701,6 +128911,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
     ]
   ],
   "videodiscos": [

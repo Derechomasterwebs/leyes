@@ -16969,6 +16969,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-17",
       "Artículo 17. Comisión de Gobierno."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title3",
+      "art-17",
+      "Artículo 17. Comisión de Gobierno."
     ]
   ],
   "ajustarla": [

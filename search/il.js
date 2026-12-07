@@ -4711,6 +4711,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-252",
       "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title8",
+      "art-93",
+      "Artículo 93. Restauración del orden jurídico infringido"
     ]
   ],
   "ilimitada": [
@@ -9599,6 +9605,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-31",
       "Artículo 31. Graduación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title5",
+      "art-43",
+      "Artículo 43. Graduación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "ilustrada": [
@@ -9759,6 +9777,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-78",
       "Artículo 78. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-6",
+      "Artículo 6. Título de Riojano Ilustre."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-8",
+      "Artículo 8. Entrega."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesión a título póstumo."
     ]
   ],
   "ilustrativa": [
@@ -10459,6 +10501,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-12",
       "Artículo 12. Potestad de investigación e inspección."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-15",
+      "Artículo 15. Potestad de desahucio administrativo."
     ]
   ],
   "ilmo": [
@@ -10853,6 +10901,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-39",
       "Artículo 39. Modificación del artículo 142 del texto ún"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-7",
+      "Artículo 7. Título de Riojano de Honor."
     ]
   ],
   "ilesas": [
@@ -11379,6 +11433,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-11",
       "Artículo 11. Órganos superiores y órganos directivos."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de los honores y de las distincion"
     ]
   ],
   "ilusoria": [
@@ -11961,6 +12021,20 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "illueca": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-2",
+      "Artículo 2. Capitalidad."
     ]
   ]
 };

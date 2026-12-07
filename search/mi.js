@@ -35393,6 +35393,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-46",
       "Artículo 46. Elección."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "microfilmes": [
@@ -49251,6 +49257,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "mililitros": [
@@ -52495,6 +52507,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "minimice": [
@@ -53593,6 +53611,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "minimizados": [
@@ -53881,6 +53905,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-85",
       "Artículo 85. Periodicidad y efectos."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
     ]
   ],
   "miden": [
@@ -55693,6 +55723,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-47",
       "Artículo 47. Reelección, renovación y vacantes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-41",
+      "Artículo 41. Renovación."
     ]
   ],
   "milimetro": [
@@ -62731,6 +62767,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "mirame": [
@@ -62957,6 +62999,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "milagros": [
@@ -63765,6 +63813,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Prioridades."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
     ]
   ],
   "miranda": [
@@ -63797,6 +63851,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "mijas": [
@@ -65587,6 +65647,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "mitacion": [
@@ -68745,6 +68811,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "micros": [
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ]
 };

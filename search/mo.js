@@ -21971,6 +21971,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Información."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-12",
+      "Artículo 12. Notificación y comunicaciones obligatorias"
     ]
   ],
   "monitorizacion": [
@@ -22837,6 +22849,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-23-bis",
       "Artículo 23 bis. El Observatorio de Movilidad."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-2",
+      "Artículo 2. Atención farmacéutica."
     ]
   ],
   "modulos": [
@@ -33785,6 +33803,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-62",
       "Artículo 62. Aportaciones obligatorias al capital socia"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
     ]
   ],
   "motivaran": [
@@ -37703,6 +37727,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-55",
       "Artículo 55. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-10",
+      "Artículo 10. Presidente."
     ]
   ],
   "motivar": [
@@ -71091,6 +71121,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las infracciones."
     ]
   ],
   "morado": [
@@ -71725,6 +71761,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-14",
       "Artículo 14. Otras aportaciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de preferencia."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "motivaba": [
@@ -76467,6 +76515,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-28",
       "Artículo 28. Información."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
     ]
   ],
   "monoparental": [
@@ -80031,6 +80085,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-ter",
+      "Artículo 61 ter. Derechos de representación de los Cuot"
     ]
   ],
   "mostrasen": [
@@ -84755,6 +84815,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "modificativos": [
@@ -89121,6 +89187,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-40",
       "Artículo 40. De los debates sobre la acción del Gobiern"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "moruha": [
@@ -90917,6 +90989,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Facultades del personal de los Servicios de"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "montepio": [
@@ -92161,6 +92239,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "mondonedo": [
@@ -93169,6 +93253,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "motociclismo": [
@@ -94621,6 +94711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
     ]
   ],
   "monitorizado": [
@@ -99617,6 +99713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "moteles": [
@@ -101669,6 +101771,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-27",
       "Artículo 27. Sistema de información."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-12",
+      "Artículo 12. Notificación y comunicaciones obligatorias"
     ]
   ],
   "movible": [
@@ -103237,6 +103345,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "morcin": [
@@ -106063,6 +106177,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-70",
       "Artículo 70. Papeletas y actas de una consulta ciudadan"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-23",
+      "Artículo 23. Características de la papeleta de votación"
     ]
   ],
   "modulen": [
@@ -106337,11 +106457,23 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "monsagro": [
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
@@ -106679,6 +106811,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "mores": [
@@ -106695,6 +106833,22 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "movilizador": [
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ]
+  ],
+  "modificadoras": [
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-34",
+      "Artículo 34. Normas aplicables y atribución competencia"
     ]
   ]
 };

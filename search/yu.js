@@ -113,6 +113,12 @@ window.BOE_SEARCH_SHARDS["yu"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "yuncos": [

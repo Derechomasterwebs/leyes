@@ -1841,6 +1841,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas en viviendas existentes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-65",
+      "Artículo 65. Naturaleza y composición."
     ]
   ],
   "ahorrado": [

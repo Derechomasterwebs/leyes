@@ -8954,5 +8954,13 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "art-44",
       "Artículo 44. Decisión."
     ]
+  ],
+  "ulzama": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
   ]
 };

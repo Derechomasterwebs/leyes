@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["db"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones leves."
     ]
   ],
   "dbo": [

@@ -103,6 +103,18 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "dqb1": [
@@ -127,6 +139,14 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ]
+  ],
+  "dqoo": [
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ]
 };

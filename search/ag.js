@@ -4005,6 +4005,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. Los Archivos Centrales."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "agente": [
@@ -11163,6 +11169,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-69",
       "Artículo 69. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones interadministrativas."
     ]
   ],
   "agroalimentaria": [
@@ -21889,6 +21901,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-102",
       "Artículo 102. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-76",
+      "Artículo 76. Efectividad de las sanciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-15",
+      "Artículo 15. Efectividad de las sanciones."
     ]
   ],
   "agrupacion": [
@@ -26221,6 +26245,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-130",
       "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-11",
+      "Artículo 11. Explotaciones asociativas:"
     ]
   ],
   "agregado": [
@@ -30321,6 +30351,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2001-7025",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-1262",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "agenda": [
@@ -32631,6 +32673,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-16",
+      "Artículo 16. Fondos y programas."
     ]
   ],
   "agraria": [
@@ -39541,6 +39589,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Director de Saneamiento y Depuración."
     ]
   ],
   "agregar": [
@@ -47651,6 +47705,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-37",
       "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés general comunitario."
     ]
   ],
   "agrupada": [
@@ -48983,6 +49043,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "agilizarlos": [
@@ -49869,6 +49935,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Iniciación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-38",
+      "Artículo 38. Concentración por explotaciones agrarias."
     ]
   ],
   "agrupadoras": [
@@ -51563,6 +51635,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. Régimen electoral."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos."
     ]
   ],
   "agotasen": [
@@ -55493,6 +55571,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-45",
       "Artículo 45. Requisitos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-28",
+      "Artículo 28. Distancia y capacidad productiva máxima."
     ]
   ],
   "agaete": [
@@ -56379,6 +56463,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés general comunitario."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-29",
+      "Artículo 29. Causa de la permuta."
     ]
   ],
   "aguantarse": [
@@ -58433,6 +58529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
     ]
   ],
   "aglutine": [
@@ -58971,6 +59073,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "agotaron": [
@@ -59967,6 +60081,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-46",
       "Artículo 46. Agroindustria."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "agudo": [
@@ -64617,6 +64737,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aguayo": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "agrosilvoganaderas": [
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

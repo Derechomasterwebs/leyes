@@ -31465,6 +31465,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "creaciones": [
@@ -32517,6 +32523,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Libro de registro e inventario de fondos."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title2",
+      "art-25",
+      "Artículo 25. Precedencias."
     ]
   ],
   "creciente": [
@@ -32969,6 +32981,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "cruzadas": [
@@ -36207,6 +36225,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "criar": [
@@ -43859,6 +43883,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-57",
       "Artículo 57. Competencias de los Inspectores Veterinari"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "crowdfunding": [
@@ -44959,6 +44989,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-37",
       "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "criadora": [
@@ -45083,6 +45125,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-43",
       "Artículo 43. Publicidad dirigida a los niños y adolesce"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "creencia": [
@@ -47481,6 +47529,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-67",
       "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-6",
+      "Artículo 6. Libro de explotación ganadera."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "crotal": [

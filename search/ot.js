@@ -16951,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-46",
       "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-33",
+      "Artículo 33. Quórum."
     ]
   ],
   "otc": [

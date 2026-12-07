@@ -22327,6 +22327,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-77",
       "Artículo 77. Medidas de apoyo."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title4",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-36",
+      "Artículo 36. Coordinación con la Administración General"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "hoteles": [
@@ -23175,6 +23193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de las Corporaciones Locales e"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "hostales": [
@@ -23315,6 +23339,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-32",
       "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "hosteleria": [
@@ -34039,6 +34069,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-37",
       "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "homologables": [
@@ -36657,6 +36693,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de honores y distinciones."
     ]
   ],
   "honradez": [
@@ -40213,6 +40255,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-23",
       "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Director de Saneamiento y Depuración."
     ]
   ],
   "how": [
@@ -40867,6 +40915,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Seguimiento, control y evaluación de la me"
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "homologarse": [
@@ -42235,6 +42289,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-127",
       "Artículo 127. Composición y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de los honores y de las distincion"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
     ]
   ],
   "horquillas": [
@@ -43001,6 +43067,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "hostiles": [
@@ -43371,6 +43449,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-38",
       "Artículo 38. Sustancias de abuso en el deporte."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "horticola": [
@@ -44629,6 +44713,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación. Exclusiones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-9",
+      "Artículo 9. Clasificaciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición."
     ]
   ],
   "homogeneizados": [
@@ -45049,6 +45157,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones tras el ingreso."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "homonimas": [
@@ -45769,6 +45889,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-20",
       "Artículo 20. Retribuciones del personal del Centro."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "hoy": [
@@ -45879,6 +46011,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "homenajes": [
@@ -47425,6 +47563,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Del depósito, traslado y destino de restos"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-24",
+      "Artículo 24. Uso de la bandera durante las honras fúneb"
     ]
   ],
   "hortaliza": [
@@ -49067,6 +49217,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-47",
       "Artículo 47. Autorización."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
     ]
   ],
   "honorificamente": [
@@ -49375,6 +49531,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "horticultor": [
@@ -50975,6 +51137,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ]
 };

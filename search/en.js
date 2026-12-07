@@ -34825,6 +34825,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-31",
       "Artículo 31. Comunicación al afectado y a la Administra"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "envolturas": [
@@ -35501,6 +35507,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-46",
       "Artículo 46. Consejeros Generales representantes de Cor"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
     ]
   ],
   "encuentran": [
@@ -44571,6 +44583,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-23",
+      "Artículo 23. Detención, aislamiento y observación de an"
     ]
   ],
   "entienda": [
@@ -63273,6 +63291,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-26",
       "Artículo 26. Asuntos pendientes de resolución judicial."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "encomiendas": [
@@ -77187,6 +77211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-9",
       "Artículo 9. Tramos urbanos, travesías, redes arteriales"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "envie": [
@@ -82281,6 +82311,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-38",
       "Artículo 38. Obligaciones básicas frente a los consumid"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "encuadrarse": [
@@ -82981,6 +83017,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title13",
       "art-148",
       "Artículo 148. Otras medidas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "enumerados": [
@@ -90917,6 +90959,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-6",
       "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "encargos": [
@@ -96945,6 +96999,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Plano de delimitación de las urbanizaciones"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "encaminados": [
@@ -101975,6 +102035,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos del Decreto Foral."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "enfermos": [
@@ -112725,6 +112791,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-43",
       "Artículo 43. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "encontrara": [
@@ -118015,6 +118087,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
     ]
   ],
   "encomendara": [
@@ -118389,6 +118467,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-11",
       "Artículo 11. Carácter, requisitos, prerrogativas y func"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "enjuiciaran": [
@@ -118579,6 +118663,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-59",
       "Artículo 59. Inicio del procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-41",
+      "Artículo 41. Fincas de desconocidos."
     ]
   ],
   "entranara": [
@@ -119403,6 +119493,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas generales para la asistencia e ins"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "enfrentamientos": [
@@ -122737,6 +122839,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-33",
       "Artículo 33. Limitación de apertura a los grupos de dis"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-24",
+      "Artículo 24. Uso de la bandera durante las honras fúneb"
     ]
   ],
   "enaltezcan": [
@@ -123679,6 +123787,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-25",
       "Artículo 25. De las zonas no declaradas como terrenos c"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "entorpecer": [
@@ -135505,6 +135619,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. De los derechos y obligaciones de los Conse"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Asesora sobre la Publicidad Instit"
     ]
   ],
   "enmarquen": [
@@ -135857,6 +135977,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-56",
       "Artículo 56. Autoridades competentes y personal colabor"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "encuadren": [
@@ -138057,6 +138183,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Información a los ciudadanos."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-15",
+      "Artículo 15. Cuerpo electoral."
     ]
   ],
   "encuadrada": [
@@ -138275,6 +138407,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-103",
       "Artículo 103. Actividad laboral y protección social."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "encontraron": [
@@ -140697,6 +140835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "encontrada": [
@@ -141079,6 +141223,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-7",
+      "Artículo 7. Denuncias."
     ]
   ],
   "enerven": [
@@ -144975,6 +145125,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-23",
+      "Artículo 23. Publicidad de las oficinas de farmacia."
     ]
   ],
   "enlacen": [
@@ -152075,6 +152231,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-72-ter",
       "Artículo 72 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-ter",
+      "Artículo 61 ter. Derechos de representación de los Cuot"
     ]
   ],
   "envite": [
@@ -152803,6 +152965,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificaciones en la Ley 13/1990, de 29 de "
     ]
   ],
   "enmarcaran": [
@@ -153519,6 +153687,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-59",
+      "Artículo 59. Inducción y encubrimiento."
     ]
   ],
   "entablan": [
@@ -154339,6 +154513,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title18",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "enviarselos": [
@@ -157215,6 +157395,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-77",
       "Artículo 77. Facultades."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "entendiendola": [
@@ -159587,6 +159773,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "enfoques": [
@@ -162707,6 +162905,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-110",
       "Artículo 110. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-59",
+      "Artículo 59. Inducción y encubrimiento."
     ]
   ],
   "entregarlas": [
@@ -164155,6 +164359,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-52",
       "Artículo 52. Características básicas."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "ende": [
@@ -164751,6 +164961,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-28",
       "Artículo 28. De las prohibiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "enzootia": [
@@ -165417,6 +165639,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "encallado": [
@@ -167445,6 +167673,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-88",
       "Artículo 88. Permuta de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-56",
+      "Artículo 56. Enajenación de derechos reales."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-58",
+      "Artículo 58. Frutos."
     ]
   ],
   "encamine": [
@@ -168471,6 +168711,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "ene": [
@@ -175471,6 +175717,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
     ]
   ],
   "enlatadas": [
@@ -178265,6 +178517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
     ]
   ],
   "enlances": [
@@ -178493,6 +178751,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales."
     ]
   ],
   "entrelazaran": [
@@ -179547,6 +179811,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "enfundadas": [
@@ -179951,6 +180221,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-34",
       "Artículo 34. Falta de colaboración."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "entorpecieran": [
@@ -180475,6 +180757,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de revocación y reintegro."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "enjuiciada": [
@@ -182361,6 +182649,14 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ]
+  ],
+  "entrambasaguas": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

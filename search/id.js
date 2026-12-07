@@ -21053,6 +21053,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-70",
       "Artículo 70. De las características de los consejos pro"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "idae": [
@@ -24205,6 +24211,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-21",
       "Artículo 21. Reproducciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "idiomas": [
@@ -26547,6 +26559,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-80",
       "Artículo 80. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-20",
+      "Artículo 20. Libro de Honor de La Rioja."
     ]
   ],
   "identificador": [
@@ -27895,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho al honor, a la intimidad y a la pro"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-8",
+      "Artículo 8. Período electoral."
     ]
   ],
   "ida": [
@@ -34815,6 +34839,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-42",
       "Artículo 42. Obligaciones de los municipios en la gesti"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "ideologicos": [

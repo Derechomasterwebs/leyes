@@ -21087,6 +21087,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-5187",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "educadores": [
@@ -21689,6 +21695,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de la escala de guardas forestal"
+    ],
+    [
+      "BOE-A-2001-5187",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-5187",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ede": [
@@ -22745,6 +22763,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "editarse": [
@@ -24515,6 +24539,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "edu": [
@@ -25743,6 +25779,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
     ]
   ],
   "edifact": [

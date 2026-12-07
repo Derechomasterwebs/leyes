@@ -17551,6 +17551,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-8",
       "Artículo 8. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-9",
+      "Artículo 9. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "afectarse": [
@@ -18725,6 +18737,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "afectarles": [
@@ -22161,6 +22179,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Tramitación y discrepancias en afectacione"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-88",
+      "Artículo 88. Atribuciones de la Dirección General compe"
     ]
   ],
   "afectarlo": [
@@ -22549,6 +22579,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-97",
       "Artículo 97. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "afectarle": [
@@ -22749,6 +22785,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "afectividad": [
@@ -24665,6 +24707,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-39",
       "Artículo 39. Creación, modificación y disolución."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "afrontar": [
@@ -29385,6 +29433,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-41",
       "Artículo 41. Plan de obras."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-18",
+      "Artículo 18. Estructura."
     ]
   ],
   "afirmativas": [
@@ -30713,6 +30767,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-72",
       "Artículo 72. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-10",
+      "Artículo 10. Actualización y revisión del Plan Director"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-41",
+      "Artículo 41. Renovación."
     ]
   ],
   "afianzar": [
@@ -34413,6 +34479,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-163",
       "Artículo 163. Excepciones a la enajenación: exclusiones"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad de naturaleza administrativ"
     ]
   ],
   "aflorantes": [

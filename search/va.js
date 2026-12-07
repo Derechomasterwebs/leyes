@@ -12311,6 +12311,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. De la formación para la ocupación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "vayan": [
@@ -14537,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-11",
       "Artículo 11. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title5",
+      "art-80",
+      "Artículo 80. Inventario de bienes propios."
     ]
   ],
   "valorada": [
@@ -29865,6 +29877,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-74-quinquies",
       "Artículo 74 quinquies. Procedimiento de la pérdida de c"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "vasco": [
@@ -37203,6 +37221,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-72",
       "Artículo 72. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-19",
+      "Artículo 19. Patrimonio."
     ]
   ],
   "valorarse": [
@@ -40037,6 +40061,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Piscinas públicas y privadas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "vacio": [
@@ -40537,6 +40567,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-39",
+      "Artículo 39. Ordenación."
     ]
   ],
   "valencia": [
@@ -45865,6 +45901,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-66",
       "Artículo 66. Acogimiento residencial en centro de prote"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "valorarlo": [
@@ -47123,6 +47165,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-31",
       "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-22",
+      "Artículo 22. Horario e información al público."
     ]
   ],
   "validado": [
@@ -48669,6 +48717,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructuras orgánicas dedicadas al teatro y"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "variara": [
@@ -52625,6 +52679,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "vallado": [
@@ -56459,6 +56525,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "variados": [
@@ -58333,6 +58405,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-32",
       "Artículo 32. Promoción y protección de la salud."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-17",
+      "Artículo 17. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "varsovia": [
@@ -62199,6 +62283,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "varaderos": [
@@ -64085,6 +64175,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-32",
       "Artículo 32. Promoción y protección de la salud."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-17",
+      "Artículo 17. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-18",
+      "Artículo 18. Regulación de vacunaciones y tratamientos "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "vaga": [
@@ -64519,6 +64627,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-67",
       "Artículo 67. Reserva de espacio a programadores indepen"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title3",
+      "art-16",
+      "Artículo 16. Situaciones de dominio."
     ]
   ],
   "vascos": [
@@ -67071,6 +67185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "vacas": [
@@ -71135,6 +71255,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "valdemaqueda": [
@@ -71171,6 +71297,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "valdeorras": [
@@ -71339,6 +71471,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "valcarca": [
@@ -73301,6 +73439,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "valdeprado": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

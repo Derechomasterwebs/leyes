@@ -877,6 +877,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Administración Pública d"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "clasificacion": [
@@ -20433,6 +20439,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "clave": [
@@ -35101,6 +35113,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-32",
       "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-6",
+      "Artículo 6. Clasificación del patrimonio."
     ]
   ],
   "clasifiquen": [

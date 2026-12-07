@@ -1195,6 +1195,18 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "oxidante": [
@@ -1419,6 +1431,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "oxofragmentable": [

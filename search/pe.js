@@ -13253,6 +13253,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "personalidad": [
@@ -21877,6 +21883,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "perdure": [
@@ -42199,6 +42211,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-42",
       "Artículo 42. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-52",
+      "Artículo 52. Concurso y adquisición directa."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-65",
+      "Artículo 65. Forma de concertación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-35",
+      "Artículo 35. Control administrativo."
     ]
   ],
   "perfil": [
@@ -65597,6 +65633,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Sobre la autorización y acreditación de ce"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido."
     ]
   ],
   "permitiendose": [
@@ -66969,6 +67011,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "permanentes": [
@@ -71251,6 +71305,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbitos judicial y penitenciario."
     ]
   ],
   "pescadores": [
@@ -87225,6 +87285,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-35",
       "Artículo 35. Colaboración con las instituciones protect"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de los conciertos."
     ]
   ],
   "perpetuacion": [
@@ -88659,6 +88725,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencias urbanísticas y construcción d"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "percibiendo": [
@@ -93447,6 +93519,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-17",
+      "Artículo 17. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "perteneciere": [
@@ -93551,6 +93635,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-29",
+      "Artículo 29. Cobertura de vacantes."
     ]
   ],
   "periodicos": [
@@ -105731,6 +105821,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-22",
       "Artículo 22. Recuperación y cesión de animales abandona"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "permanecen": [
@@ -106117,6 +106213,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "personalizadas": [
@@ -116343,6 +116445,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-33",
       "Artículo 33. Fomento de las actividades deportivas."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title5",
+      "art-79",
+      "Artículo 79. Bienes propios."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés general comunitario."
     ]
   ],
   "percibiran": [
@@ -119213,6 +119327,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-17",
       "Artículo 17. Centros Tecnológicos Regionales."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones para actuar en el ámbito de la"
     ]
   ],
   "pedida": [
@@ -136199,6 +136319,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-12",
       "Artículo 12. Monitor artesano o maestro artesano."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "perfeccionaran": [
@@ -136623,6 +136749,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-124",
       "Artículo 124. Usos para vivienda."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-13",
+      "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-6",
+      "Artículo 6. Configuración."
     ]
   ],
   "penultimo": [
@@ -155647,6 +155785,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbitos judicial y penitenciario."
     ]
   ],
   "perseguibles": [
@@ -156505,6 +156649,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-49",
       "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "perturbaren": [
@@ -159023,6 +159179,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-92",
       "Artículo 92. Difusión de las sanciones y otras medidas "
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-28",
+      "Artículo 28. Sanciones y reparación del daño e indemniz"
     ]
   ],
   "pertenecia": [
@@ -161517,6 +161685,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-82",
       "Artículo 82. Requisitos de creación y relación con alte"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
     ]
   ],
   "permutas": [
@@ -162407,6 +162581,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-54",
       "Artículo 54. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-30",
+      "Artículo 30. Presupuestos materiales y condiciones."
     ]
   ],
   "perciben": [
@@ -163905,6 +164091,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Creación del Servicio Meteorológico de Cata"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-33",
+      "Artículo 33. Efectos de la declaración de utilidad públ"
     ]
   ],
   "pertenecieran": [
@@ -170471,6 +170669,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-39",
       "Artículo 39. Actividades prohibidas a los niños y adole"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-21",
+      "Artículo 21. Uso común."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-61",
+      "Artículo 61. Parámetros."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "peligrosa": [
@@ -174777,6 +174993,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-44",
       "Artículo 44. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "permitiesen": [
@@ -175423,6 +175645,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "periferico": [
@@ -179927,6 +180155,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14-quinquies",
       "Artículo 14 quinquies. Transformación de cajas de ahorr"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
     ]
   ],
   "permanece": [
@@ -187995,6 +188229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "perimetral": [
@@ -192621,6 +192861,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-24",
       "Artículo 24. Adscripción y transferencia de titularidad"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-62",
+      "Artículo 62. Reversión."
     ]
   ],
   "perfecto": [
@@ -198495,6 +198741,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-119",
       "Artículo 119. Prescripción de las infracciones y sancio"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-82",
+      "Artículo 82. Prescripción."
     ]
   ],
   "perfecciono": [
@@ -200207,6 +200459,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "permeables": [
@@ -200991,6 +201249,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "penetrar": [
@@ -203001,6 +203265,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-19",
+      "Artículo 19. Congreso de las Comunidades Aragonesas del"
     ]
   ],
   "pelagicas": [
@@ -214271,6 +214541,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-54",
       "Artículo 54. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-13",
+      "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-19",
+      "Artículo 19. Patrimonio."
     ]
   ],
   "pesan": [
@@ -214361,6 +214649,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-35",
+      "Artículo 35. Toma de posesión."
     ]
   ],
   "pepp": [
@@ -214451,6 +214745,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-86",
       "Artículo 86. Las permutas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-35",
+      "Artículo 35. Toma de posesión."
     ]
   ],
   "persistieren": [
@@ -215111,6 +215411,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "perpetuo": [
@@ -215257,6 +215563,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title15",
       "art-25-11",
       "Artículo 25. Sistema Vinalopó-Alacantí."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "pesticidas": [
@@ -219643,6 +219955,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-11",
       "Artículo 11. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de conservación y colaboración de los"
     ]
   ],
   "pelotas": [
@@ -223911,6 +224229,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "petrer": [
@@ -228809,6 +229133,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ]
+  ],
+  "permutacion": [
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-35",
+      "Artículo 35. Toma de posesión."
+    ]
+  ],
+  "pesaguero": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

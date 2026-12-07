@@ -9857,6 +9857,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "muerto": [
@@ -11909,6 +11915,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-25",
       "Artículo 25. Derecho de información."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-62",
+      "Artículo 62. Reducción de la multa."
     ]
   ],
   "multidisciplinar": [
@@ -32377,6 +32389,66 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-33",
       "Artículo 33. Provisiones técnicas, margen de solvencia,"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las mutualidades de previsión"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-10",
+      "Artículo 10. Necesidad de autorización administrativa d"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad aseguradora en r"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-13",
+      "Artículo 13. Patrimonio y fondo mutual."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos y límites."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-21",
+      "Artículo 21. Condición de mutualista."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-27",
+      "Artículo 27. Asamblea General: Composición y facultades"
     ]
   ],
   "mutualidad": [
@@ -34595,6 +34667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. La Biblioteca de Navarra."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "murales": [
@@ -37129,6 +37207,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-26",
       "Artículo 26. Federaciones."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad de la regulación."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización administrativa."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-18",
+      "Artículo 18. Agrupaciones de mutualidades de previsión "
     ]
   ],
   "multisectoriales": [
@@ -38707,6 +38803,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-41",
       "Artículo 41. Efectos acumulativos."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "municipalizacion": [
@@ -39845,6 +39947,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Servicio Social Integral y Especializado e"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "museisticas": [
@@ -41469,6 +41577,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal y dirección."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-87",
+      "Artículo 87. Atribuciones del Consejero competente en m"
     ]
   ],
   "mutualista": [
@@ -42227,6 +42341,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Defensor o defensora del mutualista."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las mutualidades de previsión"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-8",
+      "Artículo 8. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-21",
+      "Artículo 21. Condición de mutualista."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-23",
+      "Artículo 23. De las entidades o personas protectoras."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-28",
+      "Artículo 28. Clases de Asambleas Generales y régimen de"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-29",
+      "Artículo 29. La Junta Directiva: Composición y facultad"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-34",
+      "Artículo 34. Normas aplicables y atribución competencia"
     ]
   ],
   "mugeju": [
@@ -44055,6 +44223,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "multiplicada": [
@@ -50563,6 +50737,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Funciones de la Comunidad Autónoma de Cant"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-68-bis",
+      "Artículo 68 bis. Normas especiales."
     ]
   ],
   "museograficos": [
@@ -50835,6 +51015,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Las Estadísticas."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "multidimensionales": [
@@ -51005,6 +51191,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-58",
       "Artículo 58. Uso común especial."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-21",
+      "Artículo 21. Uso común."
     ]
   ],
   "multidimensional": [
@@ -51309,6 +51501,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Especialidades para la determinación de la "
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "mutilados": [
@@ -55625,6 +55823,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Mantenimiento de equipos."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-22",
+      "Artículo 22. Frecuencia en los muestreos de las empresa"
     ]
   ],
   "mudas": [
@@ -56735,6 +56939,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Desadscripción y mutación en el fin."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
     ]
   ],
   "mutilado": [
@@ -58313,6 +58523,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-40",
       "Artículo 40. Formas y manifestaciones de violencia mach"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-6",
+      "Artículo 6. Libro de explotación ganadera."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "muere": [
@@ -59765,6 +59993,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-39",
       "Artículo 39. Adquisición de bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-88",
+      "Artículo 88. Atribuciones de la Dirección General compe"
     ]
   ],
   "musicas": [
@@ -64463,6 +64703,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. El Consejo Asesor."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Asesora sobre la Publicidad Instit"
     ]
   ],
   "multidosis": [
@@ -64955,6 +65201,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación para la salud."
     ]
   ],
   "musealizacio": [
@@ -65843,6 +66095,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-5",
+      "Artículo 5. Prioridades geográficas."
     ]
   ],
   "muygraves": [

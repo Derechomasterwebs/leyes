@@ -18175,6 +18175,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-29",
       "Artículo 29. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title5",
+      "art-40",
+      "Artículo 40. Prescripción de las infracciones y sancion"
     ]
   ],
   "impuesta": [
@@ -33933,6 +33939,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "implementadas": [
@@ -44583,6 +44595,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-54",
       "Artículo 54. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "implementarse": [
@@ -63129,6 +63147,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-96",
       "Artículo 96. Extinción."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-12",
+      "Artículo 12. Elecciones: Principios rectores."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61",
+      "Artículo 61. Comisión Electoral."
     ]
   ],
   "imponerse": [
@@ -73729,6 +73759,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-7",
       "Artículo 7. Secciones."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "imperativo": [
@@ -74547,6 +74583,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-140",
       "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "implicito": [
@@ -84663,6 +84705,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-44",
       "Artículo 44. Infracciones administrativas de los obliga"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-52",
+      "Artículo 52. Responsables."
     ]
   ],
   "imputadas": [
@@ -87577,6 +87625,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-4",
+      "Artículo 4. Regulación de obligaciones."
     ]
   ],
   "imputados": [
@@ -89521,6 +89575,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento de coordinación interadminis"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis."
     ]
   ],
   "impugnadas": [
@@ -90921,6 +90981,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Sujetos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title8",
+      "art-99",
+      "Artículo 99. Sanciones pecuniarias."
     ]
   ],
   "imposibilitado": [
@@ -101449,6 +101515,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-23",
+      "Artículo 23. Características de la papeleta de votación"
     ]
   ],
   "impresionados": [
@@ -107991,6 +108063,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-24",
       "Artículo 24. Adscripción y transferencia de titularidad"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-35",
+      "Artículo 35. La desafectación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-69",
+      "Artículo 69. Adquisición o arrendamiento de bienes mueb"
     ]
   ],
   "implantadas": [
@@ -108967,6 +109051,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-62",
       "Artículo 62. Autorizaciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-3",
+      "Artículo 3. Interés general comunitario."
     ]
   ],
   "imprevistas": [
@@ -114959,6 +115049,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9. Principios del dominio público."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-19",
+      "Artículo 19. Características."
     ]
   ],
   "imputan": [
@@ -117505,6 +117601,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos, limitaciones y exclusiones de l"
     ]
   ],
   "impulsados": [
@@ -118651,6 +118753,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-29",
+      "Artículo 29. Causa de la permuta."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-39",
+      "Artículo 39. Suelo afectado."
     ]
   ],
   "imparciales": [
@@ -119681,6 +119795,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "imperantes": [
@@ -123785,6 +123905,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-25",
       "Artículo 25. Criterios para la aprobación del Plan Sect"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipificación."
     ]
   ],
   "imprevistos": [
@@ -124177,6 +124303,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones del Texto Refundido del régi"
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-5",
+      "Artículo 5. Limitaciones a las transferencias de crédit"
     ]
   ],
   "impropio": [
@@ -125303,6 +125435,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
     ]
   ],
   "imposibilitaren": [
@@ -129923,6 +130061,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-81",
       "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "implante": [
@@ -131703,6 +131847,60 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-29",
+      "Artículo 29. Cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-42",
+      "Artículo 42. Reelección."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-65",
+      "Artículo 65. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "impositor": [
@@ -131729,6 +131927,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-37",
       "Artículo 37. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "impacten": [
@@ -132591,6 +132795,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-50",
       "Artículo 50. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-32",
+      "Artículo 32. Canon de saneamiento."
     ]
   ],
   "imaaj": [
@@ -133689,6 +133899,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-130",
       "Artículo 130. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-66",
+      "Artículo 66. Competencia de las entidades locales."
     ]
   ],
   "imprimirles": [
@@ -134465,6 +134681,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "imprimiendose": [
@@ -136425,6 +136647,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-52",
       "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones interadministrativas."
     ]
   ],
   "impermeabilizacion": [
@@ -137287,6 +137515,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los turistas."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
     ]
   ],
   "impericia": [
@@ -141025,6 +141265,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "imagotipo": [
@@ -142051,6 +142297,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ]
+  ],
+  "imposibilitacion": [
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ]
 };

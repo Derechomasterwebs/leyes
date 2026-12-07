@@ -10157,6 +10157,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-22",
       "Artículo 22. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los profesional"
     ]
   ],
   "cuenten": [
@@ -31933,6 +31939,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "cumplan": [
@@ -57217,6 +57229,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "cuantificables": [
@@ -89459,6 +89477,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-33",
+      "Artículo 33. Supuestos de autorización y condiciones de"
     ]
   ],
   "curva": [
@@ -90899,6 +90923,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Muestreo."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos y límites."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "cualitativas": [
@@ -91369,6 +91411,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-23",
       "Artículo 23. Muestreo."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "cumplimente": [
@@ -93401,6 +93449,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-69",
       "Artículo 69. Los acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-40",
+      "Artículo 40. Información, promoción y publicidad."
     ]
   ],
   "cumpliendose": [
@@ -99265,6 +99319,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-118",
       "Artículo 118. Aprovechamientos mediante lotes y suertes"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-8",
+      "Artículo 8. Previsión de riesgos sobre las cosas."
     ]
   ],
   "cuarter": [
@@ -104717,6 +104777,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-47",
       "Artículo 47. Reelección, renovación y vacantes."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de Consejero y susp"
     ]
   ],
   "cubre": [
@@ -106259,6 +106325,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-49",
       "Artículo 49. Atención especializada."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-16",
+      "Artículo 16. Extinción oficial de la enfermedad."
     ]
   ],
   "cultiven": [
@@ -111339,6 +111411,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifa del canon."
     ]
   ],
   "cup": [
@@ -113811,6 +113889,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-63",
       "Artículo 63. Constitución y composición del Consejo."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones básicas del Consejo."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones del Consejo de las Comunidades A"
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-19",
+      "Artículo 19. Congreso de las Comunidades Aragonesas del"
     ]
   ],
   "cuadriciclos": [
@@ -114399,6 +114495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
     ]
   ],
   "cumplimentarlo": [
@@ -116257,6 +116359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-78",
       "Artículo 78. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "curativos": [
@@ -117625,6 +117733,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-89",
       "Artículo 89. Actividad."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "cualitativamente": [
@@ -117753,6 +117867,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-41",
       "Artículo 41. Actividades de salud pública."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de vertidos."
     ]
   ],
   "cultivado": [
@@ -119491,6 +119611,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-26",
       "Artículo 26. Registro de empresas y actividades turísti"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-24",
+      "Artículo 24. Requisitos."
     ]
   ],
   "cursarla": [
@@ -120855,6 +120981,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-21",
       "Artículo 21. Declaración de obligaciones de servicio pú"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de las mutualidades de previsión"
     ]
   ],
   "cuevas": [
@@ -122627,6 +122759,90 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-74-bis",
       "Artículo 74 bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-18",
+      "Artículo 18. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-20",
+      "Artículo 20. Número de miembros."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-30",
+      "Artículo 30. Sesiones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-31",
+      "Artículo 31. Convocatoria."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-33",
+      "Artículo 33. Quórum."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-38",
+      "Artículo 38. Composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-bis",
+      "Artículo 61 bis. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-ter",
+      "Artículo 61 ter. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-quater",
+      "Artículo 61 quáter. Derechos de representación de los C"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-quinquies",
+      "Artículo 61 quinquies. Derecho a impugnar los acuerdos "
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-75",
+      "Artículo 75. Comisión de Obra Social."
     ]
   ],
   "cuidadores": [
@@ -123879,6 +124095,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-65",
       "Artículo 65. Documentación."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la cooperación para el des"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-18",
+      "Artículo 18. Programa anual de actuación."
     ]
   ],
   "cumplimentando": [
@@ -124839,6 +125067,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25",
       "Artículo 25. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-26",
+      "Artículo 26. Votación y escrutinio."
     ]
   ],
   "culinarias": [
@@ -125739,6 +125973,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-20",
       "Artículo 20. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-14",
+      "Artículo 14. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-38",
+      "Artículo 38. Reposición de ganado en explotaciones cali"
     ]
   ],
   "cultivando": [
@@ -133491,6 +133737,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-110",
       "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotación agraria prioritaria de carácter"
     ]
   ],
   "cul": [
@@ -135069,6 +135339,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cuarte": [
@@ -135147,6 +135423,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-72-bis",
       "Artículo 72 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-bis",
+      "Artículo 61 bis. Derechos de representación de los Cuot"
     ]
   ],
   "cumulonimbo": [
@@ -135567,6 +135849,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos relacionados con la calidad asist"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "curaduria": [
@@ -135997,6 +136285,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios específicos de intervención en b"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "cuentos": [
@@ -136187,6 +136481,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-216",
       "Artículo 216. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-17",
+      "Artículo 17. Planificación."
     ]
   ],
   "cunstancia": [

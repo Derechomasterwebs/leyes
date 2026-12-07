@@ -15995,6 +15995,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title14",
       "art-31",
       "Artículo 31. Cooperación con Hispanoamérica."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Reconocimiento de las Casas y Centros de Ar"
     ]
   ],
   "lamina": [
@@ -19409,6 +19415,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-78",
       "Artículo 78. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-65",
+      "Artículo 65. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales."
     ]
   ],
   "laboratoriales": [
@@ -22025,6 +22043,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-98",
       "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "lacustres": [
@@ -22707,6 +22731,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-14",
       "Artículo 14. Detención, aislamiento y observación de lo"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-23",
+      "Artículo 23. Detención, aislamiento y observación de an"
     ]
   ],
   "lapiz": [
@@ -25641,6 +25671,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-23",
       "Artículo 23. Medidas de acción positiva para la asisten"
+    ],
+    [
+      "BOE-A-2001-11963",
+      "title1",
+      "art-6",
+      "Artículo 6. El Director o Directora ejecutivo."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "lavadero": [
@@ -26727,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "laviana": [
@@ -27853,6 +27901,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "laminar": [
@@ -29641,6 +29695,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "lamason": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

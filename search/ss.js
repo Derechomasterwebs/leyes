@@ -336,5 +336,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-28",
       "Artículo 28. Requisitos previos."
     ]
+  ],
+  "sso": [
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
+    ]
   ]
 };

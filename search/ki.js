@@ -2785,6 +2785,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "kilometro": [

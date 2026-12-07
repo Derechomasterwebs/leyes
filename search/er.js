@@ -5381,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-32",
       "Artículo 32. Deberes de las organizaciones o asociacion"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "erronea": [
@@ -6557,6 +6563,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-87",
       "Artículo 87. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "erasmus": [
@@ -9161,6 +9173,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "erosiva": [
@@ -9757,6 +9775,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "eringii": [

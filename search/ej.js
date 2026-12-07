@@ -38359,6 +38359,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13. Juventud y Empleo."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones del Letrado-Secretario general."
     ]
   ],
   "ejecutase": [
@@ -44811,6 +44817,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
     ]
   ],
   "ejemplaridad": [
@@ -46075,6 +46087,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-32",
       "Artículo 32. Órgano de dirección."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "ejerciente": [
@@ -47837,6 +47855,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-81",
       "Artículo 81. Reincidencia y reiteración."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-59",
+      "Artículo 59. Indemnizaciones."
     ]
   ],
   "ejecutaba": [
@@ -50561,6 +50585,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-59",
       "Artículo 59. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ejecutor": [
@@ -54485,6 +54515,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-24",
       "Artículo 24. Asignación económica a ex altos cargos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ejecutivamente": [

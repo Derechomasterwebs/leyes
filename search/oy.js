@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "art-12",
       "Artículo 12. Poderes inquisitivos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "oyente": [

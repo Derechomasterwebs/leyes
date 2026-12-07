@@ -33519,6 +33519,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Seguimiento, control y evaluación de la me"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "sexies": [
@@ -50917,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-156",
       "Artículo 156. Competencias para la ordenación de pagos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
     ]
   ],
   "servidores": [
@@ -65871,6 +65883,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-42",
       "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-36",
+      "Artículo 36. Competencia."
     ]
   ],
   "senalen": [
@@ -76379,6 +76403,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "sello": [
@@ -89227,6 +89263,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "senalizada": [
@@ -89517,6 +89559,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-36",
       "Artículo 36. Zonas libres."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-15",
+      "Artículo 15. Señalización."
     ]
   ],
   "separadas": [
@@ -97547,6 +97601,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12-quater",
       "Artículo 12 quáter. Nivel adicional de protección"
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "senalarse": [
@@ -107435,6 +107495,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-61",
       "Artículo 61. Traslado de derechos y situaciones jurídic"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "secretas": [
@@ -108115,6 +108181,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-54",
       "Artículo 54. Secreto profesional."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-13",
+      "Artículo 13. Secreto."
     ]
   ],
   "senalamiento": [
@@ -120537,6 +120609,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-73",
+      "Artículo 73. Aplicación de procedimientos a los bienes "
     ]
   ],
   "sexiesdecies": [
@@ -129927,6 +130005,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-80",
       "Artículo 80. Enajenabilidad de los bienes de dominio pr"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "segregarse": [
@@ -130079,6 +130163,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-88",
       "Artículo 88. Procedimiento de la escisión."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "segregaciones": [
@@ -130489,6 +130579,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-125",
       "Artículo 125. Segregaciones o divisiones de fincas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "segregue": [
@@ -131573,6 +131669,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-91",
       "Artículo 91. Infracciones leves en materia deportiva."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-2",
+      "Artículo 2. Concepto, denominación y domicilio social."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "sectorialmente": [
@@ -136239,6 +136347,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
     ]
   ],
   "securities": [
@@ -136741,6 +136855,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Objetivos de las directrices sectoriales d"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "sepa": [
@@ -152035,6 +152155,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-42",
       "Artículo 42. Selección de personal. Nombramiento de ase"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "sebc": [
@@ -154627,6 +154753,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-54",
       "Artículo 54. Superficie máxima a transformar."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-81",
+      "Artículo 81. Procedimiento de revisión."
     ]
   ],
   "sebo": [
@@ -158187,6 +158325,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-6",
+      "Artículo 6. Amojonar los límites."
     ]
   ],
   "semen": [
@@ -159751,6 +159895,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-17",
+      "Artículo 17. Determinación y reclamaciones."
     ]
   ],
   "secaderos": [
@@ -160409,6 +160559,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
     ]
   ],
   "senalandole": [
@@ -162495,6 +162651,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-60",
       "Artículo 60. Participación."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de determinados aspectos de la"
     ]
   ],
   "senalizador": [
@@ -163437,6 +163599,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
     ]
   ],
   "severamente": [
@@ -164335,6 +164509,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "senadora": [
@@ -166059,6 +166239,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "seudotuberculosis": [
@@ -170367,6 +170553,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "sentmenat": [
@@ -172933,6 +173125,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-108",
       "Artículo 108. Enajenación de acciones, participaciones "
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-38",
+      "Artículo 38. Composición."
     ]
   ],
   "segui": [
@@ -173757,6 +173955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-140",
       "Artículo 140. Tarifas."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "sexpe": [
@@ -175101,6 +175305,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "semiextensivo": [
@@ -175522,6 +175732,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
   "sediles": [
     [
       "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sestrica": [
+    [
+      "BOE-A-2001-2504",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

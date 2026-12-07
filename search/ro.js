@@ -7093,6 +7093,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "rollos": [
@@ -8179,6 +8185,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-58",
       "Artículo 58. Publicidad y carteles."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-7",
+      "Artículo 7. Utilización de denominaciones."
     ]
   ],
   "rodadura": [
@@ -12681,6 +12699,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "roesb": [
@@ -13275,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "romfea": [
@@ -15945,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "rozas": [
@@ -15953,6 +15989,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "rosal": [

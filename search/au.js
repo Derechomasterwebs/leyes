@@ -39757,6 +39757,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "auxiliar": [
@@ -53147,6 +53159,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-17",
+      "Artículo 17. Registro de vertidos."
     ]
   ],
   "auditados": [
@@ -65233,6 +65251,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretaría General."
     ]
   ],
   "autorizase": [
@@ -66775,6 +66805,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title8",
+      "art-96",
+      "Artículo 96. Infracciones."
     ]
   ],
   "ausentado": [
@@ -68289,6 +68325,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-11-bis",
       "Artículo 11 bis. De la Adjuntía especial de igualdad en"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "auditiva": [
@@ -73313,6 +73355,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-16",
       "Artículo 16. Consumo responsable."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
     ]
   ],
   "autoliquidaran": [
@@ -76265,6 +76313,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-61",
       "Artículo 61. Dirección del Servicio Extremeño de Salud."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-7-2",
+      "Artículo 7. Director."
     ]
   ],
   "autocartera": [
@@ -78183,6 +78237,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos financieros."
     ]
   ],
   "automaticidad": [
@@ -78735,6 +78795,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Secretaría General."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretaría General."
     ]
   ],
   "auditado": [
@@ -81381,6 +81447,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-55",
       "Artículo 55. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-33",
+      "Artículo 33. Quórum."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos."
     ]
   ],
   "autoproductores": [
@@ -82333,6 +82411,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-83",
       "Artículo 83. De la financiación del Gobierno de La Rioj"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-73",
+      "Artículo 73. Dotación y financiación de las obras benéf"
     ]
   ],
   "autenticos": [
@@ -86681,6 +86765,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-12",
+      "Artículo 12. Declaración de autorregulación."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-12",
+      "Artículo 12. Elecciones: Principios rectores."
     ]
   ],
   "autoctonos": [
@@ -87193,6 +87295,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "automocion": [
@@ -90349,6 +90457,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-18",
       "Artículo 18. Mantenimiento de equipos."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-22",
+      "Artículo 22. Frecuencia en los muestreos de las empresa"
     ]
   ],
   "autenticado": [
@@ -91711,6 +91825,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones de aplicación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
     ]
   ],
   "autopromocion": [
@@ -95559,6 +95679,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "aumentativas": [
@@ -95905,6 +96031,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-49",
       "Artículo 49. Planes y programas de inspección y control"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-22",
+      "Artículo 22. Concentración parcelaria."
     ]
   ],
   "autenticamente": [
@@ -96073,6 +96205,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-49",
       "Artículo 49. Registro Oficial de Centros."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-45",
+      "Artículo 45. Elaboración, distribución, prescripción, d"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "autologas": [
@@ -98463,6 +98607,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-52",
       "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsables."
     ]
   ],
   "autosostenida": [
@@ -100649,6 +100799,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
     ]
   ],
   "automatizaran": [
@@ -100819,6 +100975,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Casinos de juego."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "aumentarian": [
@@ -104160,6 +104322,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
   "autosostenido": [
     [
       "BOE-A-2008-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la cooperación."
+    ],
+    [
+      "BOE-A-2001-9283",
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."

@@ -7263,6 +7263,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-13",
+      "Artículo 13. Secreto."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "vuelta": [
@@ -10247,6 +10265,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-19",
       "Artículo 19. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
     ]
   ],
   "vuelvan": [

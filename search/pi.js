@@ -3801,6 +3801,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-11",
       "Artículo 11. Privatización de Entidades Públicas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de preferencia."
     ]
   ],
   "pierdan": [
@@ -6113,6 +6119,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-42",
       "Artículo 42. Viviendas vacacionales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización de la atención."
     ]
   ],
   "pignoraticios": [
@@ -7295,6 +7307,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición y pérdida de la condición de re"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "pignoracion": [
@@ -24823,6 +24841,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-49",
       "Artículo 49. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-7",
+      "Artículo 7. Utilización de denominaciones."
     ]
   ],
   "pignorada": [
@@ -25433,6 +25463,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-255",
       "Artículo 255."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "piano": [
@@ -27543,6 +27585,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "pitillas": [
@@ -28267,6 +28315,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "piat": [

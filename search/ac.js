@@ -28377,6 +28377,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-97",
       "Artículo 97. Tipos, requisitos y características genera"
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen económico-financiero."
     ]
   ],
   "accidente": [
@@ -41723,6 +41729,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-150",
       "Artículo 150. Régimen urbanístico de los inmuebles públ"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-75",
+      "Artículo 75. Adquisición o enajenación de cuotas."
     ]
   ],
   "acceder": [
@@ -60793,6 +60805,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-37",
       "Artículo 37. Protocolo de emergencia."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-7",
+      "Artículo 7. Previsión de riesgos sobre las personas."
     ]
   ],
   "accesible": [
@@ -67417,6 +67435,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-105",
       "Artículo 105. De las sanciones por infracciones cometid"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "acondicionado": [
@@ -70187,6 +70211,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "accede": [
@@ -81459,6 +81489,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-50",
       "Artículo 50. Órgano de control y certificación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-34",
+      "Artículo 34. Formas y efectos de la afectación."
     ]
   ],
   "academicos": [
@@ -94813,6 +94849,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-19",
       "Artículo 19. Aceptación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
     ]
   ],
   "acumular": [
@@ -115419,6 +115461,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-30",
       "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "aceptara": [
@@ -124623,6 +124671,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title14",
       "art-74",
       "Artículo 74. Funciones del Registro de Entidades de Pre"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "acaecer": [
@@ -146003,6 +146057,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-23",
       "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title5",
+      "art-23",
+      "Artículo 23. Gerente comarcal."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "acudira": [
@@ -147021,6 +147087,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-15",
       "Artículo 15. Situación de alerta atmosférica."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-20",
+      "Artículo 20. Vertidos accidentales."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "acopio": [
@@ -154389,6 +154473,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "actualidad": [
@@ -166159,6 +166255,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones específicas."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios."
     ]
   ],
   "acusacion": [
@@ -168803,6 +168905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales."
     ]
   ],
   "acreditaren": [
@@ -169589,6 +169697,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-49",
       "Artículo 49. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-47",
+      "Artículo 47. Prórroga y subrogación del contrato de exp"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "acumule": [
@@ -174883,6 +175003,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-31",
       "Artículo 31. Entidades obligadas a tener archivo."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-2",
+      "Artículo 2. Consulta y dictámenes."
     ]
   ],
   "acaecidas": [
@@ -180253,6 +180379,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección del humedal y el acuífero en el"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "acomodan": [
@@ -188799,6 +188931,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Sanciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "acompanarlo": [
@@ -189099,6 +189237,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "acaecido": [
@@ -190981,6 +191131,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos generales."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "aconsejaran": [
@@ -193639,6 +193795,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-46",
       "Artículo 46. Memoria y plan anual de gestión."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "actitud": [
@@ -194669,6 +194831,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-14",
       "Artículo 14. Objeto de la planificación energética regi"
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title3",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "acer": [
@@ -196971,6 +197139,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos de los escritos de queja."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "accionariales": [
@@ -197141,6 +197315,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Operaciones de constitución de la nueva Soc"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-15-bis",
+      "Artículo 15 bis. Sociedades mercantiles."
     ]
   ],
   "acoplarse": [
@@ -198171,6 +198351,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-28",
       "Artículo 28. Requisitos previos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "acercamiento": [
@@ -198853,6 +199039,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Adquisiciones sujetas a condición o af"
     ]
   ],
   "acometan": [
@@ -199011,6 +199203,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "acumulativo": [
@@ -204333,6 +204531,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "acusticos": [
@@ -211195,6 +211399,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-12",
       "Artículo 12. Detección de plagas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "actuo": [
@@ -213971,6 +214181,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "achique": [
@@ -216949,6 +217165,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-10",
       "Artículo 10. Extinción."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-19",
+      "Artículo 19. Características."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-62",
+      "Artículo 62. Reversión."
     ]
   ],
   "acostumbro": [
@@ -218115,6 +218343,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-17",
       "Artículo 17. De los cotos privados."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "acaecen": [
@@ -218563,6 +218797,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "acordeon": [
@@ -219613,6 +219853,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-24",
       "Artículo 24. Patrimonio y provisión técnica de estabili"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-13",
+      "Artículo 13. Patrimonio y fondo mutual."
     ]
   ],
   "acudiran": [
@@ -220647,6 +220893,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "accountants": [
@@ -224585,6 +224837,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-37-bis",
       "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-41-ter",
+      "Artículo 41 ter. Adquisiciones sujetas a condición o af"
     ]
   ],
   "acostumbrado": [

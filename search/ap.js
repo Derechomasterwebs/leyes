@@ -1761,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de la mediación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title4",
+      "art-29",
+      "Artículo 29. Contenido del Plan autonómico sobre drogas"
     ]
   ],
   "apoyado": [
@@ -49241,6 +49247,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-27",
       "Artículo 27. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "aprendizajes": [
@@ -61135,6 +61153,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-101",
       "Artículo 101. De los bienes aprehendidos, incautados y "
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-84",
+      "Artículo 84. División o segregación."
     ]
   ],
   "aplicarse": [
@@ -65777,6 +65801,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-82",
       "Artículo 82. Planes de iniciativa particular en suelo u"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración."
     ]
   ],
   "aportadas": [
@@ -67533,6 +67563,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-85",
       "Artículo 85. Apoderado y Director."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-32",
+      "Artículo 32. Gerencia."
     ]
   ],
   "aplicandolos": [
@@ -73341,6 +73377,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-28",
+      "Artículo 28. La promoción."
     ]
   ],
   "aportandose": [
@@ -85197,6 +85239,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-84",
       "Artículo 84. Publicación y registro."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title2",
+      "art-9",
+      "Artículo 9. Aprobación definitiva y revisión."
     ]
   ],
   "aproximado": [
@@ -86675,6 +86723,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-39",
       "Artículo 39. Convocatoria, quórum y votación."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-32",
+      "Artículo 32. Gerencia."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-53",
+      "Artículo 53. Presidencia ejecutiva."
     ]
   ],
   "aparejador": [
@@ -87303,6 +87363,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-40",
       "Artículo 40. Apartamentos rurales."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-14",
+      "Artículo 14. Apartamentos turísticos."
     ]
   ],
   "apartamento": [
@@ -88297,6 +88369,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-50",
       "Artículo 50. Órganos Centrales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "aprovisionamiento": [
@@ -105681,6 +105759,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la cooperación."
     ]
   ],
   "aporofobia": [
@@ -107939,6 +108029,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-54",
       "Artículo 54. Adquisición de edificios en construcción a"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "aplicabilidad": [
@@ -108355,6 +108451,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Aplicabilidad de la Ley."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la Renta de las Personas Fís"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "aprender": [
@@ -109551,6 +109659,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-36",
       "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "aportante": [
@@ -110733,6 +110847,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-43",
       "Artículo 43. Aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "aprobandola": [
@@ -113349,6 +113469,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
     ]
   ],
   "apelante": [
@@ -115029,6 +115155,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-48",
       "Artículo 48. Concepto."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-17",
+      "Artículo 17. Las normas territoriales cautelares."
     ]
   ],
   "aprehendidos": [
@@ -119901,6 +120033,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-90",
       "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "aprovisionamientos": [
@@ -126359,6 +126497,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-45",
       "Artículo 45. Información a los Consejeros Generales."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-10",
+      "Artículo 10. Presidente."
     ]
   ],
   "apeos": [
@@ -126945,6 +127089,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "apartarlo": [
@@ -128735,6 +128885,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "aporto": [
@@ -131139,6 +131295,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones para actuar en el ámbito de la"
     ]
   ],
   "apologia": [
@@ -131441,6 +131603,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-40",
       "Artículo 40. Régimen jurídico de las inscripciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-27",
+      "Artículo 27. Delitos y faltas."
     ]
   ],
   "apartahoteles": [
@@ -132363,6 +132531,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-11",
       "Artículo 11. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-2",
+      "Artículo 2. Consulta y dictámenes."
     ]
   ],
   "aprobaren": [
@@ -132673,6 +132847,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-37",
       "Artículo 37. Audiencia del menor y de sus padres o guar"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-22",
+      "Artículo 22. Uso privativo."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title8",
+      "art-99",
+      "Artículo 99. Sanciones pecuniarias."
     ]
   ],
   "aprehendiere": [

@@ -28257,6 +28257,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización de la atención."
     ]
   ],
   "occitano": [
@@ -30037,6 +30043,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "ocultos": [
@@ -32677,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-3",
+      "Artículo 3. Carácter de los honores y de las distincion"
     ]
   ],
   "ocuparen": [
@@ -33991,6 +34009,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las personas interesadas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "ocasionada": [
@@ -38995,6 +39019,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-93",
       "Artículo 93. Promoción, selección y formación de famili"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-35",
+      "Artículo 35. Toma de posesión."
     ]
   ],
   "ocvv": [
@@ -42033,6 +42063,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-24",
       "Artículo 24. Asignación económica a ex altos cargos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title6",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "ochos": [
@@ -42989,6 +43025,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-54",
       "Artículo 54. Calendario escolar y jornada escolar."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "ocultaron": [

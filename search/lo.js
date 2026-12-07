@@ -3483,6 +3483,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-111",
       "Artículo 111. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-19",
+      "Artículo 19. Documentación para el traslado. Guía de or"
     ]
   ],
   "localizacion": [
@@ -6901,6 +6907,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
     ]
   ],
   "lotes": [
@@ -8593,6 +8611,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-101",
       "Artículo 101. Deberes y obligaciones principales de los"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "localizara": [
@@ -12457,6 +12487,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Reserva de terrenos para la construcción de"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "lonjas": [
@@ -13853,6 +13889,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "localizadas": [
@@ -14359,6 +14401,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-97",
       "Artículo 97. Competencias municipales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotación agraria prioritaria de carácter"
     ]
   ],
   "logra": [
@@ -18391,6 +18439,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-50",
       "Artículo 50. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-28",
+      "Artículo 28. La promoción."
     ]
   ],
   "longitudinal": [
@@ -21997,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "logran": [
@@ -23403,6 +23463,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-35",
       "Artículo 35. Publicidad activa y transparencia."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación animal."
     ]
   ],
   "logo": [
@@ -24947,6 +25013,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición del Consejo Social."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, autonomía y sede."
     ]
   ],
   "longitudes": [
@@ -28407,6 +28479,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de determinados aspectos de l"
     ]
   ],
   "loco": [

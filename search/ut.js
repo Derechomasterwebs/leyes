@@ -16993,6 +16993,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-31",
+      "Artículo 31. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones complementarias en extinción de f"
     ]
   ],
   "utilizo": [
@@ -17789,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-30",
       "Artículo 30. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title5",
+      "art-78",
+      "Artículo 78. Bienes adscritos."
     ]
   ],
   "utiliza": [
@@ -19465,6 +19483,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title11",
       "art-111",
       "Artículo 111. Infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-22",
+      "Artículo 22. Concentración parcelaria."
     ]
   ],
   "utilizable": [
@@ -20707,6 +20731,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-21",
+      "Artículo 21. De los locales e instalaciones de las ofic"
     ]
   ],
   "uterinos": [

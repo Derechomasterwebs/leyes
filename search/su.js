@@ -68613,6 +68613,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-13",
       "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "sustancial": [
@@ -87367,6 +87373,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-30",
       "Artículo 30. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "subrogacion": [
@@ -91407,6 +91419,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-83",
       "Artículo 83. Modalidades y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de los conciertos."
     ]
   ],
   "subsidiario": [
@@ -95861,6 +95879,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-11-2",
+      "Artículo 11. El Consejo de la Oficina de Calidad Alimen"
     ]
   ],
   "subsistiera": [
@@ -116141,6 +116165,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección a la clientela."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69",
+      "Artículo 69. Protección de los clientes."
     ]
   ],
   "supone": [
@@ -117573,6 +117603,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-126",
       "Artículo 126. Competencias."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "suplido": [
@@ -135021,6 +135063,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-63",
       "Artículo 63. Atribución al Presidente de funciones ejec"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-53",
+      "Artículo 53. Presidencia ejecutiva."
     ]
   ],
   "supranacional": [
@@ -150685,6 +150733,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-128",
       "Artículo 128. Ámbito federativo."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
     ]
   ],
   "supervisa": [
@@ -154983,6 +155037,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2001-476",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "sustitutos": [
@@ -157253,6 +157313,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-151",
       "Artículo 151. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
     ]
   ],
   "sustantiva": [
@@ -162995,6 +163061,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-14",
       "Artículo 14. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-22",
+      "Artículo 22. Los centros de atención a las drogodepende"
     ]
   ],
   "supraempresarial": [
@@ -167957,6 +168029,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-138",
       "Artículo 138. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotación agraria prioritaria de carácter"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-38",
+      "Artículo 38. Base imponible."
     ]
   ],
   "suministrarse": [
@@ -169803,6 +169887,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. La Comisión de Coordinación de las Policías"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "sustitutorios": [
@@ -170577,6 +170673,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-20",
       "Artículo 20. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-ter",
+      "Artículo 61 ter. Derechos de representación de los Cuot"
     ]
   ],
   "superavit": [
@@ -171272,6 +171374,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
     ],
     [
       "BOE-A-2001-13272",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-2504",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."
@@ -172913,6 +173021,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14",
       "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "sucursales": [
@@ -174473,6 +174587,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-33",
       "Artículo 33. Alcance de las autorizaciones de construcc"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización administrativa."
     ]
   ],
   "supervisan": [
@@ -179889,6 +180009,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-66",
       "Artículo 66. Procedimientos penales."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "sustituirlos": [
@@ -212283,6 +212409,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-263",
       "Artículo 263. Reparos en el régimen de fiscalización de"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-56",
+      "Artículo 56. Enajenación de derechos reales."
     ]
   ],
   "subvencionables": [
@@ -214439,6 +214571,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "supriman": [
@@ -217149,6 +217287,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-88",
       "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
     ]
   ],
   "suspensivo": [
@@ -219117,6 +219261,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-50",
       "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title3",
+      "art-17",
+      "Artículo 17. Programadores independientes."
     ]
   ],
   "surgen": [
@@ -219293,6 +219443,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-33",
       "Artículo 33. Financiación de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la cooperación."
     ]
   ],
   "supeditados": [
@@ -223811,6 +223967,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-29",
       "Artículo 29. Impulso de las actuaciones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "supiera": [
@@ -226541,6 +226703,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-39",
       "Artículo 39. Comunicación a los interesados."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "sucesora": [
@@ -235139,6 +235307,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-129-quater",
       "Artículo 129 quater. Aportaciones al capital y otras ap"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "suprima": [
@@ -235935,6 +236109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-44",
       "Artículo 44. Incorporación y baja."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "sustitutoria": [
@@ -236783,6 +236963,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-127",
       "Artículo 127. Cooperación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-17",
+      "Artículo 17. Farmacéutico sustituto."
     ]
   ],
   "suprainsular": [
@@ -236929,6 +237115,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-12",
       "Artículo 12. Potestades específicas que se reservan el "
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y clases."
     ]
   ],
   "sujetar": [
@@ -237153,6 +237345,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Colaboración y cooperación entre las admin"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "supracomarcal": [
@@ -240917,6 +241115,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-30",
       "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "subvencionable": [
@@ -242979,6 +243183,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-20",
       "Artículo 20. Obligaciones de los profesionales sanitari"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "sustitutivos": [
@@ -250135,6 +250345,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-36",
       "Artículo 36. Propuestas de modificación de normas o de "
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "subestimados": [
@@ -251971,6 +252193,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "sujetan": [
@@ -252867,6 +253095,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Las voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "sustentaran": [
@@ -254755,6 +254989,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las actividades artesanas."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "summit": [
@@ -256473,6 +256713,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-141",
       "Artículo 141. Normas técnicas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-39",
+      "Artículo 39. Suelo afectado."
     ]
   ],
   "sumara": [
@@ -259855,6 +260101,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Superficie máxima a equipar con financiaci"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "superviviente": [
@@ -270819,6 +271071,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Rifas. Tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-58",
+      "Artículo 58. Frutos."
     ]
   ],
   "superfluo": [
@@ -272415,6 +272673,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones ante la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title3",
+      "art-19",
+      "Artículo 19. Potestad de recabar información."
     ]
   ],
   "subestaciones": [
@@ -278293,6 +278557,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-36",
       "Artículo 36. Relativo a los Recursos Humanos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title6",
+      "art-24",
+      "Artículo 24. Personal de las Administraciones Públicas."
     ]
   ],
   "sustentar": [
@@ -278475,6 +278745,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "suecia": [
@@ -281729,6 +282005,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificaciones de determinados aspectos del"
     ]
   ],
   "suplidas": [
@@ -284807,6 +285089,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-49",
       "Artículo 49. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación y objeto."
     ]
   ],
   "suicidio": [
@@ -286811,6 +287105,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-82",
       "Artículo 82. Autores."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos, limitaciones y exclusiones de l"
     ]
   ],
   "subastador": [
@@ -291765,6 +292071,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "supeditara": [
@@ -294611,6 +294923,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de determinados aspectos de l"
     ]
   ],
   "sujeciones": [
@@ -294891,6 +295209,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-23",
+      "Artículo 23. Cesión de dominio público."
     ]
   ],
   "subidas": [
@@ -296563,6 +296887,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-75",
       "Artículo 75. Prestaciones."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-7",
+      "Artículo 7. Previsión de riesgos sobre las personas."
     ]
   ],
   "surgiesen": [
@@ -297829,6 +298159,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "supediten": [
@@ -297929,6 +298271,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-46",
       "Artículo 46. Reservas Genéticas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "sucederan": [
@@ -300633,6 +300981,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. De la presidencia y vicepresidencias del Á"
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-11",
+      "Artículo 11. Vicepresidentes."
     ]
   ],
   "suprimirlos": [
@@ -301977,6 +302331,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-51",
       "Artículo 51. Agencias de viaje."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "subdito": [
@@ -304167,6 +304527,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la autorregulación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-68-bis",
+      "Artículo 68 bis. Normas especiales."
     ]
   ],
   "sumariedad": [
@@ -307627,6 +307993,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas correctoras."
     ]
   ],
   "susceptibilidad": [
@@ -310153,6 +310525,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-10",
       "Artículo 10. Reducción del endeudamiento."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y clases."
     ]
   ],
   "sustratos": [
@@ -310897,6 +311275,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "suizos": [
@@ -313641,6 +314025,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-32",
       "Artículo 32. Rotura de stocks."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "subobjetivo": [
@@ -316951,6 +317341,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-38",
       "Artículo 38. Competencias."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-53",
+      "Artículo 53. Declaración previa de alienabilidad y requ"
     ]
   ],
   "sucedidos": [
@@ -321231,6 +321627,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Información y participación pública e info"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "sublote": [
@@ -321981,6 +322383,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración."
     ]
   ],
   "subprocesos": [
@@ -323017,6 +323425,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "suert": [
@@ -323045,6 +323459,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "suria": [
@@ -323543,6 +323963,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-16373",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen fiscal."
     ]
   ],
   "suprainstitucional": [
@@ -324699,6 +325125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-8",
       "Artículo 8. La Educación para el Desarrollo y la Sensib"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
     ]
   ],
   "substitutoria": [
@@ -326521,6 +326953,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la cooperación para "
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "subordinaciones": [
@@ -326879,6 +327317,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "superintendencia": [
@@ -327005,6 +327449,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-16",
       "Artículo 16. Cotos de caza."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "supramunicipalmente": [
@@ -327741,6 +328191,14 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición y funcionamiento del Consejo Re"
+    ]
+  ],
+  "suprimada": [
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
     ]
   ]
 };

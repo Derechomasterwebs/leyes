@@ -5995,6 +5995,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-55",
       "Artículo 55. Actuaciones públicas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la Ley."
     ]
   ],
   "libremente": [
@@ -19497,6 +19503,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Libramiento de fondos."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-17",
+      "Artículo 17. Creación y objeto."
     ]
   ],
   "listado": [
@@ -32139,6 +32157,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-127",
       "Artículo 127. Composición y régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-5",
+      "Artículo 5. Letrado-Secretario general."
+    ],
+    [
+      "BOE-A-2001-816",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-816",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-816",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "limiten": [
@@ -36989,6 +37049,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-bis",
+      "Artículo 61 bis. Derechos de representación de los Cuot"
     ]
   ],
   "liquidar": [
@@ -44677,6 +44743,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios."
     ]
   ],
   "licuados": [
@@ -55495,6 +55567,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-128",
       "Artículo 128. Ámbito federativo."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-78",
+      "Artículo 78. Arbitraje."
     ]
   ],
   "licitadoras": [
@@ -65809,6 +65887,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-23",
       "Artículo 23. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-35",
+      "Artículo 35. La desafectación."
     ]
   ],
   "liquidadoras": [
@@ -75047,6 +75131,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-37",
       "Artículo 37. De la promoción de un medio ambiente natur"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "limpio": [
@@ -77605,6 +77695,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "liquidan": [
@@ -80613,6 +80709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros de venopunción."
     ]
   ],
   "lisboa": [
@@ -80675,6 +80777,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Las Administraciones públicas, la responsa"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la tasa por matrícula para"
     ]
   ],
   "lindan": [
@@ -81339,6 +81447,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-192",
       "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-56",
+      "Artículo 56. Enajenación de derechos reales."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "limitativos": [
@@ -94855,6 +94975,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "liquidando": [
@@ -97679,6 +97805,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-11",
+      "Artículo 11. Explotaciones asociativas:"
     ]
   ],
   "lisimetricas": [
@@ -101191,6 +101329,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "liendo": [
@@ -101205,6 +101361,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "liedena": [
@@ -101221,6 +101383,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "lirico": [
@@ -103256,6 +103424,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2001-13272",
+      "title6",
+      "art-25",
+      "Artículo 25. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2001-2504",
       "title6",
       "art-25",
       "Artículo 25. Régimen presupuestario y contable."

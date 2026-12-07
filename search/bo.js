@@ -13711,6 +13711,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-45",
       "Artículo 45. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-3",
+      "Artículo 3. Establecimientos y servicios de atención fa"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-33",
+      "Artículo 33. Supuestos de autorización y condiciones de"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-42",
+      "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "bocas": [
@@ -17027,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-70",
       "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-33",
+      "Artículo 33. Hecho imponible."
     ]
   ],
   "bombeos": [
@@ -22091,6 +22127,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-53",
       "Artículo 53. Servidumbres y ocupaciones temporales de i"
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "bombeadas": [
@@ -23159,6 +23201,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-45",
       "Artículo 45. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-33",
+      "Artículo 33. Supuestos de autorización y condiciones de"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-41",
+      "Artículo 41. Disposiciones generales."
     ]
   ],
   "borrado": [

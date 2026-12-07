@@ -34499,6 +34499,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-49",
       "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación de las Mesas electorales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-12",
+      "Artículo 12. Elecciones: Principios rectores."
     ]
   ],
   "solicitada": [
@@ -70511,6 +70523,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Creación y autorización de museos y colecci"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de vertido."
     ]
   ],
   "sobrevaloracion": [
@@ -72559,6 +72577,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Informe sobre creación."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "sobrepasara": [
@@ -76139,6 +76163,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-117",
       "Artículo 117. Régimen económico."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos societarios de la mutualidad de pr"
     ]
   ],
   "solucionar": [
@@ -88797,6 +88833,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. La Presidencia."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-8",
+      "Artículo 8. Entrega."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-12",
+      "Artículo 12. Entrega."
     ]
   ],
   "solemnes": [
@@ -92707,6 +92755,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-63",
       "Artículo 63. Requisitos e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-29",
+      "Artículo 29. La Junta Directiva: Composición y facultad"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-32",
+      "Artículo 32. Gerencia."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-34",
+      "Artículo 34. Normas aplicables y atribución competencia"
     ]
   ],
   "soberana": [
@@ -93441,6 +93507,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-13",
+      "Artículo 13. Patrimonio."
     ]
   ],
   "socioambiental": [
@@ -94673,6 +94745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "sobrepresiones": [
@@ -95801,6 +95879,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-74",
       "Artículo 74. Cuantías de las multas."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de vertido."
     ]
   ],
   "sospechosa": [
@@ -102905,6 +102989,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-60",
       "Artículo 60. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-14",
+      "Artículo 14. Vertidos prohibidos y tolerados."
     ]
   ],
   "solapa": [
@@ -107381,6 +107471,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
     ]
   ],
   "socioeducativas": [
@@ -109743,6 +109839,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-14",
+      "Artículo 14. Medios de actuación."
     ]
   ],
   "sociosanitaria": [
@@ -110977,6 +111079,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización de la atención."
     ]
   ],
   "soportando": [
@@ -114811,6 +114919,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "solados": [
@@ -116401,6 +116515,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-16",
+      "Artículo 16. Las Comisiones de Trabajo."
     ]
   ],
   "solventes": [
@@ -116715,6 +116835,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "solteria": [
@@ -117569,6 +117707,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-57",
       "Artículo 57. Competencias de los Inspectores Veterinari"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-14",
+      "Artículo 14. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-23",
+      "Artículo 23. Detención, aislamiento y observación de an"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "so2": [
@@ -118093,6 +118267,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -119135,6 +119321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "sobreimpresion": [
@@ -119285,6 +119477,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "sobrevivir": [
@@ -120671,6 +120869,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "sobrepeso": [
@@ -121853,6 +122063,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "solicitaciones": [
@@ -123305,6 +123521,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-95",
       "Artículo 95. Contenido de la habilitación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "sometiera": [
@@ -126373,6 +126595,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-30",
+      "Artículo 30. Exenciones."
     ]
   ],
   "sofocarlo": [
@@ -129767,6 +129995,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-62",
       "Artículo 62. Suspensión y sobreseimiento de solicitudes"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-27",
+      "Artículo 27. Delitos y faltas."
     ]
   ],
   "solicitor": [
@@ -132477,6 +132711,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Junta Rectora del Parque."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "sobreviviendo": [
@@ -133211,6 +133451,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sopores": [
@@ -133455,6 +133701,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "sociopolitico": [
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ]
+  ],
+  "solorzano": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

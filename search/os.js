@@ -8103,6 +8103,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-22",
       "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-17",
+      "Artículo 17. Prohibiciones."
     ]
   ],
   "oscilara": [
@@ -8647,6 +8653,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-30",
       "Artículo 30. Órganos de selección."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-10",
+      "Artículo 10. Explotación agraria prioritaria de carácte"
     ]
   ],
   "ostentaban": [
@@ -8795,6 +8807,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-50",
       "Artículo 50. Incapacidad e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-40",
+      "Artículo 40. Requisitos."
     ]
   ],
   "oscilar": [
@@ -9257,6 +9275,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "oscile": [
@@ -11111,6 +11135,54 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-8",
       "Artículo 8. Acreditación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-18",
+      "Artículo 18. Farmacéuticos adjuntos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-32",
+      "Artículo 32. Régimen de los conciertos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "oseas": [
@@ -11671,6 +11743,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "ostentosas": [

@@ -7507,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-57",
       "Artículo 57. Causas de cese."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-45",
+      "Artículo 45. Cese."
     ]
   ],
   "irse": [
@@ -10393,6 +10399,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Novedad."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "irrepetible": [
@@ -11569,6 +11581,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-69",
       "Artículo 69. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "irrecuperable": [
@@ -11707,6 +11725,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "irun": [

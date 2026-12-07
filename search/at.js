@@ -17087,6 +17087,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-21",
+      "Artículo 21. Atenuación de las sanciones."
     ]
   ],
   "atribuir": [
@@ -18075,6 +18081,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-20",
+      "Artículo 20. Espacios y lugares públicos de información"
     ]
   ],
   "atribuiran": [
@@ -18713,6 +18725,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-33",
       "Artículo 33. Creación."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-32",
+      "Artículo 32. Gerencia."
     ]
   ],
   "atribuira": [
@@ -26161,6 +26179,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-46",
       "Artículo 46. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-22",
+      "Artículo 22. Frecuencia en los muestreos de las empresa"
     ]
   ],
   "atestigua": [
@@ -42763,6 +42787,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "atraviesen": [
@@ -44085,6 +44121,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-116",
       "Artículo 116. Imputación de obligaciones generadas en e"
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-4",
+      "Artículo 4. Regulación de obligaciones."
     ]
   ],
   "atipicas": [
@@ -44397,6 +44439,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Expresión de la autonomía municipal."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "atendible": [
@@ -45971,6 +46019,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-77",
       "Artículo 77. Medidas de apoyo."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades."
     ]
   ],
   "atraer": [
@@ -47193,6 +47247,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-16",
       "Artículo 16. Subsanación."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-21",
+      "Artículo 21. Atenuación de las sanciones."
     ]
   ],
   "atenderlas": [
@@ -55757,6 +55817,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Subsecretaría de Hacienda."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "atentatorios": [
@@ -58383,6 +58449,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-20",
+      "Artículo 20. Declaración."
     ]
   ],
   "atorgadas": [

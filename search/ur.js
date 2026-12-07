@@ -5587,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-39",
       "Artículo 39. Moción de censura."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "urbano": [
@@ -14953,6 +14959,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-25",
       "Artículo 25. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-26",
+      "Artículo 26. Votación y escrutinio."
     ]
   ],
   "urgencias": [
@@ -21161,6 +21173,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "urretxu": [

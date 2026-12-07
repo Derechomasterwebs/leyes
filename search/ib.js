@@ -1637,6 +1637,18 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-23",
       "Artículo 23. Definición y estructura."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza."
     ]
   ],
   "ibc": [

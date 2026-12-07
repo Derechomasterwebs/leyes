@@ -14829,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-42",
       "Artículo 42. Acta de la Asamblea General."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-35",
+      "Artículo 35. Actas."
     ]
   ],
   "lenguaje": [
@@ -16707,6 +16713,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación."
     ]
   ],
   "legitimada": [
@@ -21317,6 +21329,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-45",
+      "Artículo 45. Almacenes de distribución."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "legitimacion": [
@@ -26767,6 +26791,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a la confidencialidad."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "lesiones": [
@@ -29733,6 +29763,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los turistas."
     ]
   ],
   "lenguas": [
@@ -37547,6 +37583,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-119",
       "Artículo 119. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-6",
+      "Artículo 6. Autorizaciones administrativas."
     ]
   ],
   "lenas": [
@@ -41015,6 +41057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-47",
       "Artículo 47. Inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title5",
+      "art-36",
+      "Artículo 36. Funciones de inspección y control."
     ]
   ],
   "letrada": [
@@ -42345,6 +42393,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-45",
       "Artículo 45. Botiquines de urgencia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "lesa": [
@@ -45741,6 +45795,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela y principios inspiradores."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-28",
+      "Artículo 28. Definición y objeto."
     ]
   ],
   "lesionen": [
@@ -50293,6 +50359,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-24",
       "Artículo 24. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "legatarios": [
@@ -55127,6 +55205,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-38",
+      "Artículo 38. Concentración por explotaciones agrarias."
     ]
   ],
   "legitiman": [
@@ -57317,6 +57407,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos, limitaciones y exclusiones de l"
     ]
   ],
   "ler": [
@@ -60881,6 +60977,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspecciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "leyendo": [
@@ -63717,6 +63819,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "legionella": [
@@ -64447,6 +64555,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificaciones en la Ley 14/2000, de 21 de"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-15",
+      "Artículo 15. Vinculación al planeamiento urbanístico."
     ]
   ],
   "legitimando": [

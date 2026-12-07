@@ -751,6 +751,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-50",
       "Artículo 50. Órganos Centrales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Departamento de atención al cliente."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76-ter",
+      "Artículo 76 ter. Organización y funcionamiento."
     ]
   ],
   "razon": [
@@ -13407,6 +13419,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-156",
       "Artículo 156. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-64",
+      "Artículo 64. Objeto y cuantía."
     ]
   ],
   "razonado": [
@@ -14303,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Requisitos de los escritos de queja."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Director de Saneamiento y Depuración."
     ]
   ],
   "racionalizacion": [
@@ -20545,6 +20569,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-62",
       "Artículo 62. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-43",
+      "Artículo 43. Cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69-bis",
+      "Artículo 69 bis. Departamento de atención al cliente."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Designación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76-ter",
+      "Artículo 76 ter. Organización y funcionamiento."
     ]
   ],
   "ratificar": [
@@ -21417,6 +21465,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de la Consejería responsable e"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "rastrojeras": [
@@ -21707,6 +21761,66 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-libertad-de-ordenacion",
       "Artículo único. Libertad de ordenación."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "radiodifusion": [
@@ -26801,6 +26915,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-81",
       "Artículo 81. El personal de inspección."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "ratifican": [
@@ -28175,6 +28295,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Organizaciones de productores."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-7",
+      "Artículo 7. Denuncias."
     ]
   ],
   "ratificase": [
@@ -33143,6 +33281,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades y principios generales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-78",
+      "Artículo 78. Arbitraje."
     ]
   ],
   "racionalizar": [
@@ -34719,6 +34863,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-125",
       "Artículo 125. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-10",
+      "Artículo 10. Necesidad de autorización administrativa d"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención de autorización"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejercicio de la actividad aseguradora en r"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-27",
+      "Artículo 27. Asamblea General: Composición y facultades"
     ]
   ],
   "radiologicas": [
@@ -42507,6 +42675,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza, autonomía y sede."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "radioelectrico": [
@@ -45611,6 +45791,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales de la política de desar"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de conservación y colaboración de los"
     ]
   ],
   "ratificando": [
@@ -46357,6 +46543,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-76",
+      "Artículo 76. Funciones."
     ]
   ],
   "ramon": [
@@ -50639,6 +50831,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "railes": [
@@ -50889,6 +51087,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-64",
       "Artículo 64. Uso de fuego y quema de rastrojos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "rampas": [
@@ -52745,6 +52955,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-39",
       "Artículo 39. Comunicación a los interesados."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "raspaduras": [
@@ -61711,6 +61927,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes Especiales de Saneamiento y Depurac"
     ]
   ],
   "radicular": [
@@ -69453,6 +69675,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "rasines": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

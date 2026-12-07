@@ -267,6 +267,30 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title7",
       "art-61",
       "Artículo 61. Agricultura ecológica, producción integrad"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-39",
+      "Artículo 39. Ordenación."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "ugms": [

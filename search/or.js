@@ -25967,6 +25967,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "ordena": [
@@ -34555,6 +34567,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-51",
       "Artículo 51. Agencias de viaje."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "ordenando": [
@@ -43275,6 +43293,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-20",
       "Artículo 20. Funciones de los Consejos Escolares de Loc"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-48",
+      "Artículo 48. Funcionamiento."
     ]
   ],
   "ordenarle": [
@@ -47975,6 +47999,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y clases."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la Ley."
     ]
   ],
   "organizaran": [
@@ -53785,6 +53821,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-21",
+      "Artículo 21. Libro de Oro de La Rioja."
     ]
   ],
   "originen": [
@@ -55645,6 +55687,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la libertad de expresión."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title4",
+      "art-16",
+      "Artículo 16. Documentación."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "oral": [
@@ -63711,6 +63765,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-22",
+      "Artículo 22. Corporaciones municipales."
     ]
   ],
   "originalidad": [
@@ -65387,6 +65447,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-76",
       "Artículo 76. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes Especiales de Saneamiento y Depurac"
     ]
   ],
   "ornamentacion": [
@@ -67019,6 +67085,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-79",
       "Artículo 79. De la prevención y reinserción."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-21",
+      "Artículo 21. Normas generales."
     ]
   ],
   "ortopedias": [
@@ -70117,6 +70195,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Afectación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "originarian": [
@@ -70529,6 +70613,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-43",
       "Artículo 43. Duración de las promociones."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "originadas": [
@@ -78389,6 +78479,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordeno": [
@@ -79955,6 +80051,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-38",
       "Artículo 38. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "ordenare": [
@@ -83769,6 +83871,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-30",
+      "Artículo 30. Exenciones."
     ]
   ],
   "orientarse": [
@@ -92317,6 +92425,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Promotor."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ordenarlo": [
@@ -95537,6 +95651,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Potestades administrativas."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title3",
+      "art-3-2",
+      "Artículo 3. Potestades administrativas generales."
     ]
   ],
   "origi": [
@@ -95651,6 +95771,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "ortofotomapas": [
@@ -96025,6 +96151,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "orcoyen": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ]
 };

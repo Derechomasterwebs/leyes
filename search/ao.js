@@ -384,5 +384,13 @@ window.BOE_SEARCH_SHARDS["ao"] = {
       "art-16",
       "Artículo 16."
     ]
+  ],
+  "aoiz": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
   ]
 };

@@ -21131,6 +21131,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-69",
       "Artículo 69. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "obtendra": [
@@ -30767,6 +30779,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Exigencia de responsabilidad a autoridades"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "obtenga": [
@@ -46843,6 +46861,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-29",
       "Artículo 29. Clases de traslados."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-33",
+      "Artículo 33. Quórum."
     ]
   ],
   "observado": [
@@ -52035,6 +52065,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-25",
       "Artículo 25. Requisitos de la transmisión de autorizaci"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "obtenerla": [
@@ -53221,6 +53269,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Propuesta de candidatos y elección del Dipu"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "obtiene": [
@@ -60751,6 +60805,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-33",
       "Artículo 33. Hospitalización de niños y adolescentes."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "obrase": [
@@ -65427,6 +65487,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-40",
       "Artículo 40. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipificación."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "obtuvo": [
@@ -65849,6 +65927,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-19",
       "Artículo 19. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-20",
+      "Artículo 20. Espacios y lugares públicos de información"
     ]
   ],
   "obteniendo": [
@@ -70143,6 +70227,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de las competencias."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-9",
+      "Artículo 9. Ejercicio de las competencias."
     ]
   ],
   "obtienen": [
@@ -71743,6 +71833,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-15",
       "Artículo 15. Acreditación."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-16",
+      "Artículo 16. Acreditación del derecho de sufragio."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "objetivadas": [
@@ -74751,6 +74853,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-16",
       "Artículo 16. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -77529,6 +77637,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-43",
       "Artículo 43. Información turística."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-21",
+      "Artículo 21. Servicio de información turística."
     ]
   ],
   "obro": [
@@ -78941,6 +79055,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-46",
       "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-70",
+      "Artículo 70. Enajenación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-71",
+      "Artículo 71. Bienes obsoletos, de aprovechamiento impos"
     ]
   ],
   "obvio": [
@@ -81123,6 +81249,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-71",
+      "Artículo 71. Bienes obsoletos, de aprovechamiento impos"
     ]
   ],
   "obstaculizarlas": [

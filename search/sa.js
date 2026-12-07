@@ -20875,6 +20875,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-42",
       "Artículo 42. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
     ]
   ],
   "sacrificio": [
@@ -21935,6 +21953,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-39",
+      "Artículo 39. Ordenación."
     ]
   ],
   "salado": [
@@ -22447,6 +22471,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "sala": [
@@ -33051,6 +33081,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-77",
       "Artículo 77. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "satisfaga": [
@@ -48607,6 +48643,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-21",
+      "Artículo 21. Atenuación de las sanciones."
     ]
   ],
   "satisface": [
@@ -66181,6 +66223,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "santidad": [
@@ -68489,6 +68537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "salvaguardas": [
@@ -69555,6 +69609,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-19",
       "Artículo 19. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-18",
+      "Artículo 18. Sanciones."
     ]
   ],
   "sanos": [
@@ -69923,6 +69989,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-29",
       "Artículo 29. Repoblaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-14",
+      "Artículo 14. Inmovilización y aislamiento."
     ]
   ],
   "sanas": [
@@ -70465,6 +70537,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "sanitariamente": [
@@ -70713,6 +70791,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Atribuciones de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-30",
+      "Artículo 30. Acceso a pastos de aprovechamiento común."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-37",
+      "Artículo 37. Declaración de explotaciones ganaderas cal"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-38",
+      "Artículo 38. Reposición de ganado en explotaciones cali"
     ]
   ],
   "satisfacen": [
@@ -71687,6 +71783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-28",
       "Artículo 28. Zonas acústicamente saturadas."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-25",
+      "Artículo 25. Plan General de Turismo de La Rioja."
     ]
   ],
   "sargento": [
@@ -72787,6 +72889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-52-bis",
       "Artículo 52 bis. Publicidad y comercialización de activ"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-45",
+      "Artículo 45. Infracciones y sanciones."
     ]
   ],
   "sarias": [
@@ -74419,6 +74527,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "satisfaciendose": [
@@ -77705,6 +77819,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "saja": [
@@ -78577,6 +78697,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "saltacion": [
@@ -81743,6 +81887,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "sacrificarlos": [
@@ -83649,6 +83799,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "salvia": [
@@ -83907,6 +84063,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "salou": [
@@ -84299,6 +84461,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "sabinanigo": [
@@ -84643,6 +84811,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ],
   "satisfacian": [
@@ -84967,6 +85141,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-44",
       "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "sacaderas": [
@@ -85679,6 +85859,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-122",
       "Artículo 122. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-87",
+      "Artículo 87. Cargos de administración o de dirección."
     ]
   ],
   "salvacunetas": [
@@ -86291,6 +86477,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-107",
       "Artículo 107. Condiciones sanitarias generales."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "sartaguda": [
@@ -86755,6 +86947,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "santesteban": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "sabinas": [
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

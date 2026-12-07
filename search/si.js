@@ -17597,6 +17597,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title12",
       "art-138",
       "Artículo 138. Participación."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de los artículos 48 y 49 de l"
     ]
   ],
   "simulacion": [
@@ -18187,6 +18193,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienestar en las filmaciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "signos": [
@@ -37019,6 +37031,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-57",
       "Artículo 57. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-31",
+      "Artículo 31. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "sindicato": [
@@ -37885,6 +37909,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "sindicacion": [
@@ -42747,6 +42777,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-48",
       "Artículo 48. Seguridad vial."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-13",
+      "Artículo 13. Patrimonio y fondo mutual."
     ]
   ],
   "significativas": [
@@ -62027,6 +62063,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen del suelo rústico."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-17",
+      "Artículo 17. Duración de los procedimientos."
     ]
   ],
   "significativos": [
@@ -72181,6 +72223,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Restricciones para el acceso de menores a "
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración."
     ]
   ],
   "sistemicos": [
@@ -73071,6 +73119,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "siembra": [
@@ -73805,6 +73871,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "sillas": [
@@ -75657,6 +75735,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-6",
       "Artículo 6. Limitaciones y garantías en período elector"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-8",
+      "Artículo 8. Período electoral."
     ]
   ],
   "signo": [
@@ -77617,6 +77701,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-53",
       "Artículo 53. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-13",
+      "Artículo 13. Gestión y plan de calidad."
     ]
   ],
   "singularizados": [
@@ -80889,6 +80979,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Miembros de las comunidades aragonesas del "
     ]
   ],
   "sismicos": [
@@ -82413,6 +82515,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-17",
+      "Artículo 17. Las normas territoriales cautelares."
     ]
   ],
   "sintomas": [
@@ -86075,6 +86183,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-28",
       "Artículo 28. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-54",
+      "Artículo 54. Subasta y alienación directa."
     ]
   ],
   "siguio": [
@@ -86567,6 +86681,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. Segregación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-21",
+      "Artículo 21. Disposición general."
     ]
   ],
   "siguiere": [
@@ -87715,6 +87835,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-26",
       "Artículo 26. Estudio de planeamiento."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-17",
+      "Artículo 17. Estupefacientes y sustancias psicotrópicas"
     ]
   ],
   "sips": [
@@ -95719,6 +95845,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la Ley."
     ]
   ],
   "sistematicidad": [
@@ -96621,6 +96753,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "silicatos": [
@@ -99675,6 +99831,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "sigchc": [
@@ -101897,6 +102059,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-100",
       "Artículo 100. Balance final."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
     ]
   ],
   "silenciadores": [
@@ -105239,6 +105407,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "simultanearlo": [

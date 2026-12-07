@@ -1881,6 +1881,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación relativa al procedimiento de t"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "girada": [

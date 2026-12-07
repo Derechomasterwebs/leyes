@@ -6627,6 +6627,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-64",
       "Artículo 64. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-59",
+      "Artículo 59. Indemnizaciones."
     ]
   ],
   "quedara": [
@@ -10507,6 +10513,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-37",
       "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-20",
+      "Artículo 20. Número de miembros."
     ]
   ],
   "quorum": [
@@ -15867,6 +15879,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de cese."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-48",
+      "Artículo 48. Funcionamiento."
     ]
   ],
   "queja": [
@@ -19855,6 +19897,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-50",
       "Artículo 50. Incapacidad e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "quedase": [
@@ -22967,6 +23021,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-62",
       "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
     ]
   ],
   "quinque": [
@@ -26071,6 +26137,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "quebrantamiento": [
@@ -29823,6 +29895,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-102",
       "Artículo 102. Suspensión de pagos y quiebra."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-41",
+      "Artículo 41. Repercusión."
     ]
   ],
   "quieres": [
@@ -30555,6 +30633,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-53",
       "Artículo 53. Competencias del régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "quincena": [
@@ -30833,6 +30917,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "quirurgicos": [
@@ -33409,6 +33499,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "quieren": [
@@ -33831,6 +33933,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-59",
       "Artículo 59. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos específicos."
     ]
   ],
   "quemador": [
@@ -35945,6 +36053,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-62",
       "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "quebranten": [
@@ -36661,6 +36781,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-42",
       "Artículo 42. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "quebrantaren": [
@@ -39641,6 +39767,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "quartum": [
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de la tasa por la prestación de se"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
+    ]
+  ],
+  "quinquiens": [
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-8",
+      "Artículo 8. Creación de la tasa por la prestación de se"
+    ]
+  ],
+  "quesucos": [
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ]
 };

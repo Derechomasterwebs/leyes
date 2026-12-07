@@ -14549,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción."
     ]
   ],
   "ofertadas": [
@@ -25219,6 +25225,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido del Acuerdo Marco."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "oferte": [
@@ -25951,6 +25981,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
     ]
   ],
   "ofendido": [
@@ -29343,6 +29379,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "ofrecerla": [
@@ -31643,6 +31685,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "ofimatica": [

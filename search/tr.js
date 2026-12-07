@@ -58153,6 +58153,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-19",
       "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "transmisibles": [
@@ -74643,6 +74649,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-25-ter",
       "Artículo 25 ter. Modificación de datos y condiciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-24",
+      "Artículo 24. Vehículos de transporte."
     ]
   ],
   "tradicion": [
@@ -83251,6 +83269,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-16",
       "Artículo 16. Organización y eficacia."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-7",
+      "Artículo 7. Intervención limitada."
     ]
   ],
   "tramitaran": [
@@ -85707,6 +85731,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-88",
       "Artículo 88. Fundaciones y asociaciones de carácter for"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-76",
+      "Artículo 76. Procedimientos para la enajenación."
     ]
   ],
   "trabajarse": [
@@ -98123,6 +98153,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-21",
+      "Artículo 21. Deber de colaboración con los servicios ve"
     ]
   ],
   "tratados": [
@@ -99429,6 +99465,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "transfiera": [
@@ -127857,6 +127905,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-50",
+      "Artículo 50. Transacciones y arbitraje."
     ]
   ],
   "traspasa": [
@@ -133029,6 +133083,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-24",
+      "Artículo 24. Vehículos de transporte."
     ]
   ],
   "transformado": [
@@ -133583,6 +133643,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-51",
       "Artículo 51. Propietarios."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "transeuntes": [
@@ -134835,6 +134901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-74",
       "Artículo 74. Operadores comerciales o tratantes."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-31",
+      "Artículo 31. Desinfección, desparasitación y prácticas "
     ]
   ],
   "transfiere": [
@@ -135155,6 +135227,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Adscripción y transferencia de titularidad"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-24",
+      "Artículo 24. Adscripción de bienes de dominio público."
     ]
   ],
   "trofeos": [
@@ -137793,6 +137871,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones a la venta y consumo de tabaco"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "transmite": [
@@ -138557,6 +138641,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "trapos": [
@@ -142193,6 +142283,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-69",
       "Artículo 69. Declaración de puesta en riego y régimen d"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "transportistas": [
@@ -143531,6 +143627,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Traspaso de funciones entre Administracion"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-20",
+      "Artículo 20. Homologación retributiva del personal tras"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "tributaran": [
@@ -147253,6 +147361,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Conservación y custodia de la información "
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "tramitador": [
@@ -147737,6 +147851,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-87",
       "Artículo 87. Red Extremeña de Atención a las Víctimas d"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos generales."
     ]
   ],
   "trasnacional": [
@@ -149703,6 +149823,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Del otorgamiento de escrituras públicas y "
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de la autorización."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-6",
+      "Artículo 6. Generación de crédito."
     ]
   ],
   "tramitarla": [
@@ -154059,6 +154191,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-13",
+      "Artículo 13. Patrimonio y fondo mutual."
     ]
   ],
   "transcurrida": [
@@ -158885,6 +159023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-61",
+      "Artículo 61. Parámetros."
     ]
   ],
   "transeuropeos": [
@@ -160953,6 +161097,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-101",
       "Artículo 101. Criterios de determinación de sanciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-13",
+      "Artículo 13. Sanciones."
     ]
   ],
   "transforman": [
@@ -168083,6 +168239,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Propiedad y custodia."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title5",
+      "art-21",
+      "Artículo 21. El voluntariado."
     ]
   ],
   "transcritas": [
@@ -169537,6 +169699,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-41",
       "Artículo 41. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "trasterminante": [
@@ -177601,6 +177769,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "tranvia": [
@@ -179679,6 +179853,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-93",
       "Artículo 93. Concepto."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "transmitirlas": [
@@ -180819,6 +180999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-69",
       "Artículo 69. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
     ]
   ],
   "transnacionales": [
@@ -190463,6 +190649,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "transhumacion": [
@@ -190873,6 +191065,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-29",
       "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "trigesimo": [
@@ -192223,6 +192421,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-20",
       "Artículo 20. Medios personales adscritos a los servicio"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "transformara": [
@@ -199487,6 +199691,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-53",
       "Artículo 53. Competencias del régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-48",
+      "Artículo 48. Sanciones."
     ]
   ],
   "trla": [
@@ -201067,6 +201277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "traducirlas": [
@@ -205673,6 +205889,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundaciones del sector pú"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
     ]
   ],
   "trampones": [
@@ -208107,6 +208329,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-90",
       "Artículo 90. Escisión."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
     ]
   ],
   "translucidas": [
@@ -210199,6 +210433,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-24",
+      "Artículo 24. Infracciones graves."
     ]
   ],
   "trasmitirsela": [
@@ -212319,6 +212559,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "transfe": [
@@ -214165,6 +214411,34 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "trasobares": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tresviso": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ]
 };

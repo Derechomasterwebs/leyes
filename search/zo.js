@@ -5511,6 +5511,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-43",
       "Artículo 43. Definición y ayudas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-41",
+      "Artículo 41. Definición y ayudas."
     ]
   ],
   "zootecnicos": [
@@ -6671,6 +6677,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-44",
       "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "zoosanitario": [
@@ -6871,6 +6901,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-14",
       "Artículo 14. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-44",
+      "Artículo 44. Registro de establecimientos."
     ]
   ],
   "zoologico": [
@@ -7627,6 +7669,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-32",
       "Artículo 32. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-31",
+      "Artículo 31. Desinfección, desparasitación y prácticas "
     ]
   ],
   "zoonoticos": [
@@ -7923,6 +7971,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-68",
       "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "zone": [

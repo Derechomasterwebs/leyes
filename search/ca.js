@@ -30633,6 +30633,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-68",
       "Artículo 68. De la responsabilidad del cazador durante "
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "capitanias": [
@@ -37853,6 +37859,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-81",
       "Artículo 81. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición, custodia, conservación y dispe"
     ]
   ],
   "causen": [
@@ -52939,6 +52951,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-13",
+      "Artículo 13. Junta Electoral de Zona."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "canas": [
@@ -67749,6 +67791,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-48",
       "Artículo 48. Atención primaria."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "calendario": [
@@ -71811,6 +71859,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-12",
       "Artículo 12. Ventas a distancia."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "cabran": [
@@ -82045,6 +82099,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "causadas": [
@@ -93845,6 +93911,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "cadena": [
@@ -131157,6 +131229,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Fondos de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-11",
+      "Artículo 11. Recursos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-20",
+      "Artículo 20. Número de miembros."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-22",
+      "Artículo 22. Corporaciones municipales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "canalizado": [
@@ -139337,6 +139439,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "calibracion": [
@@ -141847,6 +141955,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-45",
+      "Artículo 45. Elaboración, distribución, prescripción, d"
     ]
   ],
   "causales": [
@@ -143721,6 +143835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley y definición de las llamad"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cableado": [
@@ -145479,6 +145599,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Marcas de calidad y distintivos de proceden"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
     ]
   ],
   "cancelen": [
@@ -146301,6 +146427,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "calles": [
@@ -149949,6 +150081,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-110",
       "Artículo 110. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-30",
+      "Artículo 30. Presupuestos materiales y condiciones."
     ]
   ],
   "calificada": [
@@ -154117,6 +154255,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-43",
       "Artículo 43. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "camping": [
@@ -154299,6 +154443,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-21",
       "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "casa": [
@@ -160713,6 +160869,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición."
     ]
   ],
   "cargado": [
@@ -164659,6 +164821,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-48",
       "Artículo 48. Categorías."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición."
     ]
   ],
   "cadiz": [
@@ -169913,6 +170081,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-16",
+      "Artículo 16. Régimen jurídico."
     ]
   ],
   "caduque": [
@@ -172299,6 +172473,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-123",
       "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-4",
+      "Artículo 4. Adquisición, custodia, conservación y dispe"
     ]
   ],
   "careciese": [
@@ -177705,6 +177885,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Del trazado como consecuencia de nueva ord"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-20",
+      "Artículo 20. Vertidos accidentales."
     ]
   ],
   "calificarian": [
@@ -180427,6 +180613,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-22",
       "Artículo 22. Patrimonio histórico-artístico de Santiago"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-31",
+      "Artículo 31. Financiación."
     ]
   ],
   "cartografico": [
@@ -184247,6 +184439,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-33",
       "Artículo 33. Caducidad."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "caudal": [
@@ -194095,6 +194293,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-54",
       "Artículo 54. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-15",
+      "Artículo 15. Incoación del expediente de concesión."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "caducado": [
@@ -206659,6 +206869,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "cartilla": [
@@ -206979,6 +207201,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-32",
       "Artículo 32. Promoción y protección de la salud."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "camiones": [
@@ -214073,6 +214301,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "cajetilla": [
@@ -223425,6 +223671,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Relaciones entre las Administraciones Públ"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-65",
+      "Artículo 65. Naturaleza y composición."
     ]
   ],
   "cafeteria": [
@@ -224953,6 +225205,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-17",
       "Artículo 17. Régimen laboral y de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Miembros de las comunidades aragonesas del "
     ]
   ],
   "cardiovasculares": [
@@ -229083,6 +229341,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-84",
       "Artículo 84. Enajenación de parcelas inedificables y fi"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-57",
+      "Artículo 57. Tanteo y retracto de colindantes."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-44",
+      "Artículo 44. Competencias administrativas."
     ]
   ],
   "castigo": [
@@ -232635,6 +232905,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title13",
       "art-143",
       "Artículo 143. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones y sanciones."
     ]
   ],
   "canalizan": [
@@ -233267,6 +233549,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-51",
       "Artículo 51. Utilización de animales en procedimientos "
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "califica": [
@@ -240661,6 +240955,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Definición y funciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-11-2",
+      "Artículo 11. El Consejo de la Oficina de Calidad Alimen"
     ]
   ],
   "cantabras": [
@@ -247195,6 +247495,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la tasa por matrícula para"
     ]
   ],
   "cajitas": [
@@ -254265,6 +254571,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-37",
       "Artículo 37. Definición y organización."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicios de farmacia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "carestia": [
@@ -256417,6 +256747,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
     ]
   ],
   "caballeria": [
@@ -259507,6 +259843,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "caninas": [
@@ -259741,6 +260083,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-64-2",
       "Artículo 64.bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-75",
+      "Artículo 75. Comisión de Obra Social."
     ]
   ],
   "carmen": [
@@ -265617,6 +265965,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "castell": [
@@ -266523,6 +266877,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-43",
       "Artículo 43. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "catolico": [
@@ -268317,6 +268677,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito objetivo y territorial."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "calibrada": [
@@ -268383,6 +268749,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de determinados aspectos de l"
     ]
   ],
   "calificable": [
@@ -272153,6 +272525,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "calvario": [
@@ -273439,6 +273817,66 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-35",
       "Artículo 35. Señalización."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y definición."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica del Camí de Cavalls."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones int"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del trazado."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de conservación y colaboración de los"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-11",
+      "Artículo 11. Reparación de daños."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las infracciones."
     ]
   ],
   "canovelles": [
@@ -273693,6 +274131,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "castrillon": [
@@ -273809,6 +274253,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "capellades": [
@@ -273869,6 +274319,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "campillos": [
@@ -273985,6 +274441,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cass": [
@@ -274479,6 +274941,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cambrils": [
@@ -277921,6 +278389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "calvarios": [
@@ -279915,6 +280389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "campistas": [
@@ -279965,6 +280445,66 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-35",
       "Artículo 35. Señalización."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivo y definición."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica del Camí de Cavalls."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones int"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-5",
+      "Artículo 5. Delimitación."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación del trazado."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-8",
+      "Artículo 8. Usos."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de conservación y colaboración de los"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-11",
+      "Artículo 11. Reparación de daños."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las infracciones."
     ]
   ],
   "cade": [
@@ -281611,6 +282151,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "canalizadores": [
@@ -282473,6 +283019,80 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "carcastillo": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "calcena": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "cabuerniga": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "castaneda": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "cativo": [
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
+    ]
+  ],
+  "caracterizarlas": [
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
+    ]
+  ],
+  "calatanazor": [
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

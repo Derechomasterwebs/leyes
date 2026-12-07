@@ -16185,6 +16185,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "unitariamente": [
@@ -16265,6 +16271,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-45",
       "Artículo 45. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "unanime": [
@@ -16935,6 +16947,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-58",
       "Artículo 58. Actas."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-32",
+      "Artículo 32. Memoria, balance y cuenta de resultados."
     ]
   ],
   "uniones": [
@@ -35401,6 +35419,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno."
     ]
   ],
   "uniforme": [
@@ -36449,6 +36473,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-25",
       "Artículo 25. Personal de la Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
     ]
   ],
   "unicas": [
@@ -41819,6 +41849,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "unifilar": [
@@ -42221,6 +42257,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-32",
       "Artículo 32. Cooperantes."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title5",
+      "art-22",
+      "Artículo 22. Los cooperantes."
     ]
   ],
   "unicliente": [
@@ -44049,6 +44091,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-14",
       "Artículo 14. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "unifining": [

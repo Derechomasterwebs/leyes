@@ -7507,6 +7507,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-5",
       "Artículo 5. Elaboración del proyecto de obras."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "nulo": [
@@ -17965,6 +17971,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "numericas": [
@@ -29043,6 +29061,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-10",
       "Artículo 10. Consejería competente."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-33",
+      "Artículo 33. Hecho imponible."
     ]
   ],
   "nuria": [

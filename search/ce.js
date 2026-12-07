@@ -667,6 +667,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-46",
       "Artículo 46. Arrendamiento de bienes."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-65",
+      "Artículo 65. Forma de concertación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-11",
+      "Artículo 11. Promoción."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-25",
+      "Artículo 25. Autorización y medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-31",
+      "Artículo 31. Desinfección, desparasitación y prácticas "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "ceuta": [
@@ -34633,6 +34675,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-66",
       "Artículo 66. Inscripción."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-6",
+      "Artículo 6. Registros."
     ]
   ],
   "cerradas": [
@@ -64867,6 +64915,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Análisis de necesidades y seguimiento de ac"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-ter",
+      "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
     ]
   ],
   "cesaran": [
@@ -68609,6 +68663,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-42",
       "Artículo 42. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-43",
+      "Artículo 43. Deberes formales."
     ]
   ],
   "centrarse": [
@@ -69281,6 +69341,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-29",
       "Artículo 29. Cese."
+    ],
+    [
+      "BOE-A-2001-11963",
+      "title1",
+      "art-5",
+      "Artículo 5. Consejo de Dirección."
     ]
   ],
   "centralizara": [
@@ -70933,6 +70999,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Capacidad para celebrar contratos privados "
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-8",
+      "Artículo 8. Período electoral."
     ]
   ],
   "cerebrales": [
@@ -72283,6 +72355,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-63",
       "Artículo 63. Requisitos e incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-61",
+      "Artículo 61. Cesión gratuita de bienes."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-63",
+      "Artículo 63. Cesión gratuita de uso."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-53",
+      "Artículo 53. Presidencia ejecutiva."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-64",
+      "Artículo 64. Prohibiciones."
     ]
   ],
   "cercanas": [
@@ -76047,6 +76149,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title4",
+      "art-26",
+      "Artículo 26. Competencias del Gobierno de Aragón."
     ]
   ],
   "celestes": [
@@ -81473,6 +81581,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-20",
       "Artículo 20. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "centralizando": [
@@ -83699,6 +83813,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-35",
       "Artículo 35. Artes menores de trampa."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cetaceos": [
@@ -87021,6 +87141,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización y medidas preventivas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-19",
+      "Artículo 19. Documentación para el traslado. Guía de or"
     ]
   ],
   "cebados": [
@@ -91441,6 +91567,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "cebaderos": [
@@ -92515,6 +92647,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. De las reservas regionales de caza."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "cercare": [
@@ -93005,6 +93143,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Art. 33."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "cecina": [
@@ -96201,6 +96345,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "centrando": [
@@ -98622,6 +98772,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
   "cepeda": [
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

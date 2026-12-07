@@ -4353,6 +4353,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "jaraba": [

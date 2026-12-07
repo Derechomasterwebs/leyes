@@ -1145,6 +1145,18 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title8",
       "art-14",
       "Artículo 14. Del alcance de la potestad reglamentaria n"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "einecs": [

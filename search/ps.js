@@ -12457,6 +12457,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-17",
+      "Artículo 17. Estupefacientes y sustancias psicotrópicas"
     ]
   ],
   "psicologicas": [
@@ -15181,6 +15187,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-39",
+      "Artículo 39. Funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-45",
+      "Artículo 45. Almacenes de distribución."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "psitacidas": [
@@ -17105,6 +17141,14 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "psicoactivo": [
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-18",
+      "Artículo 18. Otras sustancias."
     ]
   ]
 };

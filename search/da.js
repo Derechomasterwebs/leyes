@@ -13353,6 +13353,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento disciplinario y órganos comp"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-71",
+      "Artículo 71. Bienes obsoletos, de aprovechamiento impos"
     ]
   ],
   "danoso": [

@@ -34089,6 +34089,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-61",
       "Artículo 61. Traslado de derechos y situaciones jurídic"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-35",
+      "Artículo 35. La desafectación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-39",
+      "Artículo 39. Suelo afectado."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "porcion": [
@@ -36869,6 +36887,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-30",
+      "Artículo 30. Acceso a pastos de aprovechamiento común."
     ]
   ],
   "porcinas": [
@@ -52243,6 +52267,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-16",
       "Artículo 16. Mecanismos de colaboración e información m"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-9",
+      "Artículo 9. Acuerdo de celebración."
     ]
   ],
   "portados": [
@@ -64459,6 +64489,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-20",
       "Artículo 20. Zona farmacéutica."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "potestativa": [
@@ -96663,6 +96699,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-13",
       "Artículo 13. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
     ]
   ],
   "poblado": [
@@ -102313,6 +102355,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "posicionamiento": [
@@ -105685,6 +105733,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-6",
+      "Artículo 6. Prioridades sectoriales."
     ]
   ],
   "poco": [
@@ -106741,6 +106795,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-34",
       "Artículo 34. Actos potestativos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-44",
+      "Artículo 44. Competencias administrativas."
     ]
   ],
   "posesorias": [
@@ -106863,6 +106923,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-58",
       "Artículo 58. Fincas de desconocidos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-41",
+      "Artículo 41. Fincas de desconocidos."
     ]
   ],
   "portadas": [
@@ -111867,6 +111933,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title2",
+      "art-4",
+      "Artículo 4. Potestades administrativas y relaciones int"
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-35",
+      "Artículo 35. Toma de posesión."
     ]
   ],
   "poseyera": [
@@ -117281,6 +117365,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. De las enseñanzas no formales y del aprend"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-15",
+      "Artículo 15. Eficiencia y Equidad."
     ]
   ],
   "posteriori": [
@@ -118145,6 +118235,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "portatil": [
@@ -124011,6 +124113,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title4",
+      "art-28",
+      "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección y control."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-36",
+      "Artículo 36. Competencia."
     ]
   ],
   "postumos": [
@@ -128355,6 +128481,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-56",
       "Artículo 56. Derecho de acceso del paciente a su histor"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-9",
+      "Artículo 9. Concesión a título póstumo."
     ]
   ],
   "ponderables": [
@@ -130109,6 +130241,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2001-7025",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "posologia": [
@@ -130353,6 +130497,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-7025",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-7025",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-2",
+      "Artículo 2. Personalidad y ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "positrones": [
@@ -130581,6 +130767,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2001-427",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "porteadas": [
@@ -131731,6 +131923,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "porcionero": [
@@ -132197,6 +132395,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "portland": [
@@ -132605,6 +132809,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "articulo-cincuenta-y-nueve",
       "Artículo cincuenta y nueve."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "potenciandose": [
@@ -136825,6 +137035,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "polopos": [
@@ -138947,6 +139163,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. Elaboración, aprobación y revisión del Pla"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-27",
+      "Artículo 27. Preparación y procedimiento."
     ]
   ],
   "poderan": [
@@ -139533,6 +139755,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-13",
       "Artículo 13. Prevención de las adicciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-8",
+      "Artículo 8. Intervención sobre las condiciones sociales"
     ]
   ],
   "potentes": [
@@ -139951,6 +140179,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-24",
       "Artículo 24. Establecimiento de campañas de vacunación "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-17",
+      "Artículo 17. Establecimiento de campañas de vacunación "
     ]
   ],
   "polarizadas": [
@@ -139983,6 +140217,22 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pomer": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "polaciones": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

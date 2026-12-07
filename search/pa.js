@@ -30103,6 +30103,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7-2",
       "Artículo 7. Composición del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
     ]
   ],
   "partidas": [
@@ -60231,6 +60237,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos personales."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-14",
+      "Artículo 14. Personal."
     ]
   ],
   "pactaran": [
@@ -88907,6 +88919,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-49",
       "Artículo 49. Procedimiento para el establecimiento de l"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
     ]
   ],
   "parlamentarios": [
@@ -98773,6 +98791,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-38",
+      "Artículo 38. Composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-bis",
+      "Artículo 61 bis. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-61-sexies",
+      "Artículo 61 sexies. Derecho de información."
     ]
   ],
   "pasan": [
@@ -114609,6 +114657,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
     ]
   ],
   "partituras": [
@@ -122653,6 +122707,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "paterno": [
@@ -123461,6 +123521,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Información sobre actividad y gestión."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "paternidad": [
@@ -131475,6 +131541,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-23",
+      "Artículo 23. Detención, aislamiento y observación de an"
     ]
   ],
   "particularidad": [
@@ -141287,6 +141371,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
     ]
   ],
   "paralisis": [
@@ -142427,6 +142517,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-84",
       "Artículo 84. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "pagando": [
@@ -142875,6 +142971,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "patologia": [
@@ -144121,6 +144223,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-48",
       "Artículo 48. Toma de muestras."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifa del canon."
     ]
   ],
   "padecida": [
@@ -144641,6 +144755,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-6",
+      "Artículo 6. Incompatibilidades, obligaciones y derechos"
     ]
   ],
   "paste": [
@@ -148809,6 +148929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-241",
       "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotaciones deficientes."
     ]
   ],
   "pactaren": [
@@ -155285,6 +155411,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-110",
       "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "palos": [
@@ -163973,6 +164105,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
     ]
   ],
   "pastan": [
@@ -164583,6 +164721,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title5",
+      "art-54",
+      "Artículo 54. Derecho preferente al pastoreo."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "pasten": [
@@ -170315,6 +170489,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Características de la papeleta de votación"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-23",
+      "Artículo 23. Características de la papeleta de votación"
     ]
   ],
   "paperia": [
@@ -171241,6 +171421,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-61",
+      "Artículo 61. Parámetros."
     ]
   ],
   "panas": [
@@ -171533,6 +171719,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "palanquillas": [
@@ -171759,6 +171951,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones delegadas."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "pasillo": [
@@ -173239,6 +173437,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-20",
       "Artículo 20. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "patogeno": [
@@ -173465,6 +173669,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "pastores": [
@@ -174049,6 +174265,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title2",
+      "art-7",
+      "Artículo 7. Prioridades."
     ]
   ],
   "parametricos": [
@@ -174503,6 +174725,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "paramagnetica": [
@@ -176855,6 +177083,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Igualdad de oportunidades en la Educación "
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "palancia": [
@@ -178001,6 +178235,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-57",
       "Artículo 57. Competencias de los Inspectores Veterinari"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-12",
+      "Artículo 12. Notificación y comunicaciones obligatorias"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-18",
+      "Artículo 18. Regulación de vacunaciones y tratamientos "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-23",
+      "Artículo 23. Detención, aislamiento y observación de an"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-30",
+      "Artículo 30. Acceso a pastos de aprovechamiento común."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-37",
+      "Artículo 37. Declaración de explotaciones ganaderas cal"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "patronear": [
@@ -179829,6 +180123,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-246",
       "Artículo 246."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
     ]
   ],
   "pantomima": [
@@ -180467,6 +180767,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Normasdeprotecciónambiental.Prohibicionesyl"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "patrocino": [
@@ -180663,6 +180969,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-70",
+      "Artículo 70. Iniciación."
     ]
   ],
   "pastorean": [
@@ -183787,6 +184099,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "parliament": [
@@ -186169,6 +186487,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Educación ambiental y capacitación técnica "
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-12",
+      "Artículo 12. Secretaría General."
     ]
   ],
   "paleontologicas": [
@@ -188639,6 +188963,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-41",
       "Artículo 41. Publicidad y protecciones específicas."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "pad": [
@@ -190445,6 +190775,22 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "pautadas": [
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones para actuar en el ámbito de la"
+    ]
+  ],
+  "pasturaje": [
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-30",
+      "Artículo 30. Acceso a pastos de aprovechamiento común."
     ]
   ]
 };

@@ -22551,6 +22551,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-36",
       "Artículo 36. La implantación de equipamientos comercial"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-65",
+      "Artículo 65. Naturaleza y composición."
     ]
   ],
   "evidente": [
@@ -24571,6 +24577,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Cédula y certificados urbanísticos."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazo de evacuación de dictámenes."
     ]
   ],
   "evasion": [
@@ -26101,6 +26113,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-69",
       "Artículo 69. Vigencia de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "evaluarle": [
@@ -29731,6 +29749,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Promoción interna de la escala de guardas "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación de la tasa por matrícula para"
     ]
   ],
   "evaluadores": [
@@ -35985,6 +36009,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Condición de regresado o regresada."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
     ]
   ],
   "evaluarlas": [
@@ -36463,6 +36493,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-331",
       "Artículo 331."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title1",
+      "art-3",
+      "Artículo 3. Plazo de evacuación de dictámenes."
     ]
   ],
   "evidenciara": [
@@ -36999,6 +37035,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-60",
       "Artículo 60. Constitución del capital social."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-59",
+      "Artículo 59. Garantías en la alienación."
     ]
   ],
   "evidenciando": [

@@ -19145,6 +19145,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-44",
       "Artículo 44. Categorías."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-15",
+      "Artículo 15. Campamentos de turismo o «camping»."
     ]
   ],
   "tiendan": [
@@ -23329,6 +23335,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-80",
       "Artículo 80. Órganos competentes para resolver."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title5",
+      "art-41",
+      "Artículo 41. Clasificación y tipificación."
     ]
   ],
   "titulizar": [
@@ -29755,6 +29767,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10. La prevención a través del ocio y la utili"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "tipologicas": [
@@ -30761,6 +30791,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "titularidades": [
@@ -31513,6 +31555,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-15",
       "Artículo 15. Contratos de obras en inmuebles de la Comu"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-28",
+      "Artículo 28. Definición y objeto."
     ]
   ],
   "tireostatico": [
@@ -35059,6 +35113,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-59",
       "Artículo 59. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-60",
+      "Artículo 60. Tipificación."
     ]
   ],
   "tirfaa": [
@@ -36401,6 +36461,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tierga": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "tiroestatica": [
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ]
 };

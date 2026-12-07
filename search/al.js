@@ -56711,6 +56711,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-49",
       "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "alzado": [
@@ -58585,6 +58591,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Aprobación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-9",
+      "Artículo 9. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-12",
+      "Artículo 12. Obras e instalaciones."
     ]
   ],
   "alzara": [
@@ -59465,6 +59483,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Los Consejeros."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales."
     ]
   ],
   "alimentario": [
@@ -66939,6 +66963,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-11",
+      "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-17",
+      "Artículo 17. Infracciones a la producción agraria ecoló"
     ]
   ],
   "alcoholica": [
@@ -70295,6 +70343,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alcantarillados": [
@@ -72011,6 +72065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-43",
       "Artículo 43. Condiciones del transporte, de los medios "
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "alhajas": [
@@ -73029,6 +73089,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de los artículos 48 y 49 de l"
     ]
   ],
   "alarma": [
@@ -80523,6 +80589,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "alcaldias": [
@@ -88335,6 +88407,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-37",
+      "Artículo 37. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-49",
+      "Artículo 49. Delegación de facultades."
     ]
   ],
   "alveo": [
@@ -88677,6 +88761,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Eficacia del documento de instrucciones pre"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "alegare": [
@@ -89807,6 +89897,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-15",
       "Artículo 15. Integración en la plantilla del personal l"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-22",
+      "Artículo 22. Concentración parcelaria."
     ]
   ],
   "aludidos": [
@@ -90157,6 +90253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-36",
       "Artículo 36. Limitaciones en la venta y suministro de b"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-19",
+      "Artículo 19. Agentes de la Cooperación."
     ]
   ],
   "aludidas": [
@@ -90561,6 +90663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-64",
       "Artículo 64. Entrevistas y otras pruebas."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-15",
+      "Artículo 15. Señalización."
     ]
   ],
   "alzadas": [
@@ -92275,6 +92383,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-41",
       "Artículo 41. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de turismo rural y alberg"
     ]
   ],
   "aljibes": [
@@ -92343,6 +92463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-33",
+      "Artículo 33. Hecho imponible."
     ]
   ],
   "alcantarillas": [
@@ -95161,6 +95287,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Bienes o derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-60",
+      "Artículo 60. Requisitos."
     ]
   ],
   "alimenticia": [
@@ -103193,6 +103325,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-11",
       "Artículo 11. Enseñanzas."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "alternando": [
@@ -107405,6 +107543,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-54",
+      "Artículo 54. Subasta y alienación directa."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-59",
+      "Artículo 59. Garantías en la alienación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-76",
+      "Artículo 76. Procedimientos para la enajenación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-87",
+      "Artículo 87. Atribuciones del Consejero competente en m"
     ]
   ],
   "allegado": [
@@ -108781,6 +108943,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Usos autorizables con carácter general."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title2",
+      "art-13",
+      "Artículo 13. Obras."
     ]
   ],
   "aladas": [
@@ -108927,6 +109095,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-45",
       "Artículo 45. Información del etiquetado y presentación "
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "albaran": [
@@ -109447,6 +109621,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-49",
+      "Artículo 49. Delegación de facultades."
     ]
   ],
   "alzadamente": [
@@ -110261,6 +110441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-47",
       "Artículo 47. Liquidación y fiscalización de los presupu"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title6",
+      "art-83",
+      "Artículo 83. Inventario y custodia de los títulos."
     ]
   ],
   "algoritmica": [
@@ -118825,6 +119011,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-54",
       "Artículo 54. Permuta de bienes y derechos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-53",
+      "Artículo 53. Declaración previa de alienabilidad y requ"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-86",
+      "Artículo 86. Atribuciones del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-87",
+      "Artículo 87. Atribuciones del Consejero competente en m"
     ]
   ],
   "alertar": [
@@ -121001,6 +121205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "alacant": [
@@ -122151,6 +122361,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-46",
       "Artículo 46. Los bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title6",
+      "art-26",
+      "Artículo 26. Personal voluntario al servicio de otras e"
     ]
   ],
   "altruistas": [
@@ -127151,6 +127367,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Particularidades en la cotización de los tr"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-10",
+      "Artículo 10. Actualización y revisión del Plan Director"
     ]
   ],
   "alegante": [
@@ -127813,6 +128035,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "alfarr": [
@@ -129299,6 +129527,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Inalienabilidad, inembargabilidad e impres"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-19",
+      "Artículo 19. Características."
     ]
   ],
   "alcoho": [
@@ -131319,6 +131553,22 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "allo": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "albar": [
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ]
 };

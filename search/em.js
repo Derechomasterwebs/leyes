@@ -43771,6 +43771,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "embriaguez": [
@@ -48581,6 +48587,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
     ]
   ],
   "emitan": [
@@ -49671,6 +49683,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "emitida": [
@@ -57223,6 +57241,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-55",
       "Artículo 55. Otros medios de financiación."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-10",
+      "Artículo 10. Imposibilidad de embargar."
     ]
   ],
   "emergentes": [
@@ -69695,6 +69719,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-32",
       "Artículo 32. Integración de las bibliotecas escolares y"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
     ]
   ],
   "emancipadas": [
@@ -71463,6 +71493,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Protección a la clientela."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69",
+      "Artículo 69. Protección de los clientes."
     ]
   ],
   "emanada": [
@@ -73125,6 +73161,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-76",
       "Artículo 76. Prohibición de acceso."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "emblema": [
@@ -75873,6 +75927,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-65",
       "Artículo 65. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-10",
+      "Artículo 10. Imposibilidad de embargar."
     ]
   ],
   "empaquetado": [
@@ -76001,6 +76061,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "emerito": [
@@ -82197,6 +82263,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-22",
       "Artículo 22. Funciones del Consejo Catalán de la Movili"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "empezaran": [
@@ -82433,6 +82505,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-22",
+      "Artículo 22. Frecuencia en los muestreos de las empresa"
     ]
   ],
   "embarazos": [
@@ -85297,6 +85375,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-unico-actos-promovidos-por-las-administraciones-pub",
       "Artículo único. Actos promovidos por las administracion"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "emitirlos": [
@@ -89967,6 +90051,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-26",
       "Artículo 26. Educación, sensibilización e información."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos de la cooperación."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
     ]
   ],
   "emporda": [
@@ -90329,6 +90431,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimiento comercial."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "empleare": [
@@ -94071,6 +94185,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
     ]
   ],
   "emiliano": [

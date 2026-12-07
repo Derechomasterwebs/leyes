@@ -4785,6 +4785,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-33",
       "Artículo 33. Competencia de la Junta Económico-Administ"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-12",
+      "Artículo 12. Potestad de deslinde y de amojonamiento."
     ]
   ],
   "oirle": [

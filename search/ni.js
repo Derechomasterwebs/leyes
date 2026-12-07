@@ -15879,6 +15879,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "nido": [
@@ -16087,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-49",
       "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-15",
+      "Artículo 15. Potestad de desahucio administrativo."
     ]
   ],
   "nimbo": [

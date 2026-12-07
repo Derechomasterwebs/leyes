@@ -8227,6 +8227,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-35",
       "Artículo 35. Organización."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-88",
+      "Artículo 88. Atribuciones de la Dirección General compe"
     ]
   ],
   "administrativas": [
@@ -32777,6 +32783,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-38",
       "Artículo 38. Adopción de medidas por parte de la Admini"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "adoptarse": [
@@ -47681,6 +47693,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "adoptara": [
@@ -54447,6 +54465,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title5",
+      "art-78",
+      "Artículo 78. Bienes adscritos."
     ]
   ],
   "adquiridos": [
@@ -62811,6 +62835,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-129-quinquies",
       "Artículo 129 quinquies. Cooperativas de energía."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-6",
+      "Artículo 6. Inscripción de la mutualidad de previsión s"
     ]
   ],
   "adoptado": [
@@ -69717,6 +69747,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-84",
       "Artículo 84. Utilización de la vía de apremio."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "adeuden": [
@@ -82723,6 +82759,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-48-ter",
       "Artículo 48 ter. Encargos a los medios propios personif"
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, adscripción y naturaleza."
     ]
   ],
   "adjudicados": [
@@ -85965,6 +86007,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-13",
       "Artículo 13. Las Comisiones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos."
     ]
   ],
   "aduaneras": [
@@ -90027,6 +90075,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-59",
       "Artículo 59. Fincas sobrantes."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "aduanero": [
@@ -98419,6 +98473,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-69",
       "Artículo 69. Aportaciones que no forman parte del capit"
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y personalidad."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-18",
+      "Artículo 18. Agrupaciones de mutualidades de previsión "
     ]
   ],
   "advirtiendole": [
@@ -102511,6 +102577,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-44",
       "Artículo 44. Actividades de formación."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Asesora sobre la Publicidad Instit"
     ]
   ],
   "administran": [
@@ -112883,6 +112955,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-45",
       "Artículo 45. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-25",
+      "Artículo 25. Comunicación y cumplimiento del requerimie"
     ]
   ],
   "adjudicatarias": [
@@ -113773,6 +113851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-foral-de-contratos-d",
       "Artículo segundo. Modificación de la Ley Foral, de Cont"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "adjudiquen": [
@@ -131069,6 +131153,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "administracionespublicas": [
@@ -141551,6 +141647,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-87",
       "Artículo 87. Aprobación definitiva de los Planes Genera"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-8",
+      "Artículo 8. Explotaciones deficientes."
     ]
   ],
   "advirtiere": [
@@ -143749,6 +143851,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-30",
       "Artículo 30. Obligación de colaborar."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-15",
+      "Artículo 15. Titularidad y recursos humanos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-18",
+      "Artículo 18. Farmacéuticos adjuntos."
     ]
   ],
   "aducidos": [
@@ -146547,6 +146661,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-25",
       "Artículo 25. Admisión de las quejas."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "aducidas": [
@@ -150533,6 +150653,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "administradas": [
@@ -150982,6 +151108,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
     ],
     [
       "BOE-A-2001-20624",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -151771,6 +151903,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "adjunto": [
@@ -154203,6 +154347,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-58",
       "Artículo 58. Cálculo de la legítima."
+    ],
+    [
+      "BOE-A-2000-16373",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen fiscal."
     ]
   ],
   "adolezca": [
@@ -158319,6 +158469,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbitos judicial y penitenciario."
     ]
   ],
   "adictivo": [
@@ -158699,6 +158855,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos específicos."
     ]
   ],
   "adictiva": [
@@ -170175,6 +170337,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-61",
       "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-15",
+      "Artículo 15. Potestad de desahucio administrativo."
     ]
   ],
   "advirtiesen": [
@@ -171033,6 +171201,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza, fines y actividades de las Caja"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Ejercicio indirecto de la actividad fin"
     ]
   ],
   "adrian": [
@@ -179653,6 +179827,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-32",
       "Artículo 32. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
     ]
   ],
   "adeje": [

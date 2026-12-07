@@ -37903,6 +37903,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Promoción y educación para la salud."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "asignaturas": [
@@ -42169,6 +42181,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-140",
       "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "asumiendo": [
@@ -58161,6 +58179,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Atribuciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "asistenciales": [
@@ -77187,6 +77217,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido del acuerdo."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "asamblearios": [
@@ -82103,6 +82139,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
     ]
   ],
   "aseguradores": [
@@ -85307,6 +85349,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-9",
       "Artículo 9. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicios de farmacia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "asegurables": [
@@ -89297,6 +89357,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones a favor de los miembros de las"
     ]
   ],
   "asta": [
@@ -89407,6 +89473,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-22",
+      "Artículo 22. Declaración de luto oficial."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
     ]
   ],
   "asumirlas": [
@@ -94777,6 +94855,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Facultades."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-20",
+      "Artículo 20. Recursos económicos."
     ]
   ],
   "ascienda": [
@@ -94929,6 +95013,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Colectivos de especial protección en el acc"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "ascender": [
@@ -97841,6 +97931,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "asumiendolas": [
@@ -109405,6 +109501,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "astrakanes": [
@@ -111515,6 +111617,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-97",
       "Artículo 97."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-87",
+      "Artículo 87. Cargos de administración o de dirección."
     ]
   ],
   "aseo": [
@@ -114261,6 +114369,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "asesoraran": [
@@ -114893,6 +115007,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-33",
       "Artículo 33. Creación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
     ]
   ],
   "asilada": [
@@ -115635,6 +115755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "asturianos": [
@@ -116667,6 +116793,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-22",
       "Artículo 22. Plan Integral de Emigración."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
     ]
   ],
   "asturiano": [
@@ -118177,6 +118309,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-42",
+      "Artículo 42. Deber de declarar y autoliquidación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-16",
+      "Artículo 16. Duración de mandatos."
     ]
   ],
   "asintomatica": [

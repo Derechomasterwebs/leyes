@@ -34251,6 +34251,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Vacantes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-22",
+      "Artículo 22. Corporaciones municipales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-24",
+      "Artículo 24. Entidades fundadoras."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-29",
+      "Artículo 29. Cobertura de vacantes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
     ]
   ],
   "funcionalidades": [
@@ -36017,6 +36053,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-16",
+      "Artículo 16. Preferencia del derecho de los no fumadore"
     ]
   ],
   "fumar": [
@@ -41519,6 +41567,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-25",
+      "Artículo 25. Escritura de constitución y estatutos."
     ]
   ],
   "funcionaria": [
@@ -48771,6 +48825,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-43",
       "Artículo 43. Principios específicos."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-2",
+      "Artículo 2. Consulta y dictámenes."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title4",
+      "art-28",
+      "Artículo 28. Naturaleza y características."
     ]
   ],
   "funerales": [
@@ -49507,6 +49573,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos para obtener y conservar la auto"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación."
     ]
   ],
   "fundicion": [
@@ -55129,6 +55201,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-50",
       "Artículo 50. Procedimiento de catalogación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "fusionado": [
@@ -57877,6 +57955,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-89",
       "Artículo 89. Fusión especial."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "funcionariado": [
@@ -58719,6 +58809,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-24",
+      "Artículo 24. Uso de la bandera durante las honras fúneb"
     ]
   ],
   "fueloleos": [
@@ -61443,6 +61545,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Redes públicas de distribución."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "fungible": [
@@ -61811,6 +61919,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-26",
       "Artículo 26. Inventario."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title6",
+      "art-82",
+      "Artículo 82. Alcance."
     ]
   ],
   "fumadoras": [
@@ -64245,6 +64359,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-24",
+      "Artículo 24. Entidades fundadoras."
     ]
   ],
   "futbolisticas": [

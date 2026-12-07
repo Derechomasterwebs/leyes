@@ -13501,6 +13501,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-13",
       "Artículo 13. Formación de las redes insulares de museos"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios."
     ]
   ],
   "notorio": [
@@ -14205,6 +14211,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "normalidad": [
@@ -39221,6 +39233,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
     ]
   ],
   "nominativas": [
@@ -47571,6 +47589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. Disolución."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-40",
+      "Artículo 40. Ocupaciones temporales."
     ]
   ],
   "normalizados": [
@@ -49021,6 +49045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "nominados": [
@@ -50303,6 +50333,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-19",
       "Artículo 19. Disposición general."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-26",
+      "Artículo 26. Cese."
     ]
   ],
   "notifican": [
@@ -53021,6 +53057,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "noches": [
@@ -56425,6 +56473,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Financiación."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-7",
+      "Artículo 7. Intervención limitada."
     ]
   ],
   "notoria": [
@@ -57791,6 +57845,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title4",
+      "art-62",
+      "Artículo 62. Nombramiento."
     ]
   ],
   "nombradas": [
@@ -62417,6 +62477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-43",
       "Artículo 43. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-12-2",
+      "Artículo 12. Funcionamiento del Consejo."
     ]
   ],
   "nomenclator": [
@@ -66579,6 +66645,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-27",
       "Artículo 27. Sucesión de órganos y organismos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-36",
+      "Artículo 36. Mutaciones demaniales."
     ]
   ],
   "notoriedad": [
@@ -70491,6 +70563,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-44",
       "Artículo 44. Protección ante el consumo."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "novedad": [
@@ -72431,6 +72509,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-38",
       "Artículo 38. Unidades estadísticas de las Consejerías."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "nodo": [
@@ -73209,6 +73299,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-41",
+      "Artículo 41. Repercusión."
     ]
   ],
   "normalicen": [
@@ -73539,6 +73635,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-66",
       "Artículo 66. Actuaciones concurrentes."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "notificadora": [
@@ -73891,6 +73993,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "novillas": [
@@ -75279,6 +75387,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
     ]
   ],
   "noveciento": [
@@ -76717,6 +76837,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "novallas": [
@@ -77409,6 +77535,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
     ]
   ],
   "noventina": [
@@ -77599,6 +77737,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ]
+  ],
+  "novelas": [
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ]
 };

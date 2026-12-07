@@ -11307,6 +11307,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Organización y régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "rite": [
@@ -12647,6 +12653,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Otros museos de titularidad pública."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-32",
+      "Artículo 32. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-40",
+      "Artículo 40. Información, promoción y publicidad."
     ]
   ],
   "riqueza": [
@@ -13963,6 +13981,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de vertido."
     ]
   ],
   "riberas": [
@@ -16705,6 +16729,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-137",
       "Artículo 137. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ritmos": [
@@ -21601,6 +21631,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-33",
       "Artículo 33. Características."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-7",
+      "Artículo 7. Título de Riojano de Honor."
     ]
   ],
   "riojanas": [
@@ -23099,6 +23135,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-34-bis",
       "Artículo 34 bis. Gestión y administración de los centro"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de honores y distinciones."
     ]
   ],
   "riojano": [
@@ -24563,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "ribatejada": [
@@ -25723,6 +25771,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "riomiera": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "rionansa": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "riotuerto": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

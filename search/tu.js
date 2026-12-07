@@ -17065,6 +17065,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
     ]
   ],
   "tutelados": [
@@ -21115,6 +21121,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones del Presidente."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del Presidente."
     ]
   ],
   "turnaran": [
@@ -29255,6 +29267,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de los turistas."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-24",
+      "Artículo 24. Guías de Turismo."
     ]
   ],
   "tundido": [
@@ -30137,6 +30179,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-31",
       "Artículo 31. Modalidades de la actividad de alojamiento"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "turia": [
@@ -31859,6 +31913,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-42",
       "Artículo 42. Fomento."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-25",
+      "Artículo 25. Plan General de Turismo de La Rioja."
     ]
   ],
   "tutti": [
@@ -32325,6 +32385,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento en régimen de concurrencia."
+    ]
+  ],
+  "tudanca": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

@@ -9457,6 +9457,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-21",
       "Artículo 21. Titularidad, dirección y gestión de las ár"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones para actuar en el ámbito de la"
     ]
   ],
   "luminica": [
@@ -13521,6 +13527,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de política deportiva."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los miembros de las comunidades"
     ]
   ],
   "lumbreras": [
@@ -13679,6 +13691,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-5",
       "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-22",
+      "Artículo 22. Declaración de luto oficial."
     ]
   ],
   "ludopatia": [
@@ -14685,6 +14703,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-48",
       "Artículo 48. Adquisición a terceros de pasivos financie"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-13",
+      "Artículo 13. La Corbata de Honor."
     ]
   ],
   "lumen": [
@@ -15741,6 +15765,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "luena": [
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ]
 };

@@ -31375,6 +31375,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "circunscripcion": [
@@ -33055,6 +33061,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-23",
       "Artículo 23. Los consejos territoriales de la movilidad"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción."
     ]
   ],
   "cinegeticos": [
@@ -51337,6 +51349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
     ]
   ],
   "cinematografia": [
@@ -58879,6 +58897,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-14",
       "Artículo 14. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title4",
+      "art-33",
+      "Artículo 33. Mutualidades de previsión social sujetas."
     ]
   ],
   "circulados": [
@@ -62055,6 +62079,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Constitución."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes parciales y programas."
     ]
   ],
   "cil": [
@@ -65171,6 +65201,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-98",
       "Artículo 98. Inserción entre programas e interrupciones"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "circunscritos": [
@@ -66147,6 +66183,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-89",
       "Artículo 89. Atribuciones y funciones del Consejo de Ad"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "circunstancialmente": [
@@ -66287,6 +66329,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento del consentimiento por sustitu"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ciprian": [
@@ -67333,6 +67381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cifraran": [
@@ -73685,6 +73739,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-39",
       "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2001-9859",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-9859",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ciempozuelos": [
@@ -74001,6 +74067,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "ciervana": [
@@ -74043,6 +74115,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "cijuela": [
@@ -75993,6 +76071,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "civilizaciones": [
+    [
+      "BOE-A-2001-11888",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

@@ -12983,6 +12983,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-28",
+      "Artículo 28. La promoción."
     ]
   ],
   "burgos": [
@@ -16011,6 +16017,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos específicos."
     ]
   ],
   "bubalus": [
@@ -16461,6 +16479,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "butaria": [
@@ -16777,6 +16801,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-68",
       "Artículo 68. Destrucción de cadáveres y subproductos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "buldo": [
@@ -17457,6 +17487,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "burguete": [
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
     ]
   ]
 };

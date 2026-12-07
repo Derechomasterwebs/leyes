@@ -4723,6 +4723,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title13",
       "art-145",
       "Artículo 145. Sanciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-49",
+      "Artículo 49. Delegación de facultades."
     ]
   ],
   "guardadoras": [
@@ -7529,6 +7535,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido del Acuerdo Marco."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-57",
+      "Artículo 57. Composición."
     ]
   ],
   "guardar": [
@@ -13863,6 +13887,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "guipuzcoa": [
@@ -15955,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-23",
       "Artículo 23. Conservación y custodia de la información."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "guiara": [
@@ -16711,6 +16747,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la libertad ideológica."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "guardas": [
@@ -22087,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "guancha": [

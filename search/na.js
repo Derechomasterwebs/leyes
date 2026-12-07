@@ -13685,6 +13685,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-103",
       "Artículo 103. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificaciones de determinados aspectos de "
     ]
   ],
   "navegar": [
@@ -28159,6 +28165,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la identificación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-6",
+      "Artículo 6. Libro de explotación ganadera."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre la Renta de las Personas Fís"
     ]
   ],
   "naturalmente": [
@@ -30051,6 +30069,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "nafo": [
@@ -33143,6 +33167,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-32",
       "Artículo 32. Controles."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "najerilla": [

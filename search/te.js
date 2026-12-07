@@ -41567,6 +41567,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title2",
+      "art-6",
+      "Artículo 6. Asistencia y cooperación con los municipios"
     ]
   ],
   "telematico": [
@@ -43077,6 +43083,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-27",
+      "Artículo 27. Renovación."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-41",
+      "Artículo 41. Renovación."
     ]
   ],
   "teoricas": [
@@ -45071,6 +45089,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-58",
       "Artículo 58. La promoción turística."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "tercio": [
@@ -54941,6 +54965,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-116",
       "Artículo 116. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "temas": [
@@ -57233,6 +57263,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-9",
       "Artículo 9. Capital social mínimo."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "testigo": [
@@ -61757,6 +61793,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "telefericos": [
@@ -64047,6 +64095,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "television": [
@@ -74997,6 +75051,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "tendrian": [
@@ -81191,6 +81251,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-64",
       "Artículo 64. Educación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-26",
+      "Artículo 26. Destrucción de cadáveres."
     ]
   ],
   "telecomunicacion": [
@@ -82373,6 +82439,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. La Red de Archivos Comarcales."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title1",
+      "art-2",
+      "Artículo 2. Protectorado."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-12",
+      "Artículo 12. Elecciones: Principios rectores."
     ]
   ],
   "telegraficos": [
@@ -98303,6 +98381,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-16",
       "Artículo 16. Recursos financieros."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title3",
+      "art-9",
+      "Artículo 9. Las Entidades Locales de Navarra."
     ]
   ],
   "terna": [
@@ -99511,6 +99595,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Actividad estadística pública de interés de"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y clases."
     ]
   ],
   "telegrafos": [
@@ -111285,6 +111375,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibiciones de la actividad."
     ]
   ],
   "terraplenes": [
@@ -115201,6 +115297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "temer": [
@@ -122123,6 +122225,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "termia": [
@@ -123783,6 +123897,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-16",
       "Artículo 16. Contrato programa."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección de los menores."
     ]
   ],
   "terapias": [
@@ -127293,6 +127419,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-116",
       "Artículo 116. Régimen y graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
     ]
   ],
   "telescopicas": [
@@ -128167,6 +128299,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-25",
       "Artículo 25. Criterios para la aprobación del Plan Sect"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-70",
+      "Artículo 70. Enajenación."
     ]
   ],
   "techos": [
@@ -128337,6 +128475,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
     ]
   ],
   "tecia": [
@@ -130007,6 +130157,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Niveles sonoros en el ambiente exterior."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "televisivos": [
@@ -131029,6 +131185,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-26",
       "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "teletexto": [
@@ -131339,6 +131501,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-133",
       "Artículo 133. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-8",
+      "Artículo 8. Protección de los menores."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección y control."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones."
     ]
   ],
   "telepromocion": [
@@ -136753,6 +136933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-25",
       "Artículo 25. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-10",
+      "Artículo 10. Necesidad de autorización administrativa d"
     ]
   ],
   "teschen": [
@@ -139773,6 +139959,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-87",
       "Artículo 87. Situación de riesgo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-22",
+      "Artículo 22. Los centros de atención a las drogodepende"
     ]
   ],
   "testimoniaran": [
@@ -141339,6 +141531,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "telecomedias": [
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
+    ]
+  ],
+  "testimonia": [
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ]
 };

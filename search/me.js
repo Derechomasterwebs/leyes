@@ -44133,6 +44133,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37-bis",
       "Artículo 37 bis. La Comisión Interdepartamental de Esta"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "memorias": [
@@ -67855,6 +67861,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-38",
+      "Artículo 38. Base imponible."
     ]
   ],
   "metodologias": [
@@ -72484,6 +72502,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2002-22651",
+      "title1",
+      "art-2",
+      "Artículo 2. Asuntos objeto de la consulta popular local"
+    ],
+    [
+      "BOE-A-2001-10572",
       "title1",
       "art-2",
       "Artículo 2. Asuntos objeto de la consulta popular local"
@@ -78547,6 +78571,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-86",
       "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "mencionar": [
@@ -87803,6 +87833,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y requisitos generales."
     ]
   ],
   "metodologica": [
@@ -88857,6 +88893,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-77",
       "Artículo 77. Graduación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "menguadas": [
@@ -89729,6 +89771,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-45",
       "Artículo 45. Doble precio."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-23",
+      "Artículo 23. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-3",
+      "Artículo 3. Descripción."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos, limitaciones y exclusiones de l"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-19",
+      "Artículo 19. Órganos competentes para la imposición de "
     ]
   ],
   "mencione": [
@@ -99103,6 +99181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivos generales."
     ]
   ],
   "mejoraran": [
@@ -101037,6 +101121,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios de actuación en la prevención de "
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "medallistas": [
@@ -108371,6 +108461,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-55",
       "Artículo 55. Calificación y régimen jurídico de los act"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-18",
+      "Artículo 18. Clases de intermediación."
     ]
   ],
   "metadatados": [
@@ -110209,6 +110305,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-27",
+      "Artículo 27. Criterios de planificación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-27",
+      "Artículo 27. Abastecimientos no medidos por contador."
     ]
   ],
   "metodologico": [
@@ -111163,6 +111277,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones sanitarias."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-44",
+      "Artículo 44. Registro de establecimientos."
     ]
   ],
   "metrica": [
@@ -111519,6 +111639,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Cebos no autorizados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-25",
+      "Artículo 25. Usos domésticos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mec": [
@@ -111917,6 +112061,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-38",
       "Artículo 38. Adopción de medidas por parte de la Admini"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "mejorarla": [
@@ -117061,6 +117211,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-30",
       "Artículo 30. Obligación de colaborar."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "mereciere": [
@@ -121041,6 +121197,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-18",
+      "Artículo 18. Revocación."
     ]
   ],
   "mercadotecnia": [
@@ -123049,6 +123211,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-63",
       "Artículo 63. Responsables."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-43",
+      "Artículo 43. Reglamentación de los medicamentos veterin"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-44",
+      "Artículo 44. Registro de establecimientos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-45",
+      "Artículo 45. Elaboración, distribución, prescripción, d"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-46",
+      "Artículo 46. Libro de tratamientos medicamentosos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-52",
+      "Artículo 52. Responsables."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "metabolica": [
@@ -125557,6 +125755,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Seguimiento del tratamiento farmacoterapéu"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "mengua": [
@@ -125741,6 +125945,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "menoscabos": [
@@ -126687,6 +126897,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title36",
       "art-1783",
       "Artículo 1783."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ],
   "mesoneros": [
@@ -126939,6 +127155,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de actividad estadística."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "mediaset": [
@@ -127353,6 +127575,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-2",
+      "Artículo 2. Atención farmacéutica."
     ]
   ],
   "menoscabando": [
@@ -128139,6 +128367,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-50",
       "Artículo 50. Contenido del Plan Riojano de Drogodepende"
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-38",
+      "Artículo 38. Base imponible."
     ]
   ],
   "mediadas": [
@@ -129873,6 +130113,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "membrilla": [
@@ -132323,6 +132569,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-18",
+      "Artículo 18. Estructura."
     ]
   ],
   "mezalocha": [

@@ -14999,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-10",
+      "Artículo 10. Explotación agraria prioritaria de carácte"
     ]
   ],
   "hereditario": [
@@ -20753,6 +20759,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-63",
       "Artículo 63. Sanciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hemicelulosa": [
@@ -21079,6 +21097,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "herbacea": [
@@ -22557,6 +22581,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "henificado": [
@@ -22737,6 +22767,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen sucesorio."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "hemeroteca": [
@@ -25478,6 +25514,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
   "herguijuela": [
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

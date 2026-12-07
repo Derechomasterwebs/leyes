@@ -56641,6 +56641,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title4",
+      "art-29",
+      "Artículo 29. Actividades."
     ]
   ],
   "finalizara": [
@@ -61215,6 +61221,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-48",
+      "Artículo 48. Prescripción."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-59",
+      "Artículo 59. Garantías en la alienación."
     ]
   ],
   "firmas": [
@@ -66947,6 +66965,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-58",
       "Artículo 58. Actas."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "financieramente": [
@@ -73005,6 +73029,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-64",
       "Artículo 64. Inspección."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "figuras": [
@@ -83335,6 +83365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-39",
       "Artículo 39. Exhibición de precios."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-22",
+      "Artículo 22. Concentración parcelaria."
     ]
   ],
   "fidelizacion": [
@@ -85887,6 +85923,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-33",
       "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-6",
+      "Artículo 6. Libro de explotación ganadera."
     ]
   ],
   "financien": [
@@ -91303,6 +91345,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-26",
       "Artículo 26. Canon por el uso del dominio público."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-11",
+      "Artículo 11. Convocatoria."
     ]
   ],
   "ficcion": [
@@ -91539,6 +91587,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Publicidad dirigida a menores."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "fitosanitario": [
@@ -107493,6 +107547,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-57",
       "Artículo 57. La financiación de la Administración Local"
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-5",
+      "Artículo 5. Limitaciones a las transferencias de crédit"
     ]
   ],
   "fisionables": [
@@ -114687,6 +114747,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de explotación de los animales"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-27",
+      "Artículo 27. Condiciones de explotación de los animales"
     ]
   ],
   "fideicomisaria": [
@@ -115957,6 +116023,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-1262",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "firmarlas": [
@@ -117167,6 +117245,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y personalidad."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-1262",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-1262",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "filantropicas": [
@@ -119489,6 +119603,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2001-11887",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fisioterapico": [

@@ -398,5 +398,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-7",
       "Artículo 7. Memoria de las actividades."
     ]
+  ],
+  "lnstitucionales": [
+    [
+      "BOE-A-2001-815",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ]
   ]
 };

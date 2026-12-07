@@ -3181,6 +3181,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, adscripción y naturaleza."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-6",
+      "Artículo 6. Título de Riojano Ilustre."
     ]
   ],
   "gozar": [
@@ -12349,6 +12361,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-44",
       "Artículo 44. Procedimiento y competencia sancionadora."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-10",
+      "Artículo 10. Tramitación de la autorización."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-27",
+      "Artículo 27. Escrutinio general y proclamación del resu"
     ]
   ],
   "gobernadores": [
@@ -12651,6 +12675,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Ratificación por el Reino de España de la c"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-36",
+      "Artículo 36. Normativa supletoria."
     ]
   ],
   "gorgojo": [
@@ -13565,6 +13595,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "gonzalo": [
@@ -15346,6 +15382,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
   "godojos": [
     [
       "BOE-A-2001-13272",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "gotor": [
+    [
+      "BOE-A-2001-2504",
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."

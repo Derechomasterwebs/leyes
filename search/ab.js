@@ -29205,6 +29205,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza y denominación."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-2",
+      "Artículo 2. Concepto, denominación y domicilio social."
     ]
   ],
   "absorbido": [
@@ -30163,6 +30169,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-89",
       "Artículo 89. Fusión especial."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión."
     ]
   ],
   "abiertas": [
@@ -33841,6 +33853,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-81",
       "Artículo 81. Contenido."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-5",
+      "Artículo 5. Autorización administrativa."
     ]
   ],
   "abonado": [
@@ -38047,6 +38065,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de obtención de autorización"
     ]
   ],
   "abarcara": [
@@ -41379,6 +41403,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-71",
       "Artículo 71. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-29",
+      "Artículo 29. Devengo."
     ]
   ],
   "abonables": [
@@ -45177,6 +45207,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10-quinquies",
       "Artículo 10 quinquies. Visado."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "absolucion": [
@@ -46695,6 +46731,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-59",
       "Artículo 59. Situación de desamparo."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "abstendra": [
@@ -51579,6 +51621,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-23",
       "Artículo 23. Ubicación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifa del canon."
     ]
   ],
   "abreviados": [
@@ -51779,6 +51827,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Deslindes y Delimitaciones."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-17",
+      "Artículo 17. Duración de los procedimientos."
     ]
   ],
   "absorbida": [
@@ -52171,6 +52225,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-87",
       "Artículo 87. Modalidades de escisión."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión."
     ]
   ],
   "abreviaturas": [
@@ -54867,6 +54927,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-33",
       "Artículo 33. Principios generales de prestación de los "
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-27",
+      "Artículo 27. Abastecimientos no medidos por contador."
     ]
   ],
   "absolviendo": [
@@ -56337,6 +56403,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-45",
       "Artículo 45. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "abastecidas": [
@@ -56529,6 +56601,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "abertura": [
@@ -62009,6 +62093,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "abriendo": [
@@ -62791,6 +62881,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-36",
       "Artículo 36. Red Regional."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "abonarlo": [
@@ -63393,6 +63489,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-37",
       "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "abandonada": [
@@ -64739,6 +64841,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-12",
+      "Artículo 12. Notificación y comunicaciones obligatorias"
     ]
   ],
   "abejas": [
@@ -69867,6 +69975,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-78",
       "Artículo 78. La evaluación en el Sistema Educativo Vasc"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación."
     ]
   ],
   "abendaren": [
@@ -69939,6 +70053,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "abl": [
@@ -70003,6 +70123,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-23",
       "Artículo 23. Control del impacto de los desarrollos urb"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-64",
+      "Artículo 64. Objeto y cuantía."
     ]
   ],
   "abstiene": [

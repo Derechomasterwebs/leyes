@@ -19679,6 +19679,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-33",
       "Artículo 33. Órganos sociales."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-35",
+      "Artículo 35. Servicios de farmacia."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-32",
+      "Artículo 32. Gerencia."
     ]
   ],
   "maniobras": [
@@ -35661,6 +35673,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-73",
       "Artículo 73. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "manejo": [
@@ -45801,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-15",
       "Artículo 15. Salud Pública."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "mantendran": [
@@ -62181,6 +62205,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-58",
       "Artículo 58. Actas."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title4",
+      "art-14",
+      "Artículo 14. Deliberaciones y acuerdos."
     ]
   ],
   "mandatarios": [
@@ -74141,6 +74171,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucciones previas."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-20",
+      "Artículo 20. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de elaboración."
     ]
   ],
   "magistrados": [
@@ -96961,6 +97003,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "manuales": [
@@ -99723,6 +99771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "maquetas": [
@@ -104485,6 +104539,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-79",
       "Artículo 79. De la prevención y reinserción."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-8",
+      "Artículo 8. Intervención sobre las condiciones sociales"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-74",
+      "Artículo 74. Beneficiarios."
     ]
   ],
   "maltratadas": [
@@ -104759,6 +104825,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "manutencion": [
@@ -116043,6 +116115,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-56",
       "Artículo 56. Patrimonio documental integrante del Patri"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "mareografos": [
@@ -116547,6 +116625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-60",
       "Artículo 60. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "magneticos": [
@@ -125949,6 +126033,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
     ]
   ],
   "mandara": [
@@ -126675,6 +126765,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Requisitos generales."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "manifestasen": [
@@ -127163,6 +127259,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "mayorista": [
@@ -133441,6 +133543,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-75",
       "Artículo 75. Gestión de aprovechamientos de cotos de pe"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "marginales": [
@@ -133917,6 +134025,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-38",
+      "Artículo 38. Concentración por explotaciones agrarias."
     ]
   ],
   "manipuladora": [
@@ -134755,6 +134869,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-22",
       "Artículo 22. Actividades mercantiles e industriales."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title3",
+      "art-11",
+      "Artículo 11. Entidades u órganos con representación en "
     ]
   ],
   "mantenerlas": [
@@ -142501,6 +142621,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición."
     ]
   ],
   "macroprudenciales": [
@@ -152035,6 +152167,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "manantial": [
@@ -157129,6 +157267,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "maratones": [
@@ -157157,6 +157301,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos, limitaciones y exclusiones de l"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones."
     ]
   ],
   "mantuviese": [
@@ -160711,6 +160867,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Administración electoral."
+    ],
+    [
+      "BOE-A-2001-9859",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-9859",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "maya": [
@@ -161075,6 +161243,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de enclaves naturales."
     ]
   ],
   "matachispas": [
@@ -162649,6 +162823,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-22",
       "Artículo 22. Reglas para el uso de las designaciones de"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "masajeado": [
@@ -165901,6 +166081,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "martorell": [
@@ -169325,6 +169511,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-9",
       "Artículo 9. Normativa de derecho público."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-19",
+      "Artículo 19. Federación Madrileña de Mutualidades de Pr"
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-20",
+      "Artículo 20. Prestación de servicios comunes a las mutu"
     ]
   ],
   "machacar": [
@@ -171313,11 +171511,23 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "madronal": [
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."

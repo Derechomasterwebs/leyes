@@ -6279,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-34",
       "Artículo 34. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros de venopunción."
     ]
   ],
   "avalar": [

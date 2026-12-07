@@ -5955,6 +5955,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Centro de Estudios de Opinión"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-13",
+      "Artículo 13. Modalidades de Cooperación al Desarrollo."
     ]
   ],
   "etnologico": [
@@ -9985,6 +9991,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-112",
       "Artículo 112. Calificación de la cooperativa de trabajo"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "etilico": [
@@ -10901,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-10",
       "Artículo 10. Principios generales de protección del med"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-20",
+      "Artículo 20. Declaración."
     ]
   ],
   "etias": [
@@ -17387,6 +17405,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-28",
       "Artículo 28. Condiciones de explotación de los animales"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-27",
+      "Artículo 27. Condiciones de explotación de los animales"
     ]
   ],
   "etnografica": [

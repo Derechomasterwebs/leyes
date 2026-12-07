@@ -26947,6 +26947,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "efectuo": [
@@ -27881,6 +27893,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-11",
       "Artículo 11. Necesidad del tratamiento previo."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-23",
+      "Artículo 23. Infracciones leves."
     ]
   ],
   "efluentes": [
@@ -28411,6 +28429,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-27",
       "Artículo 27. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma."
     ]
   ],
   "efectuarle": [

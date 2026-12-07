@@ -34457,6 +34457,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-31",
+      "Artículo 31. Declaración de utilidad pública o interés "
     ]
   ],
   "oportunamente": [
@@ -49233,6 +49239,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-52",
       "Artículo 52. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "opi": [

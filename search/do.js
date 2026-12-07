@@ -1415,6 +1415,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. De los cotos privados."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-16",
+      "Artículo 16. Creación de una tasa específica para la ut"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución."
     ]
   ],
   "dominio": [
@@ -24207,6 +24219,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-86",
       "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno."
     ]
   ],
   "domingos": [
@@ -25875,6 +25893,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-49",
       "Artículo 49. Atención especializada."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones."
     ]
   ],
   "dotados": [
@@ -31493,6 +31529,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. El interés casacional."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title3",
+      "art-12",
+      "Artículo 12. Dictámenes facultativos."
     ]
   ],
   "documentales": [
@@ -52121,6 +52163,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-45",
       "Artículo 45. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-91",
+      "Artículo 91. Cooperación de otras Administraciones."
     ]
   ],
   "dominada": [
@@ -52745,6 +52799,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-1",
+      "Artículo 1. Constitución y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-817",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "doctoras": [
@@ -53187,6 +53259,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-20",
       "Artículo 20. Selección."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-11",
+      "Artículo 11. Órganos de gobierno."
     ]
   ],
   "domesticos": [
@@ -56705,6 +56783,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-30",
+      "Artículo 30. Contenido de la concesión."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title7",
+      "art-87",
+      "Artículo 87. Atribuciones del Consejero competente en m"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-28",
+      "Artículo 28. Definición y objeto."
     ]
   ],
   "documentes": [
@@ -59885,6 +59987,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-45",
       "Artículo 45. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-25",
+      "Artículo 25. Usos domésticos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "donantes": [
@@ -60763,6 +60877,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Coordinación."
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios y criterios."
     ]
   ],
   "dote": [
@@ -67997,6 +68117,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
     ]
   ],
   "domicilie": [

@@ -14511,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-29",
       "Artículo 29. Auditores."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "llevanza": [
@@ -18915,6 +18921,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-44",
+      "Artículo 44. Formas."
     ]
   ],
   "llamada": [
@@ -21887,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-45",
       "Artículo 45. Indemnización a particulares."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "llamando": [
@@ -22847,6 +22865,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-121",
       "Artículo 121. Obligaciones de los prestadores de servic"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "llamaran": [
@@ -26853,6 +26877,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-36",
       "Artículo 36. Propuestas de modificación de normas o de "
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title3",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "llegarse": [
@@ -27451,6 +27481,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-2504",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
     ]
   ],
   "llubi": [
@@ -27817,6 +27853,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "llego": [
@@ -30657,6 +30699,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "llagosta": [

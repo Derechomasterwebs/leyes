@@ -7271,6 +7271,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-34",
+      "Artículo 34. Formas y efectos de la afectación."
     ]
   ],
   "tareas": [
@@ -12604,6 +12610,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2001-13272",
+      "title3",
+      "art-12",
+      "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-2001-2504",
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
@@ -20945,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
     ]
   ],
   "tanques": [
@@ -24163,6 +24181,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-12",
+      "Artículo 12. Calificación de las infracciones."
     ]
   ],
   "tampones": [
@@ -29307,6 +29337,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-18",
       "Artículo 18. Tamaños, épocas y período de pesca."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-28",
+      "Artículo 28. Distancia y capacidad productiva máxima."
     ]
   ],
   "tacticos": [
@@ -35321,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-18",
       "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
     ]
   ],
   "tas": [

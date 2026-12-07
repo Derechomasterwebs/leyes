@@ -403,6 +403,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2001-815",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2001-426",
+      "title1",
+      "art-2",
+      "Artículo 2. Colegiación."
     ]
   ],
   "odio": [
@@ -1795,6 +1807,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-14",
       "Artículo 14. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-9",
+      "Artículo 9. Incompatibilidades."
     ]
   ],
   "ods": [
@@ -2103,6 +2121,192 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-4",
+      "Artículo 4. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title1",
+      "art-5",
+      "Artículo 5. Peculiaridades del régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-7",
+      "Artículo 7. Denuncias."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-9",
+      "Artículo 9. Iniciación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-12",
+      "Artículo 12. Resolución."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-1-2",
+      "Artículo 1. Estatuto."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title3",
+      "art-2-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title3",
+      "art-3-2",
+      "Artículo 3. Potestades administrativas generales."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-4-2",
+      "Artículo 4. Órganos de Dirección"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-5-2",
+      "Artículo 5. Presidente."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-6-2",
+      "Artículo 6. Vicepresidente."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-7-2",
+      "Artículo 7. Director."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-8-2",
+      "Artículo 8. Estructura orgánica básica."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-11-2",
+      "Artículo 11. El Consejo de la Oficina de Calidad Alimen"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-12-2",
+      "Artículo 12. Funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-13-2",
+      "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-15-2",
+      "Artículo 15. Personal directivo."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-16-2",
+      "Artículo 16. Relaciones de Puestos de Trabajo."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-17-2",
+      "Artículo 17. Régimen de personal y retribuciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-18-2",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-19-2",
+      "Artículo 19. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-20",
+      "Artículo 20. Contratación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-21",
+      "Artículo 21. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title6",
+      "art-23",
+      "Artículo 23. Presupuestos."
     ]
   ]
 };

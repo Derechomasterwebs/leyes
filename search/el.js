@@ -18103,6 +18103,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-51",
       "Artículo 51. Agencias de viaje."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-quater",
+      "Artículo 13 quáter. Procedimiento."
     ]
   ],
   "eliminar": [
@@ -29805,6 +29811,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. Estructura y organización del Patronato."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "electorales": [
@@ -38875,6 +38887,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-95",
       "Artículo 95. La reactivación de la cooperativa."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
     ]
   ],
   "eluda": [
@@ -39253,6 +39271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "elabora": [
@@ -52109,6 +52133,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Consejo del Instituto."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "elegidas": [
@@ -54377,6 +54413,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-32",
+      "Artículo 32. Diligencias previas."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-56",
+      "Artículo 56. Funciones."
     ]
   ],
   "electas": [
@@ -55221,6 +55269,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "eliminatorias": [
@@ -58819,6 +58873,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
     ]
   ],
   "elegibilidad": [
@@ -60613,6 +60673,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "eliminarse": [
@@ -60983,6 +61055,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-64",
+      "Artículo 64. Objeto y cuantía."
     ]
   ],
   "elcano": [
@@ -62131,6 +62209,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-130",
       "Artículo 130. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-7-2",
+      "Artículo 7. Director."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Consejos Reguladores."
     ]
   ],
   "elevarla": [
@@ -63561,6 +63651,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-48",
       "Artículo 48. Zona de salud."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de determinados aspectos de l"
     ]
   ],
   "electromecanicos": [
@@ -65399,6 +65507,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-55",
       "Artículo 55. Control de sustancias y materias primas ut"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-45",
+      "Artículo 45. Elaboración, distribución, prescripción, d"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title5",
+      "art-14-2",
+      "Artículo 14. Recursos económicos."
     ]
   ],
   "elprimer": [
@@ -65651,6 +65771,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Explotaciones especiales."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "electromovilidad": [
@@ -65777,6 +65903,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-21",
       "Artículo 21. Planes territoriales."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de las Entidades Locales."
     ]
   ],
   "eligiendo": [
@@ -70093,6 +70225,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-78",
       "Artículo 78. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-39",
+      "Artículo 39. Estimación de la base imponible."
     ]
   ],
   "eligiendose": [
@@ -70697,6 +70835,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-60",
       "Artículo 60. Del Departamento responsable de Salud."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-10",
+      "Artículo 10. Actualización y revisión del Plan Director"
     ]
   ],
   "elaborasen": [
@@ -72243,6 +72387,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-81",
       "Artículo 81. Concepto y funciones del gestor de la reha"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title4",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "electrificaciones": [

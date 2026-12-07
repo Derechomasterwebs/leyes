@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "title1",
       "art-18",
       "Artículo 18. Aforos."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title1",
+      "art-13",
+      "Artículo 13. Procedimiento de deslinde y amojonamiento."
     ]
   ],
   "iupac": [

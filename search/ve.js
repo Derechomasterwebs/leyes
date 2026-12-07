@@ -3283,6 +3283,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-3",
       "Artículo 3. Participación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones interadministrativas."
     ]
   ],
   "velar": [
@@ -23939,6 +23945,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-31",
       "Artículo 31. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "vehiculen": [
@@ -51781,6 +51793,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-119",
       "Artículo 119. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación de la tasa por la prestación "
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "venido": [
@@ -58433,6 +58457,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-41",
       "Artículo 41. Procedimiento disciplinario y órganos comp"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-7",
+      "Artículo 7. Denuncias."
     ]
   ],
   "vencida": [
@@ -60041,6 +60071,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "verifiquen": [
@@ -65577,6 +65613,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-50",
       "Artículo 50. Incapacidad e incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
     ]
   ],
   "venzan": [
@@ -67867,6 +67909,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Libertad de horario."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "vendidos": [
@@ -70825,6 +70873,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos específicos."
     ]
   ],
   "verano": [
@@ -72017,6 +72071,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "vecinas": [
@@ -76059,6 +76119,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "versaran": [
@@ -78017,6 +78083,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Del Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-38",
+      "Artículo 38. Composición."
     ]
   ],
   "venza": [
@@ -79669,6 +79741,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-38",
       "Artículo 38. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-7",
+      "Artículo 7. Verificación de los requisitos."
     ]
   ],
   "ventanilla": [
@@ -83401,6 +83479,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos relacionados con la promoción y p"
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-35",
+      "Artículo 35. Medios de actuación."
     ]
   ],
   "vendida": [
@@ -85641,6 +85725,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-15",
+      "Artículo 15. Solicitud de autorización de vertidos no d"
     ]
   ],
   "vestirse": [
@@ -87683,6 +87773,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-21",
       "Artículo 21. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-40",
+      "Artículo 40. Exclusiones a la percepción de indemnizaci"
     ]
   ],
   "veleros": [
@@ -89419,6 +89515,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
     ]
   ],
   "vende": [
@@ -94881,6 +94983,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "venciese": [
@@ -96979,6 +97087,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title2",
+      "art-10",
+      "Artículo 10. Planes Especiales de Saneamiento y Depurac"
     ]
   ],
   "vertidas": [
@@ -97143,6 +97257,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-33",
       "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-26",
+      "Artículo 26. Usos no domésticos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de vertido."
     ]
   ],
   "vedas": [
@@ -103671,6 +103809,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title13",
       "art-144",
       "Artículo 144. Infracciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title5",
+      "art-69",
+      "Artículo 69. Protección de los clientes."
     ]
   ],
   "velan": [
@@ -110945,6 +111089,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "venopuncion": [
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-23",
+      "Artículo 23. Centros de venopunción."
     ]
   ]
 };

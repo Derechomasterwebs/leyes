@@ -3227,6 +3227,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-33",
       "Artículo 33. Información pública y de las Administracio"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-67",
+      "Artículo 67. Reincidencia."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "duplicidad": [
@@ -5411,6 +5423,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-6",
       "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-64",
+      "Artículo 64. Objeto y cuantía."
     ]
   ],
   "dudas": [
@@ -9611,6 +9629,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-8",
       "Artículo 8. Información."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title5",
+      "art-27",
+      "Artículo 27. Delitos y faltas."
     ]
   ],
   "dueno": [
@@ -12893,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-161",
       "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2001-7024",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "duplicadas": [
@@ -15103,6 +15145,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-12",
+      "Artículo 12. Notificación y comunicaciones obligatorias"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-41",
+      "Artículo 41. Fincas de desconocidos."
     ]
   ],
   "duplicaran": [
@@ -19751,6 +19811,26 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "dula": [
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ]
 };

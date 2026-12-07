@@ -32689,6 +32689,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "bioticas": [

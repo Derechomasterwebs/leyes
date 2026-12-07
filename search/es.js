@@ -83379,6 +83379,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-34",
       "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "escalamiento": [
@@ -89281,6 +89287,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-86",
       "Artículo 86. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-18",
+      "Artículo 18. Derecho a un medio ambiente adecuado."
     ]
   ],
   "estudiantil": [
@@ -89673,6 +89685,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-15",
       "Artículo 15. Juventud y Educación."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "especificar": [
@@ -92951,6 +92969,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-15",
       "Artículo 15. Calificación previa."
+    ],
+    [
+      "BOE-A-2001-11964",
+      "title1",
+      "art-2",
+      "Artículo 2. Habilitación para la modificación reglament"
     ]
   ],
   "estimatoria": [
@@ -130937,6 +130961,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-32",
       "Artículo 32. Establecimientos hoteleros: Grupos."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
     ]
   ],
   "estarlo": [
@@ -131617,6 +131647,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-62",
+      "Artículo 62. Reversión."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "estella": [
@@ -131637,6 +131685,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
     ]
   ],
   "eslabones": [
@@ -149395,6 +149449,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones y delitos."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "estipulada": [
@@ -179961,6 +180027,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "escolaridad": [
@@ -181437,6 +181509,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-42",
       "Artículo 42. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-52",
+      "Artículo 52. Concurso y adquisición directa."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title4",
+      "art-65",
+      "Artículo 65. Forma de concertación."
     ]
   ],
   "estimulen": [
@@ -181733,6 +181817,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-16",
       "Artículo 16. Objetivos de las directrices sectoriales d"
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title2",
+      "art-7",
+      "Artículo 7. Educación para el desarrollo y sensibilizac"
     ]
   ],
   "estampillado": [
@@ -194535,6 +194625,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y control."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-20",
+      "Artículo 20. Declaración."
     ]
   ],
   "escalonada": [
@@ -196295,6 +196391,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Controles."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "escoger": [
@@ -196741,6 +196843,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title1",
+      "art-2",
+      "Artículo 2. Asuntos objeto de la consulta popular local"
     ]
   ],
   "escojan": [
@@ -198365,6 +198473,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-15",
       "Artículo 15. Programa de normalización y estandarizació"
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "escogida": [
@@ -204307,6 +204421,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-54",
       "Artículo 54. Patrimonio arqueológico y paleontológico."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-17",
+      "Artículo 17. Las normas territoriales cautelares."
     ]
   ],
   "espirituales": [
@@ -207469,6 +207589,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "escuchar": [
@@ -208179,6 +208305,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Mujeres y niñas con discapacidad."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "espan": [
@@ -217559,6 +217691,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "esponjas": [
@@ -219005,6 +219143,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Procedimiento de aprobación del establecim"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "escasamente": [
@@ -221739,6 +221883,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "escenicos": [
@@ -222723,6 +222873,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-114",
       "Artículo 114. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
     ]
   ],
   "estimulados": [
@@ -225769,6 +225925,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de la comunicación."
     ]
   ],
   "estiaje": [
@@ -226083,6 +226245,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-58",
       "Artículo 58. Uso común especial."
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title2",
+      "art-21",
+      "Artículo 21. Uso común."
     ]
   ],
   "estivella": [
@@ -233139,6 +233307,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-13",
+      "Artículo 13. La Corbata de Honor."
     ]
   ],
   "estamos": [
@@ -233305,6 +233479,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-13",
+      "Artículo 13. La Corbata de Honor."
     ]
   ],
   "escuadrilla": [
@@ -235973,6 +236153,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "escorca": [
@@ -237773,6 +237959,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Limitaciones y garantías en período elector"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-8",
+      "Artículo 8. Período electoral."
     ]
   ],
   "escondido": [
@@ -242145,6 +242337,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-14",
+      "Artículo 14. Órganos competentes."
     ]
   ],
   "estercuel": [
@@ -242225,6 +242423,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ]
+  ],
+  "especialisima": [
+    [
+      "BOE-A-2000-15357",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ]
 };

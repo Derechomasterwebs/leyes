@@ -26715,6 +26715,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-31",
       "Artículo 31. Comunicación al afectado y a la Administra"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones y delitos."
     ]
   ],
   "publicado": [
@@ -33681,6 +33687,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title4",
+      "art-40",
+      "Artículo 40. Ocupaciones temporales."
     ]
   ],
   "publicaciones": [
@@ -34801,6 +34813,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-22",
       "Artículo 22. Depósito forzoso."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "publicarlos": [
@@ -40353,6 +40371,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-20",
       "Artículo 20. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas cautelares."
     ]
   ],
   "puja": [
@@ -50017,6 +50041,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-6",
       "Artículo 6. Información y sensibilización social."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "pudo": [
@@ -50767,6 +50797,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "puerta": [
@@ -55887,6 +55923,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "pusieren": [
@@ -60965,6 +61007,22 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-37",
       "Artículo 37. Extinción de la escala de guardas forestal"
+    ]
+  ],
+  "pulsion": [
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "purujosa": [
+    [
+      "BOE-A-2001-2504",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y denominación."
     ]
   ]
 };

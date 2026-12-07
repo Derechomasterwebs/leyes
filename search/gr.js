@@ -21459,6 +21459,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "graduaran": [
@@ -28939,6 +28945,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "gratuitos": [
@@ -37949,6 +37973,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title5",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-44",
+      "Artículo 44. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "grabado": [
@@ -39077,6 +39119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Inembargabilidad, gravamen, transacciones "
+    ],
+    [
+      "BOE-A-2001-9857",
+      "title3",
+      "art-49",
+      "Artículo 49. Requisitos para gravar bienes o derechos p"
     ]
   ],
   "gravimetrica": [
@@ -46065,6 +46113,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-295",
       "Artículo 295 (1)."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title5",
+      "art-20",
+      "Artículo 20. Condiciones para actuar en el ámbito de la"
     ]
   ],
   "grabadores": [
@@ -46943,6 +46997,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-15",
       "Artículo 15. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-62",
+      "Artículo 62. Clasificación."
     ]
   ],
   "grifos": [
@@ -49845,6 +49911,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-20",
       "Artículo 20. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
     ]
   ],
   "grgs": [
@@ -50623,6 +50701,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "gramaje": [
@@ -50843,6 +50927,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-9",
+      "Artículo 9. Condiciones de la publicidad."
     ]
   ],
   "graveras": [
@@ -56617,6 +56707,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-29",
       "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title4",
+      "art-17",
+      "Artículo 17. Responsables."
     ]
   ],
   "graba": [
@@ -59589,6 +59685,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "granjeria": [
+    [
+      "BOE-A-2000-22307",
+      "title5",
+      "art-54",
+      "Artículo 54. Derecho preferente al pastoreo."
     ]
   ]
 };

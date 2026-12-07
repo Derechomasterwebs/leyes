@@ -12411,6 +12411,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "humanitaria": [
@@ -22961,6 +22967,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "hunda": [

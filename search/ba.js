@@ -5953,6 +5953,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title4",
+      "art-16",
+      "Artículo 16. Subvenciones de cooperación al desarrollo."
     ]
   ],
   "baja": [
@@ -8643,6 +8649,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Clases, categorías y distintivos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title3",
+      "art-8",
+      "Artículo 8. Plan Director de Saneamiento y Depuración."
     ]
   ],
   "balizadas": [
@@ -46257,6 +46269,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-24",
+      "Artículo 24. Número mínimo de mutualistas."
     ]
   ],
   "baterias": [
@@ -48521,6 +48539,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-14",
       "Artículo 14. Otras aportaciones."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-7",
+      "Artículo 7. Otras prestaciones."
     ]
   ],
   "barrera": [
@@ -49695,6 +49719,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "baggiolini": [
@@ -52579,6 +52609,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-13",
+      "Artículo 13. La Corbata de Honor."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-22",
+      "Artículo 22. Declaración de luto oficial."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
     ]
   ],
   "balancin": [
@@ -59327,6 +59375,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "baeza": [
@@ -59459,6 +59513,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "badia": [
@@ -59553,6 +59613,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "batres": [
@@ -61151,6 +61217,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-59",
       "Artículo 59. Usos de aguas termales, minero-medicinales"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-35",
+      "Artículo 35. Exenciones."
     ]
   ],
   "bancables": [
@@ -61764,6 +61836,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
     ],
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."

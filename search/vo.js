@@ -17101,6 +17101,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title10",
       "art-116",
       "Artículo 116. Fines."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "volcanicas": [
@@ -18149,6 +18155,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios informadores."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "volado": [
@@ -22049,6 +22061,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-25",
       "Artículo 25. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-26",
+      "Artículo 26. Votación y escrutinio."
     ]
   ],
   "volantes": [
@@ -25583,6 +25601,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-22",
       "Artículo 22. Características de la papeleta de votación"
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title2",
+      "art-16",
+      "Artículo 16. Acreditación del derecho de sufragio."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-23",
+      "Artículo 23. Características de la papeleta de votación"
     ]
   ],
   "voluntades": [
@@ -27103,6 +27133,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "articulo-ciento-noventa-y-siete-bis",
       "Artículo ciento noventa y siete bis"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-87",
+      "Artículo 87. Cargos de administración o de dirección."
     ]
   ],
   "voladuras": [
@@ -27915,6 +27951,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-7",
       "Artículo 7. La presidencia del Consejo."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-39",
+      "Artículo 39. Nombramiento."
     ]
   ],
   "volar": [
@@ -28111,6 +28153,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2001-10572",
+      "title3",
+      "art-26",
+      "Artículo 26. Votación y escrutinio."
     ]
   ],
   "vocablos": [

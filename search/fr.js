@@ -9017,6 +9017,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "francas": [
@@ -13302,6 +13308,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
     ],
     [
       "BOE-A-2009-815",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-15356",
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
@@ -25249,6 +25279,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de determinados aspectos de l"
     ]
   ],
   "fraccionamientos": [
@@ -27547,6 +27583,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "fructificaciones": [
@@ -27787,6 +27829,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "fruto": [
@@ -30655,6 +30709,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Registro de Franquiciadores."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-22",
+      "Artículo 22. Definición."
     ]
   ],
   "fruncirse": [
@@ -36193,6 +36253,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-28-bis",
       "Artículo 28 bis. Modificación posterior de los términos"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
     ]
   ],
   "frrom": [

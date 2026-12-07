@@ -3301,6 +3301,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title3",
       "art-55",
       "Artículo 55. De la protección de los cultivos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "olfativo": [

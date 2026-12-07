@@ -11533,6 +11533,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title3",
+      "art-19",
+      "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-19",
+      "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-87",
+      "Artículo 87. Cargos de administración o de dirección."
     ]
   ],
   "negarse": [
@@ -16531,6 +16561,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Ejercicio de la Participación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-28",
+      "Artículo 28. Comisión de Atención Farmacéutica."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "negociadoras": [
@@ -31791,6 +31833,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-15",
       "Artículo 15. Acuerdos de la Comisión Mixta de Coordinac"
+    ],
+    [
+      "BOE-A-2000-15426",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2000-15427",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "negase": [
@@ -35263,6 +35317,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-28",
       "Artículo 28. Acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "negociable": [
@@ -40455,6 +40515,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "nevado": [
@@ -43653,6 +43719,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-110",
       "Artículo 110. Contratación de trabajadores."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "nerales": [
@@ -44337,6 +44409,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nefelometrica": [
@@ -45657,6 +45735,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Ejercicio, por las Entidades Locales, de co"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-18",
+      "Artículo 18. Infracciones a las denominaciones de orige"
     ]
   ],
   "neumopatia": [

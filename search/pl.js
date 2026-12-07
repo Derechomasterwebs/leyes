@@ -20801,6 +20801,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-37",
       "Artículo 37. Funciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "planteara": [
@@ -21903,6 +21909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de iniciación."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "plantearse": [
@@ -52317,6 +52329,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-23",
+      "Artículo 23. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-27",
+      "Artículo 27. Abastecimientos no medidos por contador."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-29",
+      "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-36",
+      "Artículo 36. Sujeto pasivo contribuyente."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-40",
+      "Artículo 40. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-42",
+      "Artículo 42. Deber de declarar y autoliquidación."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "planificaciones": [
@@ -53277,6 +53337,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-166",
       "Artículo 166. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-30",
+      "Artículo 30. Acuerdo Marco de condiciones de concertaci"
     ]
   ],
   "plato": [
@@ -55383,6 +55449,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-9283",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "plurinacionales": [
@@ -55579,6 +55651,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Fomento de la participación y de la confian"
+    ],
+    [
+      "BOE-A-2001-2590",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "plurilingues": [
@@ -57883,6 +57961,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Clasificación de las variedades de vid y c"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "plantados": [
@@ -58939,6 +59023,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos de las personas drogodependientes."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "platica": [

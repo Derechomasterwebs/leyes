@@ -6291,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-40",
       "Artículo 40. Honores fúnebres a los miembros de las Fue"
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-23",
+      "Artículo 23. Diputados y miembros del Gobierno."
     ]
   ],
   "ongs": [
@@ -6617,6 +6623,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "ondeen": [
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-22",
+      "Artículo 22. Declaración de luto oficial."
     ]
   ]
 };

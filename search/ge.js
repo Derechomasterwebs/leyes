@@ -11521,6 +11521,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-63",
       "Artículo 63. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-15",
+      "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "geograficos": [
@@ -19249,6 +19261,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Principios de actuación."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title2",
+      "art-15",
+      "Artículo 15. Constitución de las explotaciones agrarias"
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos ambientales y gestión integrada d"
     ]
   ],
   "gestionan": [
@@ -53675,6 +53705,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "generaria": [
@@ -54491,6 +54527,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-19",
       "Artículo 19. Disposición general."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title3",
+      "art-28",
+      "Artículo 28. Clases de Asambleas Generales y régimen de"
     ]
   ],
   "geoportal": [
@@ -58845,6 +58887,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-47",
       "Artículo 47. Compromisos presupuestarios."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title5",
+      "art-34",
+      "Artículo 34. Financiación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones a la sanidad animal."
+    ],
+    [
+      "BOE-A-2001-1440",
+      "title3",
+      "art-10",
+      "Artículo 10. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-58",
+      "Artículo 58. Responsabilidad de naturaleza administrati"
+    ],
+    [
+      "BOE-A-2000-16368",
+      "title2",
+      "art-6",
+      "Artículo 6. Responsabilidad de naturaleza administrativ"
     ]
   ],
   "generarse": [
@@ -59273,6 +59351,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-12",
       "Artículo 12. De la planificación transversal."
+    ],
+    [
+      "BOE-A-2001-1381",
+      "title2",
+      "art-6",
+      "Artículo 6. Generación de crédito."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "generaron": [
@@ -68099,6 +68189,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-15356",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "geoparques": [
@@ -68473,6 +68569,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-63",
       "Artículo 63. Atribución al Presidente de funciones ejec"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-53",
+      "Artículo 53. Presidencia ejecutiva."
     ]
   ],
   "geotecnica": [
@@ -71943,6 +72045,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-2",
+      "Artículo 2. Miembros de las comunidades aragonesas del "
+    ],
+    [
+      "BOE-A-2001-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Reconocimiento de las Casas y Centros de Ar"
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-16",
+      "Artículo 16. Funciones del Consejo de las Comunidades A"
     ]
   ],
   "generalizara": [

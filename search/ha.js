@@ -24013,6 +24013,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-39",
       "Artículo 39. Suspensión de derechos."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "haciendose": [
@@ -27947,6 +27953,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-8",
+      "Artículo 8. Previsión de riesgos sobre las cosas."
     ]
   ],
   "habilitantes": [
@@ -34163,6 +34175,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title3",
+      "art-17",
+      "Artículo 17. Programadores independientes."
     ]
   ],
   "haberla": [
@@ -34918,6 +34936,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
     ],
     [
       "BOE-A-2001-13272",
+      "title6",
+      "art-27",
+      "Artículo 27. Aportaciones municipales y obligatoriedad."
+    ],
+    [
+      "BOE-A-2001-2504",
       "title6",
       "art-27",
       "Artículo 27. Aportaciones municipales y obligatoriedad."
@@ -37233,6 +37257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-66",
       "Artículo 66. Mora del socio."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "habituales": [
@@ -41083,6 +41113,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-31",
       "Artículo 31. Sanciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "haberle": [
@@ -43391,6 +43427,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Enseñanzas y organización."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-81",
+      "Artículo 81. Clasificación."
     ]
   ],
   "hallados": [
@@ -46545,6 +46587,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-42",
       "Artículo 42. Viviendas vacacionales."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-13",
+      "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title3",
+      "art-16",
+      "Artículo 16. Establecimientos de turismo rural y alberg"
     ]
   ],
   "haciendas": [
@@ -53639,6 +53693,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-41",
       "Artículo 41. Ordenación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "habrian": [
@@ -57231,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno."
     ]
   ],
   "habidos": [
@@ -60473,6 +60539,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-38",
+      "Artículo 38. Depósitos de medicamentos."
     ]
   ],
   "habitan": [
@@ -69171,6 +69243,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-35",
       "Artículo 35. Informes dirigidos al personal al servicio"
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "habito": [
@@ -69689,6 +69767,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-37",
       "Artículo 37. Principios rectores de la actividad de jue"
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-13",
+      "Artículo 13. Limitaciones a la venta."
     ]
   ],
   "hacerle": [
@@ -69847,6 +69931,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "hallazgo": [
@@ -70603,6 +70693,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios inspiradores y función del servi"
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones a favor de los miembros de las"
+    ],
+    [
+      "BOE-A-2001-814",
+      "title3",
+      "art-8",
+      "Artículo 8. Reconocimiento de las Casas y Centros de Ar"
     ]
   ],
   "habitados": [
@@ -75025,6 +75133,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "halladas": [
@@ -76173,6 +76287,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hablare": [
@@ -76757,6 +76877,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title7",
+      "art-80",
+      "Artículo 80. Zonas y términos municipales."
     ]
   ],
   "harmonizacion": [

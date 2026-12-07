@@ -5353,6 +5353,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-60",
       "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-29",
+      "Artículo 29. Densidad ganadera."
     ]
   ],
   "epidemiologicos": [
@@ -6767,6 +6773,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias de la Administración de la Com"
     ]
   ],
   "episiotomia": [
@@ -7157,6 +7169,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido de la información."
     ]
   ],
   "epidemiologia": [
@@ -7569,6 +7587,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-50",
       "Artículo 50. Atención de urgencias y emergencias."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-28",
+      "Artículo 28. Distancia y capacidad productiva máxima."
     ]
   ],
   "epresa": [
@@ -8125,6 +8149,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-11",
       "Artículo 11. Documentación sanitaria."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-19",
+      "Artículo 19. Documentación para el traslado. Guía de or"
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "epizootico": [
@@ -8193,6 +8229,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-40",
       "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "epizootiologicos": [
@@ -8867,6 +8909,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-7",
       "Artículo 7. Objeto."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title3",
+      "art-10",
+      "Artículo 10. Identificación animal."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "epizootiologicas": [
@@ -8899,6 +8953,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de vectores y reservorios."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
     ]
   ],
   "epidemico": [
@@ -8961,6 +9021,30 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-19",
       "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title2",
+      "art-6",
+      "Artículo 6. Libro de explotación ganadera."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-54",
+      "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones graves."
     ]
   ],
   "epistolarios": [
@@ -9931,6 +10015,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-16",
+      "Artículo 16. Extinción oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title5",
+      "art-33",
+      "Artículo 33. Concepto."
     ]
   ]
 };

@@ -32463,6 +32463,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la libertad ideológica."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "directivo": [
@@ -50661,6 +50667,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-129",
       "Artículo 129. Sujetos y objeto."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title2",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los proveedores "
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-34",
+      "Artículo 34. Atención farmacéutica en los hospitales y "
     ]
   ],
   "discriminacion": [
@@ -86069,6 +86087,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-15",
       "Artículo 15. Venta domiciliaria."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "diploma": [
@@ -90869,6 +90893,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-57",
       "Artículo 57. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-46",
+      "Artículo 46. Libro de tratamientos medicamentosos."
     ]
   ],
   "discriminadas": [
@@ -105393,6 +105423,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-40",
       "Artículo 40. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2001-2481",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de los artículos 48 y 49 de l"
     ]
   ],
   "distribuir": [
@@ -109437,6 +109473,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-21",
       "Artículo 21. Declaración oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración oficial de la enfermedad."
     ]
   ],
   "divorcio": [
@@ -111315,6 +111363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-11",
       "Artículo 11. Destino."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-22",
+      "Artículo 22. Horario e información al público."
     ]
   ],
   "dietas": [
@@ -114649,6 +114703,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-15",
       "Artículo 15. Segregación."
+    ],
+    [
+      "BOE-A-2001-11883",
+      "title1",
+      "art-13",
+      "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title6",
+      "art-65",
+      "Artículo 65. Cuantía de las sanciones."
     ]
   ],
   "disfrutarse": [
@@ -123107,6 +123173,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-20",
       "Artículo 20. Determinación de la situación jurídica de "
+    ],
+    [
+      "BOE-A-2000-16034",
+      "title2",
+      "art-2",
+      "Artículo 2. Concepto, denominación y domicilio social."
     ]
   ],
   "discriminaciones": [
@@ -127539,6 +127611,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-50",
       "Artículo 50. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "dictamenes": [
@@ -129115,6 +129193,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-20",
       "Artículo 20. Archivos que integran el subsistema."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title3",
+      "art-17",
+      "Artículo 17. Programadores independientes."
     ]
   ],
   "discrepen": [
@@ -129369,6 +129453,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-58",
       "Artículo 58. Actas."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title4",
+      "art-14",
+      "Artículo 14. Deliberaciones y acuerdos."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title3",
+      "art-14",
+      "Artículo 14. Funcionamiento del Pleno."
     ]
   ],
   "directos": [
@@ -138713,6 +138809,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-22",
       "Artículo 22. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "diecinueve": [
@@ -149387,6 +149495,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-10",
+      "Artículo 10. Destinatarios."
     ]
   ],
   "diari": [
@@ -151229,6 +151343,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Incompatibilidades y régimen retributivo."
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "dictaminadoras": [
@@ -153475,6 +153595,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Estructura orgánica básica."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-45",
+      "Artículo 45. Almacenes de distribución."
+    ],
+    [
+      "BOE-A-2001-476",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "distritos": [
@@ -171765,6 +171897,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22",
       "Artículo 22. Características generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "dispuestos": [
@@ -174823,6 +174961,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diferenciable": [
@@ -177083,6 +177227,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Empresas titulares de Casinos."
+    ],
+    [
+      "BOE-A-2001-428",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "dictarla": [
@@ -177801,6 +177951,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Difusión estadística."
+    ],
+    [
+      "BOE-A-2000-15355",
+      "title5",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "distorsion": [
@@ -194709,6 +194865,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones con la Administración Autonómica"
+    ],
+    [
+      "BOE-A-2001-7025",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-1262",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "diplomatico": [
@@ -197613,6 +197781,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-44",
+      "Artículo 44. Registro de establecimientos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "disenos": [
@@ -203713,6 +203893,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-63",
       "Artículo 63. Objeto."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "dicta": [
@@ -204513,6 +204699,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-28",
       "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "din": [
@@ -206483,6 +206681,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestaciones a favor de las personas física"
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones a favor de los miembros de las"
     ]
   ],
   "divisor": [
@@ -212957,6 +213161,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios generales en relación con las re"
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "disidencia": [
@@ -213123,6 +213333,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-52",
+      "Artículo 52. Facultades."
     ]
   ],
   "discusion": [
@@ -217621,6 +217837,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-44",
       "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title1",
+      "art-10",
+      "Artículo 10. Derechos y obligaciones del ciudadano."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-23",
+      "Artículo 23. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "disciplinarios": [
@@ -222463,6 +222697,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a ser oído."
+    ],
+    [
+      "BOE-A-2001-11814",
+      "title5",
+      "art-34",
+      "Artículo 34. Facultades y deberes."
     ]
   ],
   "disfrutarla": [
@@ -226527,6 +226767,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title4",
+      "art-17",
+      "Artículo 17. Composición del Consejo de las Comunidades"
     ]
   ],
   "disenar": [
@@ -230677,6 +230923,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan de ordenación de los recursos acuático"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-ter",
+      "Artículo 13 ter. Contenido."
     ]
   ],
   "difusora": [
@@ -233187,6 +233439,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-77",
       "Artículo 77. Imposición de las sanciones."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-40",
+      "Artículo 40. Información, promoción y publicidad."
     ]
   ],
   "diferenciarse": [
@@ -233633,6 +233891,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-13",
       "Artículo 13. Prohibición de la venta con pérdida."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-22",
+      "Artículo 22. Canon de saneamiento."
     ]
   ],
   "disolveran": [
@@ -235723,6 +235987,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-22",
       "Artículo 22. Concesión."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2001-6588",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de honores y distinciones."
     ]
   ],
   "disponente": [
@@ -236657,6 +236933,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-22307",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "distribuciones": [
@@ -241497,6 +241779,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-11",
       "Artículo 11. Planificación de recursos humanos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los nuevos desarrollos ur"
     ]
   ],
   "distinguiran": [
@@ -241945,6 +242233,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Características de los dictámenes."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-2",
+      "Artículo 2. Consulta y dictámenes."
     ]
   ],
   "dispensacion": [
@@ -243251,6 +243545,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-66",
       "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-12",
+      "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-44",
+      "Artículo 44. Registro de establecimientos."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title3",
+      "art-47",
+      "Artículo 47. Infracciones."
     ]
   ],
   "dictamine": [
@@ -243783,6 +244095,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-130",
       "Artículo 130. Cooperativas de segundo grado."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-22",
+      "Artículo 22. Corporaciones municipales."
     ]
   ],
   "diese": [
@@ -245367,6 +245685,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-44",
       "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y funciones."
     ]
   ],
   "dispensan": [
@@ -245477,6 +245801,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2001-3425",
+      "title2",
+      "art-46",
+      "Artículo 46. Establecimientos de dispensación."
     ]
   ],
   "diagnosticas": [
@@ -246313,6 +246643,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-49",
       "Artículo 49. Atención especializada."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "distingan": [
@@ -247517,6 +247853,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-38",
+      "Artículo 38. Composición."
     ]
   ],
   "divorciados": [
@@ -248877,6 +249219,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-21",
+      "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-15063",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "dispensarios": [
@@ -249805,6 +250159,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifa del canon."
     ]
   ],
   "digestion": [
@@ -250651,6 +251011,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-143",
       "Artículo 143. Suspensión de la ejecución del acto impug"
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-17",
+      "Artículo 17. Las normas territoriales cautelares."
     ]
   ],
   "discutir": [
@@ -254107,6 +254473,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-19",
       "Artículo 19. De la relación del Diputado del Común con "
+    ],
+    [
+      "BOE-A-2000-16371",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "dictase": [
@@ -261211,6 +261583,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title2",
+      "art-13-quater",
+      "Artículo 13 quáter. Procedimiento."
     ]
   ],
   "distinguirse": [
@@ -262225,6 +262603,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-104",
       "Artículo 104. Concurrencia con otros órdenes."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-60",
+      "Artículo 60. Funcionamiento."
     ]
   ],
   "disimular": [
@@ -263345,6 +263729,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-2000-20554",
+      "title4",
+      "art-14",
+      "Artículo 14. Vertidos prohibidos y tolerados."
     ]
   ],
   "dictarlos": [
@@ -263937,6 +264327,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-19",
       "Artículo 19. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-13",
+      "Artículo 13. Visita, comprobación y actuaciones."
     ]
   ],
   "diplom": [
@@ -266479,6 +266875,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al consumo."
     ]
   ],
   "distinguida": [
@@ -268847,6 +269249,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. Clases de centros."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title1",
+      "art-3",
+      "Artículo 3. Casas y Centros de Aragón."
     ]
   ],
   "disruptiva": [
@@ -271995,6 +272403,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2001-814",
+      "title2",
+      "art-6",
+      "Artículo 6. Prestaciones a favor de los miembros de las"
     ]
   ],
   "disenadas": [
@@ -277257,6 +277671,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2001-9342",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
     ]
   ],
   "discurrira": [
@@ -278621,6 +279041,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-61",
       "Artículo 61. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2001-1441",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación de las administraci"
     ]
   ],
   "disminuirlo": [
@@ -278987,6 +279413,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos relacionados con la promoción y p"
+    ],
+    [
+      "BOE-A-2001-11965",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de réplica y protección de la inti"
     ]
   ],
   "discriminaran": [
@@ -279241,6 +279673,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "dispositivas": [
@@ -281437,6 +281875,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-128",
       "Artículo 128. Actividades de inspección."
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "discente": [
@@ -285327,6 +285771,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitaciones del consumo de tabaco."
+    ],
+    [
+      "BOE-A-2001-542",
+      "title4",
+      "art-28",
+      "Artículo 28. Tarifa del canon."
     ]
   ],
   "dividieren": [
@@ -288245,6 +288695,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Información a los ciudadanos."
+    ],
+    [
+      "BOE-A-2000-15933",
+      "title1",
+      "art-2",
+      "Artículo 2. Modalidades de publicidad dinámica."
     ]
   ],
   "discutan": [
@@ -288611,6 +289067,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "distanciados": [
@@ -292375,6 +292843,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title2",
+      "art-9",
+      "Artículo 9. Fusión."
     ]
   ],
   "diborano": [
@@ -294081,6 +294555,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-46",
       "Artículo 46. Parque público de viviendas."
+    ],
+    [
+      "BOE-A-2001-11888",
+      "title5",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "difusor": [
@@ -297025,6 +297505,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-44",
       "Artículo 44. Dispensación."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title6",
+      "art-45",
+      "Artículo 45. Elaboración, distribución, prescripción, d"
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "dilatados": [
@@ -299139,6 +299631,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-21",
       "Artículo 21. Declaración oficial de la enfermedad."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-15",
+      "Artículo 15. Declaración oficial de la enfermedad."
     ]
   ],
   "diligenciando": [
@@ -299609,6 +300107,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios generales de actuación."
+    ],
+    [
+      "BOE-A-2001-11815",
+      "title1",
+      "art-2",
+      "Artículo 2. Consulta y dictámenes."
     ]
   ],
   "disentimiento": [
@@ -301797,6 +302301,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-64",
       "Artículo 64. Participación de las organizaciones vecina"
+    ],
+    [
+      "BOE-A-2001-1619",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "dificultados": [
@@ -303851,6 +304361,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Quórum de celebración y adopción de acuerd"
+    ],
+    [
+      "BOE-A-2000-15424",
+      "title3",
+      "art-23",
+      "Artículo 23. Impositores."
     ]
   ],
   "diodos": [
@@ -307831,6 +308347,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-31",
       "Artículo 31. Acceso a pastos de aprovechamiento común."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-20",
+      "Artículo 20. Documento simplificado y alternativo a la "
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-22",
+      "Artículo 22. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2001-3424",
+      "title4",
+      "art-30",
+      "Artículo 30. Acceso a pastos de aprovechamiento común."
     ]
   ],
   "directri": [
@@ -307855,6 +308389,14 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Desarrollo del proceso."
+    ]
+  ],
+  "dirigia": [
+    [
+      "BOE-A-2000-15424",
+      "title6",
+      "art-82",
+      "Artículo 82. Prescripción."
     ]
   ]
 };
