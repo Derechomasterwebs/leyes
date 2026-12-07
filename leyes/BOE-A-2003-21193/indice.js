@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2003-21193 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2003-21193"] = {
+  "idBoe": "BOE-A-2003-21193",
+  "titulo": "Ley 7/2003, de 20 de octubre, por la que se regula la investigación en Andalucía con preembriones humanos no viables para la fecundación in vitro.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20031020",
+  "fechaPublicacion": "20031121",
+  "fechaVigencia": "20031101",
+  "fechaActualizacionBoe": "20251218T200430Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-an/l/2003/10/20/7",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Autorización del proyecto de investigación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Donación y consentimiento informado de los progenitores.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Centros de reproducción asistida.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Centros de investigación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Comité de Investigación con Preembriones Humanos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2003-21193/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": true,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -253,6 +253,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Prórroga de las concesiones otorgadas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-63",
+      "Artículo 63. Formas de gestión de puertos y dársenas de"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-71",
+      "Artículo 71. Iniciación y tramitación."
     ]
   ],
   "dara": [
@@ -7309,6 +7339,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido de las indemnizaciones y reparaci"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12",
+      "Artículo 12. Cuantías."
     ]
   ],
   "dato": [
@@ -13281,6 +13329,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-121",
       "Artículo 121. Tutela funcional de las sociedades mercan"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "danoso": [
@@ -16383,6 +16437,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "dacion": [
@@ -17023,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-117",
+      "Artículo 117. Solicitud de disolución de los órganos de"
     ]
   ],
   "danosas": [
@@ -18157,6 +18229,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-43",
       "Artículo 43. Aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "danando": [
@@ -20189,6 +20273,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-101",
       "Artículo 101. Contaminación de aguas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "danada": [
@@ -20323,6 +20413,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-96",
       "Artículo 96. Indemnización de daños y perjuicios."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-21",
+      "Artículo 21. Alojamiento provisional."
     ]
   ],
   "danado": [
@@ -21981,6 +22077,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-20",
       "Artículo 20. Ayudas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños en establecimientos mercantiles o in"
     ]
   ],
   "dactilologico": [
@@ -22107,6 +22209,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-80",
+      "Artículo 80. Responsabilidad por daños causados al domi"
     ]
   ],
   "daimiel": [

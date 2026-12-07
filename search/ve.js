@@ -13885,6 +13885,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Colegiación."
     ]
   ],
   "verificacion": [
@@ -25389,6 +25395,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-34",
       "Artículo 34. Gestión indirecta."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción."
     ]
   ],
   "veinticinco": [
@@ -27669,6 +27681,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos y supuestos de creación de cámar"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-15",
+      "Artículo 15. Segregación."
     ]
   ],
   "versar": [
@@ -28325,6 +28343,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-53",
       "Artículo 53. Autorizaciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-14",
+      "Artículo 14. Amojonamiento."
     ]
   ],
   "vendra": [
@@ -35175,6 +35199,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "veintiuno": [
@@ -38771,6 +38801,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "veintisiete": [
@@ -50511,6 +50547,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-94",
       "Artículo 94. Publicidad y televenta encubiertas."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "vencimientos": [
@@ -53411,6 +53453,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de investigación e inspección."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-70",
+      "Artículo 70. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-132",
+      "Artículo 132. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-43",
+      "Artículo 43. Concesiones."
     ]
   ],
   "vendedores": [
@@ -54657,6 +54723,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-42",
       "Artículo 42. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-49",
+      "Artículo 49. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "venga": [
@@ -58187,6 +58265,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-4",
       "Artículo 4. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-45",
+      "Artículo 45. Información a los Consejeros Generales."
     ]
   ],
   "vencida": [
@@ -58555,6 +58639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Agilización de plazos en el sistema de act"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-161",
+      "Artículo 161. Actuación en caso de vencimiento del plaz"
     ]
   ],
   "verifique": [
@@ -59783,6 +59873,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "verifiquen": [
@@ -62601,6 +62697,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-41",
       "Artículo 41. Definición general."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-115",
+      "Artículo 115. Adjudicación a empresas que contraten per"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-117",
+      "Artículo 117. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title3",
+      "art-46",
+      "Artículo 46. Fomento de la igualdad en el ámbito de la "
     ]
   ],
   "verbal": [
@@ -65259,6 +65379,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "venzan": [
@@ -65653,6 +65779,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-68",
       "Artículo 68. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vegetales": [
@@ -74905,6 +75043,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-51",
       "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "verdad": [
@@ -76833,6 +76977,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
     ]
   ],
   "veintiun": [
@@ -77833,6 +77983,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Agilización de plazos en el sistema de act"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-160",
+      "Artículo 160. Urbanización a cargo de los propietarios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-172",
+      "Artículo 172. Proyecto de Actuación."
     ]
   ],
   "vecindario": [
@@ -79189,6 +79351,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-118",
       "Artículo 118. Aprovechamientos mediante lotes y suertes"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-38",
+      "Artículo 38. Funcionamiento."
     ]
   ],
   "ventanilla": [
@@ -82221,6 +82389,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-42",
+      "Artículo 42. Estructura y determinación de las tarifas."
     ]
   ],
   "verificando": [
@@ -82607,6 +82793,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance de la función fiscalizadora."
     ]
   ],
   "veraces": [
@@ -85089,6 +85281,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "vestirse": [
@@ -86535,6 +86733,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-48",
       "Artículo 48. Órdenes de vedas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-18",
+      "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-61",
+      "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-66",
+      "Artículo 66. De la comercialización y transporte de pie"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -87755,6 +87995,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-122",
       "Artículo 122. Duración de los contratos de explotación "
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de calidad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "verazmente": [
@@ -91333,6 +91585,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-15",
+      "Artículo 15. Afectación de los ingresos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-70",
+      "Artículo 70. Sujetos pasivos."
     ]
   ],
   "veterinaria": [
@@ -93741,6 +94005,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "venideras": [
@@ -95663,6 +95939,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. La Biblioteca Valenciana Digital."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "vetar": [
@@ -96917,6 +97199,66 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-5",
+      "Artículo 5. De las artes y medios para la pesca fluvial"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-42",
+      "Artículo 42. De la orden general de vedas y vedas singu"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-44",
+      "Artículo 44. De las modalidades tradicionales de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-54",
+      "Artículo 54. Del ciclo biológico y estado poblacional d"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "vestigios": [
@@ -97511,6 +97853,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-76",
       "Artículo 76. Funciones registrales."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-126",
+      "Artículo 126. Modificación del Decreto 177/1989, de 25 "
     ]
   ],
   "venciendo": [
@@ -98497,6 +98845,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "ventresca": [
@@ -100497,6 +100851,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "velez": [
@@ -100861,6 +101227,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-210",
       "Artículo 210. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-227",
+      "Artículo 227. Derecho de readquisición preferente."
     ]
   ],
   "vendrell": [
@@ -101187,6 +101559,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-6",
+      "Artículo 6. Información y sensibilización social."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "vector": [
@@ -101893,6 +102277,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-54",
       "Artículo 54. Ejemplares de especies cinegéticas en caut"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-28",
+      "Artículo 28. Refugios para animales abandonados y perdi"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-34",
+      "Artículo 34. Finalidades y ámbito de aplicación."
     ]
   ],
   "vertebrado": [
@@ -102223,6 +102619,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Información y buenas prácticas."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen disciplinario."
     ]
   ],
   "vendedoras": [
@@ -102801,6 +103203,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
     ]
   ],
   "vehiculada": [
@@ -103743,6 +104151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-91",
       "Artículo 91. Protección de los cauces y de las vegas fl"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-54",
+      "Artículo 54. Especialidad de las zonas singulares."
     ]
   ],
   "verdaderamente": [
@@ -105695,6 +106109,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-26",
+      "Artículo 26. De la clasificación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-28",
+      "Artículo 28. De los vedados de pesca."
     ]
   ],
   "venganza": [
@@ -106057,6 +106483,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "venturimetricos": [
@@ -107155,6 +107599,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. Acreditación de retribuciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-206",
+      "Artículo 206. Consecuencias del incumplimiento de los d"
     ]
   ],
   "vertebradores": [
@@ -107223,6 +107673,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "ventajosos": [
@@ -107839,6 +108295,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de control."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-42",
+      "Artículo 42. De la orden general de vedas y vedas singu"
     ]
   ],
   "vedadas": [
@@ -108033,6 +108495,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-86",
       "Artículo 86. Daños causados por la fauna cinegética."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-66",
+      "Artículo 66. De la comercialización y transporte de pie"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "vecindarios": [
@@ -108415,6 +108889,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-28",
+      "Artículo 28. De los vedados de pesca."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "veci": [
@@ -108767,6 +109253,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-126",
+      "Artículo 126. Modificación del Decreto 177/1989, de 25 "
     ]
   ],
   "venatoria": [
@@ -108915,6 +109407,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-26",
       "Artículo 26. Símbolos de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "vendrian": [
@@ -109587,6 +110085,28 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-134",
       "Artículo 134. Facultades del Órgano Superior de Gestión"
+    ]
+  ],
+  "vena": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "vexilologicos": [
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-57",
       "Artículo 57. Servicio de intervención familiar."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "doce": [
@@ -1403,6 +1409,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-17",
+      "Artículo 17. De los cotos privados."
     ]
   ],
   "dominio": [
@@ -8873,6 +8885,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-17",
       "Artículo 17. La expresión anticipada de voluntades."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-4",
+      "Artículo 4. Centros de reproducción asistida."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-33",
+      "Artículo 33. Patrimonio de «Puertos Canarios»."
     ]
   ],
   "donaciones": [
@@ -15933,6 +15957,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas operativos departamentales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-227",
+      "Artículo 227. Derecho de readquisición preferente."
     ]
   ],
   "doctorado": [
@@ -25063,6 +25093,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de apertura en domingos y días fes"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-39",
+      "Artículo 39. Sustitución del Alcalde."
     ]
   ],
   "domiciliario": [
@@ -29623,6 +29659,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-7",
+      "Artículo 7. Animales de experimentación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "domestico": [
@@ -34707,6 +34761,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-70",
       "Artículo 70. Autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "domiciliados": [
@@ -37151,6 +37211,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-79-bis",
       "Artículo 79 bis. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "documentaran": [
@@ -38963,6 +39029,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-48",
+      "Artículo 48. Declaración de puesta en riego."
     ]
   ],
   "documentados": [
@@ -42013,6 +42085,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-36",
       "Artículo 36. Contratación del servicio. Régimen general"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-19",
+      "Artículo 19. La terminación de las obras."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-21",
+      "Artículo 21. La documentación de la obra ejecutada."
     ]
   ],
   "documentada": [
@@ -45591,6 +45675,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de cesión."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-30-bis",
+      "Artículo 30 bis. Adquisición preferente a favor de terc"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-31",
+      "Artículo 31. Elevación a escritura pública, inscripción"
     ]
   ],
   "dominante": [
@@ -51931,6 +52033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
     ]
   ],
   "doctorados": [
@@ -52355,6 +52463,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones con la Administración Autonómica"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "doctoras": [
@@ -52779,6 +52893,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
     ]
   ],
   "domesticos": [
@@ -54675,6 +54801,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Reducción en las adquisiciones lucrativas «"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "donativo": [
@@ -55741,6 +55873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del artículo 75 del texto refu"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "dolencias": [
@@ -56207,6 +56345,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-75",
       "Artículo 75. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "documentes": [
@@ -56797,6 +56947,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-60",
       "Artículo 60. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales."
     ]
   ],
   "documentandose": [
@@ -59315,6 +59471,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-27",
+      "Artículo 27. Plan Integral de la Familia e Infancia."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-36",
+      "Artículo 36. Personación de la Administración autonómic"
     ]
   ],
   "donantes": [
@@ -60181,6 +60355,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title2",
+      "art-7",
+      "Artículo 7. Coordinación."
     ]
   ],
   "dote": [
@@ -63075,6 +63261,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "dorado": [
@@ -64667,6 +64865,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-14",
+      "Artículo 14. Otras aportaciones."
     ]
   ],
   "domain": [
@@ -65617,6 +65821,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-38",
       "Artículo 38. Funciones del órgano de control de natural"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-5",
+      "Artículo 5. Conceptos de denominación de origen protegi"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de reconocimiento de las deno"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejos reguladores de las denominaciones "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-9",
+      "Artículo 9. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistemas de control."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-13",
+      "Artículo 13. Control y certificación de las denominacio"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "doctorales": [
@@ -66507,6 +66771,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-83",
+      "Artículo 83. Otros responsables."
     ]
   ],
   "dominacion": [
@@ -67253,6 +67523,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "domicilie": [
@@ -67513,6 +67789,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "doblada": [
@@ -69871,6 +70153,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilancia e inspección."
     ]
   ],
   "donador": [
@@ -70237,6 +70525,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención libre de restricciones."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-22",
+      "Artículo 22. Acciones de la administración."
     ]
   ],
   "doctrinales": [
@@ -72085,6 +72379,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Arbitraje de consumo."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-15",
+      "Artículo 15. Arbitraje."
     ]
   ],
   "doblamiento": [
@@ -72281,6 +72581,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title33",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "domiciliara": [

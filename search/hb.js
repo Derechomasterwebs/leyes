@@ -37,6 +37,12 @@ window.BOE_SEARCH_SHARDS["hb"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice General de Referencia de licencias d"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "hbe": [
@@ -45,6 +51,12 @@ window.BOE_SEARCH_SHARDS["hb"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "hbt": [
@@ -53,6 +65,30 @@ window.BOE_SEARCH_SHARDS["hb"] = {
       "title3",
       "art-12",
       "Artículo 12. Indicadores y estándares de sostenibilidad"
+    ]
+  ],
+  "hbsag": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "hbgg": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "hbc": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

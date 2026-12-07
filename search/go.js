@@ -3157,6 +3157,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen tributario."
     ]
   ],
   "gozar": [
@@ -12283,6 +12289,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-35",
       "Artículo 35. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-17",
+      "Artículo 17. Inscripción y publicación de símbolos."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación, naturaleza y adscripción orgánic"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-19",
+      "Artículo 19. Registro Central de Animales de Compañía."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-44",
+      "Artículo 44. Procedimiento y competencia sancionadora."
     ]
   ],
   "gobernadores": [
@@ -13045,6 +13075,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo General."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gobierno y dirección."
     ]
   ],
   "goa": [
@@ -14531,6 +14567,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "gobernarlos": [

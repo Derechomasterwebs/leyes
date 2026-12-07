@@ -25787,6 +25787,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-213",
       "Artículo 213. Período contable."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "virtuales": [
@@ -39429,6 +39435,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-102",
       "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-81",
+      "Artículo 81. Planes de iniciativa particular en suelo u"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-195",
+      "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "videoconferencias": [
@@ -44579,6 +44609,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-13",
       "Artículo 13. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-29",
+      "Artículo 29. Campañas de información e igualdad de muje"
     ]
   ],
   "vinieran": [
@@ -49395,6 +49437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Europea d"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen especial de la Villa de Madrid."
     ]
   ],
   "vicepresidentes": [
@@ -55253,6 +55301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-79",
       "Artículo 79. Protección al cliente."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-82",
+      "Artículo 82. Planes de iniciativa particular en suelo u"
     ]
   ],
   "viniendo": [
@@ -56629,6 +56683,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Derechos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-40",
+      "Artículo 40. Defensor o defensora del mutualista."
     ]
   ],
   "vital": [
@@ -61135,6 +61195,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-211",
+      "Artículo 211. Contenido."
     ]
   ],
   "violentamente": [
@@ -61337,6 +61409,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "viarias": [
@@ -64845,6 +64929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-24",
       "Artículo 24. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "vivas": [
@@ -65639,6 +65729,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-61",
+      "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "viaductos": [
@@ -71951,6 +72065,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-102",
       "Artículo 102. Enajenación de bienes y derechos a título"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-6",
+      "Artículo 6. Las Directrices nacionales de movilidad (DN"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-7",
+      "Artículo 7. Los planes directores de movilidad (PDM)."
     ]
   ],
   "videojuegos": [
@@ -73571,6 +73697,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-23",
+      "Artículo 23. Vida útil del edificio."
     ]
   ],
   "vicies": [
@@ -79797,6 +79929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-8",
       "Artículo 8. Recursos humanos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-60",
+      "Artículo 60. Acceso a la propiedad."
     ]
   ],
   "vigesimo": [
@@ -80953,6 +81091,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-141",
+      "Artículo 141. Deberes derivados de la normativa sectori"
     ]
   ],
   "vinculandose": [
@@ -82317,6 +82461,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "vive": [
@@ -86121,6 +86271,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Régimen horario del alumbrado."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-158",
+      "Artículo 158. Gastos de urbanización."
     ]
   ],
   "vision": [
@@ -94263,6 +94419,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-97",
       "Artículo 97. Destino de las obras a la extinción del tí"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-119",
+      "Artículo 119. Reintegro de subvenciones y ayudas públic"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-52",
+      "Artículo 52. Período de mandato y renovación."
     ]
   ],
   "viudo": [
@@ -97799,6 +97967,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "vitalizantes": [
@@ -100903,6 +101077,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-72",
       "Artículo 72. Controles fitosanitarios."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-3",
+      "Artículo 3. Función inspectora."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-96",
+      "Artículo 96. De las sanciones a explotaciones industria"
     ]
   ],
   "visitan": [
@@ -101497,6 +101695,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "visor": [
@@ -101589,6 +101793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "visualizador": [
@@ -102255,6 +102465,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Red viaria."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actividad urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-18",
+      "Artículo 18. Estudio de evaluación de la movilidad gene"
     ]
   ],
   "vigesimocuarta": [
@@ -105701,6 +105929,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "viticola": [
@@ -112285,6 +112519,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "videollamadas": [
@@ -112661,6 +112901,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-72",
       "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "visionados": [
@@ -115431,6 +115677,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del proyecto de investigación."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-3",
+      "Artículo 3. Donación y consentimiento informado de los "
     ]
   ],
   "viscosidad": [
@@ -116439,6 +116703,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "viviere": [
@@ -116947,6 +117223,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "visitable": [
@@ -117223,6 +117505,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "virginales": [
@@ -117821,6 +118109,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Estructuración y funcionamiento de los sist"
+    ],
+    [
+      "BOE-A-2004-3375",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-3375",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen sancionador."
     ]
   ],
   "victorias": [
@@ -118801,6 +119101,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-84",
+      "Artículo 84. De la concurrencia de responsabilidades."
     ]
   ],
   "virtudes": [
@@ -119095,6 +119407,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-131",
       "Artículo 131. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title3",
+      "art-21",
+      "Artículo 21. Órganos de los centros superiores de enseñ"
     ]
   ],
   "videocamaras": [
@@ -119405,6 +119723,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "viola": [
@@ -119703,6 +120027,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. El Consejo de la Función Pública."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "viroides": [
@@ -120897,6 +121227,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-113",
       "Artículo 113. Actividades."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "virica": [
@@ -121365,6 +121701,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de Desarrollo Sostenible."
     ]
   ],
   "visitadas": [
@@ -121397,6 +121739,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-257",
+      "Artículo 257. Ejercicio de las funciones de inspección."
     ]
   ],
   "visitador": [
@@ -125029,6 +125377,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Adscripción y sede."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "villacarriedo": [
@@ -127029,6 +127383,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "viajera": [
@@ -128059,6 +128431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "violentado": [
@@ -128067,6 +128445,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-43",
       "Artículo 43. Deberes y derechos del titular de la licen"
+    ]
+  ],
+  "viceintervenciones": [
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-49",
+      "Artículo 49."
+    ]
+  ],
+  "vigilan": [
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-47",
+      "Artículo 47. Facultades de la inspección y acceso a est"
     ]
   ]
 };

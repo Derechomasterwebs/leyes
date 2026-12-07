@@ -189,6 +189,12 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "vhs": [

@@ -697,6 +697,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Extensión de normas."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-11",
+      "Artículo 11. Del Secretario del Consejo Escolar de La R"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "totalidad": [
@@ -3241,6 +3253,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-41",
       "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las sanciones."
     ]
   ],
   "toxicas": [
@@ -9489,6 +9507,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-41",
       "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-6",
+      "Artículo 6. Examen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las sanciones."
     ]
   ],
   "tomo": [
@@ -14741,6 +14771,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-33",
+      "Artículo 33. Retención temporal."
     ]
   ],
   "totalitarismos": [
@@ -18435,6 +18471,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-10",
       "Artículo 10. Ajustes para determinar las ganancias o pé"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-39",
+      "Artículo 39. Resolución de conflictos."
     ]
   ],
   "tome": [
@@ -23593,6 +23635,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuota íntegra y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-72",
+      "Artículo 72. Tipo impositivo y cuota tributaria."
     ]
   ],
   "toponimia": [
@@ -25471,6 +25519,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "totalizacion": [
@@ -26469,6 +26523,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "toxica": [
@@ -26651,6 +26711,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "totalizados": [
@@ -28799,6 +28865,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-212",
       "Artículo 212. Deslinde."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-13",
+      "Artículo 13. Deslindes y Delimitaciones."
     ]
   ],
   "tolerar": [
@@ -30585,6 +30657,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-249",
+      "Artículo 249. Responsables."
     ]
   ],
   "tomate": [
@@ -33251,6 +33329,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "torremolinos": [
@@ -33405,6 +33489,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "torrevieja": [
@@ -34389,6 +34479,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-85",
       "Artículo 85. Contenido de las resoluciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-79",
+      "Artículo 79. Régimen de la agrupación y Estatutos."
     ]
   ],
   "torrent": [
@@ -34875,6 +34971,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "tomates": [
@@ -37837,6 +37939,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "tocadiscos": [

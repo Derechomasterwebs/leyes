@@ -14295,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Módulos poblacionales."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-29",
+      "Artículo 29. Estimación objetiva de la base imponible."
     ]
   ],
   "ecofin": [
@@ -19049,6 +19055,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Reglas especiales en relación con la repara"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-11",
+      "Artículo 11. Fases de proyecto."
     ]
   ],
   "ecoculturales": [

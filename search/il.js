@@ -1557,6 +1557,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-31",
+      "Artículo 31. Derechos de las organizaciones o asociacio"
     ]
   ],
   "ilegal": [
@@ -4693,6 +4705,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-10",
       "Artículo 10. Aprobación de los Estatutos de la universi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
     ]
   ],
   "ilimitada": [
@@ -5491,6 +5509,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-46",
+      "Artículo 46. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-55",
+      "Artículo 55. Reintegro del sobrecoste, sobreprecio o so"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-42",
+      "Artículo 42. Decomisos."
     ]
   ],
   "ilicitos": [
@@ -8489,6 +8525,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-63",
       "Artículo 63. Deberes."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
     ]
   ],
   "ilicitud": [
@@ -8797,6 +8839,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-82",
+      "Artículo 82. Autores."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-83",
+      "Artículo 83. Otros responsables."
     ]
   ],
   "ilegitimos": [
@@ -9491,6 +9545,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-94",
       "Artículo 94. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-9",
+      "Artículo 9. Sanciones y su graduación."
     ]
   ],
   "ilustrada": [
@@ -10315,6 +10375,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-37",
       "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de violencia de género."
     ]
   ],
   "ilmo": [
@@ -11627,6 +11693,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-355",
       "Artículo 355. Resolución."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-240",
+      "Artículo 240. Legalización de obras sin licencia."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-244",
+      "Artículo 244. Restauración de la realidad física altera"
     ]
   ],
   "ilustran": [
@@ -11761,6 +11845,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "iliaca": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

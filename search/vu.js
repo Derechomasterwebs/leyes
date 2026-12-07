@@ -2297,6 +2297,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-247",
+      "Artículo 247. Definición de infracciones urbanísticas y"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-84",
+      "Artículo 84. De la concurrencia de responsabilidades."
     ]
   ],
   "vuelva": [
@@ -2797,6 +2809,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-58",
       "Artículo 58. Adquisición como consecuencia de transfere"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "vulnera": [
@@ -7203,6 +7221,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-67",
+      "Artículo 67. Funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "vuelta": [
@@ -9075,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-105",
       "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "vulnerada": [
@@ -9179,6 +9215,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-60",
       "Artículo 60. Clasificación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-46",
+      "Artículo 46. Responsabilidad."
     ]
   ],
   "vulneradas": [
@@ -9959,6 +10001,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-89",
       "Artículo 89. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "vuelvan": [

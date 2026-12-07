@@ -6331,6 +6331,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-7",
       "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-246",
+      "Artículo 246. Actuación del Principado de Asturias en c"
     ]
   ],
   "ultimasen": [
@@ -8365,6 +8371,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-21",
+      "Artículo 21. Competencia, tipificación de infracciones "
     ]
   ],
   "ultrajes": [

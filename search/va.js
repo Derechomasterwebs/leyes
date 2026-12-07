@@ -16043,6 +16043,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "valores": [
@@ -29817,6 +29835,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-61",
       "Artículo 61. Distinciones y recompensas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-quinquies",
+      "Artículo 74 quinquies. Procedimiento de la pérdida de c"
     ]
   ],
   "vasco": [
@@ -31147,6 +31171,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "valorado": [
@@ -33905,6 +33935,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "valer": [
@@ -43905,6 +43941,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
     ]
   ],
   "valencianidad": [
@@ -45297,6 +45339,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-14",
       "Artículo 14. Cese."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-10",
+      "Artículo 10. Representación paritaria de mujeres y homb"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-11",
+      "Artículo 11. Espacios electorales."
     ]
   ],
   "valldigna": [
@@ -46689,6 +46749,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-50",
       "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-18",
+      "Artículo 18. Estudio de evaluación de la movilidad gene"
     ]
   ],
   "vacacional": [
@@ -47365,6 +47431,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-11",
+      "Artículo 11. Fases de proyecto."
     ]
   ],
   "variabilidad": [
@@ -49087,6 +49165,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-48",
       "Artículo 48. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "variado": [
@@ -49575,6 +49671,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-40",
       "Artículo 40. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "variedades": [
@@ -51951,6 +52053,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-20",
+      "Artículo 20. El Voluntariado."
     ]
   ],
   "valle": [
@@ -52723,6 +52831,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-233",
+      "Artículo 233. Órdenes de ejecución."
     ]
   ],
   "valorizar": [
@@ -56135,6 +56255,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "variados": [
@@ -57889,6 +58015,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "varsovia": [
@@ -59719,6 +59863,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Canarias."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "validen": [
@@ -61787,6 +61943,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valverde": [
@@ -63029,6 +63191,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo de Seguridad Ciudadana."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "validara": [
@@ -63467,6 +63635,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "vaga": [
@@ -66071,6 +66263,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-10",
+      "Artículo 10. De la clasificación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-22",
+      "Artículo 22. De los terrenos no cinegéticos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "valiosa": [
@@ -66411,6 +66621,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "vacas": [
@@ -67017,6 +67233,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Uso de mascarillas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "varar": [
@@ -67311,6 +67533,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "valdecanas": [
@@ -67883,6 +68111,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "vacunado": [
@@ -67993,6 +68227,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "vacunadas": [
@@ -69069,6 +69315,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "vaiven": [
@@ -70237,6 +70489,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Archivo Audiovisual de la Comunitat Valenci"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "valorizaran": [
@@ -70421,6 +70679,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "valdeorras": [
@@ -70645,6 +70909,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "vandeadvokaat": [
@@ -71235,6 +71505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Prestaciones objeto de garantía en la atenc"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "valedora": [
@@ -71419,6 +71695,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Industrialización de los productos del oli"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "valladas": [
@@ -71475,6 +71757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-86",
       "Artículo 86. Daños causados por la fauna cinegética."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-13",
+      "Artículo 13. De las reservas regionales de caza."
     ]
   ],
   "varal": [
@@ -71651,6 +71939,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-55",
       "Artículo 55. Utilización de perros y de otros medios au"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "vascofona": [
@@ -72237,6 +72537,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-138",
       "Artículo 138. Infracciones."
+    ]
+  ],
+  "variaron": [
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
     ]
   ]
 };

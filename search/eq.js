@@ -7013,6 +7013,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-12-5",
       "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "equivalgan": [
@@ -9129,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-21",
       "Artículo 21. Impulso a la equiparación de los derechos "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "equivalentes": [
@@ -10453,6 +10465,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "equipajes": [
@@ -17163,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-109",
+      "Artículo 109. Movilidad."
     ]
   ],
   "equiparable": [
@@ -18825,6 +18849,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-54",
+      "Artículo 54. Especialidad de las zonas singulares."
     ]
   ],
   "equitativos": [
@@ -19867,6 +19897,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "equipare": [
@@ -19965,6 +20001,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "equipaje": [
@@ -20549,6 +20591,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "equipan": [
@@ -22029,6 +22077,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-70",
       "Artículo 70. Mujeres transgénero y diversidad de género"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
     ]
   ],
   "equino": [
@@ -22543,6 +22597,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-70",
       "Artículo 70. Repoblaciones y sueltas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-9",
+      "Artículo 9. Plan Rector de Uso y Gestión."
     ]
   ],
   "equivalga": [
@@ -25111,6 +25183,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-150",
       "Artículo 150. Régimen urbanístico de los inmuebles públ"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
     ]
   ],
   "equitativamente": [
@@ -25443,6 +25533,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-166",
+      "Artículo 166. Derechos y obligaciones del urbanizador."
     ]
   ],
   "equitacion": [
@@ -25595,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "equipa": [
@@ -26857,6 +26959,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "equilibrador": [

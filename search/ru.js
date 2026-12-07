@@ -4187,6 +4187,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-85",
       "Artículo 85."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "rurales": [
@@ -7759,6 +7765,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
     ]
   ],
   "ruinosas": [
@@ -7839,6 +7857,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-38",
       "Artículo 38. Construcciones ruinosas que puedan ocasion"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-204",
+      "Artículo 204. Deber de edificar los solares."
     ]
   ],
   "rustica": [
@@ -10789,6 +10813,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de la declaración."
     ]
   ],
   "rubricado": [
@@ -12767,6 +12797,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
     ]
   ],
   "rubricas": [
@@ -14241,6 +14277,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-220",
+      "Artículo 220. Delimitación de áreas sujetas a los derec"
     ]
   ],
   "rusia": [
@@ -15473,6 +15515,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-2",
+      "Artículo 2. Bloque de Financiación Canario."
     ]
   ],
   "rubielos": [
@@ -16259,6 +16307,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "rua": [
@@ -16417,6 +16471,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ruidosas": [

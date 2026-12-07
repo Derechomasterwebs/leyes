@@ -373,6 +373,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "abanderamiento": [
@@ -13437,6 +13449,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-31",
       "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "abiertos": [
@@ -20873,6 +20891,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-18",
       "Artículo 18. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-27",
+      "Artículo 27. Animales abandonados y perdidos."
     ]
   ],
   "abandonar": [
@@ -26751,6 +26781,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de los sujetos responsables."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-19",
+      "Artículo 19. Abstención y recusación de los síndicos."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-86",
+      "Artículo 86. Prohibición de la doble sanción."
     ]
   ],
   "abonada": [
@@ -29947,6 +29995,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-19",
       "Artículo 19. Período transitorio."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "abiertas": [
@@ -32415,6 +32469,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "absolutos": [
@@ -33565,6 +33625,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Impulso a la explotación comercial del con"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-68",
+      "Artículo 68. Planes Especiales de Protección."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-159",
+      "Artículo 159. Proyectos de Urbanización."
     ]
   ],
   "abonado": [
@@ -37747,6 +37825,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Reestructuración y reconversión de viñedos"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "abarcara": [
@@ -41049,6 +41133,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-50",
       "Artículo 50. Exigencia del reintegro."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Prórroga de las concesiones otorgadas."
     ]
   ],
   "abonables": [
@@ -41613,6 +41703,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-45",
       "Artículo 45. Adopción de acuerdo."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-46",
+      "Artículo 46. Votos y acuerdos."
     ]
   ],
   "abandonados": [
@@ -42765,6 +42861,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. Grupos políticos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-246",
+      "Artículo 246. Actuación del Principado de Asturias en c"
     ]
   ],
   "abancalamiento": [
@@ -44793,6 +44895,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "absolucion": [
@@ -46245,6 +46359,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes o memorias de fiscalización."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-20",
+      "Artículo 20. Atención sanitaria."
     ]
   ],
   "abstendra": [
@@ -47617,6 +47749,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-93",
+      "Artículo 93. De la retirada de armas o medios."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-60",
+      "Artículo 60. Principios del procedimiento sancionador."
     ]
   ],
   "abstenga": [
@@ -49295,6 +49439,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores de la mediación fam"
     ]
   ],
   "abstracta": [
@@ -49485,6 +49635,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-52-ter",
       "Artículo 52 ter. Subvenciones dirigidas al impulso de l"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "abona": [
@@ -51051,6 +51207,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de las organizaciones interp"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-85",
+      "Artículo 85. Planes Generales de Ordenación intermunici"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-220",
+      "Artículo 220. Delimitación de áreas sujetas a los derec"
     ]
   ],
   "abreviados": [
@@ -51245,6 +51413,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-34",
       "Artículo 34. Contabilidad."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-13",
+      "Artículo 13. Deslindes y Delimitaciones."
     ]
   ],
   "absorbida": [
@@ -51625,6 +51799,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-56",
       "Artículo 56. Fusión y absorción."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "abreviaturas": [
@@ -52015,6 +52195,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Uso propio."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "absolutamente": [
@@ -52527,6 +52719,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10. Citaciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-68",
+      "Artículo 68. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "abastezca": [
@@ -52607,6 +52811,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-32",
       "Artículo 32. El Registro de Zonas Protegidas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
     ]
   ],
   "abajo": [
@@ -53155,6 +53365,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "abonasen": [
@@ -53617,6 +53833,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "abastecimientos": [
@@ -54625,6 +54847,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
     ]
   ],
   "abogadas": [
@@ -54987,6 +55215,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-29",
       "Artículo 29. Asistencia letrada."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-36",
+      "Artículo 36. Personación de la Administración autonómic"
     ]
   ],
   "abandonadas": [
@@ -55671,6 +55905,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
     ]
   ],
   "abastecidas": [
@@ -56611,6 +56851,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-50",
+      "Artículo 50. Iniciación."
     ]
   ],
   "abrazaderas": [
@@ -58285,6 +58531,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "absorber": [
@@ -59039,6 +59291,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de fomento del empleo."
     ]
   ],
   "abrigos": [
@@ -60081,6 +60339,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Técnicas de caza por razones de control, g"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "abonarle": [
@@ -61487,6 +61757,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Del nombramiento."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-55",
+      "Artículo 55. Régimen jurídico de las concesiones de pue"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la explotación."
     ]
   ],
   "abastecidos": [
@@ -61677,6 +61959,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "abrigada": [
@@ -61703,6 +61991,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
     ]
   ],
   "abarloados": [
@@ -61927,6 +62233,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title4",
+      "art-36",
+      "Artículo 36. Red Regional."
     ]
   ],
   "abonarlo": [
@@ -62269,6 +62611,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "abdomen": [
@@ -62377,6 +62725,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-18",
       "Artículo 18. Proyectos de actuación paisajística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-99",
+      "Artículo 99. Revisión de los Planes Generales de Ordena"
     ]
   ],
   "abasto": [
@@ -63595,6 +63949,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-32",
+      "Artículo 32. Grupos políticos."
     ]
   ],
   "abordarse": [
@@ -65667,6 +66027,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
     ]
   ],
   "abatidas": [
@@ -67069,6 +67435,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "abonadoras": [
@@ -67451,6 +67823,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-13",
+      "Artículo 13. De las reservas regionales de caza."
     ]
   ],
   "abrillantadas": [
@@ -68129,6 +68507,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "abriria": [
@@ -68317,6 +68701,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "abrupta": [
@@ -68375,6 +68765,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte de los animales."
     ]
   ],
   "abribuidas": [
@@ -68995,6 +69391,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-224",
       "Artículo 224."
+    ]
+  ],
+  "ab0": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

@@ -1943,6 +1943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "atraque": [
@@ -2839,6 +2845,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "atribuido": [
@@ -8047,6 +8059,48 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-quater",
+      "Artículo 12 quáter. Nivel adicional de protección"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-18",
+      "Artículo 18. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-21-bis",
+      "Artículo 21 bis. Vivienda habitual."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title7",
+      "art-25",
+      "Artículo 25. Medidas de carácter fiscal"
     ]
   ],
   "ateniendose": [
@@ -8505,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-15",
       "Artículo 15. Personal."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-250",
+      "Artículo 250. Sanciones."
     ]
   ],
   "atribuciones": [
@@ -9979,6 +10039,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-139",
       "Artículo 139. Sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-75",
+      "Artículo 75. Amonestaciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-80",
+      "Artículo 80. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-52",
+      "Artículo 52. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "atender": [
@@ -16955,6 +17045,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-64",
       "Artículo 64. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-49",
+      "Artículo 49. Circunstancias mixtas."
     ]
   ],
   "atribuir": [
@@ -18557,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-34",
       "Artículo 34. Funciones del Consejo Superior de Estadíst"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "atribuira": [
@@ -25601,6 +25703,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-25",
       "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas de protección de la información."
     ]
   ],
   "atmosferico": [
@@ -29355,6 +29463,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-83",
       "Artículo 83. Obra social."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-quater",
+      "Artículo 14 quáter. Ejercicio indirecto de la actividad"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title5",
+      "art-74",
+      "Artículo 74. Gestión de la Obra Social."
     ]
   ],
   "atenuantes": [
@@ -31153,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-41",
       "Artículo 41. Actuaciones de oficio."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "atribuyera": [
@@ -32973,6 +33099,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de actuación de las Administracione"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title3",
+      "art-13",
+      "Artículo 13. Concesión."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "atribuyendola": [
@@ -36823,6 +36961,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "atribuyendole": [
@@ -39755,6 +39899,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "atmosferas": [
@@ -42627,6 +42777,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "atlantic": [
@@ -43403,6 +43559,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "atarjeas": [
@@ -43729,6 +43897,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-11",
       "Artículo 11. Tenencia y mantenimiento de animales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "atracadas": [
@@ -46237,6 +46411,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "atenuacion": [
@@ -46641,6 +46833,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-19",
+      "Artículo 19. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "atenderlas": [
@@ -47763,6 +47973,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-43",
       "Artículo 43. La liquidación de la germanía. Posibilidad"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "ataque": [
@@ -48071,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-19",
       "Artículo 19. Las plantas de vid."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "aterrizaje": [
@@ -49075,6 +49297,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "atraquen": [
@@ -49279,6 +49519,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "atracada": [
@@ -49337,6 +49589,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-99",
+      "Artículo 99. Reglamentos del servicio."
     ]
   ],
   "atestado": [
@@ -50665,6 +50923,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-48",
+      "Artículo 48. Circunstancias atenuantes."
     ]
   ],
   "atribuyo": [
@@ -51011,6 +51275,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "atacados": [
@@ -52365,6 +52641,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones leves."
     ]
   ],
   "atestados": [
@@ -53311,6 +53599,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "atenderle": [
@@ -53491,6 +53803,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
     ]
   ],
   "ateneos": [
@@ -55353,6 +55671,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-33",
+      "Artículo 33. Retención temporal."
     ]
   ],
   "atacada": [
@@ -55971,6 +56295,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. Recogida de animales domésticos en vía púb"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-9",
+      "Artículo 9. Sacrificio y esterilización."
     ]
   ],
   "atmb": [
@@ -57395,6 +57725,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "atracan": [
@@ -57525,6 +57861,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-45",
       "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "atrapados": [
@@ -57763,6 +58105,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-7",
       "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "ataxias": [

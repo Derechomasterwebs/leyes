@@ -5911,6 +5911,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-25",
+      "Artículo 25. Del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-103",
+      "Artículo 103. Aprobación del monopolio por la Comunidad"
     ]
   ],
   "movimientos": [
@@ -24619,6 +24637,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-112",
       "Artículo 112. Modificación y adaptación de las solicitu"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
     ]
   ],
   "moviles": [
@@ -33689,6 +33713,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-107",
       "Artículo 107. Prestación ambiental sustitutoria."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-168",
+      "Artículo 168. Potestades de la Administración."
     ]
   ],
   "motivaran": [
@@ -37571,6 +37601,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-152",
+      "Artículo 152. El Presidente."
     ]
   ],
   "motivar": [
@@ -40253,6 +40289,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-205",
+      "Artículo 205. Plazo para edificar o rehabilitar."
     ]
   ],
   "montante": [
@@ -54053,6 +54107,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-67",
       "Artículo 67. Adquisición de acciones, participaciones y"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "motivados": [
@@ -55713,6 +55773,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-57",
       "Artículo 57. Denuncias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-27",
+      "Artículo 27. Vinculación entre la ordenación urbanístic"
     ]
   ],
   "movilizarlo": [
@@ -60111,6 +60177,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-49-sexies",
       "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-168",
+      "Artículo 168. Potestades de la Administración."
     ]
   ],
   "monte": [
@@ -65305,6 +65383,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-32",
+      "Artículo 32. Usos comunes complementarios."
     ]
   ],
   "moldes": [
@@ -66351,6 +66441,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-39",
       "Artículo 39. Actividades prohibidas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "modificase": [
@@ -66553,6 +66655,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8",
       "Artículo 8. Planificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de prestación de los servicios port"
     ]
   ],
   "monasterio": [
@@ -66731,6 +66839,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-30",
       "Artículo 30. Alcance de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "modular": [
@@ -68285,6 +68399,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Acreditación de la formación para el ej"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-30",
+      "Artículo 30. Estimación indirecta de la base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones formales."
     ]
   ],
   "monitor": [
@@ -69381,6 +69513,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-15",
       "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title26",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "modernos": [
@@ -69601,6 +69739,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Estimación por cálculo global de la contam"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación."
     ]
   ],
   "monitorios": [
@@ -70659,6 +70803,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-14",
+      "Artículo 14. Amojonamiento."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipificación de infracciones."
     ]
   ],
   "morado": [
@@ -71287,6 +71449,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-11",
       "Artículo 11. Excepciones y modulación de los criterios."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-14",
+      "Artículo 14. Otras aportaciones."
     ]
   ],
   "motivaba": [
@@ -77353,6 +77521,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-73",
       "Artículo 73. Gestión de los espacios protegidos y espec"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "modularse": [
@@ -79503,6 +79677,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Planes territoriales."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-ter",
+      "Artículo 72 ter. Derechos de representación de los cuot"
     ]
   ],
   "mostrasen": [
@@ -82949,6 +83129,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho a un espacio personalizado en las "
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de control especial."
     ]
   ],
   "modal": [
@@ -83107,6 +83293,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title11",
       "art-132",
       "Artículo 132. Oficina de la bicicleta y movilidad activ"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "montera": [
@@ -84455,6 +84647,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
     ]
   ],
   "modem": [
@@ -84739,6 +84937,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Catalán de la Movili"
     ]
   ],
   "motivaria": [
@@ -86777,6 +86981,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-52",
+      "Artículo 52. Graduación de sanciones."
     ]
   ],
   "moluscos": [
@@ -87331,6 +87547,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Definición."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "molido": [
@@ -88181,6 +88403,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Tamaños de captura de peces y de crustáceo"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "moderen": [
@@ -89667,6 +89895,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Planeamiento territorial y urbanístico."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-10",
+      "Artículo 10. Sanciones complementarias."
     ]
   ],
   "motorizadas": [
@@ -93299,6 +93533,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Cuantías."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title7",
+      "art-25",
+      "Artículo 25. Intervención administrativa."
     ]
   ],
   "monitorizada": [
@@ -95209,6 +95455,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-40",
+      "Artículo 40. De los Planes de Ordenación Cinegética y P"
     ]
   ],
   "molestarlos": [
@@ -97005,6 +97257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenanzas Municipales de Edificación y Ur"
     ]
   ],
   "molienda": [
@@ -97435,6 +97693,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de la política de ordenación "
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "monografia": [
@@ -100821,6 +101085,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-37",
       "Artículo 37. Aves de cetrería."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "montan": [
@@ -102973,6 +103243,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Consentimiento informado de los donantes."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-3",
+      "Artículo 3. Donación y consentimiento informado de los "
     ]
   ],
   "monometildiclorodifenilmetano": [
@@ -103681,6 +103957,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-44",
+      "Artículo 44. De las modalidades tradicionales de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "monteria": [
@@ -103761,6 +104067,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-45",
       "Artículo 45. Modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "mostrarlos": [
@@ -103769,6 +104081,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos para cazar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-69",
+      "Artículo 69. De los requisitos para cazar."
     ]
   ],
   "molestadas": [
@@ -104005,6 +104323,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "moderadores": [
@@ -104573,6 +104897,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "motobomba": [
@@ -104757,6 +105087,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "montea": [
@@ -105007,6 +105343,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "monetica": [

@@ -3885,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "nauticas": [
@@ -8139,6 +8145,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "naturaleza": [
@@ -9385,6 +9397,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-15",
       "Artículo 15. Comisión de Representaciones."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-7",
+      "Artículo 7. El Presidente."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-9",
+      "Artículo 9. El Vicepresidente."
     ]
   ],
   "naviero": [
@@ -9873,6 +9897,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "nacionalidad": [
@@ -11637,6 +11667,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "naval": [
@@ -14047,6 +14083,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "navegabilidad": [
@@ -21307,6 +21355,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-25",
       "Artículo 25. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Canarias."
     ]
   ],
   "naciones": [
@@ -28707,6 +28761,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Taxímetro, módulo y piloto."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
     ]
   ],
   "narraran": [
@@ -30359,6 +30419,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "naranja": [
@@ -31047,6 +31113,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-130",
+      "Artículo 130. Usos agrícolas y ganaderos."
     ]
   ],
   "nazantini": [
@@ -31921,6 +31993,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "naturalezas": [
@@ -34325,6 +34403,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "naturalesoalaexistencia": [

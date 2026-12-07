@@ -1629,6 +1629,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-118",
       "Artículo 118. Infracciones en el ámbito de la presente "
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "psicologica": [
@@ -5625,6 +5637,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-25",
       "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros de adiestramiento."
     ]
   ],
   "psiquicamente": [
@@ -7937,6 +7955,66 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido de las indemnizaciones y reparaci"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-6",
+      "Artículo 6. Daños físicos o psíquicos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12",
+      "Artículo 12. Cuantías."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Cuantías."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-20",
+      "Artículo 20. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "psicotecnicas": [
@@ -8687,6 +8765,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-18",
+      "Artículo 18. Asistencia psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -12843,6 +12927,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-21",
       "Artículo 21. De la creación y la autorización de centro"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title6",
+      "art-24",
+      "Artículo 24. Empleados públicos."
     ]
   ],
   "psicopedagogia": [
@@ -13635,6 +13725,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title2",
+      "art-5",
+      "Artículo 5. De los mediadores familiares."
     ]
   ],
   "psicofarmacos": [
@@ -14227,6 +14329,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Asistencia en el ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-19",
+      "Artículo 19. Becas y ayudas al estudio."
     ]
   ],
   "psicoterapia": [
@@ -15121,6 +15229,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-20",
       "Artículo 20. Requisitos para la autorización de centros"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-18",
+      "Artículo 18. Asistencia psicopedagógica."
     ]
   ],
   "psicometricas": [

@@ -16297,6 +16297,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-37",
       "Artículo 37. Condiciones y duración de las autorizacion"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
     ]
   ],
   "otorgaren": [
@@ -16335,6 +16341,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-216",
       "Artículo 216. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-229",
+      "Artículo 229. Procedimiento."
     ]
   ],
   "otorgarla": [
@@ -16619,6 +16631,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento para el otorgamiento de lice"
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-4",
+      "Artículo 4. Capacidad para otorgar la declaración."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-16",
+      "Artículo 16. Competencias en materia de apertura de ofi"
     ]
   ],
   "otorgandose": [
@@ -16867,6 +16891,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-46",
+      "Artículo 46. Votos y acuerdos."
     ]
   ],
   "otc": [
@@ -17549,6 +17579,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-23",
       "Artículo 23. Acceso a las actuaciones protegidas en mat"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-21-bis",
+      "Artículo 21 bis. Vivienda habitual."
     ]
   ],
   "otorgaba": [
@@ -17877,6 +17913,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-28",
       "Artículo 28. Convocatoria abierta."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-203",
+      "Artículo 203. Ocupación directa."
     ]
   ],
   "otoscopia": [

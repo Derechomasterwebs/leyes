@@ -404,5 +404,13 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "art-7",
       "Artículo 7. Cálculo de la cuantía de la minoración."
     ]
+  ],
+  "pvidi": [
+    [
+      "BOE-A-2004-2433",
+      "title17",
+      "art-69",
+      "Artículo 69."
+    ]
   ]
 };

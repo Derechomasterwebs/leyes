@@ -33465,6 +33465,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-20",
+      "Artículo 20. Atención sanitaria."
     ]
   ],
   "sexies": [
@@ -35077,6 +35083,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-septies",
+      "Artículo 74 septies. Modificación, supresión o fusión d"
     ]
   ],
   "sexual": [
@@ -39427,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "separar": [
@@ -50147,6 +50177,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "secundarias": [
@@ -62181,6 +62223,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-90",
       "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-197",
+      "Artículo 197. Gestión del suelo urbano consolidado."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "sesgos": [
@@ -76175,6 +76229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-62",
       "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-22",
+      "Artículo 22. Acciones de la administración."
     ]
   ],
   "sello": [
@@ -88397,6 +88457,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
     ]
   ],
   "senalizadas": [
@@ -88909,6 +88975,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "senalizada": [
@@ -89163,6 +89241,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-40",
       "Artículo 40. Tasas para la pesca deportiva en aguas con"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "separadas": [
@@ -96837,6 +96933,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-113",
+      "Artículo 113. Suelo urbano."
     ]
   ],
   "severa": [
@@ -97175,6 +97277,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Cuantías."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-ter",
+      "Artículo 12 ter. Cuantías."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-quater",
+      "Artículo 12 quáter. Nivel adicional de protección"
     ]
   ],
   "senalarse": [
@@ -97723,6 +97837,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-76",
       "Artículo 76. Conceptos retributivos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-195",
+      "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "secuelas": [
@@ -98493,6 +98619,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-18",
+      "Artículo 18. Personación de la Comunidad Autónoma de Ca"
     ]
   ],
   "sensorial": [
@@ -101109,6 +101253,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-44",
+      "Artículo 44. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-20",
+      "Artículo 20. De los enclavados."
     ]
   ],
   "serian": [
@@ -103921,6 +104077,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Segregación de fincas."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title4",
+      "art-35",
+      "Artículo 35. Régimen contable y patrimonial."
     ]
   ],
   "semestralmente": [
@@ -107599,6 +107761,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-41",
       "Artículo 41. Normas de funcionamiento de los Órganos."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-23",
+      "Artículo 23. Régimen de publicidad."
     ]
   ],
   "senalamiento": [
@@ -110275,6 +110443,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-37",
       "Artículo 37. Subvenciones en materia de telecomunicacio"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-164",
+      "Artículo 164. Procedimiento de aprobación de los Proyec"
     ]
   ],
   "seleccionara": [
@@ -110853,6 +111027,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-42",
       "Artículo 42. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-49",
+      "Artículo 49. Concesiones de dominio público portuario p"
     ]
   ],
   "seguidos": [
@@ -114817,6 +114997,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Destino y otras condiciones de las vivienda"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
     ]
   ],
   "secuestro": [
@@ -118757,6 +118949,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-104-ter",
       "Artículo 104 ter. Tipos de establecimientos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "sensoriales": [
@@ -126477,6 +126675,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-51",
       "Artículo 51. Libre designación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-246",
+      "Artículo 246. Actuación del Principado de Asturias en c"
     ]
   ],
   "servidas": [
@@ -127407,6 +127611,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-32",
       "Artículo 32. Paradas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-29",
+      "Artículo 29. De los cotos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-15",
+      "Artículo 15. Zonas de esparcimiento."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "sendos": [
@@ -128071,6 +128305,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-17",
       "Artículo 17. Designación del mediador."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-19",
+      "Artículo 19. Procedimientos de adjudicación."
     ]
   ],
   "senador": [
@@ -128775,6 +129015,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-18",
+      "Artículo 18. Incompatibilidades de los síndicos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-132",
+      "Artículo 132. Personal interino que desempeñe cargos el"
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-4",
+      "Artículo 4. Proposición de candidatos."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-6",
+      "Artículo 6. Examen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-9",
+      "Artículo 9. Proclamación de los Senadores designados."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-10",
+      "Artículo 10. Permanencia en el cargo de Senador."
     ]
   ],
   "severidad": [
@@ -129281,6 +129557,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Cotos de sociedades locales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "segregaciones": [
@@ -129685,6 +129967,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-73",
       "Artículo 73. Trámites previos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-125",
+      "Artículo 125. Segregaciones o divisiones de fincas."
     ]
   ],
   "segregue": [
@@ -129953,6 +130241,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-93",
       "Artículo 93. Escisión."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-49",
+      "Artículo 49. Comisión Gestora en caso de segregación."
     ]
   ],
   "senorios": [
@@ -130727,6 +131021,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Vinos de mesa con derecho a la denominació"
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividades profesionales."
     ]
   ],
   "sectorialmente": [
@@ -136611,6 +136911,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "sequia": [
@@ -137937,6 +138243,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "seglares": [
@@ -139725,6 +140037,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-100",
       "Artículo 100. Clasificación económica de los ingresos."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title5",
+      "art-37",
+      "Artículo 37. Regulación estatutaria."
     ]
   ],
   "servidor": [
@@ -140215,6 +140533,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-59",
       "Artículo 59. Multas."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
     ]
   ],
   "separen": [
@@ -142287,6 +142611,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-40",
       "Artículo 40. Documentación a acompañar a las solicitude"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
     ]
   ],
   "separatas": [
@@ -143677,6 +144007,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-9",
       "Artículo 9. Plazo para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "sectorizado": [
@@ -144105,6 +144441,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Clasificación y categorización de suelos c"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-15",
+      "Artículo 15. Segregación."
     ]
   ],
   "sectorizados": [
@@ -144179,6 +144521,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Ordenación especial de áreas con destino a "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-74-ter",
+      "Artículo 74 ter. Suelos de procedencia."
     ]
   ],
   "separaran": [
@@ -145839,6 +146187,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Productores de patata de siembra."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciación de oficio."
     ]
   ],
   "seleccionadores": [
@@ -146237,6 +146591,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Canarias."
     ]
   ],
   "segregando": [
@@ -150541,6 +150901,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principio de servicio a los ciudadanos."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-57",
+      "Artículo 57. Principios generales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "secuestros": [
@@ -150641,6 +151025,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "semielaborado": [
@@ -153295,6 +153685,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas comunes."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-40",
+      "Artículo 40. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-58",
+      "Artículo 58. Definición."
     ]
   ],
   "sebo": [
@@ -154169,6 +154583,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-92",
       "Artículo 92. Uso de la caña."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
     ]
   ],
   "semiconserva": [
@@ -155261,6 +155681,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "seda": [
@@ -156055,6 +156481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-43",
       "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "sedimentacion": [
@@ -156851,6 +157283,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-66",
+      "Artículo 66. De la comercialización y transporte de pie"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "senalizarse": [
@@ -158867,6 +159317,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-37",
       "Artículo 37. Usos complementarios."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-32",
+      "Artículo 32. Usos comunes complementarios."
     ]
   ],
   "senalandole": [
@@ -160897,6 +161353,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-5",
+      "Artículo 5. Ideario educativo y valores constitucionale"
     ]
   ],
   "seminario": [
@@ -161107,6 +161569,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "secuenciacio": [
@@ -162733,6 +163201,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "senadora": [
@@ -163653,6 +164133,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14-2",
       "Artículo 14 sexties. Bonificación autonómica por transm"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-2",
+      "Artículo 74 sexties. Órganos de gobierno de las mancomu"
     ]
   ],
   "sevicio": [
@@ -164493,6 +164979,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-77",
       "Artículo 77. Procedimiento de adjudicación directa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
     ]
   ],
   "seleccione": [
@@ -167309,6 +167801,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "seccionadas": [
@@ -168075,6 +168573,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "semidesnatados": [
@@ -170395,6 +170899,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "serotonina": [
@@ -173387,6 +173897,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Requisitos para la contratación de trabaja"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title27",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "sectorizarse": [
@@ -173599,6 +174115,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-44",
       "Artículo 44. Circulación de vehículos a motor en playas"
+    ]
+  ],
+  "senalarlos": [
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-200",
+      "Artículo 200. Obtención de terrenos destinados a dotaci"
+    ]
+  ],
+  "serrallo": [
+    [
+      "BOE-A-2004-2433",
+      "title21",
+      "art-76",
+      "Artículo 76."
+    ]
+  ],
+  "sectorializado": [
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-8",
+      "Artículo 8. Los planes específicos."
     ]
   ]
 };

@@ -511,6 +511,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-33",
+      "Artículo 33. De los cotos de pesca fluvial intensivos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artificiales": [
@@ -10587,6 +10605,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-70",
+      "Artículo 70. Responsables."
     ]
   ],
   "armas": [
@@ -14071,6 +14095,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-45",
       "Artículo 45. Subvenciones a las organizaciones profesio"
+    ],
+    [
+      "BOE-A-2004-885",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de la cooperación internacion"
     ]
   ],
   "articule": [
@@ -14319,6 +14349,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-46",
       "Artículo 46. Participación de los sindicatos en la coop"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "arbolada": [
@@ -27785,6 +27827,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Arbitraje de consumo."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de coordinación interadminis"
     ]
   ],
   "aras": [
@@ -37475,6 +37523,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "archiveros": [
@@ -40373,6 +40427,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-36",
       "Artículo 36. Principios de intervención mínima y propor"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title5",
+      "art-23",
+      "Artículo 23. Garantía de fondos de solidaridad."
     ]
   ],
   "armonizadas": [
@@ -50911,6 +50971,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas de control."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-11",
+      "Artículo 11. De los terrenos cinegéticos sometidos a ré"
     ]
   ],
   "arrendador": [
@@ -54491,6 +54557,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-106",
       "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-15",
+      "Artículo 15. De los cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-95",
+      "Artículo 95. Desclasificación."
     ]
   ],
   "arquitectonicas": [
@@ -57905,6 +57983,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Cuerpos y Escalas de Administración Especi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-12",
+      "Artículo 12. Jurado de Expropiación del Principado de A"
     ]
   ],
   "arrendatarios": [
@@ -64319,6 +64403,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-34",
       "Artículo 34. Protección Litoral."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-31",
+      "Artículo 31. Empresas artesanales."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "artesanas": [
@@ -68911,6 +69019,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipología de vivienda protegida."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-5",
+      "Artículo 5. Candidatos elegibles."
     ]
   ],
   "aragonesas": [
@@ -71541,6 +71667,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-107",
       "Artículo 107. Delegaciones y oficinas exteriores autonó"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "articulen": [
@@ -71951,6 +72083,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-60",
       "Artículo 60. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "armonico": [
@@ -72487,6 +72625,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Cooperación entre Administraciones."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "arroje": [
@@ -73289,6 +73433,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-69",
       "Artículo 69. Planificación de riesgos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "arrastren": [
@@ -74049,6 +74199,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "arborea": [
@@ -74279,6 +74447,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "arbustiva": [
@@ -80691,6 +80871,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-31",
       "Artículo 31. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-97",
+      "Artículo 97. De la acción pública."
     ]
   ],
   "argumentar": [
@@ -81067,6 +81253,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Forma y contenido de las solicitudes de di"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-229",
+      "Artículo 229. Procedimiento."
     ]
   ],
   "articulo134": [
@@ -81413,6 +81605,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-63",
       "Artículo 63. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-55",
+      "Artículo 55. Reintegro del sobrecoste, sobreprecio o so"
     ]
   ],
   "arrendaticia": [
@@ -83175,6 +83373,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-28",
       "Artículo 28. Censo de empresarios o profesionales."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-2",
+      "Artículo 2. Bloque de Financiación Canario."
     ]
   ],
   "arrojaren": [
@@ -83461,6 +83665,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-26",
+      "Artículo 26. Federaciones."
     ]
   ],
   "aridas": [
@@ -85417,6 +85627,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "armonica": [
@@ -87345,6 +87573,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-43",
       "Artículo 43. Instalaciones en los conjuntos históricos,"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "articulando": [
@@ -87575,6 +87809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-39",
       "Artículo 39. Planificación general."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "articuladas": [
@@ -90203,6 +90443,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-130",
+      "Artículo 130. Liquidación de derechos económicos por dí"
     ]
   ],
   "arrendar": [
@@ -93583,6 +93835,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-60",
+      "Artículo 60. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "archivistas": [
@@ -97595,6 +97859,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-29",
+      "Artículo 29. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-30",
+      "Artículo 30. Maestros artesanos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "arreglistas": [
@@ -98577,6 +98859,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-29",
       "Artículo 29. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-28",
+      "Artículo 28. Artesanía alimentaria."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-29",
+      "Artículo 29. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "arredramiento": [
@@ -99313,6 +99613,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title2",
+      "art-16",
+      "Artículo 16. Clasificación de las infracciones."
     ]
   ],
   "articulo102": [
@@ -99423,6 +99735,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Atención en red."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-59",
+      "Artículo 59. Determinaciones de carácter general."
     ]
   ],
   "arqueta": [
@@ -100263,6 +100581,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "arbitrarias": [
@@ -102631,6 +102967,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-58",
       "Artículo 58. Alteración de cauces y márgenes."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "arriar": [
@@ -104229,6 +104571,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-31",
+      "Artículo 31. Usos comunes compatibles."
     ]
   ],
   "arboreo": [
@@ -104617,6 +104965,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "arpsis": [
@@ -104739,6 +105093,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "aries": [
@@ -107289,6 +107649,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-31",
+      "Artículo 31. Usos comunes compatibles."
     ]
   ],
   "aridez": [
@@ -107499,6 +107865,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "articulas": [
@@ -108817,6 +109189,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "articulo26": [
@@ -109321,6 +109699,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "arrendaticios": [
@@ -109335,6 +109719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-93",
       "Artículo 93. Competencia en materia de gestión de gasto"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "arponcillo": [
@@ -109911,6 +110301,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-29",
       "Artículo 29. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-29",
+      "Artículo 29. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "aromatizado": [
@@ -110041,6 +110443,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Art. 6. Suspensión y extinción del derecho."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazos."
     ]
   ],
   "arquitectas": [
@@ -110223,6 +110631,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "arrancara": [
@@ -111365,6 +111779,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "arroyomolinos": [
@@ -111473,6 +111893,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "arjonilla": [
@@ -111847,6 +112273,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "arecaceae": [
@@ -112493,6 +112931,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "arvense": [
@@ -113239,6 +113683,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "artificialidad": [
@@ -113489,6 +113939,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "arribados": [
@@ -113819,6 +114275,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "aralar": [
@@ -114863,6 +115325,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-137",
       "Artículo 137. Actuaciones de Colaboración."
+    ]
+  ],
+  "arteria": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

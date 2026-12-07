@@ -12739,6 +12739,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-octies",
+      "Artículo 74 octies. Competencias y funciones."
     ]
   ],
   "ocupados": [
@@ -24937,6 +24955,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "oculten": [
@@ -29475,6 +29499,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de base."
     ]
   ],
   "ocurrencia": [
@@ -29899,6 +29935,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública en me"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
     ]
   ],
   "ocultos": [
@@ -30183,6 +30225,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-34",
+      "Artículo 34. Entrega."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-195",
+      "Artículo 195. Recepción de las obras de urbanización."
     ]
   ],
   "ocasionalmente": [
@@ -31747,6 +31801,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación de la Ley 16/1995, de 4 de ma"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-35",
+      "Artículo 35. Período impositivo y devengo."
     ]
   ],
   "ocupare": [
@@ -32473,6 +32533,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Vicepresidencia y secretaría."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-36",
+      "Artículo 36. Responsabilidad."
     ]
   ],
   "ocuparen": [
@@ -37967,6 +38039,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-90",
+      "Artículo 90. De las circunstancias a efectos de graduac"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "ocasionara": [
@@ -39035,6 +39119,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "ocular": [
@@ -39487,6 +39577,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-35",
       "Artículo 35. Períodos hábiles."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "oceanografica": [
@@ -40073,6 +40175,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de violencia de género."
     ]
   ],
   "ocana": [

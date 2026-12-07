@@ -16705,6 +16705,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title3",
+      "art-8",
+      "Artículo 8. La Educación para el Desarrollo y la Sensib"
     ]
   ],
   "micromodulos": [
@@ -35297,6 +35303,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "microfilmes": [
@@ -36785,6 +36797,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-3",
+      "Artículo 3. Costes de gestión."
     ]
   ],
   "mineralogia": [
@@ -52587,6 +52605,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "minuto": [
@@ -53407,6 +53431,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-46",
       "Artículo 46. Caza con arco y caza con aves de cetrería."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "minimizados": [
@@ -55441,6 +55477,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. El Consejo Asesor Internacional."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-32",
+      "Artículo 32. Órgano de dirección."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "milimetro": [
@@ -59625,6 +59673,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-14",
       "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-54",
+      "Artículo 54. Del ciclo biológico y estado poblacional d"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
     ]
   ],
   "minos": [
@@ -59805,6 +59865,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-34",
+      "Artículo 34. Finalidades y ámbito de aplicación."
     ]
   ],
   "microorganismos": [
@@ -61859,6 +61925,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Piscinas públicas y privadas."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "microcredencial": [
@@ -63917,6 +63989,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Economía circular y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mitma": [
@@ -65197,6 +65275,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "mitacion": [
@@ -66391,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "mielina": [
@@ -67945,6 +68035,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "miscelaneas": [

@@ -4699,6 +4699,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "guardadoras": [
@@ -7463,6 +7469,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-33",
       "Artículo 33. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "guardar": [
@@ -13555,6 +13567,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-124",
       "Artículo 124. Funciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title6",
+      "art-79",
+      "Artículo 79. De la guardería pública."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title6",
+      "art-80",
+      "Artículo 80. De la guardería privada."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-40",
+      "Artículo 40. Vigilancia e inspección en materia de vías"
     ]
   ],
   "gubernamental": [
@@ -13755,6 +13785,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-13",
       "Artículo 13. De los Consejos Locales de la Juventud."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-17",
+      "Artículo 17. Cooperación No Gubernamental."
     ]
   ],
   "guipuzcoa": [
@@ -15829,6 +15865,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Organización."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "guiara": [
@@ -17145,6 +17187,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-40",
       "Artículo 40. Supervisión administrativa."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-84",
+      "Artículo 84. De la concurrencia de responsabilidades."
     ]
   ],
   "guinovart": [
@@ -17457,6 +17505,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-17",
+      "Artículo 17. Conciliación de vida familiar y laboral."
     ]
   ],
   "guarismos": [
@@ -17719,6 +17773,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-92",
       "Artículo 92. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "guardadas": [
@@ -19169,6 +19229,78 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-123-bis",
       "Artículo 123 bis. Colaboración en la vigilancia."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-1",
+      "Artículo 1. Servicio de Guardacostas de Galicia."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-3",
+      "Artículo 3. Función inspectora."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-4",
+      "Artículo 4. De la función preventiva y de la función pa"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-5",
+      "Artículo 5. Escala técnica del Servicio de Guardacostas"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-6",
+      "Artículo 6. Escala ejecutiva del Servicio de Guardacost"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-6-2",
+      "Artículo 6. bis. Escala operativa del Servicio de Guard"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-7",
+      "Artículo 7. Escala de agentes del Servicio de Guardacos"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-8",
+      "Artículo 8. Adscripción de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-9",
+      "Artículo 9. De la segunda actividad."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-10",
+      "Artículo 10. Pase a la segunda actividad."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen disciplinario."
     ]
   ],
   "guinea": [
@@ -21655,6 +21787,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "guancha": [
@@ -21855,6 +21993,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-62",
       "Artículo 62. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-71",
+      "Artículo 71. Iniciación y tramitación."
     ]
   ],
   "guerras": [

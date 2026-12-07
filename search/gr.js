@@ -25467,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-14",
       "Artículo 14. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-28",
+      "Artículo 28. Artesanía alimentaria."
     ]
   ],
   "granel": [
@@ -27453,6 +27459,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-22",
+      "Artículo 22. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-40",
+      "Artículo 40. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-66",
+      "Artículo 66. Objeto, finalidad y conceptos."
     ]
   ],
   "gratuitas": [
@@ -28849,6 +28879,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-35",
       "Artículo 35. Titularidad y uso de los niveles de calida"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "gratuitos": [
@@ -34247,6 +34295,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Liquidación y pago del impuesto."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-25",
+      "Artículo 25. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-27",
+      "Artículo 27. Base imponible."
     ]
   ],
   "gravado": [
@@ -38175,6 +38235,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-37",
       "Artículo 37. Graduación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "gravar": [
@@ -38903,6 +38969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-45",
       "Artículo 45. Operaciones especiales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-89",
+      "Artículo 89. Capacidad de las Entidades Locales en rela"
     ]
   ],
   "gravimetrica": [
@@ -42053,6 +42125,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-14",
       "Artículo 14. Personal funcionario."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "grande": [
@@ -43665,6 +43743,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-55",
       "Artículo 55. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-134",
+      "Artículo 134. Zona de protección específica."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-137",
+      "Artículo 137. Requisitos para la delimitación de núcleo"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-151",
+      "Artículo 151. Procedimiento para la delimitación de pol"
     ]
   ],
   "granallas": [
@@ -44885,6 +44981,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-60",
       "Artículo 60. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-67",
+      "Artículo 67. De las granjas cinegéticas."
     ]
   ],
   "graciosa": [
@@ -46625,6 +46733,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas del Plan de Ordenación del Litoral."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad civil y gradación de las s"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-56",
+      "Artículo 56. Gradación de las sanciones."
     ]
   ],
   "grifos": [
@@ -49853,6 +49973,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "gross": [
@@ -56297,6 +56429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "grafiar": [
@@ -59093,6 +59231,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "gre": [

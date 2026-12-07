@@ -571,6 +571,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title23",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "rtva": [

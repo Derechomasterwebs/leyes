@@ -11882,5 +11882,13 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "art-2",
       "Artículo 2. Objetivos."
     ]
+  ],
+  "eurpoea": [
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ]
   ]
 };

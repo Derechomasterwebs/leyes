@@ -781,6 +781,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-68",
       "Artículo 68. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-34",
+      "Artículo 34. Finalidades y ámbito de aplicación."
     ]
   ],
   "lecho": [
@@ -1233,6 +1239,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras en la zona de servicio "
     ]
   ],
   "les": [
@@ -14739,6 +14757,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuación de la Administración frente al r"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-48",
+      "Artículo 48. Acta."
     ]
   ],
   "lenguaje": [
@@ -29613,6 +29643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-242",
+      "Artículo 242. Suspensión y revisión de licencias ilegal"
     ]
   ],
   "lenguas": [
@@ -32259,6 +32295,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Duración del mandato de los miembros."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-10",
+      "Artículo 10. Permanencia en el cargo de Senador."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-11",
+      "Artículo 11. Cese y vacantes."
     ]
   ],
   "legitimos": [
@@ -33981,6 +34029,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-22",
       "Artículo 22. Producción y comercialización de productos"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-41",
+      "Artículo 41. Comunicación a otros órganos."
     ]
   ],
   "leve": [
@@ -37107,6 +37161,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
     ]
   ],
   "levantandose": [
@@ -37307,6 +37367,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-115",
       "Artículo 115. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-47",
+      "Artículo 47. Duración."
     ]
   ],
   "lenas": [
@@ -45417,6 +45483,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-305",
       "Artículo 305."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen disciplinario."
     ]
   ],
   "lesionen": [
@@ -45983,6 +46055,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-36",
       "Artículo 36. Impugnación de los acuerdos sociales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-121",
+      "Artículo 121. Régimen del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "legitime": [
@@ -46213,6 +46297,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-202",
+      "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-203",
+      "Artículo 203. Ocupación directa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-245",
+      "Artículo 245. Derrumbamientos en núcleos históricos o á"
     ]
   ],
   "legado": [
@@ -47839,6 +47941,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Denegación de la licencia comercial."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
     ]
   ],
   "levantadas": [
@@ -49861,6 +49969,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-26",
       "Artículo 26. Potestad de inspección y control."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones."
     ]
   ],
   "legatarios": [
@@ -51465,6 +51579,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-96",
+      "Artículo 96. De las sanciones a explotaciones industria"
     ]
   ],
   "levantarla": [
@@ -53795,6 +53915,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-30",
       "Artículo 30. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-49",
+      "Artículo 49. Colaboración con los Servicios de Inspecci"
     ]
   ],
   "lento": [
@@ -54473,6 +54599,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-15",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-8",
+      "Artículo 8. Daños en las viviendas de las personas físi"
     ]
   ],
   "legitiman": [
@@ -56651,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-66",
       "Artículo 66. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "ler": [
@@ -59593,6 +59731,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-153",
+      "Artículo 153. Secretaría del Consejo."
     ]
   ],
   "leader": [
@@ -60155,6 +60299,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-98",
       "Artículo 98. Principios generales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-69",
+      "Artículo 69. Vigencia de las medidas provisionales."
     ]
   ],
   "leyendo": [
@@ -60467,6 +60617,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-36",
       "Artículo 36. Proyectos de Ordenación y Planes Técnicos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "ley38": [
@@ -60693,6 +60849,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-67",
       "Artículo 67. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
     ]
   ],
   "legalizable": [
@@ -60791,6 +60953,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-240",
+      "Artículo 240. Legalización de obras sin licencia."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
     ]
   ],
   "legalizables": [
@@ -61033,6 +61213,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-46",
       "Artículo 46. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-250",
+      "Artículo 250. Sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "legalizarse": [
@@ -62465,6 +62663,42 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Autorización."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-40",
+      "Artículo 40. Vigilancia del cumplimiento de los derecho"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-42",
+      "Artículo 42. Inspecciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "lema": [
@@ -65085,6 +65319,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-91",
       "Artículo 91. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-249",
+      "Artículo 249. Responsables."
     ]
   ],
   "leales": [
@@ -67203,6 +67443,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras acciones de promoción y fomento."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "leishmaniosis": [
@@ -67295,6 +67541,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "leb": [
@@ -67389,6 +67641,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lesionada": [
@@ -67653,6 +67911,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "letizia": [
@@ -69323,6 +69593,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "legislen": [
@@ -69909,6 +70185,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "leucorreducidas": [
@@ -69923,6 +70205,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "leucorreducido": [
@@ -69949,6 +70237,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "leucorreducidos": [

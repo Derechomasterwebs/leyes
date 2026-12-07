@@ -5045,6 +5045,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "bancarios": [
@@ -5917,6 +5923,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "baja": [
@@ -8583,6 +8601,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-63",
       "Artículo 63. Zonas de baño y actividades deportivas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
     ]
   ],
   "balizadas": [
@@ -23657,6 +23693,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección del menor."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-73",
+      "Artículo 73. Instalaciones objeto de regulación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso a establecimientos públicos."
     ]
   ],
   "bancaria": [
@@ -27339,6 +27387,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "basa": [
@@ -30053,6 +30131,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Entidad fundadora."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-20",
+      "Artículo 20. El director o directora."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "bancarias": [
@@ -40929,6 +41025,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-48",
       "Artículo 48. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title19",
+      "art-72",
+      "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
     ]
   ],
   "barrio": [
@@ -42949,6 +43051,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "barcas": [
@@ -43759,6 +43867,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-24",
       "Artículo 24. Las ONGD."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-3",
+      "Artículo 3. Función inspectora."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title5",
+      "art-17",
+      "Artículo 17. Los agentes de la cooperación internaciona"
     ]
   ],
   "baile": [
@@ -45099,6 +45219,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "barracas": [
@@ -45167,6 +45293,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "batida": [
@@ -45337,6 +45469,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "bastando": [
@@ -47511,6 +47649,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "barata": [
@@ -47731,6 +47875,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-80",
+      "Artículo 80. Tramos de las multas."
     ]
   ],
   "basando": [
@@ -48011,6 +48161,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Libros obligatorios."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title8",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-14",
+      "Artículo 14. Otras aportaciones."
     ]
   ],
   "barrera": [
@@ -49073,6 +49235,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-27",
       "Artículo 27. Casinos de juego en los Centros de Ocio de"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "ballenera": [
@@ -49759,6 +49927,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "baremada": [
@@ -49875,6 +50067,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones del Capitán Marítimo."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "bahias": [
@@ -50659,6 +50857,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "bastare": [
@@ -51973,6 +52183,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "balancin": [
@@ -54369,6 +54585,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipos de vías pecuarias por su anchura."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "banistas": [
@@ -56291,6 +56513,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-15",
       "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "bautismos": [
@@ -56921,6 +57149,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "bacteridiano": [
@@ -57271,6 +57505,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-21",
       "Artículo 21. Puntos de biblioteca."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-30",
+      "Artículo 30. El Alcalde."
     ]
   ],
   "batimetricos": [
@@ -57941,6 +58181,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "balmis": [
@@ -58071,6 +58317,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "balling": [
@@ -58481,6 +58733,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "baeza": [
@@ -58535,6 +58793,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "badia": [
@@ -58617,6 +58881,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "batres": [
@@ -59517,6 +59787,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "bario": [
@@ -59641,6 +59935,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "batidores": [
@@ -59715,6 +60015,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "bagaje": [
@@ -60837,6 +61149,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "basi": [

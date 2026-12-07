@@ -14383,6 +14383,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de explotación cal"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-236",
+      "Artículo 236. Paralización de actuaciones en curso sin "
     ]
   ],
   "llegasen": [
@@ -18347,6 +18359,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-6",
+      "Artículo 6. Distribución entre los cabildos insulares y"
     ]
   ],
   "llengua": [
@@ -18849,6 +18879,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-128",
       "Artículo 128. Actividades de inspección."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "llamada": [
@@ -21785,6 +21821,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-15",
+      "Artículo 15. El comienzo de las obras. El acta de repla"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "llamando": [
@@ -23399,6 +23453,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-49",
       "Artículo 49. Caducidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-17",
+      "Artículo 17. Actuaciones promovidas por el Principado d"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-55",
+      "Artículo 55. Principios generales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-22",
+      "Artículo 22. Participación de las Diputaciones Provinci"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-8",
+      "Artículo 8. Formación para la igualdad."
     ]
   ],
   "llevare": [
@@ -24071,6 +24149,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-69",
+      "Artículo 69. De los requisitos para cazar."
     ]
   ],
   "llenado": [
@@ -25015,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-120",
       "Artículo 120. Enajenación de títulos representativos de"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "llenadores": [
@@ -26643,6 +26733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Certificado de garantía."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-45",
+      "Artículo 45. Supuestos."
     ]
   ],
   "llegarse": [
@@ -27037,6 +27133,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Investigación en violencia machista dig"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-174",
+      "Artículo 174. Procedimiento conjunto."
     ]
   ],
   "llubi": [
@@ -27397,6 +27499,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "llego": [
@@ -28765,6 +28873,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "llevandolas": [
@@ -29809,6 +29935,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "llegaron": [
@@ -30153,6 +30291,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "llagosta": [

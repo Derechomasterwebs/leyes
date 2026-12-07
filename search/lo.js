@@ -6865,6 +6865,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-28",
       "Artículo 28. Extremadura como marca turística."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-4",
+      "Artículo 4. Símbolos de las Entidades Locales."
     ]
   ],
   "lotes": [
@@ -8607,6 +8619,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-190",
+      "Artículo 190. Reparcelación urbanística. Concepto y fun"
     ]
   ],
   "logica": [
@@ -12385,6 +12403,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
     ]
   ],
   "lonjas": [
@@ -13095,6 +13119,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "localizados": [
@@ -14161,6 +14191,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-45",
       "Artículo 45. Competencia sancionadora de los municipios"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-95",
+      "Artículo 95. Órganos competentes en las Corporaciones l"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-97",
+      "Artículo 97. Competencias municipales."
     ]
   ],
   "logra": [
@@ -16189,6 +16231,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
     ]
   ],
   "log": [
@@ -17649,6 +17715,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-54",
       "Artículo 54. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-96",
+      "Artículo 96. Lugar de comisión de la infracción."
     ]
   ],
   "lograre": [
@@ -18417,6 +18489,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "logros": [
@@ -19123,6 +19201,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10-bis",
       "Artículo 10 bis. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "localizado": [
@@ -20975,6 +21059,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-12",
       "Artículo 12. Derecho del propietario de suelo urbanizab"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-119",
+      "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-140",
+      "Artículo 140. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras en la zona de servicio "
     ]
   ],
   "losas": [
@@ -22953,6 +23055,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-25",
       "Artículo 25. Sistemas de espacios libres."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-190",
+      "Artículo 190. Reparcelación urbanística. Concepto y fun"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-63",
+      "Artículo 63. Formas de gestión de puertos y dársenas de"
     ]
   ],
   "logo": [
@@ -23937,6 +24057,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "logrono": [
@@ -24431,6 +24569,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-22",
       "Artículo 22. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2004-3751",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "longitudes": [
@@ -24885,6 +25029,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-41",
       "Artículo 41. Prohibiciones espaciales o temporales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "locomotores": [
@@ -26699,6 +26855,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colegiación."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2003-23109",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "lorenzo": [

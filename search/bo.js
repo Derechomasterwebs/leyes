@@ -10233,6 +10233,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-52",
+      "Artículo 52. De las circunstancias justificativas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "botanica": [
@@ -15909,6 +15921,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-64",
+      "Artículo 64. Urbanizaciones marítimas."
     ]
   ],
   "bombas": [
@@ -16871,6 +16889,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-52",
       "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
     ]
   ],
   "bombeos": [
@@ -19089,6 +19113,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "botanicas": [
@@ -21099,6 +21135,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title5",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "bocadillos": [
@@ -22883,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-54",
       "Artículo 54. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "borrado": [
@@ -23901,6 +23955,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-12",
+      "Artículo 12. Circulación por espacios públicos."
     ]
   ],
   "bolera": [
@@ -24227,6 +24287,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-41",
       "Artículo 41. Subvenciones para la formalización del ava"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-144",
+      "Artículo 144. Ayudas públicas para la conservación y re"
     ]
   ],
   "bombon": [
@@ -25417,6 +25483,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "bombardeos": [

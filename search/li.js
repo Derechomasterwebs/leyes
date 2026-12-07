@@ -5959,6 +5959,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "libremente": [
@@ -19449,6 +19461,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-6",
+      "Artículo 6. Distribución entre los cabildos insulares y"
     ]
   ],
   "listado": [
@@ -21987,6 +22005,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-21",
+      "Artículo 21. Cruce de vías pecuarias por infraestructur"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-31",
+      "Artículo 31. Usos comunes compatibles."
     ]
   ],
   "liderazgo": [
@@ -24213,6 +24249,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "limitada": [
@@ -29107,6 +29149,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Secretaría General."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
     ]
   ],
   "limitrofes": [
@@ -31321,6 +31369,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-203",
+      "Artículo 203. Ocupación directa."
     ]
   ],
   "licenciados": [
@@ -31995,6 +32049,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Relaciones con la Administración Autonómica"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "limiten": [
@@ -36791,6 +36857,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-65",
       "Artículo 65. Retirada y devolución de las armas y medio"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-93",
+      "Artículo 93. De la retirada de armas o medios."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-bis",
+      "Artículo 72 bis. Derechos de representación de los cuot"
     ]
   ],
   "liquidar": [
@@ -53347,6 +53425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Acreditación de no incompatibilidad en lici"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-63",
+      "Artículo 63. Formas de gestión de puertos y dársenas de"
     ]
   ],
   "licitadores": [
@@ -54803,6 +54887,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-18",
+      "Artículo 18. Incompatibilidades de los síndicos."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "litigiosas": [
@@ -56739,6 +56835,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "licitante": [
@@ -57661,6 +57769,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "libradas": [
@@ -58569,6 +58683,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "libranzas": [
@@ -64737,6 +64857,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación."
     ]
   ],
   "literatura": [
@@ -65425,6 +65551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-28",
       "Artículo 28. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "liquidadoras": [
@@ -65883,6 +66015,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-36",
       "Artículo 36. Aprobación y presentación de cuentas."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-30",
+      "Artículo 30. Liquidación y extinción."
     ]
   ],
   "limitrofe": [
@@ -66179,6 +66317,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-50",
+      "Artículo 50. Designación de vocales en agregación."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-82",
+      "Artículo 82. Requisitos de creación y relación con alte"
     ]
   ],
   "limitados": [
@@ -70287,6 +70437,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-34",
       "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "librara": [
@@ -70781,6 +70937,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. De las actas del Consejo de Gobierno y la "
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-6",
+      "Artículo 6. Distribución entre los cabildos insulares y"
     ]
   ],
   "liquidas": [
@@ -74543,6 +74705,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "limpio": [
@@ -76379,6 +76547,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "licenciatura": [
@@ -77603,6 +77777,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-77",
       "Artículo 77. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-130",
+      "Artículo 130. Liquidación de derechos económicos por dí"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-30",
+      "Artículo 30. Liquidación y extinción."
     ]
   ],
   "liquidable": [
@@ -79523,6 +79709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-54",
       "Artículo 54. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "librador": [
@@ -80037,6 +80229,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-47",
       "Artículo 47. Otras actividades."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-33",
+      "Artículo 33. Deducciones."
     ]
   ],
   "lisboa": [
@@ -80757,6 +80955,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-20",
       "Artículo 20. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "limitativos": [
@@ -82679,6 +82883,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-30",
       "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "limito": [
@@ -84733,6 +84943,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-64",
+      "Artículo 64. Determinaciones relativas al uso industria"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "licuado": [
@@ -91721,6 +91955,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-69",
       "Artículo 69. Planificación de riesgos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-39",
+      "Artículo 39. Creación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-40",
+      "Artículo 40. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-49",
+      "Artículo 49. Cuota íntegra."
     ]
   ],
   "life": [
@@ -91941,6 +92199,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-21",
       "Artículo 21. Atribuciones."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title6",
+      "art-16",
+      "Artículo 16. Recursos financieros."
     ]
   ],
   "libraran": [
@@ -92297,6 +92561,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del proceso de mediación."
     ]
   ],
   "libretas": [
@@ -93699,6 +93969,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Pago."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "librando": [
@@ -94243,6 +94519,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "lisas": [
@@ -95585,6 +95867,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "limpiarse": [
@@ -96875,6 +97163,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "lisimetricas": [
@@ -97535,6 +97835,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ligamento": [
@@ -99525,6 +99831,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "licitados": [
@@ -100023,6 +100335,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "liderando": [
@@ -100165,6 +100483,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-175",
       "Artículo 175. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-186",
+      "Artículo 186. Liberación de expropiaciones."
     ]
   ],
   "limones": [
@@ -100239,6 +100563,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "liedena": [
@@ -100379,6 +100709,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-40",
       "Artículo 40. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "lietor": [
@@ -100445,6 +100781,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-14",
       "Artículo 14. Ejercicio de los derechos de los usuarios "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "litigasen": [
@@ -100937,6 +101279,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "liturgico": [
@@ -101223,6 +101571,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "linfoproliferativo": [
@@ -101239,6 +101593,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "linfocitotoxicidad": [
@@ -101355,6 +101715,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "limitandola": [
@@ -102019,6 +102385,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ]
+  ],
+  "linfocitoxicidad": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

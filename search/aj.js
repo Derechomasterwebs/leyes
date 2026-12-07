@@ -4319,6 +4319,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-11",
       "Artículo 11. Régimen de intervención de la Administraci"
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-12",
+      "Artículo 12. Programa Anual de Gestión."
     ]
   ],
   "ajena": [
@@ -16341,6 +16347,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-20",
       "Artículo 20. Predetracción del ajuar doméstico en los c"
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "ajustaren": [
@@ -17325,6 +17337,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-16",
       "Artículo 16. Fondo de Contingencia."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-52",
+      "Artículo 52. Vigencia y revisión."
     ]
   ],
   "ajardinada": [
@@ -17431,6 +17449,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-47",
       "Artículo 47. Suspensión de licencias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-77",
+      "Artículo 77. Suspensión del otorgamiento de licencias."
     ]
   ],
   "ajustasen": [

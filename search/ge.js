@@ -11455,6 +11455,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-25",
+      "Artículo 25. Del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "geograficos": [
@@ -19153,6 +19171,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-78",
       "Artículo 78. Convenios de reforestación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-40",
+      "Artículo 40. De los Planes de Ordenación Cinegética y P"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-100",
+      "Artículo 100. Formas de gestión."
     ]
   ],
   "gestionan": [
@@ -20285,6 +20327,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "genetico": [
@@ -25689,6 +25737,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-11",
+      "Artículo 11. Fases de proyecto."
+    ],
+    [
+      "BOE-A-2004-3375",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de actividades y uso de denominac"
     ]
   ],
   "gestionado": [
@@ -31287,6 +31353,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-20",
+      "Artículo 20. Oficinas de información al consumidor."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "generada": [
@@ -32995,6 +33085,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-41",
       "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-24",
+      "Artículo 24. La igualdad en la negociación colectiva."
     ]
   ],
   "geotermicos": [
@@ -44083,6 +44179,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. El proyecto."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-15",
+      "Artículo 15. El comienzo de las obras. El acta de repla"
     ]
   ],
   "generalizar": [
@@ -50159,6 +50261,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-29",
       "Artículo 29. Acción popular."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "genocidio": [
@@ -51749,6 +51857,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-23",
       "Artículo 23. Aplicaciones generales y fomento de la coo"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejercicio de las competencias urbanísticas"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-14",
+      "Artículo 14. Colaboración entre las Administraciones co"
     ]
   ],
   "gestionaran": [
@@ -52627,6 +52747,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-34",
       "Artículo 34. Criterios de gestión."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos económicos."
     ]
   ],
   "gestoria": [
@@ -58413,6 +58545,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración con entidades privadas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-82",
+      "Artículo 82. De las infracciones y su régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-44",
+      "Artículo 44. Naturaleza de las infracciones."
     ]
   ],
   "generarse": [
@@ -60873,6 +61017,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-16",
       "Artículo 16. Cotos públicos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-68",
+      "Artículo 68. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "generalist": [
@@ -62279,6 +62435,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-56",
+      "Artículo 56. Gradación de las sanciones."
     ]
   ],
   "generalizaran": [
@@ -63127,6 +63289,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-50",
+      "Artículo 50. De las repoblaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
     ]
   ],
   "gerontologica": [
@@ -64605,6 +64779,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-24",
       "Artículo 24. Resolución de concesión demanial."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
     ]
   ],
   "georreferenciada": [
@@ -65691,6 +65871,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos de la protección de los espacios "
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "gestcuotas": [
@@ -65841,6 +66027,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-25",
       "Artículo 25. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción."
     ]
   ],
   "generalidades": [
@@ -66059,6 +66251,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Generalidades."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-13",
+      "Artículo 13. Generalidades."
     ]
   ],
   "gerona": [
@@ -67855,6 +68053,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-15",
       "Artículo 15. Contratación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-63",
+      "Artículo 63. Atribución al Presidente de funciones ejec"
     ]
   ],
   "geotecnica": [
@@ -68099,6 +68303,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-28",
       "Artículo 28. Clases de Infracciones."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-38",
+      "Artículo 38. Obligaciones de los agentes de la edificac"
     ]
   ],
   "geomecanicas": [
@@ -69521,6 +69731,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-121",
+      "Artículo 121. Espacios Naturales Protegidos."
     ]
   ],
   "germoplasma": [
@@ -70461,6 +70677,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "genotipado": [
@@ -72159,6 +72381,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-9",
+      "Artículo 9. Concepción técnica del edificio."
     ]
   ],
   "gestageno": [

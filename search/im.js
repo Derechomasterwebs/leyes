@@ -31357,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Caracteres de las indemnizaciones, ayudas y"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
     ]
   ],
   "implementar": [
@@ -34079,6 +34085,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-92",
       "Artículo 92. Requisitos de las entidades."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "implemente": [
@@ -35741,6 +35753,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-22",
+      "Artículo 22. Programas de inserción socio-laboral para "
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-33",
+      "Artículo 33. Investigación sobre la violencia de género"
     ]
   ],
   "impidan": [
@@ -45019,6 +45043,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-107",
       "Artículo 107. Jurado de Clasificación de Montes Vecinal"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-122",
+      "Artículo 122. Procedimientos de gestión coordinada."
     ]
   ],
   "impulsado": [
@@ -48005,6 +48035,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-31",
       "Artículo 31. Programas de los Servicios Sociales de bas"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de la ley."
     ]
   ],
   "impugnado": [
@@ -52991,6 +53027,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-38",
       "Artículo 38. Prescripción."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-10",
+      "Artículo 10. Reconocimiento de los consejos reguladores"
     ]
   ],
   "improrrogables": [
@@ -62811,6 +62853,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-230",
+      "Artículo 230. Comunicación al Principado de Asturias."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-36",
+      "Artículo 36. Recursos contra sus actos."
     ]
   ],
   "imponerse": [
@@ -66451,6 +66505,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-108",
       "Artículo 108. Miembros de los órganos de gobierno y adm"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
     ]
   ],
   "impartiendo": [
@@ -70599,6 +70659,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "impuestos": [
@@ -72581,6 +72647,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-7",
+      "Artículo 7. Promoción."
     ]
   ],
   "impugnables": [
@@ -74079,6 +74151,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificaciones estatutarias."
     ]
   ],
   "implicito": [
@@ -75265,6 +75343,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
     ]
   ],
   "implicacion": [
@@ -79655,6 +79739,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-50",
       "Artículo 50. Responsabilidad por daños."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-60",
+      "Artículo 60. Registro Regional de Infractores."
     ]
   ],
   "imposible": [
@@ -84129,6 +84219,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-39",
       "Artículo 39. Infracciones de los obligados a prestar co"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "imputadas": [
@@ -88957,6 +89053,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-26",
       "Artículo 26. Gratuidad de la mediación familiar."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de coordinación interadminis"
     ]
   ],
   "impugnadas": [
@@ -89445,6 +89547,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-48",
       "Artículo 48. Recursos jurisdiccionales."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title4",
+      "art-35",
+      "Artículo 35. Recursos."
     ]
   ],
   "impugnaran": [
@@ -91045,6 +91153,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-89",
       "Artículo 89. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "imposibilitada": [
@@ -94649,6 +94763,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title13",
       "art-87",
       "Artículo 87. Plan de prevención de riesgos laborales, e"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-6",
+      "Artículo 6. Actividades y agentes de la edificación."
     ]
   ],
   "imponen": [
@@ -95491,6 +95611,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "impresa": [
@@ -108035,6 +108161,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
     ]
   ],
   "implicitas": [
@@ -108253,6 +108385,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-132",
+      "Artículo 132. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-12",
+      "Artículo 12. Caducidad y revocación de la autorización."
     ]
   ],
   "imprevistas": [
@@ -108603,6 +108747,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-127",
+      "Artículo 127. Cooperación."
     ]
   ],
   "imposibilitan": [
@@ -108665,6 +108815,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-123",
+      "Artículo 123. Clases de usos en suelo no urbanizable."
     ]
   ],
   "imperio": [
@@ -110223,6 +110379,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-63",
       "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciación de oficio."
     ]
   ],
   "imputa": [
@@ -114137,6 +114299,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-103",
       "Artículo 103. Características."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-94",
+      "Artículo 94. Régimen."
     ]
   ],
   "imputan": [
@@ -116629,6 +116803,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-20",
+      "Artículo 20. La recepción de la obra."
     ]
   ],
   "impulsados": [
@@ -117727,6 +117907,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de explotación cal"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "imparciales": [
@@ -117873,6 +118065,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
     ]
   ],
   "impulsadas": [
@@ -118361,6 +118559,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipología de vivienda protegida."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguimiento y evaluación."
     ]
   ],
   "imdg": [
@@ -118721,6 +118931,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-16",
       "Artículo 16. Las Administraciones públicas, la responsa"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciativa de los vecinos."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
     ]
   ],
   "imperantes": [
@@ -122717,6 +122939,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-20",
+      "Artículo 20. Ayudas en el ámbito laboral."
     ]
   ],
   "imprevistos": [
@@ -123355,6 +123583,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-18",
       "Artículo 18. Proyectos de actuación paisajística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-233",
+      "Artículo 233. Órdenes de ejecución."
     ]
   ],
   "improcedentemente": [
@@ -124053,6 +124287,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-10",
       "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "impedirla": [
@@ -124187,6 +124427,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-65",
       "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-33",
+      "Artículo 33. Investigación sobre la violencia de género"
     ]
   ],
   "imposibilitaren": [
@@ -124839,6 +125085,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Reglamento de participación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title16",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "impusieren": [
@@ -125813,6 +126065,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-43",
       "Artículo 43. Inmovilización o retirada de productos o s"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "imi": [
@@ -126723,6 +126981,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-54",
       "Artículo 54. La inspección."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "implementaran": [
@@ -128655,6 +128919,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "impulsores": [
@@ -129739,6 +130009,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "impagado": [
@@ -130419,6 +130701,78 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-63",
       "Artículo 63. Funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Régimen de participación de las Cajas "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-21",
+      "Artículo 21. Órganos de gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-27",
+      "Artículo 27. Número de Consejeros Generales y sectores "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-28",
+      "Artículo 28. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-35",
+      "Artículo 35. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-36",
+      "Artículo 36. Vacantes."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-67",
+      "Artículo 67. Funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "impositor": [
@@ -130439,6 +130793,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-45",
       "Artículo 45. Consejeros Generales representantes de imp"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para acceder al cargo."
     ]
   ],
   "impacten": [
@@ -130797,6 +131157,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "importo": [
@@ -131125,6 +131491,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "impositiva": [
@@ -133025,6 +133403,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "importcion": [
@@ -134057,6 +134441,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "imposibilitara": [
@@ -134139,6 +134529,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-16",
+      "Artículo 16. Red Valenciana de Igualdad."
     ]
   ],
   "imposibilitados": [
@@ -135155,6 +135551,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-36",
+      "Artículo 36. Normas comunes."
     ]
   ],
   "implicandose": [
@@ -135599,6 +136001,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
     ]
   ],
   "impermeabilizados": [
@@ -136849,6 +137257,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-158",
       "Artículo 158. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "impermeabilidad": [
@@ -136989,6 +137403,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-88",
+      "Artículo 88. Interrupción del plazo de prescripción."
     ]
   ],
   "imprevisibilidad": [
@@ -138545,6 +138965,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title12",
       "art-46",
       "Artículo 46. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-82",
+      "Artículo 82. Autores."
     ]
   ],
   "improbabilidad": [
@@ -139477,6 +139903,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-85",
       "Artículo 85. Protocolos para una intervención coordinad"
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "imagotipo": [
@@ -139547,6 +139979,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-36",
       "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
     ]
   ],
   "implicarlas": [
@@ -140409,6 +140847,28 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-147",
       "Artículo 147. Multas coercitivas."
+    ]
+  ],
+  "imbricando": [
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
+    ]
+  ],
+  "imbricados": [
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivo general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-61",
+      "Artículo 61. Determinaciones de carácter específico en "
     ]
   ]
 };

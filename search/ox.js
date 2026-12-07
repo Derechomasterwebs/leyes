@@ -537,6 +537,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-16",
       "Artículo 16. Tipo impositivo y cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-23",
+      "Artículo 23. Hecho imponible."
     ]
   ],
   "oxido": [

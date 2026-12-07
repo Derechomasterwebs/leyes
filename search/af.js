@@ -16925,6 +16925,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-66",
       "Artículo 66. Entidades representativas del sector pesqu"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-10",
+      "Artículo 10. Socios."
     ]
   ],
   "afirmativo": [
@@ -17793,6 +17799,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-100",
       "Artículo 100. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-56",
+      "Artículo 56. Afectación de las sanciones."
     ]
   ],
   "afiliados": [
@@ -18949,6 +18961,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la protección e información y obl"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de los consumidores."
     ]
   ],
   "afronta": [
@@ -21509,6 +21533,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito educativo."
     ]
   ],
   "afloren": [
@@ -21981,6 +22017,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-69",
       "Artículo 69. Afectación. Concepto y clases."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-16",
+      "Artículo 16. Estudio de viabilidad."
     ]
   ],
   "afectarlo": [
@@ -28825,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-126",
       "Artículo 126. Procedimiento, prescripción y ejecución."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "afirmadas": [
@@ -29157,6 +29205,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-47",
       "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-41",
+      "Artículo 41. Plan de obras."
     ]
   ],
   "afirmativas": [
@@ -30479,6 +30533,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-68",
       "Artículo 68. Funciones de vigilancia y prevención."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "afianzar": [
@@ -32363,6 +32423,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-99",
+      "Artículo 99. Comisión Interadministrativa de Cooperació"
     ]
   ],
   "africa": [
@@ -32677,6 +32743,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "aflore": [
@@ -34307,6 +34379,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-20",
       "Artículo 20. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-62",
+      "Artículo 62. Reversión de terrenos e instalaciones."
     ]
   ],
   "afiliaran": [
@@ -34545,6 +34623,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-4",
       "Artículo 4. Ayuda en el pago de la factura del consumo "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones urbanísticas concertadas."
     ]
   ],
   "afectarlas": [
@@ -35339,6 +35423,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-30",
       "Artículo 30. De la contribución del Gobierno."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mutualismo no integrado en la S"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos."
     ]
   ],
   "afeitado": [
@@ -35655,6 +35751,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "afronten": [
@@ -35795,6 +35897,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-58",
+      "Artículo 58. Actuación de la Administración frente al r"
     ]
   ],
   "afec": [
@@ -36137,6 +36245,14 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. El patrimonio."
+    ]
+  ],
+  "afrontadas": [
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-8",
+      "Artículo 8. Administración urbanística actuante."
     ]
   ]
 };

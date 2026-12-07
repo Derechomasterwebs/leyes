@@ -835,6 +835,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "izar": [

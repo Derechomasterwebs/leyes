@@ -14477,6 +14477,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-48",
       "Artículo 48. Menores emancipados y habilitados de edad."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-42",
+      "Artículo 42. Inspecciones de las Administraciones Públi"
     ]
   ],
   "ofertadas": [
@@ -16649,6 +16655,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-56",
       "Artículo 56. Requisitos de los comerciantes dedicados a"
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "ofrecido": [
@@ -20711,6 +20729,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-164",
+      "Artículo 164. Procedimiento de aprobación de los Proyec"
     ]
   ],
   "ofrecera": [
@@ -25251,6 +25275,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-11",
       "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
     ]
   ],
   "ofendida": [
@@ -27261,6 +27291,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-30",
       "Artículo 30. Cuerpos de Administración General y Especi"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-29",
+      "Artículo 29. Artesanos alimentarios."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-31",
+      "Artículo 31. Empresas artesanales."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "ofimaticos": [
@@ -28119,6 +28167,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "ofreciese": [
@@ -29013,6 +29067,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
     ]
   ],
   "ofrecerla": [
@@ -30521,6 +30581,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-132",
       "Artículo 132. Principios generales."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la explotación."
     ]
   ],
   "ofreceria": [
@@ -31259,6 +31325,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ofimatica": [
@@ -31551,6 +31623,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen disciplinario colegial."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-21",
+      "Artículo 21. Competencia, tipificación de infracciones "
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "oftalmologo": [
@@ -31913,6 +31997,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-47",
       "Artículo 47. Progresión entre categorías profesionales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-87",
+      "Artículo 87. Prescripción de las infracciones y caducid"
     ]
   ],
   "oficioso": [

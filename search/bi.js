@@ -10553,6 +10553,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-26",
       "Artículo 26. De las funciones del Consejo Asesor del Li"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Catalán de la Movili"
     ]
   ],
   "biblioteca": [
@@ -22837,6 +22843,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-117",
       "Artículo 117. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos de no sujeción."
     ]
   ],
   "bituminosas": [
@@ -22937,6 +22949,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos de no sujeción."
     ]
   ],
   "bisexuales": [
@@ -27727,6 +27745,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-7",
+      "Artículo 7. Los planes directores de movilidad (PDM)."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-12",
+      "Artículo 12. Los planes de servicios."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-18",
+      "Artículo 18. Estudio de evaluación de la movilidad gene"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Catalán de la Movili"
     ]
   ],
   "bianualmente": [
@@ -29801,6 +29855,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-20",
+      "Artículo 20. Las autoridades territoriales de la movili"
     ]
   ],
   "biosfera": [
@@ -31981,6 +32047,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-65-bis",
       "Artículo 65 bis. Autorización para actividad de reparqu"
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "bioensayo": [
@@ -32473,6 +32545,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-33",
       "Artículo 33. Pagas extraordinarias."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-130",
+      "Artículo 130. Liquidación de derechos económicos por dí"
     ]
   ],
   "bidireccionalidad": [
@@ -35033,6 +35111,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "birf": [
@@ -38011,6 +38095,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "bioalcohol": [

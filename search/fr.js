@@ -475,6 +475,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "frecuencias": [
@@ -3453,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "frondosas": [
@@ -4983,6 +5001,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-58",
       "Artículo 58. Primera venta de productos de la pesca."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "frontera": [
@@ -8939,6 +8963,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "francas": [
@@ -9911,6 +9947,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-31",
+      "Artículo 31. Derechos de las organizaciones o asociacio"
     ]
   ],
   "fraudes": [
@@ -10261,6 +10303,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Control por las Entidades Externas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-61",
+      "Artículo 61. Actuación de los órganos de defensa del co"
     ]
   ],
   "frecuencia": [
@@ -12195,6 +12243,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-185",
       "Artículo 185. Fraccionamiento de pagos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-46",
+      "Artículo 46. Financiación."
     ]
   ],
   "frecuentes": [
@@ -12695,6 +12755,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-82",
       "Artículo 82. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-63",
+      "Artículo 63. Determinaciones relativas al uso comercial"
     ]
   ],
   "francesa": [
@@ -19519,6 +19585,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Buena fe."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "fronterizas": [
@@ -22577,6 +22649,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-48",
       "Artículo 48. Categorías jurídicas de protección."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-37",
+      "Artículo 37. Pagos fraccionados a cuenta."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-54",
+      "Artículo 54. Pagos fraccionados a cuenta."
     ]
   ],
   "franjas": [
@@ -23401,6 +23485,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Deber de fomento."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-122",
+      "Artículo 122. Categorías de suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-21",
+      "Artículo 21. Cruce de vías pecuarias por infraestructur"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-34",
+      "Artículo 34. Vías de servicio sobre vías pecuarias en l"
     ]
   ],
   "frustrar": [
@@ -26921,6 +27035,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad del impuesto."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "frutales": [
@@ -27121,6 +27241,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "fructificaciones": [
@@ -30623,6 +30749,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-146",
       "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-220",
+      "Artículo 220. Delimitación de áreas sujetas a los derec"
     ]
   ],
   "frasco": [
@@ -32937,6 +33069,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-87",
       "Artículo 87. Zonas naturales de esparcimiento."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-54",
+      "Artículo 54. Especialidad de las zonas singulares."
     ]
   ],
   "fragmentarios": [
@@ -33157,6 +33295,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-169",
       "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "friccion": [
@@ -36069,6 +36213,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-8",
       "Artículo 8. Forma de realización de las actuaciones ins"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-47",
+      "Artículo 47. Facultades de la inspección y acceso a est"
     ]
   ],
   "fracasadas": [
@@ -36253,6 +36403,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-28",
+      "Artículo 28. De los vedados de pesca."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "freza": [

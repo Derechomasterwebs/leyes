@@ -11973,6 +11973,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-36",
       "Artículo 36. Extensión y efectos de las concesiones adm"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "sindical": [
@@ -17343,6 +17349,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-119",
+      "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-140",
+      "Artículo 140. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-190",
+      "Artículo 190. Reparcelación urbanística. Concepto y fun"
     ]
   ],
   "significar": [
@@ -18115,6 +18139,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Fines y contenido de los mapas."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
     ]
   ],
   "signos": [
@@ -23909,6 +23939,60 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-5",
       "Artículo 5. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-13",
+      "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-14",
+      "Artículo 14. Órganos de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-15",
+      "Artículo 15. Organización y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-18",
+      "Artículo 18. Incompatibilidades de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen de la condición de síndico."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de síndico."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-23",
+      "Artículo 23. Designación y mandato del síndico mayor."
     ]
   ],
   "silvestre": [
@@ -35359,6 +35443,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "similar": [
@@ -37941,6 +38031,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-26",
+      "Artículo 26. Derechos."
     ]
   ],
   "sigilo": [
@@ -42525,6 +42621,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-101",
       "Artículo 101. Facultades de los órganos de representaci"
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-3",
+      "Artículo 3. Mutualidades de previsión social."
     ]
   ],
   "significativas": [
@@ -48847,6 +48955,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas del Plan de Ordenación del Litoral."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-122",
+      "Artículo 122. Categorías de suelo no urbanizable."
     ]
   ],
   "situa": [
@@ -49263,6 +49377,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-240",
+      "Artículo 240. Legalización de obras sin licencia."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
     ]
   ],
   "singularidad": [
@@ -54395,6 +54527,54 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas de radio y televisión."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de iniciación."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-9",
+      "Artículo 9. Información pública y audiencia."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido del expediente administrativo."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-13",
+      "Artículo 13. Información de existencia de símbolos idén"
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-14",
+      "Artículo 14. Resolución."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-17",
+      "Artículo 17. Inscripción y publicación de símbolos."
     ]
   ],
   "simple": [
@@ -59843,6 +60023,90 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-100",
       "Artículo 100. Régimen jurídico de los liquidadores."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes o memorias de fiscalización."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-14",
+      "Artículo 14. Órganos de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-15",
+      "Artículo 15. Organización y funcionamiento del Consejo."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-17",
+      "Artículo 17. Elección de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-18",
+      "Artículo 18. Incompatibilidades de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-19",
+      "Artículo 19. Abstención y recusación de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-20",
+      "Artículo 20. Régimen de la condición de síndico."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de síndico."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-23",
+      "Artículo 23. Designación y mandato del síndico mayor."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-24",
+      "Artículo 24. Atribuciones del síndico mayor."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen del secretario general."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title5",
+      "art-37",
+      "Artículo 37. Relaciones con el Parlamento de las Illes "
     ]
   ],
   "silvicultura": [
@@ -60415,6 +60679,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades del Parque."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
     ]
   ],
   "siquiera": [
@@ -60933,6 +61209,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-74",
       "Artículo 74. Deber de secreto."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-94",
+      "Artículo 94. Órganos competentes en la Junta de Andaluc"
     ]
   ],
   "simplificados": [
@@ -65205,6 +65487,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-50",
       "Artículo 50. Funciones del servicio de farmacia de cent"
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "significativamente": [
@@ -72579,6 +72867,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "siembra": [
@@ -77089,6 +77383,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "singularizados": [
@@ -79185,6 +79491,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Definición."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-200",
+      "Artículo 200. Obtención de terrenos destinados a dotaci"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "simplificada": [
@@ -81613,6 +81931,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Fundaciones extranjeras."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-131",
+      "Artículo 131. Financiación y ejecución del Programa."
     ]
   ],
   "significa": [
@@ -84545,6 +84869,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "sitges": [
@@ -85427,6 +85757,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Representantes."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
     ]
   ],
   "siguio": [
@@ -85895,6 +86231,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-37-bis",
       "Artículo 37 bis. Elaboración, aprobación, publicación, "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-87",
+      "Artículo 87. Modificación y supresión de las Entidades "
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title3",
+      "art-19",
+      "Artículo 19. Ejecución forzosa."
     ]
   ],
   "siguiere": [
@@ -88909,6 +89263,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-173",
       "Artículo 173. Situación de los fondos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-167",
+      "Artículo 167. Relaciones entre el urbanizador y los pro"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "sincrona": [
@@ -89995,6 +90361,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-26",
       "Artículo 26. El Plan de Estadística de La Rioja. Defini"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-29",
+      "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-19",
+      "Artículo 19. Plan de Estadística de Extremadura."
     ]
   ],
   "sistematicas": [
@@ -91839,6 +92217,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Cebos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "siguieran": [
@@ -92047,6 +92431,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-9",
+      "Artículo 9. Daños en las sedes de los partidos político"
     ]
   ],
   "simientes": [
@@ -92955,6 +93345,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "sinoptico": [
@@ -93647,6 +94049,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-11",
+      "Artículo 11. Vehículos."
     ]
   ],
   "sialp": [
@@ -94629,6 +95037,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-49",
+      "Artículo 49. Concesiones de dominio público portuario p"
     ]
   ],
   "sidra": [
@@ -96483,6 +96897,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-19",
       "Artículo 19. Funciones de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-12",
+      "Artículo 12. Objetivos."
     ]
   ],
   "sit": [
@@ -97033,6 +97453,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
     ]
   ],
   "sitas": [
@@ -99259,6 +99685,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
     ]
   ],
   "sinergistas": [
@@ -99487,6 +99919,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "situarlo": [
@@ -100721,6 +101159,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-101",
       "Artículo 101. Balance final."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-5",
+      "Artículo 5. Ideario educativo y valores constitucionale"
     ]
   ],
   "silenciadores": [
@@ -101565,6 +102009,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-43",
       "Artículo 43. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "simulando": [
@@ -102349,6 +102799,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-4",
+      "Artículo 4. Calidad agroalimentaria."
     ]
   ],
   "sinac": [
@@ -102969,6 +103425,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-44",
+      "Artículo 44. Ámbito de aplicación."
     ]
   ],
   "sistematiza": [

@@ -14187,6 +14187,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "normalidad": [
@@ -39161,6 +39167,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-28",
       "Artículo 28. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-64",
+      "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
     ]
   ],
   "nominativas": [
@@ -46765,6 +46783,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-38",
       "Artículo 38. Daños en las especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-13",
+      "Artículo 13. Incorporación y fusión."
     ]
   ],
   "notificarlo": [
@@ -47457,6 +47487,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Deberes."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-73",
+      "Artículo 73. Modificación de los Estatutos."
     ]
   ],
   "normalizados": [
@@ -49359,6 +49395,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-18",
       "Artículo 18. Deslinde."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
     ]
   ],
   "notoriamente": [
@@ -50141,6 +50183,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-57",
       "Artículo 57. Derechos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-39",
+      "Artículo 39. Causas de cese."
     ]
   ],
   "notifican": [
@@ -52829,6 +52883,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "noches": [
@@ -55517,6 +55577,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-3",
+      "Artículo 74 nonies. Aportaciones económicas de los muni"
     ]
   ],
   "novovicies": [
@@ -57551,6 +57629,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-38",
       "Artículo 38. Vacantes."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "nombradas": [
@@ -59381,6 +59465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16",
       "Artículo 16. Personal eventual."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
     ]
   ],
   "nombrada": [
@@ -60829,6 +60919,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-87",
+      "Artículo 87. Modificación y supresión de las Entidades "
     ]
   ],
   "normalizadoras": [
@@ -63533,6 +63629,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-60",
       "Artículo 60. Afectación de bienes y derechos patrimonia"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento."
     ]
   ],
   "nocivos": [
@@ -64953,6 +65055,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-104",
       "Artículo 104."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-80",
+      "Artículo 80. Procedimiento aplicable a los instrumentos"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-87",
+      "Artículo 87. Aprobación definitiva de los Planes Genera"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-151",
+      "Artículo 151. Procedimiento para la delimitación de pol"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-208",
+      "Artículo 208. Actuación a través de un agente edificado"
     ]
   ],
   "notificante": [
@@ -68283,6 +68415,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Aceptación del cargo de patrono."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-38",
+      "Artículo 38. Funcionamiento."
     ]
   ],
   "notificase": [
@@ -68387,6 +68525,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-55",
       "Artículo 55. Contenido del acuerdo de incorporación a l"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-59",
+      "Artículo 59. Procedimiento aplicable y caducidad."
     ]
   ],
   "notar": [
@@ -69299,6 +69443,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-70",
       "Artículo 70. Obligación de tratamientos fitosanitarios."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "nociva": [
@@ -70023,6 +70173,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "novedad": [
@@ -71311,6 +71467,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "novatorios": [
@@ -71533,6 +71695,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-23",
+      "Artículo 23. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-27",
+      "Artículo 27. Base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones formales."
     ]
   ],
   "noroeste": [
@@ -71843,6 +72023,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. El Instituto de Estadística de La Rioja."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-6",
+      "Artículo 6. De la homogeneidad."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title3",
+      "art-25",
+      "Artículo 25. Competencias."
     ]
   ],
   "nodo": [
@@ -72597,6 +72789,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-150",
       "Artículo 150. Denuncia."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "normalicen": [
@@ -75979,6 +76177,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "novallas": [

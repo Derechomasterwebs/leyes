@@ -751,6 +751,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "fondeados": [
@@ -873,6 +885,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-61",
       "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "forma": [
@@ -47053,6 +47071,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones de las unidades estadísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-244",
+      "Artículo 244. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "formadas": [
@@ -51835,6 +51865,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-74",
       "Artículo 74. Proyecto de Custodia del Territorio."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-56",
+      "Artículo 56. Objetivos generales del planeamiento urban"
     ]
   ],
   "formalizados": [
@@ -64581,6 +64617,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "folios": [
@@ -66103,6 +66151,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
     ]
   ],
   "formaba": [
@@ -70916,6 +70970,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2007-16611",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
@@ -76969,6 +77029,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Tutorías vinculadas al contrato."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-22",
+      "Artículo 22. Integración socio-laboral."
     ]
   ],
   "fomar": [
@@ -77311,6 +77377,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-56",
       "Artículo 56. Comisión de la Obra Benéfico-Social."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-15",
+      "Artículo 15. Las Comisiones Territoriales de Seguridad "
     ]
   ],
   "forzosas": [
@@ -78095,6 +78167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-16",
       "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "fotovoltaico": [
@@ -78671,6 +78749,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 14/2003."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "formaliza": [
@@ -79691,6 +79775,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-38",
       "Artículo 38. Condiciones esenciales de las concesiones,"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
     ]
   ],
   "forjado": [
@@ -80413,6 +80503,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "foso": [
@@ -82159,6 +82261,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-22",
       "Artículo 22. Reducción del uso de combustibles fósiles."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "formador": [
@@ -83413,6 +83521,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Calidad ambiental, atmosférica, acústica y"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-56",
+      "Artículo 56. Objetivos generales del planeamiento urban"
     ]
   ],
   "foco": [
@@ -84353,6 +84467,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "forzosamente": [
@@ -88389,6 +88509,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "fosos": [
@@ -88499,6 +88625,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "formuladores": [
@@ -88976,6 +89108,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
     ],
     [
       "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -90799,6 +90937,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-7",
+      "Artículo 7. Situaciones de preferencia."
     ]
   ],
   "forppa": [
@@ -93489,6 +93633,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title11",
       "art-110",
       "Artículo 110. Asiento de gallegos y gallegas en el exte"
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
     ]
   ],
   "foraneo": [

@@ -9939,6 +9939,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones y servicios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-200",
+      "Artículo 200. Obtención de terrenos destinados a dotaci"
     ]
   ],
   "ubicara": [

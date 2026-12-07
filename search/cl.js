@@ -853,6 +853,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-45",
       "Artículo 45. Criterios generales de desarrollo urbaníst"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "clasificacion": [
@@ -3169,6 +3187,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-76",
       "Artículo 76. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-29",
+      "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
     ]
   ],
   "clausulas": [
@@ -20331,6 +20361,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección especial de los datos perso­nal"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "clave": [
@@ -25413,6 +25455,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-227",
       "Artículo 227. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-10",
+      "Artículo 10. De la clasificación."
     ]
   ],
   "claros": [
@@ -35597,6 +35645,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-28",
       "Artículo 28. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-116",
+      "Artículo 116. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-135",
+      "Artículo 135. Determinaciones sobre los usos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-17",
+      "Artículo 17. De los cotos privados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-18",
+      "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-32",
+      "Artículo 32. De los cotos privados de pesca fluvial."
     ]
   ],
   "climaticos": [
@@ -37147,6 +37225,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte de los animales."
     ]
   ],
   "clarificar": [
@@ -38631,6 +38715,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones administrativas de protección "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-59",
+      "Artículo 59. Actuación de los órganos de defensa del co"
     ]
   ],
   "clasicos": [
@@ -38819,6 +38909,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. De los traductores y traductoras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-64",
+      "Artículo 64. Determinaciones relativas al uso industria"
     ]
   ],
   "cl2020m": [
@@ -39153,6 +39249,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "clasificandolas": [
@@ -39203,6 +39305,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title5",
+      "art-37",
+      "Artículo 37. Regulación estatutaria."
     ]
   ],
   "climas": [
@@ -39883,6 +39991,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-22",
       "Artículo 22. Obligación de reserva."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-40",
+      "Artículo 40. Defensor o defensora del mutualista."
     ]
   ],
   "cl2015m": [
@@ -40299,6 +40413,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de suspensión."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "cloracion": [
@@ -41393,6 +41513,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
     ]
   ],
   "cl2012m": [

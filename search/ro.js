@@ -3213,6 +3213,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-40",
+      "Artículo 40. Imagen de la mujer y pluralidad de roles."
     ]
   ],
   "rodeado": [
@@ -6113,6 +6119,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "roca": [
@@ -7359,6 +7377,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-25",
       "Artículo 25. Enclaves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ],
   "rodeada": [
@@ -8083,6 +8107,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-26",
       "Artículo 26. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-43",
+      "Artículo 43. Prohibición de los productos no conformes."
     ]
   ],
   "rodadura": [
@@ -9505,6 +9535,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-38",
       "Artículo 38. Publicidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-71",
+      "Artículo 71. Estudios de Implantación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-113",
+      "Artículo 113. Suelo urbano."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-115",
+      "Artículo 115. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-126",
+      "Artículo 126. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-129",
+      "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
     ]
   ],
   "rotulo": [
@@ -10831,6 +10903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-22",
       "Artículo 22. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "roj": [
@@ -11327,6 +11405,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-156",
       "Artículo 156. Cuota."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rodada": [
@@ -13035,6 +13119,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipificación de infracciones."
     ]
   ],
   "romfea": [
@@ -13857,6 +13953,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-109",
+      "Artículo 109. Adaptación al entorno."
     ]
   ],
   "rocodromos": [
@@ -14679,6 +14781,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-42",
       "Artículo 42. Accesos rodados."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-135",
+      "Artículo 135. Determinaciones sobre los usos."
     ]
   ],
   "rosas": [
@@ -15029,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Aguas libres para la pesca."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "roscas": [
@@ -15619,6 +15733,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-9",
       "Artículo 9. Rogación del titular."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores de la mediación fam"
     ]
   ],
   "romano": [
@@ -16579,6 +16699,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ]
+  ],
+  "rotuliano": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

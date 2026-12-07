@@ -548,5 +548,13 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "art-119",
       "Artículo 119. Hecho imponible."
     ]
+  ],
+  "snap": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ]
   ]
 };

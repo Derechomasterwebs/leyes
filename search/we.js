@@ -1193,6 +1193,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title7",
       "art-27",
       "Artículo 27. Registros."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "webinar": [

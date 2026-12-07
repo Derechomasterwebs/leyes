@@ -15279,6 +15279,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-81",
       "Artículo 81. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-6",
+      "Artículo 6. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de iniciación."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-9",
+      "Artículo 9. Información pública y audiencia."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-10",
+      "Artículo 10. Contenido del expediente administrativo."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-11",
+      "Artículo 11. Fallo del concurso de ideas."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-16",
+      "Artículo 16. Rehabilitación de símbolos."
     ]
   ],
   "identificarse": [
@@ -25409,6 +25451,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivo y ámbitos."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
     ]
   ],
   "identidades": [
@@ -26457,6 +26505,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-17",
       "Artículo 17. Excepciones al secreto estadístico."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-15",
+      "Artículo 15. De las excepciones al secreto estadístico."
     ]
   ],
   "identificador": [
@@ -33861,6 +33915,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-47",
       "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "ideacion": [
@@ -34243,6 +34303,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-48",
       "Artículo 48. Ayudas escolares."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-9",
+      "Artículo 9. Órgano competente."
     ]
   ],
   "idem": [
@@ -35517,6 +35589,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-25",
       "Artículo 25. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-5",
+      "Artículo 5. Ideario educativo y valores constitucionale"
     ]
   ],
   "identificabilidad": [

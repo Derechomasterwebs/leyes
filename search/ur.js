@@ -12713,6 +12713,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Espacios libres y dotaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-113",
+      "Artículo 113. Suelo urbano."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de vivienda protegida."
     ]
   ],
   "url": [
@@ -16595,6 +16613,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-8",
+      "Artículo 8. Administración urbanística actuante."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-quater",
+      "Artículo 91 quáter. Garantías de la ejecución del plane"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipología de vivienda protegida."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "urbanizables": [
@@ -17323,6 +17365,48 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-46",
       "Artículo 46. Usos autorizables en el área de ordenación"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-8",
+      "Artículo 8. Administración urbanística actuante."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-10",
+      "Artículo 10. Delegación de competencias urbanísticas en"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-74-ter",
+      "Artículo 74 ter. Suelos de procedencia."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-131",
+      "Artículo 131. Autorización previa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-229",
+      "Artículo 229. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
     ]
   ],
   "urbanisticamente": [
@@ -17717,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-7",
       "Artículo 7. Planeamiento urbanístico y prevención de ri"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "urbanizada": [
@@ -18273,6 +18363,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-112",
       "Artículo 112. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-156",
+      "Artículo 156. Polígonos o unidades de actuación con apr"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title19",
+      "art-72",
+      "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "urbanizador": [
@@ -19395,6 +19509,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de carreteras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-172",
+      "Artículo 172. Proyecto de Actuación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-173",
+      "Artículo 173. Incorporaciones y expropiaciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title19",
+      "art-72",
+      "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
     ]
   ],
   "urgentemente": [
@@ -20299,6 +20431,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-161",
+      "Artículo 161. Actuación en caso de vencimiento del plaz"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-202",
+      "Artículo 202. Obtención de los terrenos mediante exprop"
     ]
   ],
   "urgel": [
@@ -20701,6 +20845,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-61",
       "Artículo 61. Movilidad sostenible en los centros de tra"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-210",
+      "Artículo 210. Clases de convenios."
     ]
   ],
   "urinarios": [
@@ -20945,6 +21095,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "urretxu": [

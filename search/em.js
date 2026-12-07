@@ -29055,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-16",
       "Artículo 16. Programa de análisis de la demanda y grado"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-55",
+      "Artículo 55. Realización de estudios y publicidad de su"
     ]
   ],
   "embutida": [
@@ -29665,6 +29671,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Composición y funciones de la Comisión de "
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "empleen": [
@@ -32053,6 +32071,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Bonificaciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-33",
+      "Artículo 33. Deducciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-50",
+      "Artículo 50. Deducciones."
     ]
   ],
   "emitidas": [
@@ -35849,6 +35885,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-83",
       "Artículo 83. Principios de funcionamiento de la Agencia"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "empleara": [
@@ -42797,6 +42839,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-6",
       "Artículo 6. Solicitudes, procedimiento de concesión y d"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-21",
+      "Artículo 21. La discriminación salarial."
     ]
   ],
   "embarazadas": [
@@ -46951,6 +46999,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "emita": [
@@ -61771,6 +61825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-58",
       "Artículo 58. Objetivo."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "emanaron": [
@@ -63619,6 +63679,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Infraestructuras Ferroviarias de Andalucía"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-122",
+      "Artículo 122. Procedimientos de gestión coordinada."
     ]
   ],
   "emano": [
@@ -63689,6 +63755,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Definición."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición."
     ]
   ],
   "empotrados": [
@@ -64373,6 +64445,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-52",
       "Artículo 52. De la potestad reglamentaria."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de las Directrices Regiona"
     ]
   ],
   "eminentemente": [
@@ -64845,6 +64923,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-11",
       "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title16",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "embarcar": [
@@ -65075,6 +65159,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "embarquen": [
@@ -65197,6 +65287,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "embarcarla": [
@@ -71053,6 +71155,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-83",
+      "Artículo 83. Procedimiento de creación."
     ]
   ],
   "emanar": [
@@ -71091,6 +71199,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-79",
       "Artículo 79. Protección al cliente."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-147",
+      "Artículo 147. Acuerdo de delegación y controles autonóm"
     ]
   ],
   "emanada": [
@@ -72687,6 +72801,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-56",
       "Artículo 56. Guarda jurado de caza."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "emblema": [
@@ -73043,6 +73175,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Uniformidad."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "emprestito": [
@@ -75111,6 +75249,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embalsadas": [
@@ -76777,6 +76921,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embotelladas": [
@@ -77585,6 +77735,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-25",
       "Artículo 25. Oposición a demandas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo Asesor."
     ]
   ],
   "emplazaran": [
@@ -79357,6 +79513,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-71",
+      "Artículo 71. De las licencias administrativas y del exa"
     ]
   ],
   "emplazando": [
@@ -79469,6 +79631,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-21",
       "Artículo 21. Competencias urbanísticas y construcción d"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-18",
+      "Artículo 18. Competencias urbanísticas y construcción d"
     ]
   ],
   "emitieron": [
@@ -81621,6 +81789,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito de actuación de las Administraciones"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-246",
+      "Artículo 246. Actuación del Principado de Asturias en c"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Catalán de la Movili"
     ]
   ],
   "empezaran": [
@@ -83157,6 +83337,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Plazos máximos de espera."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-14",
+      "Artículo 14. Igualdad y mujeres con discapacidad."
     ]
   ],
   "embajador": [
@@ -84461,6 +84647,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-4",
+      "Artículo 4. Capacidad para otorgar la declaración."
     ]
   ],
   "empeorado": [
@@ -86783,6 +86975,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Ampliación de la zona de servicio y delimit"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de ampliación de la zona de s"
     ]
   ],
   "embalados": [
@@ -87385,6 +87583,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-44",
+      "Artículo 44. Responsable solidario."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-49",
+      "Artículo 49. Cuota íntegra."
     ]
   ],
   "emshi": [
@@ -87454,6 +87664,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2004-20890",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11272",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -89591,6 +89807,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-24",
       "Artículo 24. Concepto de establecimiento comercial."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "empleare": [
@@ -91385,6 +91613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Autorización y registro de los proyectos de"
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del proyecto de investigación."
     ]
   ],
   "embrionario": [
@@ -91591,6 +91825,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-83",
       "Artículo 83. Faltas graves."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen disciplinario."
     ]
   ],
   "emission": [
@@ -92881,6 +93121,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "emulsibilidad": [

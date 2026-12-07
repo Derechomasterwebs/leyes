@@ -7253,6 +7253,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-5",
       "Artículo 5. Titulares del derecho a la información asis"
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-9",
+      "Artículo 9. Proclamación de los Senadores designados."
     ]
   ],
   "tareas": [
@@ -12385,6 +12391,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-111",
       "Artículo 111. La Asamblea General de Comuneros."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para la información pública."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-13",
+      "Artículo 13. Deslindes y Delimitaciones."
     ]
   ],
   "tasacion": [
@@ -14973,6 +14991,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-47",
       "Artículo 47. Tráficos atendidos en origen por taxis de "
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-13",
+      "Artículo 13. Acceso a los transportes públicos."
     ]
   ],
   "tabaquica": [
@@ -16281,6 +16311,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-31",
       "Artículo 31. Contratos para la prestación de servicios "
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Acción pública."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-41",
+      "Artículo 41. Rendimientos de las tarifas."
     ]
   ],
   "tardar": [
@@ -20113,6 +20161,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-47",
       "Artículo 47. Recursos propios."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "tasador": [
@@ -20639,6 +20693,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-26",
       "Artículo 26. Documentación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "tanques": [
@@ -23833,6 +23893,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipificación de infracciones."
     ]
   ],
   "tampones": [
@@ -28959,6 +29031,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "tacticos": [
@@ -33155,6 +33233,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-24",
       "Artículo 24. La secretaría general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-8",
+      "Artículo 8. Calificación como actuación protegida."
     ]
   ],
   "tasan": [
@@ -33863,6 +33953,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Régimen de comprobación y servicios de"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. La movilidad como servicio de interés g"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Acción pública."
     ]
   ],
   "tarifarios": [
@@ -35895,6 +35997,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-32",
       "Artículo 32. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "tacitos": [
@@ -37121,6 +37229,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Venta de productos y prestación de servici"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de vivienda protegida."
     ]
   ],
   "tarado": [
@@ -37389,6 +37509,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-10",
       "Artículo 10. Avisador."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "talla": [
@@ -37913,6 +38039,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-36",
+      "Artículo 36. De los cotos de repoblación sostenida."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -40345,6 +40489,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-160",
+      "Artículo 160. Modificación del régimen sancionador de l"
     ]
   ],
   "taludes": [
@@ -41901,6 +42057,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "tablero": [
@@ -42361,6 +42535,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-53",
       "Artículo 53. Taxidermia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-62",
+      "Artículo 62. De la taxidermia y peletería."
     ]
   ],
   "taquigrafia": [
@@ -42923,6 +43103,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso a establecimientos públicos."
     ]
   ],
   "tallada": [
@@ -43475,6 +43661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "tasables": [
@@ -44771,6 +44963,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-53",
       "Artículo 53. Taxidermia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-62",
+      "Artículo 62. De la taxidermia y peletería."
     ]
   ],
   "taculos": [
@@ -45211,6 +45409,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-13",
       "Artículo 13. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "talarse": [

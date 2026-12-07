@@ -3277,6 +3277,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "olfativo": [
@@ -3691,6 +3697,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
     [
       "BOE-A-2007-10026",
       "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
     ]

@@ -3765,6 +3765,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Otorgamiento de las licencias de autotaxi."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-10",
+      "Artículo 10. Del Vicepresidente del Consejo Escolar de "
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-7",
+      "Artículo 7. Situaciones de preferencia."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-57",
+      "Artículo 57. Causas de cese."
     ]
   ],
   "pierdan": [
@@ -6023,6 +6041,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-31",
       "Artículo 31. Subvenciones destinadas a favorecer la aut"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios y centros que integran el sistem"
     ]
   ],
   "pignoraticios": [
@@ -7193,6 +7217,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-37",
       "Artículo 37. Pérdida de la condición de funcionario."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación."
     ]
   ],
   "pignoracion": [
@@ -9025,6 +9055,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-13155",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "pinos": [
@@ -9955,6 +10015,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo tercero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-46",
+      "Artículo 46. Iniciación y elaboración."
     ]
   ],
   "pia": [
@@ -11247,6 +11313,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "piezometros": [
@@ -12411,6 +12483,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-14",
       "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "pivat": [
@@ -15813,6 +15891,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-240",
+      "Artículo 240. Legalización de obras sin licencia."
     ]
   ],
   "pidiera": [
@@ -18741,6 +18825,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-49",
+      "Artículo 49. Cuota íntegra."
     ]
   ],
   "pisshiki": [
@@ -18943,6 +19039,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-18",
       "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-62",
+      "Artículo 62. De la taxidermia y peletería."
     ]
   ],
   "pintado": [
@@ -19411,6 +19513,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-109",
+      "Artículo 109. Adaptación al entorno."
     ]
   ],
   "pidiendo": [
@@ -20191,6 +20299,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-1",
+      "Artículo 1. Del objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-62",
+      "Artículo 62. De la taxidermia y peletería."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "picadas": [
@@ -22883,6 +23009,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-39",
       "Artículo 39. Supervisión administrativa de los aprovech"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "piezometrica": [
@@ -24405,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Pérdida de la condición de miembro."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de síndico."
     ]
   ],
   "piadosas": [
@@ -24487,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-49",
+      "Artículo 49. Naturaleza."
     ]
   ],
   "pignorada": [
@@ -24787,6 +24931,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-99",
       "Artículo 99. Establecimientos de acuicultura fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-96",
+      "Artículo 96. De las sanciones a explotaciones industria"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "pizarra": [
@@ -27147,6 +27303,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "pitillas": [
@@ -27491,6 +27653,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "pintar": [

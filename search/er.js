@@ -5357,6 +5357,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-28",
       "Artículo 28. Ámbito de actuación de las organizaciones "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-32",
+      "Artículo 32. Deberes de las organizaciones o asociacion"
     ]
   ],
   "erronea": [
@@ -5791,6 +5797,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "eruptivos": [
@@ -8137,6 +8149,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-9",
       "Artículo 9. Desarrollo de la estructura orgánica del In"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-16",
+      "Artículo 16. Estudio de viabilidad."
     ]
   ],
   "erratica": [
@@ -8923,6 +8941,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-45",
       "Artículo 45. Contenido de los planes especiales de prot"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-107",
+      "Artículo 107. Construcciones e instalaciones fuera de o"
     ]
   ],
   "erosiones": [
@@ -9739,6 +9763,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "eritrocitario": [
@@ -9801,6 +9831,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-143",
+      "Artículo 143. Límite del deber de conservación y rehabi"
     ]
   ],
   "erigida": [

@@ -22261,6 +22261,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Principio de homogeneidad."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-6",
+      "Artículo 6. De la homogeneidad."
     ]
   ],
   "hoteles": [
@@ -23019,6 +23025,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-36",
       "Artículo 36. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-14",
+      "Artículo 14. Acceso a establecimientos públicos."
     ]
   ],
   "hostales": [
@@ -31661,6 +31673,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-34",
       "Artículo 34. Concertación del servicio a través de emis"
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de colegiación."
     ]
   ],
   "hotelera": [
@@ -37267,6 +37285,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Colaboración con otros organismos o institu"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "honorario": [
@@ -37855,6 +37879,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Prestación de servicios sanitarios a las pe"
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-18",
+      "Artículo 18. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-119",
+      "Artículo 119. Técnicas de coordinación."
     ]
   ],
   "homologuen": [
@@ -39625,6 +39661,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-73",
       "Artículo 73. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno."
     ]
   ],
   "homologo": [
@@ -41233,6 +41275,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "homopolar": [
@@ -41555,6 +41603,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-57",
       "Artículo 57. Derechos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
     ]
   ],
   "honorifico": [
@@ -42223,6 +42277,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Principio de homogeneidad."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-6",
+      "Artículo 6. De la homogeneidad."
     ]
   ],
   "homofobico": [
@@ -44245,6 +44305,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-72",
       "Artículo 72. Transportes de ocio y recreo privados comp"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "homogeneizados": [
@@ -44331,6 +44397,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-24",
       "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
     ]
   ],
   "homogeneizado": [
@@ -46701,6 +46779,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-21",
+      "Artículo 21. Alojamiento provisional."
     ]
   ],
   "hormigonado": [
@@ -46727,6 +46811,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-227",
       "Artículo 227. Autorizaciones para el acondicionamiento,"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
     ]
   ],
   "homogeneizarlos": [
@@ -49661,6 +49751,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "homicidios": [
@@ -50231,6 +50327,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Designación proporcional."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
     ]
   ],
   "honorem": [

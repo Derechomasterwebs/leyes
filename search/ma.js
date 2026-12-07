@@ -19643,6 +19643,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-101",
       "Artículo 101. Facultades de los órganos de representaci"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-24",
+      "Artículo 24. Cédula y certificados urbanísticos."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-90",
+      "Artículo 90. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-28",
+      "Artículo 28. Del director gerente."
     ]
   ],
   "maniobras": [
@@ -26777,6 +26795,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de extinción."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title2",
+      "art-6",
+      "Artículo 6. El presidente del consejo de administración"
     ]
   ],
   "matricula": [
@@ -62037,6 +62061,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-19",
       "Artículo 19. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "mandatarios": [
@@ -73563,6 +73593,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Cotos de sociedades locales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-187",
+      "Artículo 187. Procedimiento de tasación conjunta."
     ]
   ],
   "manifestadas": [
@@ -73961,6 +73997,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. El Registro de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de las Directrices Regiona"
     ]
   ],
   "magistrados": [
@@ -76207,6 +76249,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Ejercicio de la mediación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "manifestado": [
@@ -78601,6 +78649,84 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title4",
+      "art-11",
+      "Artículo 11. Detección de las situaciones de violencia "
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas de urgencia."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-22",
+      "Artículo 22. Programas de inserción socio-laboral para "
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-33",
+      "Artículo 33. Investigación sobre la violencia de género"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-35",
+      "Artículo 35. Seguimiento e información sobre las actuac"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-36",
+      "Artículo 36. Personación de la Administración autonómic"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-37",
+      "Artículo 37. Protocolos de coordinación en los casos de"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-38",
+      "Artículo 38. Prestaciones para vivienda."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-39",
+      "Artículo 39. Protección a las víctimas de malos tratos."
     ]
   ],
   "madres": [
@@ -83299,6 +83425,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-47",
       "Artículo 47. Cesación y modificación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-159",
+      "Artículo 159. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-165",
+      "Artículo 165. Modificación de la Ley 12/1999, de 15 de "
     ]
   ],
   "mantenidos": [
@@ -90883,6 +91021,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-33",
       "Artículo 33. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-14",
+      "Artículo 14. Amojonamiento."
     ]
   ],
   "materializarse": [
@@ -91371,6 +91515,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-50",
       "Artículo 50. Rescate."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-204",
+      "Artículo 204. Deber de edificar los solares."
     ]
   ],
   "marcan": [
@@ -94209,6 +94365,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-50",
       "Artículo 50. Funciones del consejo."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-56",
+      "Artículo 56. Fines."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-61",
+      "Artículo 61. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-62",
+      "Artículo 62. Aportaciones de los Municipios."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-71",
+      "Artículo 71. Designación de representantes."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-72",
+      "Artículo 72. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-73",
+      "Artículo 73. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-2",
+      "Artículo 74 sexties. Órganos de gobierno de las mancomu"
     ]
   ],
   "manifestados": [
@@ -94559,6 +94757,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-30",
       "Artículo 30. Defensa de las infraestructuras ferroviari"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-191",
+      "Artículo 191. Procedimiento para la reparcelación."
     ]
   ],
   "mandamientos": [
@@ -103893,6 +104097,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-124",
       "Artículo 124. Reducción del precio público de determina"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-35",
+      "Artículo 35. Seguimiento e información sobre las actuac"
     ]
   ],
   "maria": [
@@ -106495,6 +106705,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "materializar": [
@@ -107771,6 +107987,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-29",
       "Artículo 29. Enajenación y gravamen."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-123",
+      "Artículo 123. Clases de usos en suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-14",
+      "Artículo 14. Amojonamiento."
     ]
   ],
   "magistrado": [
@@ -111029,6 +111257,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-64",
       "Artículo 64. Ámbito territorial de las mancomunidades."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-57",
+      "Artículo 57. Ámbito territorial."
     ]
   ],
   "mancomunidad": [
@@ -112023,6 +112257,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-112",
       "Artículo 112. La Junta Rectora."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-66",
+      "Artículo 66. Asamblea de Concejales."
     ]
   ],
   "manuscrita": [
@@ -113585,6 +113825,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-6",
+      "Artículo 6. Actividades y agentes de la edificación."
     ]
   ],
   "mayoritarios": [
@@ -113841,6 +114087,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-67",
       "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación."
     ]
   ],
   "masas": [
@@ -116469,6 +116721,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "mantenerlo": [
@@ -117029,6 +117287,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "mayoracion": [
@@ -120415,6 +120679,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Contenido y límites."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-3",
+      "Artículo 3. Mutualidades de previsión social."
     ]
   ],
   "materializaciones": [
@@ -120723,6 +120993,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Protección de la denominación de las figura"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
     ]
   ],
   "mantuviera": [
@@ -120941,6 +121217,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-32",
+      "Artículo 32. Grupos políticos."
     ]
   ],
   "mariscadores": [
@@ -123459,6 +123741,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "maquinarias": [
@@ -123611,6 +123899,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-42",
+      "Artículo 42. Inspecciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
     ]
   ],
   "matriculadas": [
@@ -128517,6 +128817,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "maestros": [
@@ -129017,6 +129323,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-30",
+      "Artículo 30. Maestros artesanos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "mamparas": [
@@ -130695,6 +131013,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-41",
+      "Artículo 41. Registros de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "manipular": [
@@ -131489,6 +131819,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "marquista": [
@@ -133669,6 +134023,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-33",
       "Artículo 33. Actividades económicas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-139",
+      "Artículo 139. Destinatarios."
     ]
   ],
   "mantenerlas": [
@@ -134753,6 +135113,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Modalidades deportivas y tradicionales de "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "macro": [
@@ -134991,6 +135357,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Información sobre los precios y medios de "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "maltrato": [
@@ -136839,6 +137217,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-29",
       "Artículo 29. Requisitos de los participantes."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-24",
+      "Artículo 24. Deber de mantenimiento y rehabilitación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-142",
+      "Artículo 142. Deberes legales de uso, conservación y re"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "manuscritos": [
@@ -138343,6 +138745,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-88-bis",
       "Artículo 88 bis. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-8",
+      "Artículo 8. Revocación de la declaración."
     ]
   ],
   "matroneria": [
@@ -139975,6 +140383,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-9",
       "Artículo 9. Caducidad de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de Desarrollo Sostenible."
     ]
   ],
   "masivos": [
@@ -140289,6 +140703,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "macroeconomicos": [
@@ -142485,6 +142911,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "marruecos": [
@@ -143537,6 +143969,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinculación de licencias y autorizaciones."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-10",
+      "Artículo 10. Socios."
     ]
   ],
   "marea": [
@@ -144033,6 +144471,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Espacios libres y dotaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-113",
+      "Artículo 113. Suelo urbano."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-115",
+      "Artículo 115. Suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
     ]
   ],
   "malletas": [
@@ -144241,6 +144709,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "maerl": [
@@ -144565,6 +145045,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "manto": [
@@ -145745,6 +146231,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-69",
       "Artículo 69. Estructura y oferta."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-11",
+      "Artículo 11. El Fondo Castellano-Manchego de Cooperació"
     ]
   ],
   "maquinista": [
@@ -146043,6 +146535,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-36",
       "Artículo 36. Deber de gestión."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "marcacion": [
@@ -146399,6 +146903,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-35",
       "Artículo 35. Finalidad y funciones de los consejos regu"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "marchamadores": [
@@ -147729,6 +148239,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominaciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
     ]
   ],
   "maculaturas": [
@@ -148071,6 +148593,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-9",
+      "Artículo 9. Directrices en planes y proyectos educativo"
     ]
   ],
   "manteniendolos": [
@@ -148505,6 +149033,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-57",
       "Artículo 57. Garantía constituida mediante contrato de "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "macho": [
@@ -154439,6 +154973,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "magro": [
@@ -156225,6 +156771,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "marchando": [
@@ -157827,6 +158379,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo Escolar de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title3",
+      "art-8",
+      "Artículo 8. La Educación para el Desarrollo y la Sensib"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-19",
+      "Artículo 19. Entidades Colaboradoras."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-21",
+      "Artículo 21. Los Cooperantes."
     ]
   ],
   "marchena": [
@@ -160955,6 +161525,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-9",
       "Artículo 9. Acceso a las tecnologías de la comunicación"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-26",
+      "Artículo 26. La feminización de la pobreza."
     ]
   ],
   "maximum": [
@@ -162343,6 +162919,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "maderable": [
@@ -163097,6 +163679,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-17",
       "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-32",
+      "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
     ]
   ],
   "matallana": [
@@ -165237,6 +165825,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title1",
+      "art-4",
+      "Artículo 4. Federaciones o asociaciones de Entidades Lo"
     ]
   ],
   "masculinizadas": [
@@ -165335,6 +165929,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-37",
       "Artículo 37. Servicios mancomunados de Archivos."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-56",
+      "Artículo 56. Fines."
     ]
   ],
   "maltratos": [
@@ -166097,6 +166697,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-63",
       "Artículo 63. La interlocución entre las administracione"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-17",
+      "Artículo 17. Cooperación No Gubernamental."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-18",
+      "Artículo 18. Organizaciones No Gubernamentales de Desar"
     ]
   ],
   "magnetofonos": [
@@ -166167,6 +166779,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-77",
       "Artículo 77. Colaboración con empresas y universidades."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-11",
+      "Artículo 11. El Fondo Castellano-Manchego de Cooperació"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-13",
+      "Artículo 13. Aportación de las Corporaciones Locales."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title5",
+      "art-14",
+      "Artículo 14. Otras aportaciones."
     ]
   ],
   "mafias": [
@@ -166773,6 +167403,42 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title1",
+      "art-4",
+      "Artículo 4. Federaciones o asociaciones de Entidades Lo"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-58",
+      "Artículo 58. Convenios con otras Entidades Locales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-104",
+      "Artículo 104. Clases de personal."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-109",
+      "Artículo 109. Movilidad."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-110",
+      "Artículo 110. Competencias en relación con los funciona"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-135",
+      "Artículo 135. Convenios."
     ]
   ],
   "madrilena": [
@@ -167021,6 +167687,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-19",
       "Artículo 19. Responsabilidad social empresarial y volun"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejeros designados por el sector de las"
     ]
   ],
   "machacar": [
@@ -168053,6 +168725,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-91",
       "Artículo 91. Medidas de carácter no sancionador."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-80",
+      "Artículo 80. Responsabilidad por daños causados al domi"
     ]
   ],
   "marrubia": [
@@ -169041,6 +169719,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-21",
       "Artículo 21. Eficacia del documento de expresión antici"
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-8",
+      "Artículo 8. Revocación de la declaración."
     ]
   ],
   "matutino": [
@@ -169057,6 +169741,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "materializables": [
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-156",
+      "Artículo 156. Polígonos o unidades de actuación con apr"
     ]
   ]
 };

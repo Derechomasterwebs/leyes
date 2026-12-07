@@ -29745,6 +29745,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-23",
       "Artículo 23. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-140",
+      "Artículo 140. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias."
     ]
   ],
   "adscritos": [
@@ -32621,6 +32639,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-46",
+      "Artículo 46. La actividad inspectora de Consumo."
     ]
   ],
   "adoptarse": [
@@ -43355,6 +43379,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "adicion": [
@@ -47483,6 +47519,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-22",
       "Artículo 22. Del respeto a la intimidad."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "adoptara": [
@@ -49961,6 +50003,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-59",
       "Artículo 59. Clasificación de actividades feriales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-208",
+      "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "admitido": [
@@ -54207,6 +54261,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-14",
       "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyecto."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
     ]
   ],
   "adquiridos": [
@@ -56433,6 +56499,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-52",
       "Artículo 52. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-64",
+      "Artículo 64. Urbanizaciones marítimas."
     ]
   ],
   "adquiere": [
@@ -57787,6 +57859,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-89",
       "Artículo 89. Competencia."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "adscritas": [
@@ -60851,6 +60929,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento para la actualización del ámb"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-6",
+      "Artículo 6. Examen de incompatibilidades."
     ]
   ],
   "adquirira": [
@@ -62457,6 +62553,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-19",
       "Artículo 19. Pago del justiprecio y adjudicación de par"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-224",
+      "Artículo 224. Pago del justiprecio y adjudicación de la"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-8",
+      "Artículo 8. Naturaleza y personalidad jurídica."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-15",
+      "Artículo 15. Desafectación."
     ]
   ],
   "adoptado": [
@@ -69327,6 +69441,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-175",
+      "Artículo 175. Junta de Compensación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "adeuden": [
@@ -72625,6 +72757,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-57",
       "Artículo 57. Revisión de la licencia."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title6",
+      "art-24",
+      "Artículo 24. Empleados públicos."
     ]
   ],
   "adjudicara": [
@@ -73491,6 +73629,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-121",
       "Artículo 121. Explotación por particulares de bienes in"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "adjudicacion": [
@@ -81395,6 +81539,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomiendas de gestión a las empresas públi"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-122",
+      "Artículo 122. Sometimiento a la legislación administrat"
     ]
   ],
   "adjudicadores": [
@@ -89511,6 +89661,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Reserva autonómica de derechos de plantaci"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-19-bis",
+      "Artículo 19 bis. Viviendas protegidas en régimen de alq"
     ]
   ],
   "aduanero": [
@@ -95407,6 +95563,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Suspensión de los aprovechamientos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-52",
+      "Artículo 52. Solicitantes."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-180",
+      "Artículo 180. Distribución y pago de los gastos de urba"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-193",
+      "Artículo 193. Efectos del acuerdo aprobatorio de la rep"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-158",
+      "Artículo 158. Adjudicaciones en propiedad de explotacio"
     ]
   ],
   "adjudicatario": [
@@ -97591,6 +97771,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-56",
       "Artículo 56. Adquisiciones de montes."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-83",
+      "Artículo 83. Otros responsables."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-16",
+      "Artículo 16. Modalidades de intervención."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ],
   "advirtiendole": [
@@ -97899,6 +98103,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-263",
       "Artículo 263. Reparos en el régimen de fiscalización de"
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-6",
+      "Artículo 6. Examen de incompatibilidades."
     ]
   ],
   "adjudicatarios": [
@@ -101099,6 +101309,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-15",
+      "Artículo 15. Arbitraje."
     ]
   ],
   "adecue": [
@@ -101635,6 +101851,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-39",
       "Artículo 39. Funciones públicas de los colegios profesi"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-11",
+      "Artículo 11. Fases de proyecto."
     ]
   ],
   "administran": [
@@ -106023,6 +106245,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title11",
+      "art-62",
+      "Artículo 62. Liquidación del Fondo de Garantía de las C"
     ]
   ],
   "admisibles": [
@@ -113271,6 +113499,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-167",
+      "Artículo 167. Relaciones entre el urbanizador y los pro"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "adjudicar": [
@@ -124745,6 +124985,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-69",
       "Artículo 69. Apercibimiento."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-254",
+      "Artículo 254. Órganos competentes."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-45",
+      "Artículo 45. Información a los Consejeros Generales."
     ]
   ],
   "admitieran": [
@@ -127491,6 +127749,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "adyacentes": [
@@ -128165,6 +128429,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-86",
       "Artículo 86. Daños causados por la fauna cinegética."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-113",
+      "Artículo 113. Suelo urbano."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "adaptadores": [
@@ -129435,6 +129711,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "adviertan": [
@@ -132917,6 +133199,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Deducciones sobre la cuota íntegra autonómi"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno."
     ]
   ],
   "adecuen": [
@@ -133807,6 +134095,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-25",
       "Artículo 25. Prestaciones y servicios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-12",
+      "Artículo 12. Subvenciones electorales."
     ]
   ],
   "adultas": [
@@ -136501,6 +136801,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-46",
       "Artículo 46. Elaboración y aprobación de los presupuest"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento y plazos."
     ]
   ],
   "adjuntado": [
@@ -136879,6 +137185,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-91",
       "Artículo 91. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-32",
+      "Artículo 32. Órgano de dirección."
     ]
   ],
   "adolescentes": [
@@ -140345,6 +140657,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Entidades de Control y/o Certificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-87",
+      "Artículo 87. Aprobación definitiva de los Planes Genera"
     ]
   ],
   "advirtiere": [
@@ -140583,6 +140901,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Derechos generales en el ámbito de la asist"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-62",
+      "Artículo 62. Advertencias."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-71",
+      "Artículo 71. Iniciación y tramitación."
     ]
   ],
   "adhieren": [
@@ -143043,6 +143373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-27",
       "Artículo 27. Requisitos generales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-227",
+      "Artículo 227. Derecho de readquisición preferente."
     ]
   ],
   "adjudico": [
@@ -143815,6 +144151,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Personalidad jurídica y competencia."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-4",
+      "Artículo 4. Patrimonio y recursos económicos."
     ]
   ],
   "adoptarla": [
@@ -144393,6 +144735,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-131",
       "Artículo 131. El equipo directivo de los centros públic"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "administrara": [
@@ -147055,6 +147403,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title12",
       "art-63",
       "Artículo 63. Inspección."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "adulterar": [
@@ -149147,6 +149501,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Fundaciones en proceso de formación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-16",
+      "Artículo 16. De los cotos deportivos de caza."
     ]
   ],
   "administradas": [
@@ -151459,6 +151819,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title12",
       "art-83",
       "Artículo 83. Características."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
     ]
   ],
   "aditivos": [
@@ -152587,6 +152953,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-54",
       "Artículo 54. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-119",
+      "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-140",
+      "Artículo 140. Derechos y deberes de los propietarios de"
     ]
   ],
   "adicionara": [
@@ -154023,6 +154401,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-60",
       "Artículo 60. Valor probatorio de las actas de inspecció"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
     ]
   ],
   "adquirirla": [
@@ -154157,6 +154541,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Incorporación de las personas voluntarias "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-27",
+      "Artículo 27. Limitaciones al poder de disposición de vi"
     ]
   ],
   "adoptaron": [
@@ -154473,6 +154863,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-37",
       "Artículo 37. Acuerdo de iniciación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
     ]
   ],
   "adujere": [
@@ -154741,6 +155137,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-41",
       "Artículo 41. Categorías de artesanos."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-7",
+      "Artículo 7. Solicitud de iniciación."
     ]
   ],
   "adicionen": [
@@ -155115,6 +155517,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title18",
       "art-549",
       "Artículo 549. Demanda ejecutiva. Contenido."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
     ]
   ],
   "admitiera": [
@@ -156113,6 +156521,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligación de adjuntar la cédula o el cert"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-145",
+      "Artículo 145. Transmisión de fincas y deberes urbanísti"
     ]
   ],
   "aditivo": [
@@ -160031,6 +160445,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "adheriran": [
@@ -163707,6 +164127,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los operadores a"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "adelantado": [
@@ -164081,6 +164525,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "adiciona": [
@@ -164941,6 +165397,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 12/2001, de"
+    ],
+    [
+      "BOE-A-2004-13155",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "adenda": [
@@ -166287,6 +166755,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-7",
       "Artículo 7. Medios electrónicos, informáticos y telemát"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "advirtiendoseles": [
@@ -166309,6 +166783,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-126",
       "Artículo 126. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "adoptaren": [
@@ -167973,6 +168453,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación del artículo 8 de la Ley 12/1"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-28",
+      "Artículo 28. Reglamento orgánico municipal y otras norm"
     ]
   ],
   "adjunten": [
@@ -168589,6 +169075,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "adeudables": [
@@ -168611,6 +169103,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-71",
       "Artículo 71. De la promoción interna."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "adhiriendo": [
@@ -168809,6 +169307,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de perro de asistencia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
     ]
   ],
   "adriana": [
@@ -170231,6 +170735,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "admitirlo": [
@@ -170721,6 +171231,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-12",
+      "Artículo 12. Obligaciones de la persona usuaria."
     ]
   ],
   "adelgazantes": [
@@ -171035,6 +171557,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-140",
       "Artículo 140. Infracciones en materia de garantía y ser"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-246",
+      "Artículo 246. Actuación del Principado de Asturias en c"
     ]
   ],
   "admistrativa": [
@@ -172035,6 +172563,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. El Banco de ADN humano de Andalucía."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "adimensionales": [
@@ -175755,6 +176289,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Los comisionados."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-62",
+      "Artículo 62. Reversión de terrenos e instalaciones."
     ]
   ],
   "adormidera": [
@@ -175951,6 +176491,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones por incumplimiento de obligac"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "adulterare": [
@@ -176799,6 +177345,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-3",
       "Artículo 3. Legitimación."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "adin": [
@@ -177491,6 +178043,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "adeudase": [
@@ -177817,6 +178375,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-13",
+      "Artículo 13. Derechos y obligaciones de los adiestrador"
     ]
   ],
   "administrarlos": [
@@ -178301,6 +178865,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-37",
       "Artículo 37. Atención en supuestos de penas de privació"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de constitución."
     ]
   ],
   "adcr": [
@@ -179441,6 +180011,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-57",
       "Artículo 57. Adquisición por expropiación."
+    ]
+  ],
+  "adjuntarla": [
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
     ]
   ]
 };

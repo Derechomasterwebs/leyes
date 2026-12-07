@@ -11515,6 +11515,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-88",
       "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-90",
+      "Artículo 90. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-78",
+      "Artículo 78. Personas responsables."
     ]
   ],
   "negarse": [
@@ -14805,6 +14817,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-35",
       "Artículo 35. Órganos de contratación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de personal."
     ]
   ],
   "negociados": [
@@ -25439,6 +25469,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras de dragados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-71",
+      "Artículo 71. De las licencias administrativas y del exa"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-73",
+      "Artículo 73. Revocación y suspensión de las licencias a"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras estadísticas."
     ]
   ],
   "negociadores": [
@@ -26311,6 +26359,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-34",
       "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title8",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title5",
+      "art-17",
+      "Artículo 17. Los agentes de la cooperación internaciona"
     ]
   ],
   "negociara": [
@@ -26923,6 +26983,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes del mediador familiar."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title2",
+      "art-8",
+      "Artículo 8. De los deberes del mediador familiar."
     ]
   ],
   "negocian": [
@@ -31617,6 +31683,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title4",
+      "art-15",
+      "Artículo 15. Acuerdos de la Comisión Mixta de Coordinac"
     ]
   ],
   "negase": [
@@ -31889,6 +31961,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-91",
       "Artículo 91. Procedimiento aplicable a las visitas de i"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-258",
+      "Artículo 258. Actas de inspección urbanística."
     ]
   ],
   "negada": [
@@ -33361,6 +33439,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-38",
       "Artículo 38. Alta voluntaria y alta forzosa del pacient"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-258",
+      "Artículo 258. Actas de inspección urbanística."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "negocial": [
@@ -35623,6 +35713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-51",
       "Artículo 51. Objetivo de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "nes": [
@@ -38575,6 +38671,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Menores."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "neurodegenerativos": [
@@ -42167,6 +42269,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaración de servicio público."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-71",
+      "Artículo 71. De las licencias administrativas y del exa"
     ]
   ],
   "neutrones": [
@@ -42647,6 +42755,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "neumatico": [
@@ -44933,6 +45053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "neveras": [

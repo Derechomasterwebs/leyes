@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "avituallamiento": [
@@ -363,6 +369,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Determinación de los puertos de Cantabria."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Canarias."
     ]
   ],
   "avales": [
@@ -4105,6 +4123,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-30",
+      "Artículo 30. Ejecución."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-45",
+      "Artículo 45. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "avocacion": [
@@ -5199,6 +5235,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-65",
       "Artículo 65. Retirada y devolución de las armas y medio"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-211",
+      "Artículo 211. Contenido."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-11",
+      "Artículo 11. Destino."
     ]
   ],
   "avalados": [
@@ -9701,6 +9755,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "aviacion": [
@@ -13117,6 +13177,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-46",
+      "Artículo 46. La actividad inspectora de Consumo."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-49",
+      "Artículo 49. Colaboración con los Servicios de Inspecci"
     ]
   ],
   "avenidas": [
@@ -15163,6 +15235,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-91",
       "Artículo 91. Comité de expertos."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-42",
+      "Artículo 42. Municipios pequeños."
     ]
   ],
   "avisar": [
@@ -19873,6 +19951,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-57",
       "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-2",
+      "Artículo 2. Creación de la Comisión Regional de Ordenac"
     ]
   ],
   "avanzan": [
@@ -23407,6 +23491,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "averiar": [

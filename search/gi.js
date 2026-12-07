@@ -831,6 +831,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-54",
       "Artículo 54. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-126",
+      "Artículo 126. Modificación del Decreto 177/1989, de 25 "
     ]
   ],
   "girar": [
@@ -2173,6 +2179,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-159",
       "Artículo 159. Transmisión de terrenos."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "gimnasio": [

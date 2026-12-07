@@ -21425,6 +21425,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-52",
       "Artículo 52. Salvaguarda y promoción de la lengua."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-8",
+      "Artículo 8. De la conservación del patrimonio cinegétic"
     ]
   ],
   "puro": [
@@ -26661,6 +26667,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen económico."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-19",
+      "Artículo 19. De los espacios naturales con régimen de p"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-38",
+      "Artículo 38. Actuaciones, omisiones o usos concluidos."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-20",
+      "Artículo 20. Protección de los símbolos."
     ]
   ],
   "publicado": [
@@ -33573,6 +33597,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-39",
       "Artículo 39. Concesiones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la explotación."
     ]
   ],
   "publicaciones": [
@@ -38667,6 +38697,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "pubica": [
@@ -42101,6 +42137,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-41",
       "Artículo 41. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del proyecto de investigación."
     ]
   ],
   "publicandolos": [
@@ -42549,6 +42591,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-147",
+      "Artículo 147. Acuerdo de delegación y controles autonóm"
     ]
   ],
   "puentes": [
@@ -49837,6 +49891,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-16",
       "Artículo 16. Efectos."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-6",
+      "Artículo 6. Información y sensibilización social."
     ]
   ],
   "pudo": [
@@ -51225,6 +51285,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Las bibliotecas universitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "publicitadas": [
@@ -53393,6 +53459,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-29",
       "Artículo 29. Deducciones en la cuota autonómica del Imp"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-4",
+      "Artículo 4. Explotación agraria de carácter singular."
     ]
   ],
   "puntualmente": [
@@ -58527,6 +58599,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "pua": [
@@ -58685,6 +58763,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "putos": [
@@ -59355,6 +59439,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
     [
       "BOE-A-2007-10026",
       "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
     ]
@@ -60317,6 +60407,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-72",
       "Artículo 72. Decomisos."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-77",
+      "Artículo 77. Comisos."
     ]
   ],
   "punicion": [

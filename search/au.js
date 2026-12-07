@@ -19837,6 +19837,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración con entidades privadas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos económicos."
     ]
   ],
   "autonomo": [
@@ -29483,6 +29489,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-29",
       "Artículo 29. Procedimiento para la Transmisión."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-33",
+      "Artículo 33. Facultades."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de constitución."
     ]
   ],
   "autos": [
@@ -39631,6 +39649,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "auxiliar": [
@@ -49651,6 +49675,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-9",
+      "Artículo 9. Directrices en planes y proyectos educativo"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "autentican": [
@@ -49757,6 +49793,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "autenticara": [
@@ -52949,6 +52991,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "auditados": [
@@ -57401,6 +57449,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-26",
       "Artículo 26. Canon por el uso del dominio público."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-53",
+      "Artículo 53. Proyecto."
     ]
   ],
   "auditores": [
@@ -58809,6 +58863,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-6",
+      "Artículo 6. Verificación de la capacidad y requisitos f"
     ]
   ],
   "autores": [
@@ -62111,6 +62171,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Número mínimo de conductores."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-11",
+      "Artículo 11. Vehículos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "audio": [
@@ -64631,6 +64709,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-15",
       "Artículo 15. La acción humanitaria."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "autenticada": [
@@ -65043,6 +65127,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Prerrogativas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "autorizaran": [
@@ -67045,6 +67135,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-27",
       "Artículo 27. Adaptación de las paradas utilizadas por l"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "autotutela": [
@@ -70949,6 +71051,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-67",
+      "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "autorizan": [
@@ -74379,6 +74493,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Difusión del Patrimonio Documental de Extr"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
     ]
   ],
   "autofinanciacion": [
@@ -74519,6 +74639,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-102",
+      "Artículo 102. Intervención de la Comunidad de Madrid en"
     ]
   ],
   "auditivas": [
@@ -75761,6 +75887,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. El Director."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-27",
+      "Artículo 27. Del vicepresidente y del secretario."
     ]
   ],
   "autocartera": [
@@ -76809,6 +76941,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-62",
       "Artículo 62. Autonomía estatutaria y contenido de los e"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-85",
+      "Artículo 85. Concurso de infracciones."
     ]
   ],
   "aumenta": [
@@ -80775,6 +80913,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-46",
+      "Artículo 46. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-55",
+      "Artículo 55. Causas de inelegibilidad y de incompatibil"
     ]
   ],
   "autoproductores": [
@@ -84235,6 +84391,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-9",
+      "Artículo 9. Directrices en planes y proyectos educativo"
     ]
   ],
   "autoaprendizaje": [
@@ -85067,6 +85229,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Funcionamiento del Registro de Comerciante"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-11",
+      "Artículo 11. Creación."
     ]
   ],
   "autocontratacion": [
@@ -85997,6 +86165,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-96",
       "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title4",
+      "art-73",
+      "Artículo 73. Normas de Conducta."
     ]
   ],
   "autoctonos": [
@@ -86503,6 +86677,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "automocion": [
@@ -86757,6 +86937,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "autoinmunes": [
@@ -89049,6 +89235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "auditables": [
@@ -89191,6 +89383,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. Reconocimiento de los Centros Riojanos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "autocamiones": [
@@ -89855,6 +90053,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-34",
       "Artículo 34. Regulación de la representación, participa"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-6",
+      "Artículo 6. Información y sensibilización social."
     ]
   ],
   "autista": [
@@ -91089,6 +91293,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-100",
       "Artículo 100. Limitaciones a la presencia de contenidos"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "audiodescripcion": [
@@ -97551,6 +97761,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title2",
+      "art-15",
+      "Artículo 15. Sujetos responsables."
     ]
   ],
   "autosostenida": [
@@ -99157,6 +99373,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "autologo": [
@@ -99195,6 +99417,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "autodestructiva": [
@@ -100631,6 +100859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "autorizarapara": [
@@ -103171,6 +103405,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Comunicaciones de interés público."
+    ]
+  ],
+  "autorizaba": [
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-74",
+      "Artículo 74. Revocación y suspensión del ejercicio de l"
     ]
   ]
 };

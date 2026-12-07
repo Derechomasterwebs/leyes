@@ -3444,5 +3444,13 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "art-84",
       "Artículo 84. Infracciones muy graves."
     ]
+  ],
+  "ictiosanitarias": [
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
+    ]
   ]
 };

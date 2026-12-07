@@ -28365,6 +28365,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-75",
+      "Artículo 75. Construcción de las infraestructuras."
     ]
   ],
   "accidente": [
@@ -32581,6 +32587,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "actualizara": [
@@ -60745,6 +60757,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-22",
+      "Artículo 22. Extensión de las prestaciones."
     ]
   ],
   "accesible": [
@@ -67309,6 +67333,66 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-68",
       "Artículo 68. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-16",
+      "Artículo 16. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-18",
+      "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-29",
+      "Artículo 29. De los cotos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-52",
+      "Artículo 52. De las circunstancias justificativas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-74",
+      "Artículo 74. Revocación y suspensión del ejercicio de l"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-105",
+      "Artículo 105. De las sanciones por infracciones cometid"
     ]
   ],
   "acondicionado": [
@@ -70049,6 +70133,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-36",
       "Artículo 36. Deber de gestión."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "accede": [
@@ -92833,6 +92923,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
     ]
   ],
   "acumulables": [
@@ -93519,6 +93615,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title14",
       "art-158",
       "Artículo 158. Reconocimiento de responsabilidad."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "acogedoras": [
@@ -95319,6 +95427,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-61",
       "Artículo 61. Permisos por motivos de conciliación de la"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para acceder al cargo."
     ]
   ],
   "acumularlo": [
@@ -105005,6 +105119,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-17",
       "Artículo 17. Obligaciones de las entidades de voluntari"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-74",
+      "Artículo 74. Colaboración y coordinación entre administ"
     ]
   ],
   "actuara": [
@@ -107369,6 +107489,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-40",
       "Artículo 40. Subvenciones a la suscripción de pólizas d"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-69",
+      "Artículo 69. Remisión a la Comunidad de Madrid."
     ]
   ],
   "acusar": [
@@ -110355,6 +110481,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos para constituir órganos colegia"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-60",
+      "Artículo 60. Principios del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Prórroga de las concesiones otorgadas."
     ]
   ],
   "accederse": [
@@ -110651,6 +110789,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-35",
       "Artículo 35. Selección de vehículos por los usuarios."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-12",
+      "Artículo 12. Los planes de servicios."
     ]
   ],
   "acompanaran": [
@@ -114057,6 +114201,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-54",
       "Artículo 54. Condiciones específicas para la autorizaci"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "acondicionamientos": [
@@ -115017,6 +115167,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de eficacia."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
     ]
   ],
   "aceptara": [
@@ -115637,6 +115793,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-14",
       "Artículo 14. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-129",
+      "Artículo 129. Usos industriales."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la explotación."
     ]
   ],
   "acuicultura": [
@@ -123371,6 +123539,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-32",
       "Artículo 32. Clases de actas."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-33",
+      "Artículo 33. Provisiones técnicas, margen de solvencia,"
     ]
   ],
   "actuarios": [
@@ -124909,6 +125083,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-98",
       "Artículo 98. Procedimiento sancionador y medidas cautel"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de ordenación."
     ]
   ],
   "acompanando": [
@@ -138771,6 +138951,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-50",
       "Artículo 50. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-90",
+      "Artículo 90. Adquisición de bienes."
     ]
   ],
   "aclaraciones": [
@@ -140845,6 +141031,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
     ]
   ],
   "acometida": [
@@ -141339,6 +141531,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-28",
       "Artículo 28. Relación con los instrumentos de planeamie"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-232",
+      "Artículo 232. Licencia urbanística y suministro de elec"
     ]
   ],
   "acabadas": [
@@ -143531,6 +143729,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-37",
       "Artículo 37. Registro y admisión a trámite de las queja"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-20",
+      "Artículo 20. Oficinas de información al consumidor."
     ]
   ],
   "acuda": [
@@ -145489,6 +145693,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-26",
       "Artículo 26. Sobrantes de deslindes de dominio público."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-242",
+      "Artículo 242. Suspensión y revisión de licencias ilegal"
     ]
   ],
   "accidentales": [
@@ -153519,6 +153729,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-40",
       "Artículo 40. Instalaciones y servicios."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "actualidad": [
@@ -156989,6 +157205,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-64",
       "Artículo 64. Procedimiento y resolución."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-21",
+      "Artículo 21. Inscripción, modificación y cancelación."
     ]
   ],
   "acreditasen": [
@@ -159195,6 +159417,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-105",
       "Artículo 105. Publicidad interactiva."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "acad": [
@@ -159531,6 +159759,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-44",
       "Artículo 44. Personas usuarias con discapacidad o con m"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-27",
+      "Artículo 27. Animales abandonados y perdidos."
     ]
   ],
   "acontecido": [
@@ -162537,6 +162771,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-132",
       "Artículo 132. Créditos extraordinarios y suplementos de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-219",
+      "Artículo 219. Objetivos e instrumentos"
     ]
   ],
   "actualizaran": [
@@ -163591,6 +163831,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-73",
       "Artículo 73. Criterios de activación."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas de fomento del empleo."
     ]
   ],
   "acabara": [
@@ -163931,6 +164177,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-138",
       "Artículo 138. Régimen de las variaciones de los presupu"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-quater",
+      "Artículo 12 quáter. Nivel adicional de protección"
     ]
   ],
   "accione": [
@@ -167437,6 +167689,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-51",
       "Artículo 51. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-90",
+      "Artículo 90. Adquisición de bienes."
     ]
   ],
   "accedieran": [
@@ -168545,6 +168803,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-53",
       "Artículo 53. Adquisición de bienes inmuebles y derechos"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-12",
+      "Artículo 12. Caducidad y revocación de la autorización."
     ]
   ],
   "acumule": [
@@ -174207,6 +174471,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-27",
       "Artículo 27. Naturaleza de las prestaciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen presupuestario y de control."
     ]
   ],
   "actuante": [
@@ -175231,6 +175501,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-28",
       "Artículo 28. Titularidad de los cotos de caza."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-110",
+      "Artículo 110. Competencias en relación con los funciona"
     ]
   ],
   "acumulen": [
@@ -176439,6 +176715,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "actualizarlo": [
@@ -177473,6 +177755,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-24",
       "Artículo 24. Empresas de juegos de azar en los Centros "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
     ]
   ],
   "accedidos": [
@@ -179617,6 +179905,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-91",
       "Artículo 91. Nasas para anguila."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-44",
+      "Artículo 44. Responsable solidario."
     ]
   ],
   "acuicola": [
@@ -181091,6 +181385,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-66",
+      "Artículo 66. De la comercialización y transporte de pie"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "acondicionar": [
@@ -181345,6 +181657,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-4",
+      "Artículo 4. Fines de la actividad urbanística."
     ]
   ],
   "acequias": [
@@ -181737,6 +182055,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "acaecidos": [
@@ -182279,6 +182609,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-17",
       "Artículo 17. Remisión de información."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "accidentados": [
@@ -183983,6 +184319,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-14",
       "Artículo 14. Objeto de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-40",
+      "Artículo 40. Identificación de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "accidentalmente": [
@@ -184393,6 +184747,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-4",
       "Artículo 4. Operadores profesionales con obligación de "
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-34",
+      "Artículo 34. Vías de servicio sobre vías pecuarias en l"
     ]
   ],
   "acontecidos": [
@@ -186839,6 +187199,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-76",
       "Artículo 76. Resolución del Consejo de Gobierno de la J"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-106",
+      "Artículo 106. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-139",
+      "Artículo 139. Régimen del suelo urbanizable antes de la"
     ]
   ],
   "acude": [
@@ -187779,6 +188151,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "acaecido": [
@@ -188215,6 +188599,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-54",
       "Artículo 54. Comisos."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
     ]
   ],
   "acciona": [
@@ -189631,6 +190021,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-36",
       "Artículo 36. Adquisición de la condición de funcionario"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "aconsejaran": [
@@ -190151,6 +190547,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-9",
+      "Artículo 9. Proclamación de los Senadores designados."
     ]
   ],
   "aconsejare": [
@@ -197873,6 +198281,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-97",
       "Artículo 97. Criterios para determinar los efectos sign"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title3",
+      "art-13",
+      "Artículo 13. Concesión."
     ]
   ],
   "actitudes": [
@@ -203393,6 +203807,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-99",
       "Artículo 99. Duración por hora y día en la televisión."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "aclaratorio": [
@@ -203751,6 +204171,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-27",
       "Artículo 27. Deberes de los destinatarios de la acción "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-12",
+      "Artículo 12. Mejoras."
     ]
   ],
   "acusados": [
@@ -204585,6 +205011,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-48",
       "Artículo 48. Consejeros Generales representantes del pe"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejeros elegidos por el sector de los e"
     ]
   ],
   "accedieron": [
@@ -207245,6 +207677,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-59",
       "Artículo 59. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
     ]
   ],
   "acudiesen": [
@@ -208531,6 +208969,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "acudiere": [
@@ -208957,6 +209401,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-32",
+      "Artículo 32. Usos comunes complementarios."
     ]
   ],
   "acordaron": [
@@ -209899,6 +210355,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos para el ejercicio de la caza."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-33",
+      "Artículo 33. Facultades."
     ]
   ],
   "acometa": [
@@ -211919,6 +212381,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "achique": [
@@ -212523,6 +212997,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-22",
       "Artículo 22. Cerramientos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-36",
+      "Artículo 36. De los cotos de repoblación sostenida."
     ]
   ],
   "acelgas": [
@@ -215361,6 +215841,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-52",
+      "Artículo 52. De las circunstancias justificativas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-65",
+      "Artículo 65. De la pesca científica."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "acidificadas": [
@@ -215889,6 +216393,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-66",
       "Artículo 66. Limitaciones de actividades."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-17",
+      "Artículo 17. De los cotos privados."
     ]
   ],
   "acaecen": [
@@ -216065,6 +216575,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "acampe": [
@@ -217047,6 +217563,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
     ]
   ],
   "acometieren": [
@@ -220137,6 +220659,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-50",
       "Artículo 50. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "acojedora": [
@@ -221029,6 +221557,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "acccion": [
@@ -222315,6 +222855,14 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-86",
       "Artículo 86. Sustitución e Intervención."
+    ]
+  ],
+  "actuaria": [
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-33",
+      "Artículo 33. Provisiones técnicas, margen de solvencia,"
     ]
   ]
 };

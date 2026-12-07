@@ -4925,6 +4925,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
     ]
   ],
   "ciudadano": [
@@ -23971,6 +23977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
     ]
   ],
   "ciertas": [
@@ -31333,6 +31345,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-42",
       "Artículo 42. Constitución y duración del mandato."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
     ]
   ],
   "circunscripcion": [
@@ -32579,6 +32597,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejeros designados por el sector de las"
     ]
   ],
   "civica": [
@@ -32995,6 +33019,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-23",
+      "Artículo 23. Los consejos territoriales de la movilidad"
     ]
   ],
   "cinegeticos": [
@@ -37945,6 +37975,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "citacion": [
@@ -45601,6 +45649,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "ciclomotores": [
@@ -49221,6 +49275,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-38",
+      "Artículo 38. Sistema de reclamaciones y retirada de pro"
     ]
   ],
   "circunstanciada": [
@@ -49953,6 +50013,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Personación de la Comunidad de Madrid en l"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-13",
+      "Artículo 13. Reparación de daños."
     ]
   ],
   "cia": [
@@ -50487,6 +50553,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-16",
       "Artículo 16. Calidad ambiental, atmosférica, acústica y"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "cifrada": [
@@ -50717,6 +50789,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-89",
       "Artículo 89. Contenido de los presupuestos generales."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "circulo": [
@@ -51097,6 +51175,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "cinematografia": [
@@ -52619,6 +52703,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title25",
       "art-81",
       "Artículo 81."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-11",
+      "Artículo 11. El programa de inversiones."
     ]
   ],
   "circunscribiran": [
@@ -53655,6 +53745,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-137",
+      "Artículo 137. Requisitos para la delimitación de núcleo"
     ]
   ],
   "circenses": [
@@ -56697,6 +56793,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-60",
       "Artículo 60. Prescripciones técnicas."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-9",
+      "Artículo 9. Información pública y audiencia."
     ]
   ],
   "citando": [
@@ -58361,6 +58463,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-46",
       "Artículo 46. Inicio de los servicios interurbanos de ta"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-27",
+      "Artículo 27. Animales abandonados y perdidos."
     ]
   ],
   "circunscriba": [
@@ -61329,6 +61437,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-109",
+      "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "ciemat": [
@@ -62181,6 +62313,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Ayuntamientos."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-67",
+      "Artículo 67. Órganos competentes."
     ]
   ],
   "ciomc": [
@@ -62395,6 +62533,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-84",
       "Artículo 84. Acceso de las personas con discapacidad a "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios de traducción."
     ]
   ],
   "cibelina": [
@@ -62669,6 +62819,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. El Consejo Asesor de Contenidos y de Progr"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-21",
+      "Artículo 21. El Consejo Catalán de la Movilidad."
     ]
   ],
   "ciclistas": [
@@ -63291,6 +63447,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbito de la potestad de investigación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-107",
+      "Artículo 107. Construcciones e instalaciones fuera de o"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title5",
+      "art-110",
+      "Artículo 110. Competencias en relación con los funciona"
     ]
   ],
   "cinegetico": [
@@ -64419,6 +64587,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
     ]
   ],
   "cinematograficos": [
@@ -64765,6 +64939,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-12",
       "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-97",
+      "Artículo 97. Competencias municipales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-98",
+      "Artículo 98. Competencias de las Diputaciones."
     ]
   ],
   "cierra": [
@@ -66113,6 +66299,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-86",
       "Artículo 86. Áreas sensibles."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "cinturones": [
@@ -69459,6 +69651,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "cianamida": [
@@ -71057,6 +71255,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Zona de servicio de los puertos de Cantabri"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-36",
+      "Artículo 36. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los «Puertos Canarios»."
     ]
   ],
   "cicera": [
@@ -72113,6 +72323,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-125",
       "Artículo 125. Obligación de indemnización de daños y pe"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-143",
+      "Artículo 143. Límite del deber de conservación y rehabi"
     ]
   ],
   "civismo": [
@@ -73251,6 +73467,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "ciervana": [
@@ -74173,6 +74395,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "civeta": [
@@ -75161,6 +75389,38 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-135",
       "Artículo 135. Subordinación de los actos de adquisición"
+    ]
+  ],
+  "circunstanciadamente": [
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-205",
+      "Artículo 205. Plazo para edificar o rehabilitar."
+    ]
+  ],
+  "citoplasmaticos": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "citofluorometria": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "citocinas": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

@@ -340,5 +340,13 @@ window.BOE_SEARCH_SHARDS["mp"] = {
       "art-3",
       "Artículo 3. Participación en el Fondo extraordinario ad"
     ]
+  ],
+  "mps": [
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-3",
+      "Artículo 3. Mutualidades de previsión social."
+    ]
   ]
 };

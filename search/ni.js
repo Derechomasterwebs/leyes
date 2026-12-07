@@ -7327,6 +7327,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-5",
       "Artículo 5. Distribución."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-28",
+      "Artículo 28. Obras de interés agrícola privado."
     ]
   ],
   "niquel": [
@@ -9225,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación relativa a la reducción en la "
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "ninas": [
@@ -12043,6 +12055,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-34",
       "Artículo 34. Criterios de gestión."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "nicotina": [
@@ -14253,6 +14277,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "nitrico": [
@@ -14513,6 +14555,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "nieblas": [

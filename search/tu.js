@@ -6687,6 +6687,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Promoción empresarial."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-22",
+      "Artículo 22. Integración socio-laboral."
     ]
   ],
   "tutorizado": [
@@ -17853,6 +17859,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title4",
+      "art-16",
+      "Artículo 16. Servicios y centros que integran el sistem"
     ]
   ],
   "turistico": [
@@ -26671,6 +26683,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-24",
       "Artículo 24. Del personal docente y no docente."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-9",
+      "Artículo 9. Directrices en planes y proyectos educativo"
     ]
   ],
   "tutoras": [
@@ -29817,6 +29835,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "turista": [
@@ -31829,6 +31859,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title16",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "tucion": [

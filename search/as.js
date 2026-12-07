@@ -14835,6 +14835,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-6",
+      "Artículo 6. Constitución."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-6",
+      "Artículo 6. Infracciones leves."
     ]
   ],
   "asimilables": [
@@ -42085,6 +42097,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Número mínimo de conductores."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-102",
+      "Artículo 102. Hechos imponibles."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-103",
+      "Artículo 103. Cuotas."
     ]
   ],
   "asumiendo": [
@@ -77037,6 +77061,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-54",
       "Artículo 54. La presidencia."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "asamblearios": [
@@ -82207,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-22",
+      "Artículo 22. Extensión de las prestaciones."
     ]
   ],
   "asesor": [
@@ -85273,6 +85321,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-5",
+      "Artículo 5. Riesgos asegurables."
     ]
   ],
   "asimilaran": [
@@ -87641,6 +87695,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-31",
       "Artículo 31. Sanciones y medidas cautelares y complemen"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-15",
+      "Artículo 15. Afectación de los ingresos."
     ]
   ],
   "astillado": [
@@ -94519,6 +94579,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-123",
+      "Artículo 123. Facultades del Instituto de Fomento de An"
     ]
   ],
   "ascienda": [
@@ -96597,6 +96663,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-85",
       "Artículo 85. Funciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-83",
+      "Artículo 83. Procedimiento de creación."
     ]
   ],
   "asignarle": [
@@ -97541,6 +97613,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto legal de sociedad cooperativa y pr"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "asumiendolas": [
@@ -104241,6 +104319,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-101",
       "Artículo 101. Criterios para la promoción de la adopció"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-176",
+      "Artículo 176. Proyecto de Compensación."
     ]
   ],
   "aseos": [
@@ -105163,6 +105247,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-37",
       "Artículo 37. El Consejo de Bibliotecas de las Illes Bal"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-256",
+      "Artículo 256. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-257",
+      "Artículo 257. Ejercicio de las funciones de inspección."
     ]
   ],
   "asumirse": [
@@ -108523,6 +108619,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Constitución del régimen."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title1",
+      "art-4",
+      "Artículo 4. Federaciones o asociaciones de Entidades Lo"
     ]
   ],
   "asegurarla": [
@@ -109021,6 +109123,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-53",
       "Artículo 53. Establecimiento de puerto base."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "astrakanes": [
@@ -109531,6 +109639,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "asalariada": [
@@ -110507,6 +110621,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "asimetria": [
@@ -111547,6 +111667,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-38",
       "Artículo 38. Características mínimas de los locales."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "aspiradoras": [
@@ -112899,6 +113025,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-112",
       "Artículo 112. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
     ]
   ],
   "aspiracion": [
@@ -115035,6 +115167,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-26",
       "Artículo 26. Educación, sensibilización e información."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-12",
+      "Artículo 12. Jurado de Expropiación del Principado de A"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-124",
+      "Artículo 124. Usos para vivienda."
     ]
   ],
   "asturianos": [
@@ -117355,6 +117499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-21",
+      "Artículo 21. Comisión de control."
     ]
   ],
   "ason": [
@@ -119837,6 +119987,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-13",
       "Artículo 13. Técnicas de caza por razones de control, g"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
     ]
   ],
   "associacio": [
@@ -121591,6 +121747,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad de los Presupuestos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-15",
+      "Artículo 15. Convocatoria y funcionamiento de la asambl"
     ]
   ],
   "asistirla": [
@@ -121861,6 +122023,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
     ]
   ],
   "astacicolas": [
@@ -122011,6 +122179,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Tramitación de la proposición de Ley."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejos reguladores de las denominaciones "
     ]
   ],
   "asepsia": [
@@ -123561,6 +123735,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "asua": [
@@ -123639,6 +123819,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ]
+  ],
+  "asignandosele": [
+    [
+      "BOE-A-2004-12183",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ]
 };

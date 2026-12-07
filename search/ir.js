@@ -721,6 +721,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-88",
+      "Artículo 88. De la reparación del daño."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-74",
+      "Artículo 74. Medidas adicionales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-50",
+      "Artículo 50. Reparación de daños."
     ]
   ],
   "iran": [
@@ -4605,6 +4623,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-52",
       "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de explotación cal"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes o memorias de fiscalización."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "irregularidades": [
@@ -5847,6 +5883,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-44",
       "Artículo 44. Irrevocabilidad de las disposiciones del c"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-69",
+      "Artículo 69. Elección y estatuto de los miembros."
     ]
   ],
   "irregularidad": [
@@ -7423,6 +7465,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-40",
       "Artículo 40. Concepto."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-39",
+      "Artículo 39. Causas de cese."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-57",
+      "Artículo 57. Causas de cese."
     ]
   ],
   "irse": [
@@ -7945,6 +7999,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-116",
       "Artículo 116. Potestades."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title4",
+      "art-35",
+      "Artículo 35. Recursos."
     ]
   ],
   "irrelevante": [
@@ -8271,6 +8337,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-122",
       "Artículo 122. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-87",
+      "Artículo 87. Prescripción de las infracciones y caducid"
     ]
   ],
   "irroguen": [
@@ -8789,6 +8861,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad de miembros del consejo re"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "irrespetuosas": [
@@ -10441,6 +10519,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "irrogados": [
@@ -11527,6 +11611,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "irun": [
@@ -11775,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "irav": [
@@ -12039,6 +12135,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "irrespetuosos": [
@@ -13007,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza jurídica del Instituto de Invest"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "irradiation": [
@@ -13549,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "irrecuperables": [

@@ -7511,6 +7511,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-27",
       "Artículo 27. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-5",
+      "Artículo 5. Candidatos elegibles."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-3",
+      "Artículo 74 nonies. Aportaciones económicas de los muni"
     ]
   ],
   "ostentaria": [
@@ -8049,6 +8061,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-35",
       "Artículo 35. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
     ]
   ],
   "oscilara": [
@@ -8165,6 +8183,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-81",
       "Artículo 81. Aplicación de excedentes y beneficios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "ostensiblemente": [
@@ -8699,6 +8723,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-46",
       "Artículo 46. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-55",
+      "Artículo 55. Causas de inelegibilidad y de incompatibil"
     ]
   ],
   "oscilar": [
@@ -9137,6 +9167,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-51",
       "Artículo 51. Separación de los productos rebajados."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "oscile": [
@@ -10141,6 +10177,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "oseo": [
@@ -10167,6 +10209,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "oscurecidos": [
@@ -11543,6 +11591,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "osteotendinoso": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "osteocondral": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

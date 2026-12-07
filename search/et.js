@@ -6737,6 +6737,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "eticos": [
@@ -10841,6 +10847,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-32",
       "Artículo 32. Protección Ecológica."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
     ]
   ],
   "etias": [
@@ -12227,6 +12239,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-32",
       "Artículo 32. Etiquetado."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "etnica": [
@@ -13223,6 +13247,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "etnia": [
@@ -14199,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas de protección de la información."
     ]
   ],
   "etarias": [
@@ -15227,6 +15263,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-35",
       "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte de los animales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-10",
+      "Artículo 10. Tenencia de animales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "etologia": [
@@ -16215,6 +16281,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-48",
       "Artículo 48. Las especialidades tradicionales garantiza"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-14",
+      "Artículo 14. Especialidad tradicional garantizada."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de las especialidades tradicion"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-17",
+      "Artículo 17. Certificación de las especialidades tradic"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "etnozootecnia": [
@@ -16729,6 +16831,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-39",
       "Artículo 39. Concepto."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-18",
+      "Artículo 18. Marca de calidad alimentaria."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "eta": [

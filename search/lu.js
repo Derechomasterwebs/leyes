@@ -6437,6 +6437,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-91",
       "Artículo 91. Finalidades de la regulación de la publici"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "lugano": [
@@ -7323,6 +7329,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title7",
+      "art-19",
+      "Artículo 19. Entidades Colaboradoras."
     ]
   ],
   "lubricantes": [
@@ -12491,6 +12503,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "luna": [
@@ -13185,6 +13215,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-30",
       "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "lumbreras": [
@@ -15307,6 +15343,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "lues": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

@@ -4221,6 +4221,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-46",
       "Artículo 46. Ubicación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
     ]
   ],
   "trabajo": [
@@ -8769,6 +8781,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de las organizaciones interp"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-191",
+      "Artículo 191. Procedimiento para la reparcelación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-202",
+      "Artículo 202. Obtención de los terrenos mediante exprop"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-72",
+      "Artículo 72. Medidas cautelares."
     ]
   ],
   "tramos": [
@@ -32791,6 +32821,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-51",
       "Artículo 51. Alteración de la funcionalidad y cambio de"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-141",
+      "Artículo 141. Medios traspasados en general."
     ]
   ],
   "transcurrido": [
@@ -43101,6 +43137,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-12",
       "Artículo 12. Funcionamiento."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo General: naturaleza y composici"
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-14",
+      "Artículo 14. La Comisión Permanente."
     ]
   ],
   "trazabilidad": [
@@ -56583,6 +56631,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-65",
       "Artículo 65. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-63",
+      "Artículo 63. Caducidad del expediente."
     ]
   ],
   "transcurridos": [
@@ -57997,6 +58051,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-123",
       "Artículo 123. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
     ]
   ],
   "transmisibles": [
@@ -74451,6 +74511,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Distancia y ubicación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "tradicion": [
@@ -75329,6 +75395,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "transitar": [
@@ -75619,6 +75691,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-35",
       "Artículo 35. Uso de vehículos motorizados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-31",
+      "Artículo 31. Usos comunes compatibles."
     ]
   ],
   "trece": [
@@ -77369,6 +77459,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-24",
       "Artículo 24. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-105",
+      "Artículo 105. De las sanciones por infracciones cometid"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
     ]
   ],
   "transmisiones": [
@@ -81327,6 +81429,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "trabajan": [
@@ -88045,6 +88153,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre Transmisiones Patrimoniales "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-62",
+      "Artículo 62. Sujetos que pueden verse afectados por las"
     ]
   ],
   "transmitidos": [
@@ -91991,6 +92105,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-14",
       "Artículo 14. Causa especial de disolución."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-51",
+      "Artículo 51. Propietarios."
     ]
   ],
   "transformarse": [
@@ -92527,6 +92653,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-59",
       "Artículo 59. Transformación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-40",
+      "Artículo 40. Plan General de Transformación."
     ]
   ],
   "transformaciones": [
@@ -93851,6 +93983,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-59",
       "Artículo 59. Transformación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-247",
+      "Artículo 247. Definición de infracciones urbanísticas y"
     ]
   ],
   "trienal": [
@@ -96853,6 +96997,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-12",
       "Artículo 12. Confidencialidad de otros datos personales"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title4",
+      "art-11",
+      "Artículo 11. Detección de las situaciones de violencia "
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas de urgencia."
     ]
   ],
   "transborden": [
@@ -97619,6 +97787,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-86",
       "Artículo 86. Sanciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-52",
+      "Artículo 52. Solicitantes."
     ]
   ],
   "tratados": [
@@ -101807,6 +101981,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-13",
       "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-147",
+      "Artículo 147. Acuerdo de delegación y controles autonóm"
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title1",
+      "art-2",
+      "Artículo 2. Materias susceptibles de transferencia o de"
     ]
   ],
   "transitorias": [
@@ -110261,6 +110447,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Entrega de bienes y documentación, y subro"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-141",
+      "Artículo 141. Medios traspasados en general."
     ]
   ],
   "tramitarse": [
@@ -112313,6 +112505,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Embargo de bienes o derechos de reducido v"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "trimestral": [
@@ -118203,6 +118401,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-13",
+      "Artículo 13. Memoria anual."
     ]
   ],
   "traspasando": [
@@ -121091,6 +121295,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Comisiones de la Junta Rectora."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-40",
+      "Artículo 40. De los Planes de Ordenación Cinegética y P"
     ]
   ],
   "trayectorias": [
@@ -125729,6 +125939,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-11",
       "Artículo 11. Suspensión del plazo de resolución."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-47",
+      "Artículo 47. Tramitación y aprobación."
     ]
   ],
   "trazado": [
@@ -129021,6 +129237,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Destino de patrimonios públicos de suelo a"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-217",
+      "Artículo 217. Destino."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
     ]
   ],
   "tributacion": [
@@ -132797,6 +133025,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-51",
+      "Artículo 51. Propietarios."
     ]
   ],
   "transeuntes": [
@@ -133081,6 +133315,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-12",
+      "Artículo 12. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "traductores": [
@@ -134629,6 +134887,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Homologación de trofeos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-61",
+      "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title5",
+      "art-77",
+      "Artículo 77. De la Junta Regional de Homologación."
     ]
   ],
   "tramitarlos": [
@@ -136261,6 +136531,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "trayectos": [
@@ -140059,6 +140341,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. De las capturas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "transportista": [
@@ -142305,6 +142593,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-15",
       "Artículo 15. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-141",
+      "Artículo 141. Medios traspasados en general."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-144",
+      "Artículo 144. Ley de transferencias y Decretos de trasp"
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title2",
+      "art-5",
+      "Artículo 5. Ley de transferencias."
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title2",
+      "art-7",
+      "Artículo 7. Decretos de traspasos."
     ]
   ],
   "traspasado": [
@@ -142511,6 +142823,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-144",
+      "Artículo 144. Ley de transferencias y Decretos de trasp"
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title2",
+      "art-7",
+      "Artículo 7. Decretos de traspasos."
     ]
   ],
   "tributaran": [
@@ -148831,6 +149155,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y áreas de actuación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-37",
+      "Artículo 37. Requisitos para acceder al cargo."
     ]
   ],
   "traspasada": [
@@ -149143,6 +149473,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Información para la participación ciudadana"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "transmitidas": [
@@ -149805,6 +150141,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-3",
       "Artículo 3. Destino y otras condiciones de las vivienda"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-188",
+      "Artículo 188. Bienes de dominio público y expropiación."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho de retracto."
     ]
   ],
   "transcribirse": [
@@ -150831,6 +151179,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-18",
+      "Artículo 18. De los cotos intensivos."
     ]
   ],
   "trienios": [
@@ -152341,6 +152695,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-87",
       "Artículo 87. Competencias."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-10",
+      "Artículo 10. Pérdida de la condición de explotación cal"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-95",
+      "Artículo 95. Órganos competentes en las Corporaciones l"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-76",
+      "Artículo 76. Responsabilidad penal."
     ]
   ],
   "trienio": [
@@ -153993,6 +154365,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-197",
       "Artículo 197. Imputación al presupuesto."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-127",
+      "Artículo 127. Realización de actividades al servicio de"
     ]
   ],
   "trebep": [
@@ -155741,6 +156119,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-37",
       "Artículo 37. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones leves."
     ]
   ],
   "trajera": [
@@ -156485,6 +156881,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-41",
       "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-90",
+      "Artículo 90. Responsabilidades en supuestos de extinció"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-40",
+      "Artículo 40. Imagen de la mujer y pluralidad de roles."
     ]
   ],
   "trasladarlas": [
@@ -159723,6 +160131,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-212",
       "Artículo 212. El sistema contable del sector público de"
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-12",
+      "Artículo 12. Relaciones de los Senadores con las Cortes"
     ]
   ],
   "transforman": [
@@ -161707,6 +162121,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-16",
       "Artículo 16. Recursos."
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones de la Comisión."
     ]
   ],
   "transcurrieran": [
@@ -161883,6 +162303,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-17",
       "Artículo 17. Régimen de funcionamiento y financiero."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-191",
+      "Artículo 191. Procedimiento para la reparcelación."
     ]
   ],
   "transpuesto": [
@@ -165241,6 +165667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "tropa": [
@@ -168077,6 +168509,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-4",
+      "Artículo 4. Calidad agroalimentaria."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de reconocimiento de las deno"
     ]
   ],
   "trashumante": [
@@ -168145,6 +168589,36 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipificación de infracciones."
     ]
   ],
   "trasterminante": [
@@ -171343,6 +171817,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-203",
+      "Artículo 203. Ocupación directa."
     ]
   ],
   "tratare": [
@@ -174187,6 +174667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-79",
       "Artículo 79. Industrias forestales."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title3",
+      "art-8",
+      "Artículo 8. La Educación para el Desarrollo y la Sensib"
     ]
   ],
   "transpone": [
@@ -174913,6 +175399,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "transgresiones": [
@@ -175367,6 +175859,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificaciones del trazado como consecuenc"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-19",
+      "Artículo 19. Del trazado de tramos urbanos y urbanizabl"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "trenes": [
@@ -176525,6 +177029,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-20",
       "Artículo 20. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "transbordando": [
@@ -177395,6 +177905,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-24",
+      "Artículo 24. Producción transgénica."
     ]
   ],
   "transcurrio": [
@@ -178089,6 +178605,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-104",
       "Artículo 104. Comunidad privada."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-35",
+      "Artículo 35. Municipios que funcionan en Concejo Abiert"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-93",
+      "Artículo 93. Concepto."
     ]
   ],
   "transmitirlas": [
@@ -178127,6 +178667,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Derechos de adquisición preferente."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho de tanteo sobre viviendas protegid"
     ]
   ],
   "trn": [
@@ -179605,6 +180151,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Clasificación de los transportes públicos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
     ]
   ],
   "trasferir": [
@@ -179651,6 +180203,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-100-bis",
       "Artículo 100 bis. Cesión de datos a las entidades respo"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "transiciones": [
@@ -181641,6 +182199,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
     ]
   ],
   "traen": [
@@ -183019,6 +183589,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
     ]
   ],
   "transmitirla": [
@@ -184437,6 +185013,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-10",
       "Artículo 10. Compatibilidad con el ejercicio de activid"
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-15",
+      "Artículo 15. Las Comisiones Territoriales de Seguridad "
     ]
   ],
   "transversa": [
@@ -186855,6 +187437,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "trasladan": [
@@ -187117,6 +187705,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-36",
       "Artículo 36. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
     ]
   ],
   "transcurriese": [
@@ -188277,6 +188871,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones por incumplimiento de los req"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "trama": [
@@ -188705,6 +189305,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-45",
       "Artículo 45. Criterios generales de desarrollo urbaníst"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-72",
+      "Artículo 72. Catálogos urbanísticos."
     ]
   ],
   "transhumacion": [
@@ -189091,6 +189697,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
     ]
   ],
   "trigesimo": [
@@ -190387,6 +191011,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Competencias en materia de juventud y ocio "
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-144",
+      "Artículo 144. Ley de transferencias y Decretos de trasp"
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title2",
+      "art-5",
+      "Artículo 5. Ley de transferencias."
     ]
   ],
   "transformara": [
@@ -194961,6 +195597,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "traviesas": [
@@ -198801,6 +199443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-53",
       "Artículo 53. Taxidermia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-62",
+      "Artículo 62. De la taxidermia y peletería."
     ]
   ],
   "transportara": [
@@ -199199,6 +199847,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "trasiegos": [
@@ -199839,6 +200493,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "trasponer": [
@@ -200851,6 +201511,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios de traducción."
     ]
   ],
   "trabe": [
@@ -202295,6 +202961,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones en los créditos del capítul"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-62",
+      "Artículo 62. Aportaciones de los Municipios."
     ]
   ],
   "transcribir": [
@@ -202339,6 +203011,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-34",
       "Artículo 34. Forma de presentación de las quejas y soli"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "trasmitiran": [
@@ -202537,6 +203215,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-69",
+      "Artículo 69. Vigencia de las medidas provisionales."
     ]
   ],
   "transexual": [
@@ -206335,6 +207019,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-102",
       "Artículo 102. Clasificación del pescador."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "transmitirles": [
@@ -206533,6 +207223,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "tructuras": [
@@ -207157,6 +207853,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-522-8",
       "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-46",
+      "Artículo 46. Responsabilidad."
     ]
   ],
   "trasmitirse": [
@@ -208655,6 +209357,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "trasmitente": [
@@ -209355,6 +210075,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "tricortical": [
@@ -209761,6 +210487,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "tridentes": [
@@ -209793,6 +210525,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "transcriben": [
@@ -209957,6 +210695,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-26",
       "Artículo 26. Del uso general prioritario."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
     ]
   ],
   "trote": [
@@ -211463,6 +212213,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "trucheros": [
@@ -211863,6 +212619,44 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-27",
       "Artículo 27. Áreas Territoriales de Prestación Conjunta"
+    ]
+  ],
+  "transformable": [
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-51",
+      "Artículo 51. Propietarios."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-52",
+      "Artículo 52. Solicitantes."
+    ]
+  ],
+  "trasfusional": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "transaminasa": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "transgresor": [
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-66",
+      "Artículo 66. Requerimientos de subsanación."
     ]
   ]
 };

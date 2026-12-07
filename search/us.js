@@ -5653,6 +5653,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-93",
+      "Artículo 93. De la retirada de armas o medios."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-16",
+      "Artículo 16. Modalidades de intervención."
     ]
   ],
   "usados": [
@@ -13629,6 +13641,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "usara": [
@@ -14341,6 +14359,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "usd": [

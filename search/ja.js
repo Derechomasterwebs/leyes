@@ -2163,6 +2163,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-9",
       "Artículo 9. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-158",
+      "Artículo 158. Gastos de urbanización."
     ]
   ],
   "jaen": [
@@ -3477,6 +3483,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-51",
       "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "jamas": [

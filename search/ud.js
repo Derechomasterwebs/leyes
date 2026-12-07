@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "udh": [

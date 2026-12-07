@@ -33383,6 +33383,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas sin carácter sancionador."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-195",
+      "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-45",
+      "Artículo 45. Prescripción de infracciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "obrantes": [
@@ -46711,6 +46729,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-136",
+      "Artículo 136. Consorcios."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-46",
+      "Artículo 46. Votos y acuerdos."
     ]
   ],
   "observado": [
@@ -47385,6 +47427,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-23",
+      "Artículo 23. Vida útil del edificio."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-79",
+      "Artículo 79. Atenuantes y agravantes."
     ]
   ],
   "obren": [
@@ -49491,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-164",
       "Artículo 164."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-3",
+      "Artículo 3. De sus funciones."
     ]
   ],
   "objeciones": [
@@ -52993,6 +53053,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Adscripción provisional por reingreso al s"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-36",
+      "Artículo 36. Declaración-liquidación y cuota diferencia"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-53",
+      "Artículo 53. Declaración-liquidación y cuota diferencia"
     ]
   ],
   "obtiene": [
@@ -59981,6 +60053,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Consecuencias de las situaciones de incompa"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-54",
+      "Artículo 54. Expropiación, desahucio y pérdida de benef"
     ]
   ],
   "obstaculice": [
@@ -60481,6 +60559,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-68",
+      "Artículo 68. Tipificación."
     ]
   ],
   "obrase": [
@@ -60865,6 +60949,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
     ]
   ],
   "obligara": [
@@ -61575,6 +61665,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-21",
       "Artículo 21. Señalización de los espacios cinegéticos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-85",
+      "Artículo 85. Planes Generales de Ordenación intermunici"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-ter",
+      "Artículo 228 ter. Régimen y efectos de las declaracione"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
     ]
   ],
   "obstaculizada": [
@@ -62551,6 +62665,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-61",
       "Artículo 61. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-227",
+      "Artículo 227. Derecho de readquisición preferente."
     ]
   ],
   "observaren": [
@@ -63763,6 +63883,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-54",
       "Artículo 54. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
     ]
   ],
   "obliterados": [
@@ -64579,6 +64705,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-88",
+      "Artículo 88. Aprobación definitiva del Plan General de "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "obstaculicen": [
@@ -64947,6 +65097,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-23",
       "Artículo 23. Acción por responsabilidad."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-51",
+      "Artículo 51. Extinción y revocación de las autorizacion"
     ]
   ],
   "obtuvo": [
@@ -65351,6 +65507,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-19",
+      "Artículo 19. La terminación de las obras."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-12",
+      "Artículo 12. Caducidad y revocación de la autorización."
     ]
   ],
   "obteniendo": [
@@ -65851,6 +66019,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "obedecieren": [
@@ -66341,6 +66515,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title2",
+      "art-15",
+      "Artículo 15. Sujetos responsables."
     ]
   ],
   "obtuviere": [
@@ -66815,6 +67001,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-46",
       "Artículo 46. Representantes de entidades fundadoras y c"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-7",
+      "Artículo 7. De la titularidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los miembros de los órgan"
     ]
   ],
   "obedece": [
@@ -67243,6 +67441,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones ante la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-24",
+      "Artículo 24. La igualdad en la negociación colectiva."
     ]
   ],
   "obstaculizado": [
@@ -67353,6 +67557,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-61",
       "Artículo 61. Falta de colaboración y obstaculización."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-10",
+      "Artículo 10. Denegación de la solicitud."
     ]
   ],
   "obsoletas": [
@@ -69375,6 +69585,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-8",
       "Artículo 8. Eficacia de la declaración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-233",
+      "Artículo 233. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del proceso de mediación."
     ]
   ],
   "obtienen": [
@@ -73917,6 +74139,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-18",
       "Artículo 18. Tipificación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "observadora": [
@@ -75001,6 +75229,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-27",
       "Artículo 27. Planes sectoriales de ámbito general."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-14",
+      "Artículo 14. El Observatorio Catalán de la Movilidad."
     ]
   ],
   "obteniendose": [
@@ -79045,6 +79279,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "obligare": [
@@ -79613,6 +79853,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-49",
       "Artículo 49. Limitaciones y prohibiciones permanentes."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "obstaculizare": [
@@ -80417,6 +80663,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-45",
       "Artículo 45. Competencia sancionadora de los municipios"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-56",
+      "Artículo 56. Autorización."
     ]
   ],
   "objectos": [

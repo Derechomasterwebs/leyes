@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras de dragados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "drogas": [
@@ -2701,6 +2707,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación, estudio e investigación del"
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "drenajes": [
@@ -2877,6 +2889,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-21",
       "Artículo 21. Gestión del agua."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-28",
+      "Artículo 28. Obras de interés agrícola privado."
     ]
   ],
   "drogodependencias": [
@@ -5239,6 +5257,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "drb5": [
@@ -5247,6 +5271,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "drb": [
@@ -5263,6 +5293,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "drb1": [
@@ -5271,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "draco": [
@@ -5379,6 +5421,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-143",
       "Artículo 143. Sanciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-63",
+      "Artículo 63. Comunicación a otras Administraciones Públ"
     ]
   ],
   "drop": [

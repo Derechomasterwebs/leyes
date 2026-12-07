@@ -27035,6 +27035,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11",
       "Artículo 11. Límites de las instrucciones previas."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-60",
+      "Artículo 60. Registro Regional de Infractores."
     ]
   ],
   "anuncio": [
@@ -37175,6 +37181,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "analogica": [
@@ -37923,6 +37935,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-51",
       "Artículo 51. Sistemas de alarma."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "anualidades": [
@@ -52997,6 +53015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Personal interino."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-64",
+      "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
     ]
   ],
   "anticipo": [
@@ -55247,6 +55271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "anotaciones": [
@@ -57221,6 +57251,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de las Directrices Regiona"
     ]
   ],
   "antieconomica": [
@@ -59161,6 +59197,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-ter",
+      "Artículo 91 ter. Tramitación del plan especial y del pr"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-100",
+      "Artículo 100. Revisión del Programa de actuación."
     ]
   ],
   "anadido": [
@@ -61233,6 +61281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "anadirse": [
@@ -61939,6 +61993,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "anunciarse": [
@@ -62981,6 +63041,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Exigibilidad de los precios anunciados."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-53",
+      "Artículo 53. Proyecto."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-46",
+      "Artículo 46. Iniciación y elaboración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-47",
+      "Artículo 47. Tramitación y aprobación."
     ]
   ],
   "antecedente": [
@@ -64774,6 +64852,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     ],
     [
       "BOE-A-2004-20890",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
+    ],
+    [
+      "BOE-A-2003-11272",
       "title2",
       "art-10",
       "Artículo 10. Documentación del Plan."
@@ -68147,6 +68231,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "anadiran": [
@@ -68833,6 +68923,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas para la aplicación del régimen de la"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-64",
+      "Artículo 64. Determinaciones relativas al uso industria"
     ]
   ],
   "anatomia": [
@@ -72543,6 +72639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "antiguos": [
@@ -75221,6 +75323,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-52",
       "Artículo 52. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-86",
+      "Artículo 86. Aprobación inicial e información pública d"
     ]
   ],
   "anuncie": [
@@ -75805,6 +75913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title4",
+      "art-36",
+      "Artículo 36. Red Regional."
     ]
   ],
   "antiguas": [
@@ -76281,6 +76395,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-193",
+      "Artículo 193. Efectos del acuerdo aprobatorio de la rep"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-16",
+      "Artículo 16. Destino de los terrenos desafectados."
     ]
   ],
   "animacion": [
@@ -78489,6 +78615,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-39",
       "Artículo 39. Medios prohibidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "ancianidad": [
@@ -82003,6 +82141,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-17",
       "Artículo 17. Impuestos cubiertos ajustados."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de control especial."
     ]
   ],
   "anticresis": [
@@ -84371,6 +84515,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-44",
       "Artículo 44. Decisión."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "anclados": [
@@ -85887,6 +86043,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Actuaciones de interés general."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-132",
+      "Artículo 132. Personal interino que desempeñe cargos el"
     ]
   ],
   "antieconomicos": [
@@ -88119,6 +88281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "anclajes": [
@@ -89129,6 +89297,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-164",
+      "Artículo 164. Procedimiento de aprobación de los Proyec"
     ]
   ],
   "anunciadores": [
@@ -89935,6 +90109,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title4",
+      "art-36",
+      "Artículo 36. Red Regional."
     ]
   ],
   "antivertido": [
@@ -90713,6 +90893,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos de actuación territorial y califi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-132",
+      "Artículo 132. Procedimiento."
     ]
   ],
   "anticompetitivas": [
@@ -90963,6 +91149,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-64",
+      "Artículo 64. Del anillamiento o marcado de especies cin"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "anadidas": [
@@ -92127,6 +92325,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-9",
+      "Artículo 9. Sacrificio y esterilización."
     ]
   ],
   "analizandolos": [
@@ -93441,6 +93645,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-37",
       "Artículo 37. Subvenciones en materia de telecomunicacio"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "anilla": [
@@ -93727,6 +93937,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-23",
       "Artículo 23. Vacantes de académicos de número."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-80",
+      "Artículo 80. Procedimiento aplicable a los instrumentos"
     ]
   ],
   "anunciandola": [
@@ -95513,6 +95729,72 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-144",
+      "Artículo 144. Objeto y fines."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-146",
+      "Artículo 146. Composición."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-97",
+      "Artículo 97. Competencias municipales."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title3",
+      "art-12",
+      "Artículo 12. La Consejería competente en materia de Coo"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-13",
+      "Artículo 13. Fusión."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-23",
+      "Artículo 23. Modificación."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title6",
+      "art-42",
+      "Artículo 42. Creación."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title6",
+      "art-43",
+      "Artículo 43. Obligatoriedad de la inscripción."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title6",
+      "art-44",
+      "Artículo 44. Contenido."
     ]
   ],
   "andaluza": [
@@ -99175,6 +99457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-94",
       "Artículo 94. Publicidad y televenta encubiertas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-82",
+      "Artículo 82. Autores."
     ]
   ],
   "anuncian": [
@@ -99617,6 +99905,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "anticiclicos": [
@@ -100145,6 +100445,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "anclaje": [
@@ -100375,6 +100687,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "antropologia": [
@@ -101169,6 +101499,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-16",
+      "Artículo 16. Destino de los terrenos desafectados."
     ]
   ],
   "anulandose": [
@@ -102521,6 +102857,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "antibioticos": [
@@ -103131,6 +103473,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
     ]
   ],
   "anime": [
@@ -104213,6 +104561,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-64",
+      "Artículo 64. Del anillamiento o marcado de especies cin"
     ]
   ],
   "anualizada": [
@@ -104491,6 +104845,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "andorranos": [
@@ -105135,6 +105495,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antibioticas": [
@@ -105281,6 +105647,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antibrucelares": [
@@ -106365,6 +106737,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-12-5",
       "Artículo 12.1-5 Base imponible."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "anotantes": [
@@ -107127,6 +107505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
     [
       "BOE-A-2007-10026",
       "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
     ]
@@ -108193,6 +108577,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-87",
       "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-4",
+      "Artículo 4. Símbolos de las Entidades Locales."
     ]
   ],
   "anularen": [
@@ -108295,6 +108697,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "annuus": [
@@ -108673,6 +109087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antigenica": [
@@ -108815,6 +109235,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos del procedimiento de autorización"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
     ]
   ],
   "any": [
@@ -109279,6 +109705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antivirus": [
@@ -110869,6 +111301,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "antropicos": [
@@ -112155,6 +112599,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "anticoagulante": [
@@ -112271,6 +112721,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "aneuploidias": [
@@ -112335,6 +112791,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antifactor": [
@@ -112395,6 +112857,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "antiformalismo": [
@@ -112421,6 +112889,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores de la mediación fam"
     ]
   ],
   "ancianas": [
@@ -112983,6 +113457,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "anion": [
@@ -113621,6 +114101,38 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-19",
       "Artículo 19. Información en materia de precios."
+    ]
+  ],
+  "ancoreta": [
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ]
+  ],
+  "anzuelados": [
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
+    ]
+  ],
+  "anemias": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "antijuridicas": [
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-82",
+      "Artículo 82. Autores."
     ]
   ]
 };

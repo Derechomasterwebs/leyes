@@ -1327,6 +1327,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title15",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title19",
+      "art-72",
+      "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
     ]
   ],
   "eira": [
@@ -1343,6 +1349,14 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title2",
       "art-34",
       "Artículo 34. Perros."
+    ]
+  ],
+  "eia": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

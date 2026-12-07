@@ -6699,6 +6699,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title26",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "beneficas": [
@@ -7421,6 +7427,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-18",
+      "Artículo 18. Incompatibilidades de los síndicos."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-48",
+      "Artículo 48. Toma de muestras."
     ]
   ],
   "benefico": [
@@ -7993,6 +8017,54 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-64-2",
       "Artículo 64.bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-218",
+      "Artículo 218. Gestión."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos competentes de la Comunidad de Madr"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-quinquies",
+      "Artículo 14 quinquies. Transformación de cajas de ahorr"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-15",
+      "Artículo 15. Disolución y liquidación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias en materia de distribución de"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title5",
+      "art-74-bis",
+      "Artículo 74 bis. Comisión de Obra Social."
     ]
   ],
   "becas": [
@@ -16733,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-57",
       "Artículo 57. Composición del personal investigador."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-19",
+      "Artículo 19. Becas y ayudas al estudio."
     ]
   ],
   "becarios": [
@@ -17181,6 +17259,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "belicismo": [
@@ -18069,6 +18153,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de educación y formación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -18787,6 +18883,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-12",
       "Artículo 12. Monumentos Naturales."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-121",
+      "Artículo 121. Espacios Naturales Protegidos."
     ]
   ],
   "becario": [
@@ -20903,6 +21005,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "beneficiarlos": [
@@ -22145,6 +22259,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "belalcazar": [

@@ -4271,6 +4271,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-122",
+      "Artículo 122. Sometimiento a la legislación administrat"
     ]
   ],
   "igualitario": [
@@ -7717,6 +7723,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-12",
       "Artículo 12. Especies pescables."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejeros designados por el sector de las"
     ]
   ],
   "igualen": [
@@ -7869,6 +7881,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-37",
       "Artículo 37. Número máximo de capturas por pescador."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-115",
+      "Artículo 115. Adjudicación a empresas que contraten per"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-117",
+      "Artículo 117. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title3",
+      "art-46",
+      "Artículo 46. Fomento de la igualdad en el ámbito de la "
     ]
   ],
   "igd": [
@@ -8859,6 +8889,66 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-33",
       "Artículo 33. Los órganos de gestión."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-5",
+      "Artículo 5. Conceptos de denominación de origen protegi"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-7",
+      "Artículo 7. Procedimiento de reconocimiento de las deno"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejos reguladores de las denominaciones "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-9",
+      "Artículo 9. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-12",
+      "Artículo 12. Sistemas de control."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-13",
+      "Artículo 13. Control y certificación de las denominacio"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "igualase": [
@@ -10099,6 +10189,20 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-33",
       "Artículo 33. Control de las denominaciones de origen pr"
+    ]
+  ],
+  "ignorasen": [
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-62",
+      "Artículo 62. Sujetos que pueden verse afectados por las"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-82",
+      "Artículo 82. Autores."
     ]
   ]
 };

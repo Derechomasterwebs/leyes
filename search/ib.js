@@ -2279,6 +2279,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-7",
       "Artículo 7. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "iberoamericana": [

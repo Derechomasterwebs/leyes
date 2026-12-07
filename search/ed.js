@@ -3345,6 +3345,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-22",
       "Artículo 22. Publicación de los dictámenes."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-124",
+      "Artículo 124. Asistencia."
     ]
   ],
   "educacion": [
@@ -11009,6 +11015,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-48",
       "Artículo 48. Régimen de los crecimientos urbanísticos e"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-166",
+      "Artículo 166. Derechos y obligaciones del urbanizador."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "edificar": [
@@ -13571,6 +13589,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-14",
       "Artículo 14. Cesiones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-70",
+      "Artículo 70. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-158",
+      "Artículo 158. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "editores": [
@@ -19051,6 +19093,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-23",
       "Artículo 23. Determinaciones del Plan director urbaníst"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
     ]
   ],
   "editando": [
@@ -19763,6 +19829,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-35",
       "Artículo 35. Clasificación de las playas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-43",
+      "Artículo 43. Clases."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-119",
+      "Artículo 119. Derechos y deberes de los propietarios de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-208",
+      "Artículo 208. Actuación a través de un agente edificado"
     ]
   ],
   "edificatorio": [
@@ -21461,6 +21545,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de educación y formación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-26",
+      "Artículo 26. Programas de formación."
     ]
   ],
   "ede": [
@@ -22733,6 +22829,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-7",
       "Artículo 7. Planeamiento urbanístico y prevención de ri"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "edificaren": [
@@ -22759,6 +22861,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-222",
       "Artículo 222. Edificación en parcela inferior a la míni"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "edificarse": [
@@ -22945,6 +23053,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title15",
       "art-361",
       "Artículo 361."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "edificadas": [
@@ -23247,6 +23361,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-220",
+      "Artículo 220. Delimitación de áreas sujetas a los derec"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-223",
+      "Artículo 223. Reservas regionales de suelo."
     ]
   ],
   "edifica": [
@@ -23779,6 +23905,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-50",
       "Artículo 50. Adquisición de edificios en construcción."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "edifico": [
@@ -24819,6 +24951,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-17",
       "Artículo 17. Alternativas a los aprovechamientos urbaní"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-8",
+      "Artículo 8. Acciones de la administración en la promoci"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-137",
+      "Artículo 137. Requisitos para la delimitación de núcleo"
     ]
   ],
   "edafologia": [
@@ -25377,6 +25533,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Informatización y presencia en Internet de "
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-6",
+      "Artículo 6. Información y sensibilización social."
     ]
   ],
   "edifact": [
@@ -27021,6 +27183,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-16",
       "Artículo 16. Culminación del proceso de ejecución de la"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-206",
+      "Artículo 206. Consecuencias del incumplimiento de los d"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-208",
+      "Artículo 208. Actuación a través de un agente edificado"
     ]
   ],
   "edafologicos": [
@@ -27263,6 +27437,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-125",
+      "Artículo 125. Segregaciones o divisiones de fincas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "educarla": [
@@ -27499,6 +27685,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-235",
       "Artículo 235. Obligaciones relativas a la edificación, "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
     ]
   ],
   "edificarla": [
@@ -27695,6 +27887,20 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-131",
       "Artículo 131. Objeto y contenido de los Planes y Progra"
+    ]
+  ],
+  "edificadores": [
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-208",
+      "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-210",
+      "Artículo 210. Clases de convenios."
     ]
   ]
 };

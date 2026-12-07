@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T03:06:19.949833+00:00",
-  "totalNormas": 5280,
+  "actualizado": "2026-12-07T04:06:13.020338+00:00",
+  "totalNormas": 5330,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -700674,6 +700674,7217 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "4/2004"
+      ]
+    },
+    "BOE-A-2004-12770": {
+      "idBoe": "BOE-A-2004-12770",
+      "titulo": "Ley 3/2004, de 7 de junio, de creación del Instituto Tecnológico para el Control del Medio Marino de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040607",
+      "fechaPublicacion": "20040708",
+      "fechaActualizacionBoe": "20251218T203953Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2004/06/07/3",
+      "indiceScript": "leyes/BOE-A-2004-12770/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad y funciones.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. De sus funciones.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De los recursos.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Órganos.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. El presidente del consejo de administración.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El consejo de administración.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. El director.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Hacienda.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de financiación.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Efectividad de los créditos.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen tributario.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de personal.",
+          "nota": "Ref. BOE-A-2004-12770 (vigencia 2004-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-13292": {
+      "idBoe": "BOE-A-2004-13292",
+      "titulo": "Ley Foral 6/2004, de 9 de junio, de creación del Colegio Oficial de Dietistas-Nutricionistas de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040609",
+      "fechaPublicacion": "20040716",
+      "fechaActualizacionBoe": "20251218T203941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040619",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2004/06/09/6",
+      "indiceScript": "leyes/BOE-A-2004-13292/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2004-13292 (vigencia 2004-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de Actuación.",
+          "nota": "Ref. BOE-A-2004-13292 (vigencia 2004-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derechos de colegiación.",
+          "nota": "Ref. BOE-A-2004-13292 (vigencia 2004-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ejercicio Profesional.",
+          "nota": "Ref. BOE-A-2004-13292 (vigencia 2004-06-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2004-13292 (vigencia 2004-06-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2004"
+      ]
+    },
+    "BOE-A-2004-13469": {
+      "idBoe": "BOE-A-2004-13469",
+      "titulo": "Ley 3/2004, de 30 de junio, de Ordenación y Fomento de la Calidad de la Edificación.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040630",
+      "fechaPublicacion": "20040720",
+      "fechaActualizacionBoe": "20251218T203941Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050102",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2004/06/30/3",
+      "indiceScript": "leyes/BOE-A-2004-13469/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 38,
+      "totalBloques": 3,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 38,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de calidad.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos básicos de la edificación.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Acciones de la administración.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actividades y agentes de la edificación.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Promoción.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Acciones de la administración en la promoción.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepción técnica del edificio.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El proyecto.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Fases de proyecto.",
+          "nota": "Téngase en cuenta que esta última actualización, por la que se modifica el último párrafo de la letra b) del apartado 1, por la disposición adicional 11 del Decreto Legislativo 1/2021, de 18 de junio. Ref. DOGV-r-2021-90283#da-13, en la redacción dada por el art. 141 de la Ley 7/2023, de 26 de diciembre de 2023. Ref. BOE-A-2024-2666, entra en vigor el 1 de julio de 2024, según se establece en la disposición final 3 del citado Decreto Legislativo.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Acciones de la Administración.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Generalidades.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La dirección facultativa de las obras.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. El comienzo de las obras. El acta de replanteo.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La construcción.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El suministro de productos.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La prestación de asistencias técnicas y servicios.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La terminación de las obras.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. La recepción de la obra.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La documentación de la obra ejecutada.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Acciones de la administración.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Vida útil del edificio.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Deber de mantenimiento y rehabilitación.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Acciones de la administración.",
+          "nota": "Ref. BOE-A-2004-13469 (vigencia 2005-01-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-13062": {
+      "idBoe": "BOE-A-2004-13062",
+      "titulo": "Ley 3/2004, de 25 de junio, de Consejos Escolares de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040625",
+      "fechaPublicacion": "20040714",
+      "fechaActualizacionBoe": "20251218T203940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2004/06/25/3",
+      "indiceScript": "leyes/BOE-A-2004-13062/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 20,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 20,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Programación general de la enseñanza.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Órganos.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposiciones comunes.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Funcionamiento de los Consejos Escolares.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Naturaleza, ámbito territorial y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Composición.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Del Presidente del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del Vicepresidente del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Del Secretario del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Distribución sectorial del Consejo Escolar de La Rioja.",
+          "nota": "Se añade la letra l) por el art. 5 de la Ley 2/2021, de 29 de enero. Ref. BOE-A-2021-2766",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Nombramiento de los Consejeros del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Mandato de los Consejeros del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cese de los Consejeros del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Renovación de los Consejeros del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sustitución de los Consejeros del Consejo Escolar de La Rioja.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funcionamiento.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Los Consejos Escolares Municipales.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los Consejos Escolares de otros ámbitos territoriales.",
+          "nota": "Ref. BOE-A-2004-13062 (vigencia 2004-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-13155": {
+      "idBoe": "BOE-A-2004-13155",
+      "titulo": "Ley Foral 4/2004, de 2 de junio, de modificación del artículo 21 de la Ley Foral 16/1986, de 17 de noviembre, reguladora de las elecciones al Parlamento de Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040602",
+      "fechaPublicacion": "20040715",
+      "fechaActualizacionBoe": "20251218T203940Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040612",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-nc/lf/2004/06/02/4",
+      "indiceScript": "leyes/BOE-A-2004-13155/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2004-13155 (vigencia 2004-06-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 1,
+      "alias": [
+        "4/2004",
+        "16/1986"
+      ]
+    },
+    "BOE-A-2004-12396": {
+      "idBoe": "BOE-A-2004-12396",
+      "titulo": "Ley 4/2004, de 18 de mayo, de la Explotación Agraria y del Desarrollo Rural en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040518",
+      "fechaPublicacion": "20040702",
+      "fechaActualizacionBoe": "20251218T203939Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040625",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2004/05/18/4",
+      "indiceScript": "leyes/BOE-A-2004-12396/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se deoga la definición del punto 16 por la disposición derogatoria única.1 de la Ley 9/2023, de 3 de abril. Ref. BOE-A-2023-11946#dd",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Explotación agraria de carácter singular.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Explotación agraria preferente.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Efectos.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Situaciones de preferencia.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas de fomento.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Beneficios fiscales.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pérdida de la condición de explotación calificada.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Creación.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Objetivos.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actos inscribibles y actualización.",
+          "nota": "Se modifica la letra c) por la disposición final 1.1 de la Ley 9/2023, de 3 de abril. Ref. BOE-A-2023-11946#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organización del Registro.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Inscripción preceptiva.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Certificación acreditativa de la inscripción.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Objetivos.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. La cooperación.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Definición de Grupo de Desarrollo Rural.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones de los Grupos de Desarrollo Rural.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Estatutos.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Obligaciones.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Abstención y recusación.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Normas comunes.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Clasificación de las obras.",
+          "nota": "Ref. BOE-A-2004-12396 (vigencia 2004-06-25)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2004"
+      ]
+    },
+    "BOE-A-2004-12182": {
+      "idBoe": "BOE-A-2004-12182",
+      "titulo": "Ley 1/2004, de 24 de mayo, de ayuda a las víctimas del terrorismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040524",
+      "fechaPublicacion": "20040630",
+      "fechaActualizacionBoe": "20251218T203938Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2004/05/24/1",
+      "indiceScript": "leyes/BOE-A-2004-12182/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 8,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se modifica el párrafo primero del apartado 1 por el art. único.1 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Clases de ayudas.",
+          "nota": "Se modifica el párrafo primero y el apartado 1 por el art. único.2 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Requisitos para su concesión.",
+          "nota": "Se modifica el apartado a) por el art. único.4 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Procedimiento.",
+          "nota": "Se modifica el apartado 2 y 3 y el anterior 2 pasa a ser el 4 por el art. único.5 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Contenido de las indemnizaciones y reparaciones.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Daños físicos o psíquicos.",
+          "nota": "Se modifica por el art. único.8 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Reparación por daños materiales.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Daños en las viviendas de las personas físicas.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Daños en las sedes de los partidos políticos, sindicatos y organizaciones sociales.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Daños en establecimientos mercantiles o industriales.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Vehículos.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Cuantías.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12-bis",
+          "titulo": "Artículo 12 bis. Contenido de las indemnizaciones.",
+          "nota": "Se añade por el art. único.9 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-12-ter",
+          "titulo": "Artículo 12 ter. Cuantías.",
+          "nota": "Se añade por el art. único.9 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-12-quater",
+          "titulo": "Artículo 12 quáter. Nivel adicional de protección",
+          "nota": "Se añade por el art. único.9 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Concesión.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ámbito.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Asistencia sanitaria.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Asistencia psicológica inmediata.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia psicosocial de secuelas.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asistencia psicopedagógica.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Becas y ayudas al estudio.",
+          "nota": "Se añade el apartado 4 por el art. único.10 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ayudas en el ámbito laboral.",
+          "nota": "Se suprime el párrafo segundo por el art. único.11 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Alojamiento provisional.",
+          "nota": "Ref. BOE-A-2004-12182 (vigencia 2004-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21-bis",
+          "titulo": "Artículo 21 bis. Vivienda habitual.",
+          "nota": "Se añade por el art. único.12 de la Ley 3/2009, de 14 de abril. Ref. BOE-A-2009-7516",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2004"
+      ]
+    },
+    "BOE-A-2004-12183": {
+      "idBoe": "BOE-A-2004-12183",
+      "titulo": "Ley 2/2004, de 28 de mayo, de creación del Instituto Valenciano de Seguridad y Salud en el Trabajo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040528",
+      "fechaPublicacion": "20040630",
+      "fechaActualizacionBoe": "20251218T203938Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040602",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2004/05/28/2",
+      "indiceScript": "leyes/BOE-A-2004-12183/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Fines.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos del Instituto Valenciano de Seguridad y Salud en el Trabajo.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Presidente.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Funciones del Presidente.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Vicepresidente.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Director.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones del Director.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El Consejo General: naturaleza y composición.",
+          "nota": "Se modifica por el art. 99 de la Ley 7/2014, de 22 de diciembre. Ref. BOE-A-2015-1236",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Consejo General: funciones.",
+          "nota": "Se modifica por el art. 162 de la Ley 7/2023, de 26 de diciembre. Ref. BOE-A-2024-2666",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Comisión Permanente.",
+          "nota": "Se modifica por el art. 100 de la Ley 7/2014, de 22 de diciembre. Ref. BOE-A-2015-1236",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Las Comisiones Territoriales de Seguridad y Salud en el Trabajo, y otras comisiones.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Régimen de funcionamiento del Consejo General, de la Comisión Permanente y de las Comisiones Territoriales de Seguridad y Salud en el Trabajo.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estructura.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Recursos económicos.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Personal.",
+          "nota": "Ref. BOE-A-2004-12183 (vigencia 2004-06-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2004"
+      ]
+    },
+    "BOE-A-2004-10070": {
+      "idBoe": "BOE-A-2004-10070",
+      "titulo": "Decreto Legislativo 1/2004, de 22 de abril, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de ordenación del territorio y urbanismo.",
+      "rango": "Decreto Legislativo",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040422",
+      "fechaPublicacion": "20040531",
+      "fechaActualizacionBoe": "20251218T203931Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/dlg/2004/04/22/1",
+      "indiceScript": "leyes/BOE-A-2004-10070/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 269,
+      "totalBloques": 12,
+      "articulosConHistorial": 26,
+      "modificadosUltimaPasada": 269,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-objeto-de-la-norma",
+          "titulo": "Artículo único. Objeto de la norma.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto del Texto Refundido.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones básicas.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Integración espacial de las acciones administrativas.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Fines de la actividad urbanística.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Facultades urbanísticas.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Función pública y formas de gestión urbanística.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Participación ciudadana.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración urbanística actuante.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos urbanísticos y de ordenación del territorio del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Delegación de competencias urbanísticas en los concejos.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejercicio de las competencias urbanísticas municipales.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Jurado de Expropiación del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sociedades urbanísticas.",
+          "nota": "Se modifican los apartados 3 y 4 por el art. único.1 de la Ley 4/2017, de 5 de mayo. Ref. BOE-A-2017-6473",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Colaboración entre las Administraciones con competencias urbanísticas.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Coordinación interadministrativa.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de coordinación interadministrativa.",
+          "nota": "Se modifica por la disposición final 4.1 de la Ley 4/2021, de 1 de diciembre de 2021. Ref. BOE-A-2021-21397#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-16-bis",
+          "titulo": "Artículo 16 bis. Procedimiento de coordinación de informes sectoriales autonómicos.",
+          "nota": "Se añade por la disposición final 4.2 de la Ley 4/2021, de 1 de diciembre de 2021. Ref. BOE-A-2021-21397#df-4",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Actuaciones promovidas por el Principado de Asturias.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Actuaciones promovidas por la Administración General del Estado.",
+          "nota": "Se modifica el párrafo segundo por el art. 9 de la Ley 2/2004, de 29 de octubre. Ref. BOE-A-2004-20810.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actuaciones urbanísticas concertadas.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Espacios de gestión integrada.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derecho a la información urbanística.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reglas para la información pública.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Registro de Planeamiento y Gestión Urbanística del Principado de Asturias.",
+          "nota": "Ref. BOE-A-2004-10070 (vigencia 2004-04-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2004"
+      ]
+    },
+    "BOE-A-2004-8475": {
+      "idBoe": "BOE-A-2004-8475",
+      "titulo": "Ley 2/2004, de 22 de abril, de creación del Colegio Oficial de Fisioterapeutas de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040422",
+      "fechaPublicacion": "20040507",
+      "fechaActualizacionBoe": "20251218T203928Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040427",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2004/04/22/2",
+      "indiceScript": "leyes/BOE-A-2004-8475/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y ámbito territorial.",
+          "nota": "Ref. BOE-A-2004-8475 (vigencia 2004-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derechos de colegiación.",
+          "nota": "Ref. BOE-A-2004-8475 (vigencia 2004-04-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio profesional.",
+          "nota": "Se modifica por el art. 49 de la Ley 6/2009, de 15 de diciembre. Ref. BOE-A-2010-657.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2004-8475 (vigencia 2004-04-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2004"
+      ]
+    },
+    "BOE-A-2004-8719": {
+      "idBoe": "BOE-A-2004-8719",
+      "titulo": "Ley 2/2004, de 21 de abril, por la que se crea el Servicio de Guardacostas de Galicia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040421",
+      "fechaPublicacion": "20040510",
+      "fechaActualizacionBoe": "20251218T203928Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040513",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2004/04/21/2",
+      "indiceScript": "leyes/BOE-A-2004-8719/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 13,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 13,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Servicio de Guardacostas de Galicia.",
+          "nota": "Se modifica el apartado 3 por el art. único.1 de la Ley 10/2010, de 11 de noviembre. Ref. BOE-A-2010-19214",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios de actuación.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Función inspectora.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De la función preventiva y de la función paliativa.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Escala técnica del Servicio de Guardacostas de Galicia.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Escala ejecutiva del Servicio de Guardacostas de Galicia.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6-2",
+          "titulo": "Artículo 6. bis. Escala operativa del Servicio de Guardacostas de Galicia.",
+          "nota": "Se añade por el art. único.2 de la Ley 10/2010, de 11 de noviembre. Ref. BOE-A-2010-19214",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Escala de agentes del Servicio de Guardacostas de Galicia.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adscripción de puestos de trabajo.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De la segunda actividad.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Pase a la segunda actividad.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Puestos de trabajo reservados a la segunda actividad.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen disciplinario.",
+          "nota": "Ref. BOE-A-2004-8719 (vigencia 2004-05-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2004"
+      ]
+    },
+    "BOE-A-2004-8189": {
+      "idBoe": "BOE-A-2004-8189",
+      "titulo": "Ley 4/2004, de 2 de abril, de la Sindicatura de Cuentas de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040402",
+      "fechaPublicacion": "20040504",
+      "fechaActualizacionBoe": "20251218T203927Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2004/04/02/4",
+      "indiceScript": "leyes/BOE-A-2004-8189/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza de la Sindicatura de Cuentas.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización y régimen jurídico.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones.",
+          "nota": "Se añade el apartado 3 por la disposición final 1 de la Ley 2/2024, de 11 de abril. Ref. BOE-A-2024-8369#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colaboración.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Coordinación.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Contenido.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Alcance de la función fiscalizadora.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Técnicas de fiscalización.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Iniciativa e impulso de los procedimientos.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Plazos de remisión de las cuentas.",
+          "nota": "Se modifica el apartado 2 por la disposición final 8 de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Informes o memorias de fiscalización.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Memoria anual.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Órganos de la Sindicatura de Cuentas.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Organización y funcionamiento del Consejo.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Funciones del Consejo.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Elección de los síndicos.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Incompatibilidades de los síndicos.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Abstención y recusación de los síndicos.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen de la condición de síndico.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones de los síndicos.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Pérdida de la condición de síndico.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Designación y mandato del síndico mayor.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Atribuciones del síndico mayor.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Nombramiento y cese del secretario general.",
+          "nota": "Ref. BOE-A-2004-8189 (vigencia 2004-04-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2004"
+      ]
+    },
+    "BOE-A-2004-7685": {
+      "idBoe": "BOE-A-2004-7685",
+      "titulo": "Ley 1/2004, de 1 de abril, Integral para la Prevención de la Violencia Contra las Mujeres y la Protección a sus Víctimas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040401",
+      "fechaPublicacion": "20040426",
+      "fechaActualizacionBoe": "20251218T203926Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040413",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2004/04/01/1",
+      "indiceScript": "leyes/BOE-A-2004-7685/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 8,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de violencia de género.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Formas de violencia de género.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Investigación.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Información y sensibilización social.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Apoyo al movimiento asociativo.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas en el ámbito educativo.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Directrices en planes y proyectos educativos.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Formación de profesionales.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Detección de las situaciones de violencia o riesgo de la misma.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Especialización de los Cuerpos de Policía y Fuerzas de Seguridad del Estado.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Atención e información permanentes.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Prevención en el ámbito laboral.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Seguimiento e información sobre las actuaciones en materia de violencia contra las mujeres.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Servicios y centros que integran el sistema asistencial.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Medidas de asistencia.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Personación de la Comunidad Autónoma de Cantabria en juicio.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas de urgencia.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Atención sanitaria.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Acceso a una vivienda temporal.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Integración socio-laboral.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Renta de inserción.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ayudas escolares.",
+          "nota": "Ref. BOE-A-2004-7685 (vigencia 2004-04-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Intervención administrativa.",
+          "nota": "Se modifica por la disposición final 4 de la Ley 8/2010, de 23 de diciembre. Ref. BOE-A-2011-1141",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2004"
+      ]
+    },
+    "BOE-A-2004-6641": {
+      "idBoe": "BOE-A-2004-6641",
+      "titulo": "Ley 2/2004, de 2 de marzo, de creación del Colegio Oficial de Ingenieros en Informática de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040302",
+      "fechaPublicacion": "20040415",
+      "fechaActualizacionBoe": "20251218T203923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040312",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2004/03/02/2",
+      "indiceScript": "leyes/BOE-A-2004-6641/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2004-6641 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2004-6641 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2004-6641 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2004-6641 (vigencia 2004-03-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2004"
+      ]
+    },
+    "BOE-A-2004-6642": {
+      "idBoe": "BOE-A-2004-6642",
+      "titulo": "Ley 3/2004, de 2 de marzo, de creación del Colegio de Ingenieros Técnicos en Informática de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040302",
+      "fechaPublicacion": "20040415",
+      "fechaActualizacionBoe": "20251218T203923Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040312",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2004/03/02/3",
+      "indiceScript": "leyes/BOE-A-2004-6642/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2004-6642 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2004-6642 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2004-6642 (vigencia 2004-03-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2004-6642 (vigencia 2004-03-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2004"
+      ]
+    },
+    "BOE-A-2004-3751": {
+      "idBoe": "BOE-A-2004-3751",
+      "titulo": "Ley 1/2004, de 16 de febrero, para la aplicación al municipio de Logroño del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20040216",
+      "fechaPublicacion": "20040301",
+      "fechaActualizacionBoe": "20251218T203912Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040220",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2004/02/16/1",
+      "indiceScript": "leyes/BOE-A-2004-3751/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2004-3751 (vigencia 2004-02-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2004"
+      ]
+    },
+    "BOE-A-2004-3375": {
+      "idBoe": "BOE-A-2004-3375",
+      "titulo": "Ley 6/2003, de 12 de noviembre, de los Consejos Reguladores.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031112",
+      "fechaPublicacion": "20040224",
+      "fechaActualizacionBoe": "20251218T203910Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031202",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2003/11/12/6",
+      "indiceScript": "leyes/BOE-A-2004-3375/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2004-3375 (vigencia 2003-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Normativa por la que se rigen.",
+          "nota": "Ref. BOE-A-2004-3375 (vigencia 2003-12-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Régimen sancionador.",
+          "nota": "Ref. BOE-A-2004-3375 (vigencia 2003-12-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2003"
+      ]
+    },
+    "BOE-A-2004-3376": {
+      "idBoe": "BOE-A-2004-3376",
+      "titulo": "Ley 7/2003, de 12 de noviembre, de Caza y Pesca Fluvial de la Región de Murcia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031112",
+      "fechaPublicacion": "20040224",
+      "fechaActualizacionBoe": "20251218T203910Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040510",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-mc/l/2003/11/12/7",
+      "indiceScript": "leyes/BOE-A-2004-3376/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 106,
+      "totalBloques": 7,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 106,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Del objeto y finalidad de la Ley.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. De la acción de cazar y pescar.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Del derecho a cazar y pescar.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. De las armas para cazar.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De las artes y medios para la pesca fluvial.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De las piezas de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la titularidad.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De la conservación del patrimonio cinegético.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Propiedad de las piezas de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la clasificación.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De los terrenos cinegéticos sometidos a régimen especial.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De las zonas de seguridad.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. De las reservas regionales de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. De los cotos de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De los cotos sociales de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De los cotos deportivos de caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De los cotos privados.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. De los cotos intensivos.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De los espacios naturales con régimen de protección especial.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De los enclavados.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. De la formación deportiva para la caza.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De los terrenos no cinegéticos.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. De los refugios de fauna.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. De los cercados y vallados.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. De las zonas no declaradas como terrenos cinegéticos.",
+          "nota": "Ref. BOE-A-2004-3376 (vigencia 2004-05-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2003"
+      ]
+    },
+    "BOE-A-2004-2433": {
+      "idBoe": "BOE-A-2004-2433",
+      "titulo": "Ley 16/2003, de 17 de diciembre, de medidas fiscales, de gestión administrativa y financiera, y de organización de la Generalitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031217",
+      "fechaPublicacion": "20040210",
+      "fechaActualizacionBoe": "20251218T203905Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2003/12/17/16",
+      "indiceScript": "leyes/BOE-A-2004-2433/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 86,
+      "totalBloques": 27,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 86,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Redactado conforme a la corrección de errores publicada en BOE num. 162 de 6 de julio de 2004. Ref. BOE-A-2004-12573",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2004-2433 (vigencia 2004-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "16/2003"
+      ]
+    },
+    "BOE-A-2004-1974": {
+      "idBoe": "BOE-A-2004-1974",
+      "titulo": "Ley 11/2003, de 25 de septiembre, del Gobierno y del Consejo Consultivo de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030925",
+      "fechaPublicacion": "20040203",
+      "fechaActualizacionBoe": "20251218T203900Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031007",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2003/09/25/11",
+      "indiceScript": "leyes/BOE-A-2004-1974/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 58,
+      "totalBloques": 3,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 58,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se modifica por el art. 1 de Ley 5/2019, de 23 de julio. Ref. BOE-A-2020-1532",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25.",
+          "nota": "Ref. BOE-A-2004-1974 (vigencia 2003-10-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2003"
+      ]
+    },
+    "BOE-A-2004-1675": {
+      "idBoe": "BOE-A-2004-1675",
+      "titulo": "Ley 10/2003, de 26 de diciembre, sobre el acceso al entorno de las personas con discapacidad acompañadas de perros de asistencia.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031226",
+      "fechaPublicacion": "20040129",
+      "fechaActualizacionBoe": "20251218T203858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2003/12/26/10",
+      "indiceScript": "leyes/BOE-A-2004-1675/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 2,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica por el art. 32.1 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Clasificación de los perros de asistencia.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reconocimiento.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-bis",
+          "titulo": "Artículo 4 bis. Registro Gallego de Perros de Asistencia.",
+          "nota": "Se añade por el art. 32.2 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Identificación.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Condiciones higiénicas y sanitarias.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Suspensión de la condición.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Pérdida de la condición.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órgano competente.",
+          "nota": "Se modifica por el art. 32.3 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Determinación de lugares, establecimientos y transportes de uso público.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejercicio del derecho.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Obligaciones de la persona usuaria.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derechos y obligaciones de los adiestradores.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13-bis",
+          "titulo": "Artículo 13 bis. Perro de asistencia en formación.",
+          "nota": "Se añade por el art. 32.4 de la Ley 7/2022, de 27 de diciembre. Ref. BOE-A-2023-6382",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sanciones.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Responsabilidad civil y gradación de las sanciones.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento aplicable.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Órganos competentes.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prescripción de las infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2004-1675 (vigencia 2004-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2003"
+      ]
+    },
+    "BOE-A-2004-1739": {
+      "idBoe": "BOE-A-2004-1739",
+      "titulo": "Ley 18/2003, de 29 de diciembre, por la que se aprueban medidas fiscales y administrativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031229",
+      "fechaPublicacion": "20040130",
+      "fechaActualizacionBoe": "20251218T203858Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/12/29/18",
+      "indiceScript": "leyes/BOE-A-2004-1739/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 165,
+      "totalBloques": 3,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 165,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única.b) del Decreto Legislativo 1/2009, de 1 de septiembre. Ref. BOE-A-2009-14964#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Naturaleza.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Conceptos y definiciones.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Exenciones subjetivas.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Compatibilidad de beneficios fiscales.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Afectación de los ingresos.",
+          "nota": "Se modifica por la disposición final 5 de la Ley 1/2022, de 27 de diciembre. Ref. BOE-A-2023-1604",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias para la aplicación de los impuestos.",
+          "nota": "Se modifica por la disposición final 2 de la Ley 23/2007, de 18 de diciembre. Ref. BOE-A-2008-3180",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reclamaciones contra los actos de aplicación de los impuestos.",
+          "nota": "Se modifica por la disposición final 2 de la Ley 23/2007, de 18 de diciembre. Ref. BOE-A-2008-3180",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Lugar y forma de pago.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Declaración de comienzo, modificación y cese.",
+          "nota": "Se modifica por la disposición final 2 de la Ley 23/2007, de 18 de diciembre. Ref. BOE-A-2008-3180",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Creación.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Objeto, finalidad y definiciones.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Hecho imponible.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Supuestos de no sujeción.",
+          "nota": "Se modifica la letra b) por el art. 11.1 de la Ley 3/2004, de 28 de diciembre. Ref. BOE-A-2005-1082",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2004-1739 (vigencia 2004-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2003"
+      ]
+    },
+    "BOE-A-2004-884": {
+      "idBoe": "BOE-A-2004-884",
+      "titulo": "Ley 13/2003, de 17 de diciembre, de Defensa y Protección de los Consumidores y Usuarios de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031217",
+      "fechaPublicacion": "20040116",
+      "fechaActualizacionBoe": "20251218T203852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040229",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/12/17/13",
+      "indiceScript": "leyes/BOE-A-2004-884/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 100,
+      "totalBloques": 3,
+      "articulosConHistorial": 14,
+      "modificadosUltimaPasada": 100,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Actuación de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Se modifica la letra a) por la disposición final 2 del Decreto-ley 2/2021, de 2 de febrero. Ref. BOJA-b-2021-90044#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Derechos de los consumidores.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Nulidad de actos y negocios contrarios a la presente Ley.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguridad de bienes y servicios.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Vigilancia, control e inspección de las Administraciones Públicas.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Bienes de primera necesidad y servicios esenciales.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medidas de vigilancia especial.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Protección de los derechos e intereses de los consumidores.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Medidas de protección.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sistemas de control e inspección.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Reparación de daños.",
+          "nota": "Se modifica por la disposición final 2.1 de la Ley 3/2016, de 9 de junio. Ref. BOE-A-2016-6309#df-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Promoción del derecho a la reparación de daños.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Arbitraje.",
+          "nota": "Se añaden los apartados 4 y 5 por el art. 1 del Decreto-ley 16/2014, de 23 de diciembre. Ref. BOJA-b-2014-90463",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medidas de protección de la información.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Obligación de facilitar información.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Obligación de disponer de libro de quejas y reclamaciones, de tramitar y contestar a las mismas.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Espacios en medios de comunicación.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Oficinas de información al consumidor.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Oficinas Municipales de Información al Consumidor.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de las Diputaciones Provinciales.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Coordinación de las Oficinas Municipales de Información al Consumidor.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Programas de educación y formación.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Educación en materia de consumo.",
+          "nota": "Ref. BOE-A-2004-884 (vigencia 2004-02-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "13/2003"
+      ]
+    },
+    "BOE-A-2004-885": {
+      "idBoe": "BOE-A-2004-885",
+      "titulo": "Ley 14/2003, de 22 de diciembre, de Cooperación Internacional para el Desarrollo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031222",
+      "fechaPublicacion": "20040116",
+      "fechaActualizacionBoe": "20251218T203852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040120",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/12/22/14",
+      "indiceScript": "leyes/BOE-A-2004-885/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación de la Ley.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios rectores de la política de cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prioridades.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios de base.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Planificación de la cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modalidades de la cooperación para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrumentos y articulación de la cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Evaluación de la cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. La coordinación de la política de cooperación internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Consejería competente en materia de Coordinación de la Cooperación Internacional para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. El Consejo Andaluz de Cooperación Internacional para el Desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La Comisión de Cooperación para el Desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medios materiales.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Medios humanos.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Los agentes de la cooperación internacional para el desarrollo en Andalucía.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Fomento de la cooperación internacional para el desarrollo en Andalucía.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registro de Agentes de la Cooperación Internacional para el Desarrollo en Andalucía.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Promoción de la sensibilización de la población.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El voluntariado en la cooperación para el desarrollo.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Estatuto del cooperante.",
+          "nota": "Ref. BOE-A-2004-885 (vigencia 2004-01-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2003"
+      ]
+    },
+    "BOE-A-2004-889": {
+      "idBoe": "BOE-A-2004-889",
+      "titulo": "Ley 24/2003, de 26 de diciembre, de medidas urgentes de política de vivienda protegida.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031226",
+      "fechaPublicacion": "20040116",
+      "fechaActualizacionBoe": "20251218T203852Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2003/12/26/24",
+      "indiceScript": "leyes/BOE-A-2004-889/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 63,
+      "totalBloques": 3,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 63,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la programación pública de vivienda protegida.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Competencias en la programación pública de vivienda protegida",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Medidas sobre los terrenos integrantes de los patrimonios públicos de suelo.",
+          "nota": "Se modifica el último párrafo del apartado 2 por la disposición final 9 de la Ley 1/2021, de 11 de febrero. Ref. BOE-A-2021-4247#df-9",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Adjudicación directa.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reserva de terrenos para la construcción de viviendas protegidas.",
+          "nota": "Se deroga el apartado 2.b) por la disposición derogatoria 1 de la Ley 3/2009, de 17 de junio Ref. BOE-A-2009-11680. en la redacción dada por el art. único.199.c) de la Ley 4/2013, de 23 de mayo. Ref. BOE-A-2013-6875.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Concepto de vivienda protegida.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipología de vivienda protegida.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Calificación como actuación protegida.",
+          "nota": "Se añade el apartado 3 por el art. 3.2 de la Ley 1/2008, de 4 de abril. Ref. BOE-A-2008-8416.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Condiciones de protección.",
+          "nota": "Se añade el apartado 3 por la disposición final 2.1 de la Ley 4/2010, de 22 de junio. Ref. BOE-A-2010-13042.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de cesión.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Destino.",
+          "nota": "Se modifica por el art. 30.2 de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424.",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Mejoras.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Extinción del régimen de protección.",
+          "nota": "Se modifica el apartado 2 por el art. 30.1 de la Ley 2/2014, de 23 de enero. Ref. BOE-A-2014-1510.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autorización de cesión y visado de contratos.",
+          "nota": "Se modifica por el art. único.2) de la Ley 9/2004, de 20 de diciembre. Ref. BOE-A-2005-2726.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Requisitos de los contratos.",
+          "nota": "Queda suspendida la aplicación del apartado 2 para 2015 según establece la disposición transitoria 2 de la Ley 14/2014, de 30 de diciembre. Ref. BOE-A-2015-950.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modalidades de intervención.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modalidades de cesión y adjudicación.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modalidades y condiciones de colaboración.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimientos de adjudicación.",
+          "nota": "Se modifica por el art. 30.3 de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19-bis",
+          "titulo": "Artículo 19 bis. Viviendas protegidas en régimen de alquiler.",
+          "nota": "Se modifica por el art. 30.4 de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Registro de Solicitantes de Vivienda Protegida de Aragón.",
+          "nota": "Queda suspendida la aplicación del apartado 2 según establece la disposición transitoria 3 de la Ley 8/2022, de 29 de diciembre. Ref. BOE-A-2023-1960",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inscripción, modificación y cancelación.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Solicitud de inscripción.",
+          "nota": "Ref. BOE-A-2004-889 (vigencia 2004-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Obligación de inscripción para la adjudicación.",
+          "nota": "Se modifican los apartados 1, 2 y 4 por el art. único.3 de la Ley 9/2004, de 20 de diciembre. Ref. BOE-A-2005-2726.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Se derogan por la disposición derogatoria única.2.d) de la Ley 2/2014, de 23 de enero. Ref. BOE-A-2014-1510.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2003"
+      ]
+    },
+    "BOE-A-2003-21191": {
+      "idBoe": "BOE-A-2003-21191",
+      "titulo": "Ley 5/2003, de 9 de octubre, de declaración de voluntad vital anticipada.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031009",
+      "fechaPublicacion": "20031121",
+      "fechaActualizacionBoe": "20251218T200451Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040501",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/10/09/5",
+      "indiceScript": "leyes/BOE-A-2003-21191/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 9,
+      "totalBloques": 1,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 9,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de declaración de voluntad vital anticipada.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Contenido de la declaración.",
+          "nota": "Se añade el apartado 4 por la disposición final 2.1 de la Ley 2/2010, de 8 de abril. Ref. BOE-A-2010-8326.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Capacidad para otorgar la declaración.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requisitos de la declaración.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Verificación de la capacidad y requisitos formales de la declaración.",
+          "nota": "Se modifica por la disposición final 2.2 de la Ley 2/2010, de 8 de abril. Ref. BOE-A-2010-8326.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Eficacia de la declaración.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Revocación de la declaración.",
+          "nota": "Ref. BOE-A-2003-21191 (vigencia 2004-05-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Registro de Voluntades Vitales Anticipadas de Andalucía.",
+          "nota": "Se modifica el apartado 2 por la disposición final 2.3 de la Ley 2/2010, de 8 de abril. Ref. BOE-A-2010-8326.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2003"
+      ]
+    },
+    "BOE-A-2003-21192": {
+      "idBoe": "BOE-A-2003-21192",
+      "titulo": "Ley 6/2003, de 9 de octubre, de Símbolos, Tratamientos y Registro de las Entidades Locales de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031009",
+      "fechaPublicacion": "20031121",
+      "fechaActualizacionBoe": "20251218T200451Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031130",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/10/09/6",
+      "indiceScript": "leyes/BOE-A-2003-21192/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 26,
+      "totalBloques": 3,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 26,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Símbolos de las Entidades Locales.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Iniciación.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Iniciación de oficio.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Solicitud de iniciación.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Publicación del acuerdo de iniciación.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Información pública y audiencia.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido del expediente administrativo.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Fallo del concurso de ideas.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Audiencia al municipio.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Información de existencia de símbolos idénticos o que induzcan a error o confusión.",
+          "nota": "Se modifica por la disposición final 2 de la Ley 5/2010, de 11 de junio. Ref. BOE-A-2010-11491#dfsegunda",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Resolución.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Duración del procedimiento y sentido del silencio.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Rehabilitación de símbolos.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Inscripción y publicación de símbolos.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de uso de los símbolos.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Acciones legales de la Administración de la Junta de Andalucía.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Protección de los símbolos.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Competencia, tipificación de infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tratamiento de las Diputaciones, Ayuntamientos y otras Entidades Locales.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Creación, naturaleza y adscripción orgánica.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ámbito subjetivo.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ámbito objetivo.",
+          "nota": "Ref. BOE-A-2003-21192 (vigencia 2003-11-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2003"
+      ]
+    },
+    "BOE-A-2003-17779": {
+      "idBoe": "BOE-A-2003-17779",
+      "titulo": "Ley 18/2003, de 11 de julio, sobre designación de Senadores en representación de la Comunidad Autónoma de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030711",
+      "fechaPublicacion": "20030922",
+      "fechaActualizacionBoe": "20251218T200440Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030712",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2003/07/11/18",
+      "indiceScript": "leyes/BOE-A-2003-17779/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuaciones preliminares.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Proposición de candidatos.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Candidatos elegibles.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Examen de incompatibilidades.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Proclamación de los candidatos.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Elección de los Senadores.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Proclamación de los Senadores designados.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Permanencia en el cargo de Senador.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Cese y vacantes.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Relaciones de los Senadores con las Cortes de Aragón.",
+          "nota": "Ref. BOE-A-2003-17779 (vigencia 2003-07-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "18/2003"
+      ]
+    },
+    "BOE-A-2003-23109": {
+      "idBoe": "BOE-A-2003-23109",
+      "titulo": "Ley 9/2003, de 6 de noviembre, de creación del Colegio Oficial de Logopedas de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031106",
+      "fechaPublicacion": "20031217",
+      "fechaActualizacionBoe": "20251218T200436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031126",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/11/06/9",
+      "indiceScript": "leyes/BOE-A-2003-23109/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2003-23109 (vigencia 2003-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2003-23109 (vigencia 2003-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2003-23109 (vigencia 2003-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Obligatoriedad de la colegiación.",
+          "nota": "Ref. BOE-A-2003-23109 (vigencia 2003-11-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración autonómica.",
+          "nota": "Ref. BOE-A-2003-23109 (vigencia 2003-11-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
+      ]
+    },
+    "BOE-A-2003-23110": {
+      "idBoe": "BOE-A-2003-23110",
+      "titulo": "Ley 10/2003, de 6 de noviembre, reguladora de los Colegios Profesionales de Andalucía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031106",
+      "fechaPublicacion": "20031217",
+      "fechaActualizacionBoe": "20251218T200436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031215",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/11/06/10",
+      "indiceScript": "leyes/BOE-A-2003-23110/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 45,
+      "totalBloques": 6,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 45,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio de las profesiones colegiadas.",
+          "nota": "Se modifican los apartados 3 y 4 y se añade el 5 por el art. 1.1 y 2 de la Ley 10/2011, de 5 de diciembre. Ref. BOE-A-2011-20374",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. Colegiación.",
+          "nota": "Se añade por el art. 1.3 de la Ley 10/2011, de 5 de diciembre. Ref. BOE-A-2011-20374",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Profesionales al servicio de la Administración.",
+          "nota": "Se suspende la vigencia y aplicación del inciso destacado del párrafo primero desde el 20 de febrero de 2004 para las partes del proceso y desde el 6 de abril de 2004 para los terceros, por providencia del TC de 23 de marzo de 2004 que admite a trámite el recurso de inconstitucionalidad nº 1022/2004. Ref. BOE-A-2004-6135",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones administrativas.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Encomienda de gestión y convenios de colaboración con la Administración.",
+          "nota": "Se modifica el apartado 1 por el art. 9.1 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a9",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Delegación de competencias.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Naturaleza y personalidad jurídica.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estructura y régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Creación.",
+          "nota": "Se modifica el apartado 3 por el art. 264.1 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Denominación.",
+          "nota": "Se modifica el apartado 2 por el art. 9.2 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a9",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Fusión.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Segregación.",
+          "nota": "Se modifica el apartado 1 por el art. 264.2 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Disolución.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Plazos de resolución y efectos.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fines.",
+          "nota": "Se modifica por el art. 1.5 de la Ley 10/2011, de 5 de diciembre. Ref. BOE-A-2011-20374",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Funciones.",
+          "nota": "Se modifica las letras l), n) y x) del apartado 2 por el art. 9.3 a 5 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a9",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deberes de información y colaboración.",
+          "nota": "Se modifica el apartado 1.b) por el art. 1.7 de la Ley 10/2011, de 5 de diciembre. Ref. BOE-A-2011-20374",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Elaboración y aprobación.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contenido.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Calificación de legalidad y aprobación definitiva.",
+          "nota": "Ref. BOE-A-2003-23110 (vigencia 2003-12-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Modificación.",
+          "nota": "Se modifica por el art. 264.3 del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Publicación.",
+          "nota": "Se modifica por el art. 9.6 del Decreto-ley 26/2021, de 14 de diciembre de 2021. Ref. BOJA-b-2021-90434#a9",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2003"
+      ]
+    },
+    "BOE-A-2003-23292": {
+      "idBoe": "BOE-A-2003-23292",
+      "titulo": "Ley 11/2003, de 24 de noviembre, de protección de los animales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031124",
+      "fechaPublicacion": "20031219",
+      "fechaActualizacionBoe": "20251218T200436Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031211",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/11/24/11",
+      "indiceScript": "leyes/BOE-A-2003-23292/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 44,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 44,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Exclusiones.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Obligaciones.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Bienestar en las filmaciones.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Transporte de los animales.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Animales de experimentación.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Medidas sanitarias.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sacrificio y esterilización.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Tenencia de animales.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Condiciones específicas del bienestar de los perros.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Circulación por espacios públicos.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso a los transportes públicos.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Acceso a establecimientos públicos.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Zonas de esparcimiento.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recogida y eliminación.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Identificación.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Registro Municipal de Animales de Compañía.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Registro Central de Animales de Compañía.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Definición.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Establecimientos de venta.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Residencias.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Centros de estética.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Centros de adiestramiento.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Requisitos.",
+          "nota": "Ref. BOE-A-2003-23292 (vigencia 2003-12-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2003"
+      ]
+    },
+    "BOE-A-2003-21193": {
+      "idBoe": "BOE-A-2003-21193",
+      "titulo": "Ley 7/2003, de 20 de octubre, por la que se regula la investigación en Andalucía con preembriones humanos no viables para la fecundación in vitro.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20031020",
+      "fechaPublicacion": "20031121",
+      "fechaActualizacionBoe": "20251218T200430Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/10/20/7",
+      "indiceScript": "leyes/BOE-A-2003-21193/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-21193 (vigencia 2003-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Autorización del proyecto de investigación.",
+          "nota": "Se modifican los apartados 3 y 5 por el art. 1.1 y 2 de la Ley 4/2014, de 9 de diciembre. Ref. BOE-A-2015-183.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Donación y consentimiento informado de los progenitores.",
+          "nota": "Ref. BOE-A-2003-21193 (vigencia 2003-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Centros de reproducción asistida.",
+          "nota": "Ref. BOE-A-2003-21193 (vigencia 2003-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Centros de investigación.",
+          "nota": "Ref. BOE-A-2003-21193 (vigencia 2003-11-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comité de Investigación con Preembriones Humanos.",
+          "nota": "Se deroga por la disposición derogatoria única.2.f) del Decreto-ley 3/2024, de 6 de febrero. Ref. BOJA-b-2024-90030",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2003"
+      ]
+    },
+    "BOE-A-2003-19157": {
+      "idBoe": "BOE-A-2003-19157",
+      "titulo": "Ley 4/2003, de 23 de septiembre, de creación de la Agencia Andaluza de la Energía.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030923",
+      "fechaPublicacion": "20031017",
+      "fechaActualizacionBoe": "20251218T200421Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20031002",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2003/09/23/4",
+      "indiceScript": "leyes/BOE-A-2003-19157/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación y constitución.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Personalidad y régimen jurídico.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones e iniciativas.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Patrimonio y recursos económicos.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Facultades.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos de gobierno y dirección.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Régimen jurídico-administrativo.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Régimen presupuestario, económico financiero y contable.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Control de eficacia y financiero.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen de personal.",
+          "nota": "Ref. BOE-A-2003-19157 (vigencia 2003-10-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2003"
+      ]
+    },
+    "BOE-A-2003-10623": {
+      "idBoe": "BOE-A-2003-10623",
+      "titulo": "Ley 9/2003, de 3 de abril, de Medidas Tributarias y de Financiación de las Haciendas Territoriales Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030403",
+      "fechaPublicacion": "20030528",
+      "fechaActualizacionBoe": "20251218T200406Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030417",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2003/04/03/9",
+      "indiceScript": "leyes/BOE-A-2003-10623/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 4,
+      "articulosConHistorial": 4,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-10623 (vigencia 2003-04-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Bloque de Financiación Canario.",
+          "nota": "Se modifica por la disposición final 1.1 de la Ley 6/2008, de 23 de diciembre. Ref. BOE-A-2009-2512",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Costes de gestión.",
+          "nota": "Se modifican los apartados 2, 3, 4, y el actual 4 pasa a ser 5 por la disposición final 11 de la Ley 7/2023, de 27 de diciembre. Ref. BOE-A-2024-10011",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Distribución entre Comunidad Autónoma de Canarias y cabildos insulares y ayuntamientos canarios.",
+          "nota": "Ref. BOE-A-2003-10623 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Distribución entre las islas.",
+          "nota": "Ref. BOE-A-2003-10623 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Distribución entre los cabildos insulares y ayuntamientos de cada isla.",
+          "nota": "Se modifica el primer párrafo del apartado 3 por la disposición adicional 21 de la Ley 22/2003, de 30 de diciembre. Ref. BOE-A-2004-2228",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Creación del Fondo, dotación y distribución.",
+          "nota": "Ref. BOE-A-2003-10623 (vigencia 2003-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la exacción fiscal sobre la gasolina.",
+          "nota": "«Quinta. Exacción fiscal sobre la gasolina y el gasóleo de automoción.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Financiación de competencias transferidas.",
+          "nota": "Se modifica por la disposición final 5.1 de la Ley 11/2014, de 26 de diciembre. Ref. BOE-A-2015-1113",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Lealtad institucional.",
+          "nota": "Ref. BOE-A-2003-10623 (vigencia 2003-04-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
+      ]
+    },
+    "BOE-A-2003-11273": {
+      "idBoe": "BOE-A-2003-11273",
+      "titulo": "Ley 15/2003, de 8 de abril, de la Mediación Familiar.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030408",
+      "fechaPublicacion": "20030605",
+      "fechaActualizacionBoe": "20251218T200405Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030507",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2003/04/08/15",
+      "indiceScript": "leyes/BOE-A-2003-11273/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 23,
+      "totalBloques": 7,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 23,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto y finalidad de la Mediación Familiar.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Conflictos objeto de mediación familiar.",
+          "nota": "Se modifica por el art. 2 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios informadores de la mediación familiar.",
+          "nota": "Se modifican los apartados 4 y 5 por el art. 3 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De los mediadores familiares.",
+          "nota": "Se modifica por el art. 4 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De las entidades de mediación familiar.",
+          "nota": "Se modifica por el art. 5 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De los derechos del mediador familiar.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De los deberes del mediador familiar.",
+          "nota": "Se modifica por el art. 6 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De los deberes de las partes en litigio.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Iniciación del proceso.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la propuesta y designación de la persona mediadora.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la reunión inicial.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Duración del proceso de mediación familiar.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Terminación del proceso de mediación.",
+          "nota": "Se modifica el párrafo primero por el art. 7 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Infracciones muy graves.",
+          "nota": "Se modifica el párrafo b) por el art. 8 de la Ley 3/2005, de 23 de junio. Ref. BOE-A-2005-12817",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Infracciones graves.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Infracciones leves.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Sanciones.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Gratuidad de la mediación.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. De la competencia.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Del Registro de Mediadores.",
+          "nota": "Ref. BOE-A-2003-11273 (vigencia 2003-05-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "15/2003"
+      ]
+    },
+    "BOE-A-2003-9511": {
+      "idBoe": "BOE-A-2003-9511",
+      "titulo": "Ley 4/2003, de 24 de marzo, de declaración del Parque Natural de Ponga.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030324",
+      "fechaPublicacion": "20030510",
+      "fechaActualizacionBoe": "20251218T200403Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030404",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2003/03/24/4",
+      "indiceScript": "leyes/BOE-A-2003-9511/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 16,
+      "totalBloques": 1,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 16,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Declaración de espacio protegido y finalidad.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Órganos de gestión.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. La Junta. Funciones.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. La Junta. Composición y funcionamiento.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Comisión Rectora. Funciones.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La Comisión Rectora. Composición y funcionamiento.",
+          "nota": "Se modifica el apartado 1 por la disposición final 4 de la Ley 10/2017, de 24 de noviembre. Ref. BOE-A-2017-15287",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. El Conservador.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 9/2006, de 22 de diciembre. Ref. BOE-A-2007-5589.",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Instrumentos de planificación y gestión del Parque.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Plan Rector de Uso y Gestión.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Plan de Desarrollo Sostenible.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento para la aprobación del Plan Rector de Uso y Gestión y del Plan de Desarrollo Sostenible.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Programa Anual de Gestión.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Declaración de utilidad pública.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Autorizaciones.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracciones.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acción pública.",
+          "nota": "Ref. BOE-A-2003-9511 (vigencia 2003-04-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2003"
+      ]
+    },
+    "BOE-A-2003-9334": {
+      "idBoe": "BOE-A-2003-9334",
+      "titulo": "Ley 9/2003, de 2 de abril, para la igualdad entre mujeres y hombres.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030402",
+      "fechaPublicacion": "20030508",
+      "fechaActualizacionBoe": "20251218T200402Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030405",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2003/04/02/9",
+      "indiceScript": "leyes/BOE-A-2003-9334/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 52,
+      "totalBloques": 4,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 52,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de la ley.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios rectores de la acción administrativa.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4-bis",
+          "titulo": "Artículo 4 bis. Informes de impacto de género.",
+          "nota": "Se añade por el art. 45 de la Ley 13/2016, de 29 de diciembre. Ref. BOE-A-2017-1291",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ideario educativo y valores constitucionales.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a la educación e igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La educación y la conciliación familiar y laboral.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Formación para la igualdad.",
+          "nota": "Se modifica por el art. 48 de la Ley 27/2018, de 27 de diciembre. Ref. BOE-A-2019-1987",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Promoción en la universidad de la igualdad de oportunidades.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Representación paritaria de mujeres y hombres.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Espacios electorales.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Subvenciones electorales.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Acceso al empleo en condiciones de igualdad.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Igualdad y mujeres con discapacidad.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Medidas de fomento del empleo.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Red Valenciana de Igualdad.",
+          "nota": "Se modifica por el art. 48 de la Ley 27/2018, de 27 de diciembre. Ref. BOE-A-2019-1987",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Conciliación de vida familiar y laboral.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Flexibilidad de horarios.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Permisos parentales.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Los planes de igualdad en las empresas.",
+          "nota": "Se modifica por el art. 115 de la Ley 5/2025, de 30 de mayo. Ref. BOE-A-2025-11959",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. La discriminación salarial.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Programas de inserción socio-laboral para las víctimas de malos tratos.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. El acoso sexual.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La igualdad en la negociación colectiva.",
+          "nota": "Ref. BOE-A-2003-9334 (vigencia 2003-04-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
+      ]
+    },
+    "BOE-A-2003-9449": {
+      "idBoe": "BOE-A-2003-9449",
+      "titulo": "Ley 4/2003, de 20 de marzo, de Estadística de la Comunidad Autónoma de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030320",
+      "fechaPublicacion": "20030509",
+      "fechaActualizacionBoe": "20251218T200402Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030409",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2003/03/20/4",
+      "indiceScript": "leyes/BOE-A-2003-9449/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 35,
+      "totalBloques": 4,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 35,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios de la actividad estadística.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Del interés público.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. De la transparencia.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De la homogeneidad.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. De la especialidad, objetividad, corrección técnica y proporcionalidad.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Del carácter oficial de los resultados.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De la difusión y publicidad.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la conservación y custodia de la información.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. De la cooperación entre las Administraciones públicas.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. De la obligatoriedad del suministro de información.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Ámbito.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Definición.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. De las excepciones al secreto estadístico.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. De la comunicación entre las unidades estadísticas.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. De los obligados a mantener el secreto estadístico.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Del incumplimiento del secreto estadístico.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Plan de Estadística de Extremadura.",
+          "nota": "Se modifica por el art. 21 de la Ley 5/2022, de 25 de noviembre. Ref. BOE-A-2022-21019#a2-3",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Programas anuales de estadística.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Otras estadísticas.",
+          "nota": "Ref. BOE-A-2003-9449 (vigencia 2003-04-09)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Del Sistema Estadístico de Extremadura",
+          "nota": "Se modifica el apartado 1.a) por la disposición adicional 1.1 de la Ley 3/2009, de 22 de junio. Ref. BOE-A-2009-11349#da",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Naturaleza y adscripción.",
+          "nota": "Se modifica por la disposición adicional 1.2 de la Ley 3/2009, de 22 de junio. Ref. BOE-A-2009-11349#da",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Objetivos y funciones.",
+          "nota": "Se modifica por la disposición adicional 1.3 de la Ley 3/2009, de 22 de junio. Ref. BOE-A-2009-11349#da",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Competencias.",
+          "nota": "Se modifica por la disposición adicional 1.4 de la Ley 3/2009, de 22 de junio. Ref. BOE-A-2009-11349#da",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2003"
+      ]
+    },
+    "BOE-A-2003-9261": {
+      "idBoe": "BOE-A-2003-9261",
+      "titulo": "Ley 17/2003, de 24 de marzo, por la que se regula la organización de las enseñanzas artísticas superiores en Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030324",
+      "fechaPublicacion": "20030507",
+      "fechaActualizacionBoe": "20251218T200401Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030412",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2003/03/24/17",
+      "indiceScript": "leyes/BOE-A-2003-9261/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 29,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 29,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Se derogan por la disposición derogatoria única.2.c) de la Ley 10/2012, de 27 de diciembre. Ref. BOE-A-2013-1424",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Órganos de los centros superiores de enseñanzas artísticas.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Autonomía en la gestión económica de los centros superiores.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Evaluación de la calidad de la actividad docente e investigadora.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Actividades profesionales.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Estudios de perfeccionamiento profesional.",
+          "nota": "Ref. BOE-A-2003-9261 (vigencia 2003-04-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2003"
+      ]
+    },
+    "BOE-A-2003-16422": {
+      "idBoe": "BOE-A-2003-16422",
+      "titulo": "Ley 2/2003, de 23 de julio, de establecimiento de medidas cautelares urbanísticas en el ámbito del litoral y creación de la Comisión Regional de Ordenación del Territorio y Urbanismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030723",
+      "fechaPublicacion": "20030819",
+      "fechaActualizacionBoe": "20251218T200358Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030802",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2003/07/23/2",
+      "indiceScript": "leyes/BOE-A-2003-16422/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Medidas cautelares en el ámbito del litoral.",
+          "nota": "Ref. BOE-A-2003-16422 (vigencia 2003-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Creación de la Comisión Regional de Ordenación del Territorio y Urbanismo.",
+          "nota": "Ref. BOE-A-2003-16422 (vigencia 2003-08-02)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2003"
+      ]
+    },
+    "BOE-A-2003-14567": {
+      "idBoe": "BOE-A-2003-14567",
+      "titulo": "Ley 14/2003, de 13 de junio, de calidad agroalimentaria.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030613",
+      "fechaPublicacion": "20030722",
+      "fechaActualizacionBoe": "20251218T200351Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030721",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2003/06/13/14",
+      "indiceScript": "leyes/BOE-A-2003-14567/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 64,
+      "totalBloques": 5,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 64,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación material.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Calidad agroalimentaria.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Conceptos de denominación de origen protegida y de indicación geográfica protegida.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Protección de las denominaciones de origen protegidas y de las indicaciones geográficas protegidas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de reconocimiento de las denominaciones de origen protegidas y las indicaciones geográficas protegidas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Consejos reguladores de las denominaciones de origen protegidas y las indicaciones geográficas protegidas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Finalidades y funciones.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reconocimiento de los consejos reguladores.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Incumplimiento de las obligaciones de los consejos reguladores.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Sistemas de control.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Control y certificación de las denominaciones de origen protegidas y las indicaciones geográficas protegidas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Especialidad tradicional garantizada.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Protección de las especialidades tradicionales garantizadas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Solicitudes de reconocimiento de una especialidad tradicional garantizada.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Certificación de las especialidades tradicionales garantizadas.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Marca de calidad alimentaria.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Procedimiento de reglamentación de los productos de la marca de calidad alimentaria.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Control y certificación de la marca de calidad alimentaria.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión catalana de la marca de calidad alimentaria.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Denominación geográfica.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Producción integrada o ecológica.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Producción transgénica.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Entidades de control y certificación.",
+          "nota": "Ref. BOE-A-2003-14567 (vigencia 2003-07-21)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2003"
+      ]
+    },
+    "BOE-A-2003-14412": {
+      "idBoe": "BOE-A-2003-14412",
+      "titulo": "Ley 10/2003, de 13 de junio, de Mutualidades de Previsión Social.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030613",
+      "fechaPublicacion": "20030718",
+      "fechaActualizacionBoe": "20251218T200350Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030701",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2003/06/13/10",
+      "indiceScript": "leyes/BOE-A-2003-14412/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Se declara inconstitucional y nulo, por Sentencia del TC 215/2012, de 14 de noviembre. Ref. BOE-A-2012-15096.",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto de mutualismo no integrado en la Seguridad Social.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Mutualidades de previsión social.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al coaseguro que figura en la letra b), por Sentencia del TC 215/2012, de 14 de noviembre. Ref. BOE-A-2012-15096.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Riesgos asegurables.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Constitución.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Tipo de mutualidades de previsión social.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento de constitución.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Estatutos.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Socios.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos y obligaciones de los socios.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Relaciones entre los socios y la entidad en el ejercicio de la actividad.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Órganos sociales.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. La asamblea general.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Convocatoria y funcionamiento de la asamblea general.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Acuerdos de la asamblea general.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. La asamblea de compromisarios.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Asambleas territoriales.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. La junta directiva.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El director o directora.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión de control.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Extensión de las prestaciones.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Prestaciones y ramos.",
+          "nota": "Se desestima el recurso de inconstitucionalidad, por Sentencia del TC 215/2012, de 14 de noviembre. Ref. BOE-A-2012-15096.",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Actividad complementaria de carácter mutualista, asegurador y social.",
+          "nota": "Ref. BOE-A-2003-14412 (vigencia 2003-07-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Coaseguro y reaseguro.",
+          "nota": "Téngase en cuenta que se declara inconstitucional y nula la referencia al coaseguro, por Sentencia del TC 215/2012, de 14 de noviembre. Ref. BOE-A-2012-15096.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2003"
+      ]
+    },
+    "BOE-A-2003-14191": {
+      "idBoe": "BOE-A-2003-14191",
+      "titulo": "Ley 9/2003, de 13 de junio, de la movilidad.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030613",
+      "fechaPublicacion": "20030716",
+      "fechaActualizacionBoe": "20251218T200349Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030727",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2003/06/13/9",
+      "indiceScript": "leyes/BOE-A-2003-14191/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 25,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 25,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Objetivos.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-bis",
+          "titulo": "Artículo 3 bis. La movilidad como servicio de interés general de carácter universal.",
+          "nota": "Se añade por la disposición final 1 de la Ley 21/2015, de 29 de julio. Ref. BOE-A-2015-9722#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3-ter",
+          "titulo": "Artículo 3 ter. Acción pública.",
+          "nota": "Se añade por la disposición final 1 de la Ley 21/2015, de 29 de julio. Ref. BOE-A-2015-9722#dfprimera.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instrumentos de planificación.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Las Directrices nacionales de movilidad (DNM).",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Los planes directores de movilidad (PDM).",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Los planes específicos.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Los planes de movilidad urbana (PMU).",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Instrumentos de programación.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El programa de inversiones.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los planes de servicios.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Instrumentos de evaluación y seguimiento.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. El Observatorio Catalán de la Movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Indicadores de movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Estudio de viabilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Estudio de evaluación estratégica ambiental.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Estudio de evaluación de la movilidad generada.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Órganos de gestión y participación.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Las autoridades territoriales de la movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El Consejo Catalán de la Movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones del Consejo Catalán de la Movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Los consejos territoriales de la movilidad.",
+          "nota": "Ref. BOE-A-2003-14191 (vigencia 2003-07-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
+      ]
+    },
+    "BOE-A-2003-11272": {
+      "idBoe": "BOE-A-2003-11272",
+      "titulo": "Ley 14/2003, de 8 de abril, de Puertos de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030408",
+      "fechaPublicacion": "20030605",
+      "fechaActualizacionBoe": "20251218T200337Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030605",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2003/04/08/14",
+      "indiceScript": "leyes/BOE-A-2003-11272/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 84,
+      "totalBloques": 6,
+      "articulosConHistorial": 15,
+      "modificadosUltimaPasada": 84,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación de los puertos de Canarias.",
+          "nota": "Se modifica el apartado 4 por el art. único.1 de la Ley 5/2007, de 16 de marzo. Ref. BOE-A-2007-7793",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Pertenencias portuarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Zona de servicio de los «Puertos Canarios».",
+          "nota": "Se modifica el apartado 5 por el art. único.2 de la Ley 5/2007, de 16 de marzo. Ref. BOE-A-2007-7793",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Procedimiento de ampliación de la zona de servicio.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Planificación portuaria.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Determinaciones del Plan.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Documentación del Plan.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Procedimiento de aprobación.",
+          "nota": "Se modifica el apartado 2 por el art. único.3 de la Ley 5/2007, de 16 de marzo. Ref. BOE-A-2007-7793",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Colaboración y cooperación entre las administraciones públicas afectadas.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Mecanismos de coordinación.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ordenación territorial y urbanística de los puertos.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Relaciones entre el planeamiento territorial y urbanístico y la planificación portuaria.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Proyectos de construcción de nuevos puertos o instalaciones portuarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Proyectos de ampliación de puertos e instalaciones portuarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias urbanísticas y construcción de nuevos puertos o ampliación de instalaciones portuarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Efectos de la aprobación de los proyectos de construcción o ampliación de puertos e instalaciones portuarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Ejecución de obras en la zona de servicio de los puertos de Canarias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Creación, extinción y régimen jurídico de la entidad «Puertos Canarios».",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de «Puertos Canarios».",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Órganos de gobierno, gestión y asesoramiento.",
+          "nota": "Ref. BOE-A-2003-11272 (vigencia 2003-06-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Del Consejo de Administración.",
+          "nota": "Se modifica por el art. 13.1 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "14/2003"
+      ]
+    },
+    "BOE-A-2003-11048": {
+      "idBoe": "BOE-A-2003-11048",
+      "titulo": "Ley 9/2003, de 20 de marzo, de Vías Pecuarias de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030320",
+      "fechaPublicacion": "20030603",
+      "fechaActualizacionBoe": "20251218T200336Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030428",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2003/03/20/9",
+      "indiceScript": "leyes/BOE-A-2003-11048/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 60,
+      "totalBloques": 5,
+      "articulosConHistorial": 30,
+      "modificadosUltimaPasada": 60,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definición.",
+          "nota": "Se modifica el apartado 1 por el art. único.1 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Destino.",
+          "nota": "Se modifica por el art. único.2 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Fines.",
+          "nota": "Se modifica por el art. único.3 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Tipos de vías pecuarias.",
+          "nota": "Se modifica el apartado 1 por el art. único.4 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Conservación y defensa.",
+          "nota": "Se modifica por el art. 13.1 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Investigación.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Disposición general.",
+          "nota": "Se modifica por el art. único.5 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Clasificación.",
+          "nota": "Se modifica el apartado 2 por el art. único.6 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Creación, ampliación y recuperación.",
+          "nota": "Se modifica por el art. único.7 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Deslindes y Delimitaciones.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Amojonamiento.",
+          "nota": "Ref. BOE-A-2003-11048 (vigencia 2003-04-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Desafectación.",
+          "nota": "Se modifica el apartado 3 por el art. único.8 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Destino de los terrenos desafectados.",
+          "nota": "Se modifica por el art. único.9 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Disposiciones generales.",
+          "nota": "Se añade el apartado 11 por el art. 13.2 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Del trazado como consecuencia de nueva ordenación territorial y urbanística.",
+          "nota": "Se modifica por el art. único.11 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Del trazado de tramos urbanos y urbanizables.",
+          "nota": "Se modifica por el art. 13.3 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificaciones de trazado por la realización de obras públicas.",
+          "nota": "Se modifica por el art. único.13 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Cruce de vías pecuarias por infraestructuras lineales.",
+          "nota": "Se modifica el apartado 3 por el art. 13.4 de la Ley 1/2024, de 15 de marzo. Ref. BOE-A-2024-10149",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Disposiciones generales.",
+          "nota": "Se modifica por el art. único.15 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Ocupaciones por razones de interés público.",
+          "nota": "Se suprime por el art. único.16 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ocupaciones por razones de interés particular.",
+          "nota": "Se suprime por el art. único.17 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Ocupaciones en vías pecuarias innecesarias y en franjas sobrantes.",
+          "nota": "Se suprime por el art. único.18 de la Ley 4/2023, de 24 de febrero. Ref. BOE-A-2023-7336",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
+      ]
+    },
+    "BOE-A-2003-10839": {
+      "idBoe": "BOE-A-2003-10839",
+      "titulo": "Ley 3/2003, de 13 de febrero, de Cooperación Internacional para el Desarrollo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030213",
+      "fechaPublicacion": "20030530",
+      "fechaActualizacionBoe": "20251218T200335Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2003/02/13/3",
+      "indiceScript": "leyes/BOE-A-2003-10839/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 7,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Prioridades de Actuación.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Planificación.",
+          "nota": "Se modifica por el art. 29.1 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modalidades.",
+          "nota": "Se modifica por el art. 29.2 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Seguimiento y evaluación.",
+          "nota": "Se modifica por el art. 29.3 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Coordinación.",
+          "nota": "Se modifica por el art. 29.4 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. La Educación para el Desarrollo y la Sensibilización de la sociedad castellano-manchega.",
+          "nota": "Se modifica por el art. 29.5 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Órganos rectores.",
+          "nota": "Se modifica por el art. 29.6 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. El Consejo Regional de Cooperación para el Desarrollo.",
+          "nota": "Se modifica por el art. 29.7 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El Fondo Castellano-Manchego de Cooperación.",
+          "nota": "Se modifica por el art. 29.8 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Aportaciones de la Administración Regional.",
+          "nota": "Se modifica por el art. 29.9 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Aportación de las Corporaciones Locales.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Otras aportaciones.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Recursos humanos.",
+          "nota": "Se modifica el apartado 1, con efectos de 22 de septiembre de 2011, por la disposición final 6 de la Ley 4/2011, de 10 de marzo. Ref. BOE-A-2011-7752#df-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Recursos financieros.",
+          "nota": "Se modifica por el art. 29.10 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Cooperación No Gubernamental.",
+          "nota": "Se modifica por el art. 29.11 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Organizaciones No Gubernamentales de Desarrollo Castellano-Manchegas.",
+          "nota": "Se modifica por el art. 29.12 de la Ley 1/2012, de 21 de febrero. Ref. BOE-A-2012-10756#a2-11",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Entidades Colaboradoras.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. El Voluntariado.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Los Cooperantes.",
+          "nota": "Ref. BOE-A-2003-10839 (vigencia 2003-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2003"
+      ]
+    },
+    "BOE-A-2003-10722": {
+      "idBoe": "BOE-A-2003-10722",
+      "titulo": "Ley 2/2003, de 11 de marzo, de Administración Local de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030311",
+      "fechaPublicacion": "20030529",
+      "fechaActualizacionBoe": "20251218T200334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030319",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2003/03/11/2",
+      "indiceScript": "leyes/BOE-A-2003-10722/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 161,
+      "totalBloques": 6,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 161,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Entidades Locales de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Registro de Entidades Locales de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Federaciones o asociaciones de Entidades Locales.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El Municipio.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nombre y capitalidad.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Símbolos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Concepto.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Competencia autonómica.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Formas de alteración de términos municipales.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Límites.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Incorporación y fusión.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Agregación.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Segregación.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento de alteración.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Iniciativa de los vecinos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deslinde y amojonamiento.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisiones gestoras.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Población del Municipio.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Los vecinos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Participación de los vecinos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Información de los vecinos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Asociaciones de vecinos.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Consultas populares.",
+          "nota": "Ref. BOE-A-2003-10722 (vigencia 2003-03-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2003"
+      ]
+    },
+    "BOE-A-2003-10723": {
+      "idBoe": "BOE-A-2003-10723",
+      "titulo": "Ley 3/2003, de 11 de marzo, para el desarrollo del pacto Local.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030311",
+      "fechaPublicacion": "20030529",
+      "fechaActualizacionBoe": "20251218T200334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2003/03/11/3",
+      "indiceScript": "leyes/BOE-A-2003-10723/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Materias susceptibles de transferencia o delegación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Destinatarios.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Convenios de encomienda de gestión.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ley de transferencias.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Solicitud de transferencias.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Decretos de traspasos.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Revocación de las competencias.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Delegación de competencias.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Decretos de delegación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Aceptación de la delegación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Revocación de la delegación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Participación de las Entidades Locales.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Acuerdos de la Comisión Mixta de Coordinación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Composición.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Funcionamiento de la Comisión Mixta de Coordinación.",
+          "nota": "Ref. BOE-A-2003-10723 (vigencia 2003-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Comisiones Sectoriales.",
+          "nota": "Se deroga el apartado 7 por la disposición derogatoria única 2.a) de la Ley autonómica 8/2012, de 28 de diciembre. Ref. BOE-A-2013-2685.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen especial de Madrid.",
+          "nota": "Se añade por el art. 59 de la Ley autonómica 8/2012, de 28 de diciembre. Ref. BOE-A-2013-2685.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2003"
+      ]
+    },
+    "BOE-A-2003-10724": {
+      "idBoe": "BOE-A-2003-10724",
+      "titulo": "Ley 4/2003, de 11 de marzo, de Cajas de Ahorros de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030311",
+      "fechaPublicacion": "20030529",
+      "fechaActualizacionBoe": "20251218T200334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030318",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2003/03/11/4",
+      "indiceScript": "leyes/BOE-A-2003-10724/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 107,
+      "totalBloques": 6,
+      "articulosConHistorial": 51,
+      "modificadosUltimaPasada": 107,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de la Ley.",
+          "nota": "Se modifica por el art. único.1 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Operaciones de las Cajas de Ahorros.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio de actividades y uso de denominaciones reservadas a las Cajas de Ahorro.",
+          "nota": "Se modifica por el art. único.2 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Deber de guardar reserva acerca de informaciones sobre clientes.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Registros.",
+          "nota": "Se modifica por el art. único.3 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Órganos competentes de la Comunidad de Madrid.",
+          "nota": "Se modifica por el art. único.4 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorización de Cajas de Ahorros.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Requisitos para ejercer la actividad.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Requisitos de la solicitud.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Denegación de la solicitud.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comienzo de las actividades.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Caducidad y revocación de la autorización.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificaciones estatutarias.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Fusiones de Cajas de Ahorros.",
+          "nota": "Se modifica por el art. único.5 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. Sistemas institucionales de protección.",
+          "nota": "Se modifica por el art. único.6 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-ter",
+          "titulo": "Artículo 14 ter. Régimen de participación de las Cajas de Ahorros en los Sistemas institucionales de protección.",
+          "nota": "Se modifica el primer párrafo por el art. 13 de la Ley 6/2011, de 28 de diciembre. Ref. BOE-A-2012-2980.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-quater",
+          "titulo": "Artículo 14 quáter. Ejercicio indirecto de la actividad financiera de las Cajas de Ahorros.",
+          "nota": "Se añade por el art. único.8 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-quinquies",
+          "titulo": "Artículo 14 quinquies. Transformación de cajas de ahorros en fundaciones de carácter especial.",
+          "nota": "Se añade el apartado 3 por el art. 19 de la Ley 6/2013, de 23 de diciembre. Ref. BOE-A-2014-3254.",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Disolución y liquidación.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Competencias en materia de apertura de oficinas.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Competencias en materia de inversiones, tomas de participación u otras operaciones.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Competencias en materia de cuentas anuales y otras informaciones.",
+          "nota": "Se modifica por el art. único.10 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Competencias en materia de distribución de excedentes y obras benéfico-sociales.",
+          "nota": "Se modifica por el art. único.11 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Competencias en materia de suspensión de acuerdos de los órganos de gobierno de la Caja con facultades ejecutivas.",
+          "nota": "Ref. BOE-A-2003-10724 (vigencia 2003-03-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Órganos de gobierno de las Cajas de Ahorros.",
+          "nota": "Se modifica por el art. único.12 de la Ley 1/2011, de 14 de enero. Ref. BOE-A-2011-11179.",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2003"
+      ]
+    },
+    "BOE-A-2003-10729": {
+      "idBoe": "BOE-A-2003-10729",
+      "titulo": "Ley 9/2003, de 26 de marzo, del régimen sancionador en materia de viviendas protegidas de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20030326",
+      "fechaPublicacion": "20030529",
+      "fechaActualizacionBoe": "20251218T200334Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20030503",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2003/03/26/9",
+      "indiceScript": "leyes/BOE-A-2003-10729/indice.js",
+      "actualizadoLocal": "2026-12-07",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 3,
+      "articulosConHistorial": 3,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concurrencia de sanciones.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencia.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Clasificación.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Infracciones leves.",
+          "nota": "Se modifica la letra d) por el art. 17.1 de la Ley 7/2005, de 23 de diciembre. Ref. BOE-A-2006-3668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Infracciones graves.",
+          "nota": "Se añade la letra k) por el art. 17.2 de la Ley 7/2005, de 23 de diciembre. Ref. BOE-A-2006-3668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones muy graves.",
+          "nota": "Se modifican las letras g), m) y se añade la letra n) por el art. 17.3 a 5 de la Ley 7/2005, de 23 de diciembre. Ref. BOE-A-2006-3668.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Sanciones y su graduación.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sanciones complementarias.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Otras consecuencias derivadas de la infracción.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concurrencia de infracciones.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Compatibilidad con otras acciones.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Plazos.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Cómputo de plazos.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Procedimiento.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ejecutividad.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Condonación parcial.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ejecución forzosa.",
+          "nota": "Ref. BOE-A-2003-10729 (vigencia 2003-05-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2003"
       ]
     }
   }

@@ -805,6 +805,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-130",
+      "Artículo 130. Usos agrícolas y ganaderos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-133",
+      "Artículo 133. Delimitación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-135",
+      "Artículo 135. Determinaciones sobre los usos."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación de los puertos de Canarias."
     ]
   ],
   "rias": [
@@ -1137,6 +1179,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "ria": [
@@ -11959,6 +12007,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "rigiendo": [
@@ -12425,6 +12485,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-72",
       "Artículo 72. Información, promoción y publicidad de los"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación de profesionales."
     ]
   ],
   "riqueza": [
@@ -14193,6 +14259,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-70",
       "Artículo 70. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-28",
+      "Artículo 28. De los vedados de pesca."
     ]
   ],
   "rio": [
@@ -19363,6 +19435,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-23",
       "Artículo 23. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-58",
+      "Artículo 58. Objeto del planeamiento general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-115",
+      "Artículo 115. Suelo no urbanizable."
     ]
   ],
   "rioseco": [
@@ -20203,6 +20287,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "rigida": [
@@ -20807,6 +20897,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-105",
       "Artículo 105. De la subasta pública."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas sobre los terrenos integrantes de l"
     ]
   ],
   "riojanos": [
@@ -22691,6 +22787,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-24",
       "Artículo 24. Tratados internacionales."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title1",
+      "art-2",
+      "Artículo 2. Programación general de la enseñanza."
     ]
   ],
   "riojano": [
@@ -24143,6 +24245,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "ribatejada": [
@@ -25047,6 +25155,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "riubregos": [
@@ -25149,6 +25263,22 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-113",
       "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
+    ]
+  ],
+  "rigieron": [
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-127",
+      "Artículo 127. Prestación del Servicio de Inspección Téc"
+    ]
+  ],
+  "riendose": [
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-15",
+      "Artículo 15. Disolución."
     ]
   ]
 };

@@ -20803,6 +20803,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-7",
+      "Artículo 7. Animales de experimentación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-27",
+      "Artículo 27. Animales abandonados y perdidos."
     ]
   ],
   "sacrificio": [
@@ -21851,6 +21863,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-24",
       "Artículo 24. Deber de información."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-27",
+      "Artículo 27. Animales abandonados y perdidos."
     ]
   ],
   "salado": [
@@ -22357,6 +22375,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "sala": [
@@ -32889,6 +32913,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-88",
       "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-87",
+      "Artículo 87. De las faltas o delitos penales."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-77",
+      "Artículo 77. Responsabilidad administrativa."
     ]
   ],
   "satisfaga": [
@@ -40185,6 +40227,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Técnicas de caza por razones de control, g"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "sancionaran": [
@@ -43683,6 +43731,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title5",
+      "art-21",
+      "Artículo 21. Gratuidad de la mediación."
     ]
   ],
   "satisfactorio": [
@@ -44375,6 +44429,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos y supuestos de creación de cámar"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-29",
+      "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-58",
+      "Artículo 58. Definición."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-129",
+      "Artículo 129. Usos industriales."
     ]
   ],
   "salvaguardando": [
@@ -45743,6 +45827,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
     ]
   ],
   "saldos": [
@@ -48289,6 +48385,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-40",
       "Artículo 40. Modificación de los Estatutos."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "satisface": [
@@ -48873,6 +48981,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-71",
       "Artículo 71. Retirada, devolución de armas y prohibició"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "satisfagan": [
@@ -51585,6 +51699,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "sake": [
@@ -51873,6 +51993,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "salones": [
@@ -52559,6 +52685,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-32",
       "Artículo 32. Prohibiciones relacionadas con la práctica"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title5",
+      "art-47",
+      "Artículo 47."
     ]
   ],
   "sabia": [
@@ -53947,6 +54079,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-41",
       "Artículo 41. De la forma de suministrar la información."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "sano": [
@@ -54917,6 +55061,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50",
       "Artículo 50. Protección de la Basílica de Santa María."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "salvoconductos": [
@@ -60055,6 +60205,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-21",
       "Artículo 21. Autorizaciones, licencias y registros."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "sancionables": [
@@ -60627,6 +60783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-87",
       "Artículo 87. Competencias."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-76",
+      "Artículo 76. Responsabilidad penal."
     ]
   ],
   "salvado": [
@@ -61067,6 +61229,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-88",
       "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-78",
+      "Artículo 78. Personas responsables."
     ]
   ],
   "saneen": [
@@ -65569,6 +65737,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "santidad": [
@@ -66715,6 +66889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección de nombres geográficos y uso de"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
     ]
   ],
   "sanciona": [
@@ -67701,6 +67881,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
     [
       "BOE-A-2007-10026",
       "title5",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
     ]
@@ -69077,6 +69263,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-52",
       "Artículo 52. Facultades de actuación pública."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "sanas": [
@@ -69595,6 +69787,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-12",
       "Artículo 12. Plazo para efectuar la declaración, obliga"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-6",
+      "Artículo 6. De la homogeneidad."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-46",
+      "Artículo 46. Ámbito y duración."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "sanitariamente": [
@@ -71265,6 +71481,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-170",
       "Artículo 170. Cooperativismo agrario y sociedades agrar"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-45",
+      "Artículo 45. Ejecución de las obras."
     ]
   ],
   "saldra": [
@@ -73305,6 +73527,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-105",
       "Artículo 105. Contenido del instrumento de equidistribu"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "sardina": [
@@ -74691,6 +74919,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
     ]
   ],
   "sarrollo": [
@@ -76487,6 +76721,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "saja": [
@@ -77785,6 +78025,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-143",
       "Artículo 143. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "sacarosa": [
@@ -78701,6 +78947,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilancia e inspección."
     ]
   ],
   "sacrifico": [
@@ -79177,6 +79429,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "salon": [
@@ -79455,6 +79713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición del Patronato Rector."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
     ]
   ],
   "sazonadores": [
@@ -80993,6 +81257,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-24",
       "Artículo 24. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
     ]
   ],
   "sagep": [
@@ -82269,6 +82539,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "salvia": [
@@ -83629,6 +83905,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "salvacamas": [
@@ -84095,6 +84383,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "salmon": [
@@ -85061,6 +85361,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "sallavinera": [
@@ -85125,6 +85431,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ]
+  ],
+  "safena": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

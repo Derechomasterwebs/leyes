@@ -1287,6 +1287,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-16",
       "Artículo 16. Condiciones y determinación del número de "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-21",
+      "Artículo 21. Oficinas Municipales de Información al Con"
     ]
   ],
   "fletes": [
@@ -2029,6 +2035,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-3",
+      "Artículo 3. Función inspectora."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "flote": [
@@ -9243,6 +9261,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-74",
       "Artículo 74. La restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-59",
+      "Artículo 59. Del caudal ecológico mínimo."
     ]
   ],
   "fletamento": [
@@ -13047,6 +13077,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-6",
       "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "flexibilizarse": [

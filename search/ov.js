@@ -1589,6 +1589,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title5",
       "art-23",
       "Artículo 23. Agentes de cooperación."
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-4",
+      "Artículo 4. La Junta. Composición y funcionamiento."
     ]
   ],
   "overa": [
@@ -2635,6 +2641,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del proyecto de investigación."
     ]
   ]
 };

@@ -739,6 +739,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-28",
       "Artículo 28. Publicidad en televisión y televenta ilíci"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-21",
+      "Artículo 21. Cruce de vías pecuarias por infraestructur"
     ]
   ],
   "razon": [
@@ -10501,6 +10507,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Reorganización de los instrumentos de gest"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-68",
+      "Artículo 68. Ratificación por los Plenos."
     ]
   ],
   "razonables": [
@@ -14255,6 +14267,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-41",
       "Artículo 41. Fusión."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-18",
+      "Artículo 18. Obligación de disponer de libro de quejas "
     ]
   ],
   "racionalizacion": [
@@ -20449,6 +20473,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-151",
+      "Artículo 151. Comisión Permanente."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-152",
+      "Artículo 152. El Presidente."
     ]
   ],
   "ratificar": [
@@ -21291,6 +21327,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-49",
       "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones."
     ]
   ],
   "rastrojeras": [
@@ -21563,6 +21605,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-17",
       "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-13",
+      "Artículo 13. Deslindes y Delimitaciones."
     ]
   ],
   "radiodifusion": [
@@ -30183,6 +30237,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-52",
+      "Artículo 52. Graduación de sanciones."
     ]
   ],
   "ratio": [
@@ -33679,6 +33739,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Las secretarías generales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title6",
+      "art-79",
+      "Artículo 79. De la guardería pública."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "ramos": [
@@ -34473,6 +34545,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-124",
       "Artículo 124. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-9",
+      "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-23",
+      "Artículo 23. Prestaciones y ramos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-28",
+      "Artículo 28. Revocación."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-36",
+      "Artículo 36. Funciones."
     ]
   ],
   "radiologicas": [
@@ -35203,6 +35305,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "razonamiento": [
@@ -35367,6 +35481,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-48",
       "Artículo 48. Estrategias y medidas de apoyo y refuerzo."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-33",
+      "Artículo 33. Investigación sobre la violencia de género"
     ]
   ],
   "ratifique": [
@@ -35723,6 +35843,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-24",
       "Artículo 24. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para su concesión."
     ]
   ],
   "radiactivas": [
@@ -39071,6 +39197,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejeros elegidos por el sector de los e"
     ]
   ],
   "racionalidad": [
@@ -40311,6 +40443,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-15",
+      "Artículo 15. Convocatoria y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-14",
+      "Artículo 14. Agregación."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-60",
+      "Artículo 60. Contenido."
     ]
   ],
   "radiotelevision": [
@@ -41979,6 +42129,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Sede."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura."
     ]
   ],
   "radioelectrico": [
@@ -45053,6 +45209,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-87",
       "Artículo 87. Competencias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivo general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-61",
+      "Artículo 61. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-76",
+      "Artículo 76. Responsabilidad penal."
     ]
   ],
   "ratificando": [
@@ -45097,6 +45271,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-43",
       "Artículo 43. Suspensión, modificación y revocación de l"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-68",
+      "Artículo 68. Ratificación por los Plenos."
     ]
   ],
   "radicada": [
@@ -49705,6 +49885,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "rastreo": [
@@ -52627,6 +52813,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "radican": [
@@ -54249,6 +54447,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-46",
       "Artículo 46. Autorización de obras en los conjuntos his"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-70",
+      "Artículo 70. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "ratificandolo": [
@@ -54277,6 +54493,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-15",
       "Artículo 15. Normas generales."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura."
     ]
   ],
   "rape": [
@@ -57607,6 +57829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-72",
       "Artículo 72. Canon por utilización de las instalaciones"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rastrearan": [
@@ -57869,6 +58097,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Proyectos de construcción de nuevos puerto"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-16",
+      "Artículo 16. Proyectos de construcción de nuevos puerto"
     ]
   ],
   "ratificandola": [
@@ -59001,6 +59235,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuotas y tarifas."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "rastreos": [
@@ -62629,6 +62869,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "radiooperador": [
@@ -65001,6 +65247,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-44",
       "Artículo 44. Régimen de las autorizaciones y ratificaci"
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
     ]
   ],
   "rabo": [
@@ -67187,6 +67439,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones encaminadas a evitar o a redu"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-82",
+      "Artículo 82. Planes de iniciativa particular en suelo u"
     ]
   ],
   "rados": [
@@ -67651,6 +67909,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "razo": [

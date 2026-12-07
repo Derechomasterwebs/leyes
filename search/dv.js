@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "dvb": [

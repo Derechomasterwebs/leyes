@@ -179,6 +179,12 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "outeiro": [

@@ -10151,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-22",
+      "Artículo 22. Solicitud de inscripción."
     ]
   ],
   "cuenten": [
@@ -29911,6 +29917,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-15",
       "Artículo 15. Control por las Entidades Externas."
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-10",
+      "Artículo 10. Plan de Desarrollo Sostenible."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-22",
+      "Artículo 22. Denominación geográfica."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-45",
+      "Artículo 45. Competencias."
     ]
   ],
   "cubierto": [
@@ -37727,6 +37751,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-48",
+      "Artículo 48. Circunstancias atenuantes."
     ]
   ],
   "cuarta": [
@@ -53141,6 +53177,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-17",
+      "Artículo 17. Modalidades de cesión y adjudicación."
     ]
   ],
   "culminara": [
@@ -57139,6 +57181,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos y obligaciones de los profesionale"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento y plazos."
     ]
   ],
   "cuantificables": [
@@ -59215,6 +59263,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-59",
       "Artículo 59. Funcionamiento."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-64",
+      "Artículo 64. Comisión Ejecutiva y Comisiones Delegadas."
     ]
   ],
   "cumpliran": [
@@ -72597,6 +72651,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-63",
       "Artículo 63. Destinatarios de las viviendas de protecci"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-30",
+      "Artículo 30. Liquidación y extinción."
     ]
   ],
   "custodiar": [
@@ -83221,6 +83281,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-59",
       "Artículo 59. Jornada y horario."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-244",
+      "Artículo 244. Restauración de la realidad física altera"
     ]
   ],
   "custodien": [
@@ -88177,6 +88243,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-4",
       "Artículo 4. Cláusulas sociales en la contratación públi"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-96",
+      "Artículo 96. Libertad de pactos."
     ]
   ],
   "cumplida": [
@@ -90165,6 +90237,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-52",
       "Artículo 52. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-60",
+      "Artículo 60. Nombramiento."
     ]
   ],
   "cuantitativas": [
@@ -91069,6 +91147,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-75",
       "Artículo 75. Gestión de aprovechamientos de cotos de pe"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los operadores a"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-39",
+      "Artículo 39. Aseguramiento de la trazabilidad de los pr"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-41",
+      "Artículo 41. Registros de los productos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "cumplimente": [
@@ -91191,6 +91299,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-76",
       "Artículo 76. Publicidad de la cesión."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-113",
+      "Artículo 113. Deber de información de las Entidades Loc"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title3",
+      "art-19",
+      "Artículo 19. Ejecución forzosa."
     ]
   ],
   "cubrirse": [
@@ -92397,6 +92523,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-15",
+      "Artículo 15. Zonas de esparcimiento."
     ]
   ],
   "cuidara": [
@@ -101727,6 +101859,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Extinción del derecho a la prestación."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-quater",
+      "Artículo 12 quáter. Nivel adicional de protección"
     ]
   ],
   "culto": [
@@ -102617,6 +102767,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-9",
+      "Artículo 9. Daños en las sedes de los partidos político"
     ]
   ],
   "cumplidamente": [
@@ -104159,6 +104315,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-36",
+      "Artículo 36. Vacantes."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-53",
+      "Artículo 53. Vacantes."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-71",
+      "Artículo 71. Vacantes."
     ]
   ],
   "cubre": [
@@ -104785,6 +104965,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Servicios de taxi."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "custodiaran": [
@@ -105057,6 +105243,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Principio de conservación y custodia de la"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-10",
+      "Artículo 10. De la conservación y custodia de la inform"
     ]
   ],
   "curacion": [
@@ -105587,6 +105779,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director-Gerente."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento."
     ]
   ],
   "cultiven": [
@@ -109085,6 +109283,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-56",
+      "Artículo 56. Gradación de las sanciones."
     ]
   ],
   "cubicos": [
@@ -111139,6 +111349,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-54",
       "Artículo 54. Obstáculos, pasos y escalas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-ter",
+      "Artículo 74 ter. Declaración de las mancomunidades de i"
     ]
   ],
   "cumplirla": [
@@ -112911,6 +113127,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Documentación del Plan."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title2",
+      "art-6",
+      "Artículo 6. Planificación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-19",
+      "Artículo 19. Plan de Estadística de Extremadura."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen presupuestario y de control."
     ]
   ],
   "cuadriciclos": [
@@ -113359,6 +113599,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-60",
       "Artículo 60. Personas responsables."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-41",
+      "Artículo 41. Principios generales."
     ]
   ],
   "cuantitativamente": [
@@ -113593,6 +113839,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "custodie": [
@@ -116647,6 +116899,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-93",
+      "Artículo 93. Multas coercitivas."
     ]
   ],
   "cualitativamente": [
@@ -117665,6 +117923,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-40",
       "Artículo 40. Infracciones administrativas de los que re"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones de los que realizan actividad"
     ]
   ],
   "cunicultura": [
@@ -120175,6 +120439,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
     ]
   ],
   "cuidarla": [
@@ -120437,6 +120707,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-45",
       "Artículo 45. Cumplimientos específicos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-44",
+      "Artículo 44. Cumplimientos específicos."
     ]
   ],
   "cuadrilateros": [
@@ -121421,6 +121697,90 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-83",
       "Artículo 83. Obra social."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-quater",
+      "Artículo 14 quáter. Ejercicio indirecto de la actividad"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-27",
+      "Artículo 27. Número de Consejeros Generales y sectores "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-28",
+      "Artículo 28. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-42",
+      "Artículo 42. Constitución."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-68",
+      "Artículo 68. Composición."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-bis",
+      "Artículo 72 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-ter",
+      "Artículo 72 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-quater",
+      "Artículo 72 quáter. Derechos de representación de los c"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-quinquies",
+      "Artículo 72 quinquies. Derecho a impugnar los acuerdos "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title5",
+      "art-74",
+      "Artículo 74. Gestión de la Obra Social."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title5",
+      "art-74-bis",
+      "Artículo 74 bis. Comisión de Obra Social."
     ]
   ],
   "cuidadores": [
@@ -122625,6 +122985,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-38",
       "Artículo 38. La consejería competente en materia de coo"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-65",
+      "Artículo 65. Documentación."
     ]
   ],
   "cumplimentando": [
@@ -122915,6 +123281,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "cumpliesen": [
@@ -123541,6 +123913,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-56",
+      "Artículo 56. Fines."
     ]
   ],
   "cumplimentandose": [
@@ -124419,6 +124797,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-73",
       "Artículo 73. Declaración de zona libre de plagas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "cultivando": [
@@ -126811,6 +127201,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
     ]
   ],
   "cuidarlas": [
@@ -130461,6 +130857,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title20",
       "art-164",
       "Artículo 164. Tarifas generales."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-4",
+      "Artículo 4. Capacidad para otorgar la declaración."
     ]
   ],
   "cubicaciones": [
@@ -133263,6 +133665,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "cuado": [
@@ -133545,6 +133953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "cuarte": [
@@ -133611,6 +134025,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-70",
       "Artículo 70. Participación en la Asamblea General."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-48",
+      "Artículo 48. Acta."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-bis",
+      "Artículo 72 bis. Derechos de representación de los cuot"
     ]
   ],
   "cumulonimbo": [
@@ -134331,6 +134757,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "culturarts": [
@@ -134671,6 +135103,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-121",
+      "Artículo 121. Espacios Naturales Protegidos."
     ]
   ],
   "cualifiquen": [
@@ -134799,6 +135237,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "culminadas": [
@@ -135097,6 +135541,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "cubriendose": [
@@ -135121,6 +135571,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-20",
       "Artículo 20. Oferta de Empleo Público."
+    ]
+  ],
+  "cucharilla": [
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ]
 };

@@ -12051,6 +12051,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8",
       "Artículo 8. Constitución, sesiones y actas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-249",
+      "Artículo 249. Responsables."
     ]
   ],
   "volviendo": [
@@ -14267,6 +14273,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-42",
       "Artículo 42. Aprobación de la iniciativa."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-40",
+      "Artículo 40. Régimen especial de la Villa de Madrid."
     ]
   ],
   "voluntariado": [
@@ -18065,6 +18077,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-38",
       "Artículo 38. Certificación forestal."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores de la mediación fam"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-quinquies",
+      "Artículo 74 quinquies. Procedimiento de la pérdida de c"
     ]
   ],
   "volado": [
@@ -26089,6 +26113,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-32",
       "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de Voluntades Vitales Anticipadas "
     ]
   ],
   "volviesen": [
@@ -27309,6 +27339,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "voladizos": [

@@ -4205,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación de necesidades básicas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "isletas": [

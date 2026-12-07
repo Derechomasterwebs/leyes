@@ -62851,6 +62851,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Duración del mandato."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-77",
+      "Artículo 77. Suspensión del otorgamiento de licencias."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "fijando": [
@@ -66845,6 +66857,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Obligaciones de los patronos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-41",
+      "Artículo 41. Registros de los productos."
     ]
   ],
   "financieramente": [
@@ -67249,6 +67267,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-69",
       "Artículo 69. Reforma de las estructuras comer­ciales."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-20",
+      "Artículo 20. Las autoridades territoriales de la movili"
     ]
   ],
   "firmante": [
@@ -68085,6 +68109,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-211",
+      "Artículo 211. Contenido."
     ]
   ],
   "fiscalizacion": [
@@ -71233,6 +71263,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Secretario o secretaria."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-51",
+      "Artículo 51. Actas de inspección."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de la declaración."
     ]
   ],
   "fiscalizador": [
@@ -72095,6 +72137,54 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciativa e impulso de los procedimientos"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-13",
+      "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-16",
+      "Artículo 16. Funciones del Consejo."
     ]
   ],
   "filosoficas": [
@@ -76407,6 +76497,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-137",
       "Artículo 137. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-11",
+      "Artículo 11. El programa de inversiones."
     ]
   ],
   "ficha": [
@@ -78987,6 +79083,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Aprobación de los Estatutos de la universi"
+    ],
+    [
+      "BOE-A-2004-885",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación de la cooperación internacional "
     ]
   ],
   "fiabilidad": [
@@ -85545,6 +85647,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-96",
       "Artículo 96. Protección de menores."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "financien": [
@@ -98287,6 +98401,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-45",
       "Artículo 45. Capital social."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-33",
+      "Artículo 33. Provisiones técnicas, margen de solvencia,"
     ]
   ],
   "fiscalice": [
@@ -99207,6 +99333,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia para la resolución del procedi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "finalizaran": [
@@ -99461,6 +99593,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-41",
       "Artículo 41. Del procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-15",
+      "Artículo 15. Las Comisiones Territoriales de Seguridad "
     ]
   ],
   "fijase": [
@@ -100783,6 +100921,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-33",
       "Artículo 33. Entidades de control."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
     ]
   ],
   "fideicomiso": [
@@ -102069,6 +102213,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Duración de funciones."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title2",
+      "art-7",
+      "Artículo 7. De los derechos del mediador familiar."
     ]
   ],
   "figuracion": [
@@ -102323,6 +102473,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-22",
       "Artículo 22. Adscripción y desadscripción de bienes y d"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-158",
+      "Artículo 158. Adjudicaciones en propiedad de explotacio"
     ]
   ],
   "filas": [
@@ -102779,6 +102935,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-24",
       "Artículo 24. El Presidente."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos."
     ]
   ],
   "fiscalizadas": [
@@ -103821,6 +103983,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-40",
       "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "filmaciones": [
@@ -103907,6 +104087,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
     ]
   ],
   "fiadores": [
@@ -105031,6 +105217,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-29",
       "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
     ]
   ],
   "fisiologicas": [
@@ -105531,6 +105723,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte de los animales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "fitogeneticos": [
@@ -106899,6 +107109,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-60",
       "Artículo 60. El Plan de inversiones universitarias."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen presupuestario y de control."
     ]
   ],
   "fisionables": [
@@ -107273,6 +107489,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento."
     ]
   ],
   "fiscalizado": [
@@ -107503,6 +107725,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Inmediatez y presencialidad."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes o memorias de fiscalización."
     ]
   ],
   "fideicomisos": [
@@ -111565,6 +111799,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-163",
       "Artículo 163. Naturaleza jurídica. Funciones y fines de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-177",
+      "Artículo 177. Transmisiones."
     ]
   ],
   "fidedigno": [
@@ -112521,6 +112767,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "fiduciaria": [
@@ -114879,6 +115131,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Iniciativa."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-6",
+      "Artículo 6. Coordinación."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciativa e impulso de los procedimientos"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-12",
+      "Artículo 12. Informes o memorias de fiscalización."
     ]
   ],
   "fidedignas": [
@@ -115219,6 +115489,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Acceso."
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de colegiación."
     ]
   ],
   "firmarlas": [
@@ -115555,6 +115831,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. Unidades administrativas de carácter provis"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-31",
+      "Artículo 31. Financiación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-33",
+      "Artículo 33. Garantías."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-46",
+      "Artículo 46. Financiación."
     ]
   ],
   "fieles": [
@@ -116339,6 +116633,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-2",
+      "Artículo 2. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio profesional."
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
     ]
   ],
   "filantropicas": [
@@ -118637,6 +118955,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2004-8475",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio profesional."
     ]
   ],
   "fisioterapico": [
@@ -119329,6 +119653,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "files": [
@@ -119485,6 +119815,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title1",
+      "art-5",
+      "Artículo 5. Colaboración."
     ]
   ],
   "fitogenicos": [
@@ -120111,6 +120447,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de las zonas de producción."
+    ],
+    [
+      "BOE-A-2004-12770",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y funciones."
     ]
   ],
   "fisgas": [
@@ -120165,6 +120507,22 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-77",
       "Artículo 77. Régimen de incompatibilidades."
+    ]
+  ],
+  "fibroblastos": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "finados": [
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-30",
+      "Artículo 30. Derecho de retracto."
     ]
   ]
 };

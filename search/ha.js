@@ -27917,6 +27917,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Calidad ambiental, atmosférica, acústica y"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "habilitantes": [
@@ -32989,6 +32995,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Delegación de funciones y encomienda de ges"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "habilita": [
@@ -34657,6 +34669,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-49",
+      "Artículo 49. Circunstancias mixtas."
     ]
   ],
   "habil": [
@@ -36499,6 +36523,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-79",
       "Artículo 79. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-11",
+      "Artículo 11. Incumplimiento de las obligaciones de los "
     ]
   ],
   "hallandose": [
@@ -40253,6 +40283,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Deberes."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "habidas": [
@@ -40771,6 +40807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Tramitación y aprobación de las relaciones"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-13",
+      "Artículo 13. Generalidades."
     ]
   ],
   "haberle": [
@@ -40989,6 +41031,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-263",
       "Artículo 263."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-6",
+      "Artículo 6. Distribución entre los cabildos insulares y"
     ]
   ],
   "habitantes": [
@@ -46155,6 +46203,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Alquiler de habitación de vivienda protegi"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "haciendas": [
@@ -53815,6 +53875,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-211",
+      "Artículo 211. Contenido."
     ]
   ],
   "habida": [
@@ -55541,6 +55607,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Acreditación de no incompatibilidad en lici"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-195",
+      "Artículo 195. Recepción de las obras de urbanización."
     ]
   ],
   "hayanse": [
@@ -55881,6 +55953,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "harinas": [
@@ -58833,6 +58917,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-59",
+      "Artículo 59. Determinaciones de carácter general."
     ]
   ],
   "hallada": [
@@ -58961,6 +59051,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hallase": [
@@ -60421,6 +60517,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-113",
       "Artículo 113. Cesiones gratuitas de uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración de espacio protegido y finalida"
     ]
   ],
   "habilitando": [
@@ -60807,6 +60909,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-127",
+      "Artículo 127. Prestación del Servicio de Inspección Téc"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
     ]
   ],
   "habilitaran": [
@@ -64495,6 +64609,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-27",
       "Artículo 27. Refugios de pesca."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
     ]
   ],
   "hacerla": [
@@ -66091,6 +66211,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones de los prestadores públicos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "haberlas": [
@@ -66351,6 +66477,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-37",
       "Artículo 37. Extinción de las licencias y autorizacione"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "habilito": [
@@ -69181,6 +69313,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "hallazgo": [
@@ -71349,6 +71487,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-42",
       "Artículo 42. Resolución."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones leves."
     ]
   ],
   "habilitarla": [
@@ -72317,6 +72467,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-24",
       "Artículo 24. Clasificación de las aguas continentales e"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "habersele": [
@@ -72789,6 +72945,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
     ]
   ],
   "halar": [
@@ -73473,6 +73635,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-72",
       "Artículo 72. Transportes de ocio y recreo privados comp"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones específicas del bienestar de l"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "hacinamiento": [
@@ -73943,6 +74117,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "habilitarian": [
@@ -74515,6 +74695,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "haluros": [
@@ -76447,6 +76633,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-117",
       "Artículo 117. Cesiones gratuitas de derechos incorporal"
+    ]
+  ],
+  "hacerseles": [
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-27",
+      "Artículo 27. Incumplimientos de las entidades de contro"
     ]
   ]
 };

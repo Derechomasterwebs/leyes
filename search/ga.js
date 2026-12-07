@@ -21379,6 +21379,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-62",
+      "Artículo 62. Determinaciones de carácter específico en "
     ]
   ],
   "ganaderia": [
@@ -27423,6 +27429,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Catálogo de juegos y apuestas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-61",
+      "Artículo 61. Prolongación de la explotación."
     ]
   ],
   "ganadores": [
@@ -29243,6 +29255,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-28",
+      "Artículo 28. Resolución única."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
     ]
   ],
   "galvanicos": [
@@ -35689,6 +35719,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-90",
       "Artículo 90. Servicios especiales."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "garantista": [
@@ -37311,6 +37347,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-206",
       "Artículo 206."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-3",
+      "Artículo 3. Conflictos objeto de mediación familiar."
     ]
   ],
   "gastronomia": [
@@ -38101,6 +38149,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-36",
       "Artículo 36. Plantaciones lineales."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "garantizarlo": [
@@ -38187,6 +38247,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-11",
       "Artículo 11. El deber de secreto estadístico."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "gasolina": [
@@ -38603,6 +38669,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title4",
+      "art-8",
+      "Artículo 8. Modificación de la exacción fiscal sobre la"
     ]
   ],
   "gasoleo": [
@@ -39373,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "gaseoso": [
@@ -43713,6 +43797,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-17",
+      "Artículo 17. Identificación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-18",
+      "Artículo 18. Registro Municipal de Animales de Compañía"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "gala": [
@@ -45541,6 +45649,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-20",
       "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "gasteiz": [
@@ -46157,6 +46271,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "gallinero": [
@@ -47235,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "galones": [
@@ -47775,6 +47901,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-62",
       "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "garse": [
@@ -48155,6 +48287,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "garfios": [
@@ -48187,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "ganadas": [
@@ -49273,6 +49417,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "ganismos": [

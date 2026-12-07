@@ -16289,6 +16289,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-9",
+      "Artículo 9. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipificación de infracciones."
     ]
   ],
   "utensilios": [
@@ -17681,6 +17693,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-10",
       "Artículo 10. Reserva a los Ayuntamientos. Régimen juríd"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "utiliza": [
@@ -18669,6 +18693,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-94",
       "Artículo 94. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de actividades y uso de denominac"
     ]
   ],
   "utilizarlas": [
@@ -20051,6 +20081,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-77",
       "Artículo 77. Destino de los bienes demaniales y su expl"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-121",
+      "Artículo 121. Régimen del suelo no urbanizable."
     ]
   ],
   "uti": [

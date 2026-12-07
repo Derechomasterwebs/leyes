@@ -3075,6 +3075,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión, recaudación e inspección del impu"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-23",
+      "Artículo 23. Hecho imponible."
     ]
   ],
   "azulejos": [

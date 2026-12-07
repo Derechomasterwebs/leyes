@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-115",
       "Artículo 115. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "iprem": [

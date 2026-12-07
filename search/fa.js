@@ -2893,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "facilitando": [
@@ -43649,6 +43655,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Certificaciones emitidas por Institutos de "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de prestación de los servicios port"
     ]
   ],
   "facil": [
@@ -45641,6 +45653,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Prórroga de las concesiones otorgadas."
     ]
   ],
   "facilitarles": [
@@ -50071,6 +50089,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -50151,6 +50181,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-105",
       "Artículo 105. Participación previa de empresas."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "factura": [
@@ -54331,6 +54367,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-24",
       "Artículo 24. Métodos de valoración."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones generales de los operadores a"
     ]
   ],
   "favorecera": [
@@ -56365,6 +56407,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-29",
+      "Artículo 29. Estimación objetiva de la base imponible."
     ]
   ],
   "facturacion": [
@@ -63099,6 +63147,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "favorezca": [
@@ -66093,6 +66147,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-52",
       "Artículo 52. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "falsas": [
@@ -68067,6 +68127,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-24",
       "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "faltaran": [
@@ -74105,6 +74171,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-43",
       "Artículo 43. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "facilitador": [
@@ -74891,6 +74963,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-33",
       "Artículo 33. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de prestación de los servicios port"
     ]
   ],
   "farmacologicos": [
@@ -76241,6 +76319,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Consentimiento para la realización de anál"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-15",
+      "Artículo 15. De las excepciones al secreto estadístico."
     ]
   ],
   "fair": [
@@ -76631,6 +76715,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-21",
+      "Artículo 21. Cruce de vías pecuarias por infraestructur"
     ]
   ],
   "farmacias": [
@@ -79123,6 +79213,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-116",
       "Artículo 116. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "fabricarse": [
@@ -81669,6 +81765,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-12-quater",
+      "Artículo 12 quáter. Nivel adicional de protección"
     ]
   ],
   "fallarse": [
@@ -82117,6 +82219,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-25",
       "Artículo 25. Propuesta de delimitación de actuaciones d"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-47",
+      "Artículo 47. Entrega de las obras."
     ]
   ],
   "fallecer": [
@@ -85033,6 +85141,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Características fotométricas de los pavimen"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-15",
+      "Artículo 15. Disolución y liquidación."
     ]
   ],
   "fabrique": [
@@ -89487,6 +89601,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "favorecedores": [
@@ -90523,6 +90643,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-30",
       "Artículo 30. Control administrativo."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "facilitarlos": [
@@ -92113,6 +92239,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones ante la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-38",
+      "Artículo 38. Inspección."
     ]
   ],
   "facto": [
@@ -92193,6 +92325,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
     ]
   ],
   "facultaran": [
@@ -93899,6 +94037,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales y líneas fundamentales"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "factibilidad": [
@@ -94021,6 +94165,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Medios para hacer efectivas las modalidade"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-50",
+      "Artículo 50. Destino de los productos sometidos a inmov"
     ]
   ],
   "farmacologica": [
@@ -94385,6 +94535,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Derechos generales en el ámbito de la asist"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "fasciculo": [
@@ -94637,6 +94793,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "falsificada": [
@@ -95707,6 +95869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-34",
+      "Artículo 34. Actas de inspección."
     ]
   ],
   "factica": [
@@ -96965,6 +97133,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "facturae": [
@@ -97839,6 +98013,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "favoritismos": [
@@ -98097,6 +98277,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-69",
       "Artículo 69. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "fabricaran": [
@@ -98231,6 +98417,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-34",
       "Artículo 34. Control parlamentario."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-72-sexies",
+      "Artículo 72 sexies. Derecho de información."
     ]
   ],
   "faltaron": [
@@ -100215,6 +100407,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "fascismo": [

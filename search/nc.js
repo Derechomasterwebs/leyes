@@ -707,6 +707,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal de la Agència Valenciana d'Avalua"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title16",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "nca": [

@@ -25955,6 +25955,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-19",
       "Artículo 19. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-25",
+      "Artículo 25. Entidades de control y certificación."
     ]
   ],
   "ordena": [
@@ -32943,6 +32949,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro de Artesanía de Andalucía."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Colegiación."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-31",
+      "Artículo 31. Órgano plenario."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-32",
+      "Artículo 32. Órgano de dirección."
     ]
   ],
   "organizarse": [
@@ -33569,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 1/1983, de "
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-124",
+      "Artículo 124. Asistencia."
     ]
   ],
   "organizan": [
@@ -54941,6 +54971,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-6",
       "Artículo 6. Consejo Académico."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y finalidad de la Mediación Famili"
     ]
   ],
   "oralmente": [
@@ -55483,6 +55519,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-18",
       "Artículo 18. Documentación y audiencia."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-47",
+      "Artículo 47. Facultades de la inspección y acceso a est"
     ]
   ],
   "oral": [
@@ -63361,6 +63409,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30. Retención de pagos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones formales."
     ]
   ],
   "ordenandose": [
@@ -67311,6 +67365,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-52",
       "Artículo 52. Conservación y explotación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-107",
+      "Artículo 107. Construcciones e instalaciones fuera de o"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-142",
+      "Artículo 142. Deberes legales de uso, conservación y re"
     ]
   ],
   "ornamental": [
@@ -69835,6 +69901,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios de vigilancia y seguridad propio"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-37",
+      "Artículo 37. Agentes de la edificación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-45",
+      "Artículo 45. Base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-52",
+      "Artículo 52. Período impositivo y devengo."
     ]
   ],
   "originarian": [
@@ -73941,6 +74025,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-156",
       "Artículo 156. Competencias para la ordenación de pagos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
     ]
   ],
   "organizadoras": [
@@ -79589,6 +79679,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-93",
       "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91",
+      "Artículo 91. Tramitación de los Planes Parciales y de l"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-126",
+      "Artículo 126. Modificación del Decreto 177/1989, de 25 "
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "ordenare": [
@@ -80947,6 +81067,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "orientativa": [
@@ -83343,6 +83469,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-36",
       "Artículo 36. Plantaciones lineales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-31",
+      "Artículo 31. Usos comunes compatibles."
     ]
   ],
   "orientarse": [
@@ -85005,6 +85137,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-104",
       "Artículo 104. Preparación del estado de ingresos."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridades."
     ]
   ],
   "ortopedica": [
@@ -85441,6 +85579,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-156",
       "Artículo 156. Evaluaciones de diagnóstico."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-6",
+      "Artículo 6. Las Directrices nacionales de movilidad (DN"
     ]
   ],
   "orientadora": [
@@ -85557,6 +85701,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-12",
       "Artículo 12. De la formación para la ocupación."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-9",
+      "Artículo 9. Directrices en planes y proyectos educativo"
     ]
   ],
   "organigrama": [
@@ -85949,6 +86099,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-73",
       "Artículo 73. Deber de información."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-13",
+      "Artículo 13. Control y certificación de las denominacio"
     ]
   ],
   "orquestas": [
@@ -86457,6 +86613,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Promoción."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "origenes": [
@@ -87215,6 +87377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-93",
       "Artículo 93. Tratamiento de la información."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "orlada": [
@@ -88703,6 +88871,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-43",
       "Artículo 43. Tendidos aéreos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "ortodoxa": [
@@ -88871,6 +89045,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-35",
       "Artículo 35. Períodos hábiles."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "ortoprotesicos": [
@@ -89491,6 +89677,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "orotava": [
@@ -90975,6 +91167,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-27",
       "Artículo 27. Fomento de la información."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title2",
+      "art-7",
+      "Artículo 7. De los derechos del mediador familiar."
     ]
   ],
   "orlas": [
@@ -91657,6 +91855,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones."
     ]
   ],
   "ordenarlo": [
@@ -91979,6 +92189,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-15",
+      "Artículo 15. Asistencia sanitaria."
     ]
   ],
   "ortopedicos": [
@@ -92749,6 +92965,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "ortograficamente": [
@@ -92783,6 +93005,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-69",
       "Artículo 69. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "organizacional": [

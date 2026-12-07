@@ -4285,6 +4285,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-126",
+      "Artículo 126. Modificación del Decreto 177/1989, de 25 "
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-127",
+      "Artículo 127. Prestación del Servicio de Inspección Téc"
     ]
   ],
   "items": [

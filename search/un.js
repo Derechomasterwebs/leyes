@@ -2459,6 +2459,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Encomiendas de gestión a las empresas públi"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-51",
+      "Artículo 51. Extinción y revocación de las autorizacion"
     ]
   ],
   "uniformes": [
@@ -3235,6 +3241,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-20",
+      "Artículo 20. Atención sanitaria."
     ]
   ],
   "unicamente": [
@@ -16687,6 +16705,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-20",
       "Artículo 20. Deslinde abreviado."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-174",
+      "Artículo 174. Procedimiento conjunto."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-178",
+      "Artículo 178. Responsabilidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-191",
+      "Artículo 191. Procedimiento para la reparcelación."
     ]
   ],
   "uniendose": [
@@ -17839,6 +17875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-52",
       "Artículo 52. Asamblea universal."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-192",
+      "Artículo 192. Reglas para la reparcelación."
     ]
   ],
   "uniprovinciales": [
@@ -27555,6 +27597,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Acreditación de la situación de violencia d"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-9",
+      "Artículo 9. Sanciones y su graduación."
     ]
   ],
   "unido": [
@@ -32549,6 +32603,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "unvicies": [
@@ -39193,6 +39253,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-62",
+      "Artículo 62. Reversión de terrenos e instalaciones."
     ]
   ],
   "unificadas": [
@@ -39467,6 +39533,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-67",
       "Artículo 67. Asunción de funciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-128",
+      "Artículo 128. Competencia de la Comunidad de Madrid com"
     ]
   ],
   "unicameral": [
@@ -40803,6 +40875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-8",
       "Artículo 8. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-13",
+      "Artículo 13. Nombramiento de los Consejeros del Consejo"
     ]
   ],
   "unificadora": [
@@ -41109,6 +41187,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-17",
       "Artículo 17. Unificación de concesiones."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "unitarias": [
@@ -42437,6 +42521,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17. Destino de patrimonios públicos de suelo a"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-124",
+      "Artículo 124. Usos para vivienda."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-139",
+      "Artículo 139. Régimen del suelo urbanizable antes de la"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-217",
+      "Artículo 217. Destino."
     ]
   ],
   "uniformados": [

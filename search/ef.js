@@ -23395,6 +23395,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-25",
       "Artículo 25. Anuncio de comparecencia para notificación"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "efectuarla": [
@@ -26553,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-33",
+      "Artículo 33. Inventario de productos de la tierra."
     ]
   ],
   "efectuarlas": [
@@ -26881,6 +26899,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
     ]
   ],
   "efectuo": [
@@ -27573,6 +27597,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-86",
       "Artículo 86. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
     ]
   ],
   "efluente": [
@@ -28279,6 +28309,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-59",
       "Artículo 59. Gestión de los residuos en instalaciones g"
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "efectuarle": [

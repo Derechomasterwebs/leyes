@@ -8915,6 +8915,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-22",
       "Artículo 22. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-12",
+      "Artículo 12. Jurado de Expropiación del Principado de A"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-33",
+      "Artículo 33. Comisión de recursos."
     ]
   ],
   "jeringuillas": [
@@ -9211,6 +9223,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-59",
+      "Artículo 59. Determinaciones de carácter general."
     ]
   ],
   "jehova": [

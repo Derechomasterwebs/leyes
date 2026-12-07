@@ -3079,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Registros de instalaciones de embotellado "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "media": [
@@ -44091,6 +44097,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-19",
       "Artículo 19. Difusión estadística."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
     ]
   ],
   "memorias": [
@@ -52531,6 +52543,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-45",
       "Artículo 45. Protección de los cultivos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "mecanismo": [
@@ -57557,6 +57575,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-141",
+      "Artículo 141. Medios traspasados en general."
     ]
   ],
   "medirlos": [
@@ -58233,6 +58257,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-21",
       "Artículo 21. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "medicion": [
@@ -63569,6 +63599,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-20",
       "Artículo 20. Responsabilidad solidaria del Estado, de l"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-23",
+      "Artículo 23. Los consejos territoriales de la movilidad"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title1",
+      "art-2",
+      "Artículo 2. Entidades Locales de la Comunidad de Madrid"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-76",
+      "Artículo 76. Áreas y Entidades Metropolitanas."
     ]
   ],
   "medicina": [
@@ -65545,6 +65593,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-59",
       "Artículo 59. Medidas de prevención y lucha contra incen"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "meteorologicas": [
@@ -70401,6 +70455,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-216",
       "Artículo 216. Criterios de aplicación de los principios"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-44",
+      "Artículo 44. Lista de asistentes."
     ]
   ],
   "medir": [
@@ -78127,6 +78187,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-56",
       "Artículo 56. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipología de vivienda protegida."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-23",
+      "Artículo 23. Obligación de inscripción para la adjudica"
     ]
   ],
   "mencionar": [
@@ -83475,6 +83547,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-6-2",
+      "Artículo 6. bis. Escala operativa del Servicio de Guard"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-38",
+      "Artículo 38. Servicios portuarios."
     ]
   ],
   "mentalmente": [
@@ -84097,6 +84181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-32",
       "Artículo 32. Marcas de excelencia turística e incentivo"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-29",
+      "Artículo 29. El Pleno."
     ]
   ],
   "mecenazgo": [
@@ -85655,6 +85745,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-31",
       "Artículo 31. Rescate y renuncia."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "mentales": [
@@ -87673,6 +87769,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. El Instituto de Estadística de La Rioja."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-6",
+      "Artículo 6. De la homogeneidad."
     ]
   ],
   "medias": [
@@ -94079,6 +94181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-52",
       "Artículo 52. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-64",
+      "Artículo 64. Urbanizaciones marítimas."
     ]
   ],
   "merman": [
@@ -95705,6 +95813,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Ordenación urbanística de los puertos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-14",
+      "Artículo 14. Ordenación territorial y urbanística de lo"
     ]
   ],
   "medioambiente": [
@@ -98503,6 +98617,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-48",
       "Artículo 48. Estructuras de investigación."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "mejoraran": [
@@ -101423,6 +101543,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-67",
       "Artículo 67. Plan Especial de la Red de Sendas y Camino"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-14",
+      "Artículo 14. Agregación."
     ]
   ],
   "medien": [
@@ -102421,6 +102547,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-41",
       "Artículo 41. Comité Ético de Investigación Clínica Auto"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title3",
+      "art-28",
+      "Artículo 28. Funciones."
     ]
   ],
   "medicas": [
@@ -104843,6 +104975,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-19",
       "Artículo 19. Programas y Protocolos específicos para Ce"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "mediata": [
@@ -109201,6 +109339,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-52",
       "Artículo 52. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-133",
+      "Artículo 133. Delimitación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-134",
+      "Artículo 134. Zona de protección específica."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-64",
+      "Artículo 64. Urbanizaciones marítimas."
     ]
   ],
   "metodologico": [
@@ -109521,6 +109689,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto de actividad estadística."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "mentol": [
@@ -115029,6 +115203,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas del Plan de Ordenación del Litoral."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-40",
+      "Artículo 40. Objetivo general."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-122",
+      "Artículo 122. Categorías de suelo no urbanizable."
     ]
   ],
   "mede": [
@@ -115771,6 +115957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-23",
       "Artículo 23. Normas especiales para sistemas ferroviari"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-160",
+      "Artículo 160. Modificación del régimen sancionador de l"
     ]
   ],
   "mejilloneras": [
@@ -117133,6 +117325,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "metraje": [
@@ -117307,6 +117511,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-47",
       "Artículo 47. Control de ruidos."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-30",
+      "Artículo 30. Estimación indirecta de la base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-38",
+      "Artículo 38. Obligaciones formales."
     ]
   ],
   "mejoramiento": [
@@ -118527,6 +118749,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mercadillos": [
@@ -119321,6 +119549,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-26",
       "Artículo 26. Comprobación de subvenciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-78",
+      "Artículo 78. Comiso del beneficio."
     ]
   ],
   "membrana": [
@@ -119383,6 +119617,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "menosprecio": [
@@ -121633,6 +121873,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "metabolica": [
@@ -122873,6 +123119,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-129",
       "Artículo 129. Comisión Coordinadora de Edificios Admini"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "meteoritos": [
@@ -126829,6 +127081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-49",
       "Artículo 49. Supuestos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "mendaz": [
@@ -127505,6 +127763,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "mecha": [
@@ -127905,6 +128169,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-85",
       "Artículo 85. Infracciones leves y sus sanciones."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title2",
+      "art-10",
+      "Artículo 10. Iniciativa e impulso de los procedimientos"
     ]
   ],
   "metrologicamente": [
@@ -128355,6 +128625,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "membrilla": [
@@ -129119,6 +129395,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "memoristica": [
@@ -129967,6 +130249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-35",
       "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "menorquina": [
@@ -130003,6 +130291,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-78",
       "Artículo 78. Muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "menesteres": [
@@ -130023,6 +130317,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "medrar": [
@@ -130711,6 +131011,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-30",
       "Artículo 30. Obligatoriedad del Plan de Ordenación de l"
+    ]
+  ],
+  "menisco": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "medioambientalistas": [
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ]
 };

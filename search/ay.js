@@ -5503,6 +5503,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-7",
       "Artículo 7. Documentación."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-6-2",
+      "Artículo 6. bis. Escala operativa del Servicio de Guard"
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-7",
+      "Artículo 7. Escala de agentes del Servicio de Guardacos"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-33",
+      "Artículo 33. Cuerpos especiales."
     ]
   ],
   "ayudarse": [
@@ -5541,6 +5559,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-54",
       "Artículo 54. Derecho al tornallom."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "ayi": [
@@ -6875,6 +6899,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-6",
       "Artículo 6. Imparcialidad."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title2",
+      "art-8",
+      "Artículo 8. De los deberes del mediador familiar."
     ]
   ],
   "ayamonte": [

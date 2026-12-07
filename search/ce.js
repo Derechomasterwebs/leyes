@@ -14677,6 +14677,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-24",
+      "Artículo 24. Supuestos de no sujeción."
     ]
   ],
   "certificacion": [
@@ -16633,6 +16639,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "censo": [
@@ -19885,6 +19903,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "certificara": [
@@ -20475,6 +20499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Secretario o secretaria."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-80",
+      "Artículo 80. Procedimiento aplicable a los instrumentos"
     ]
   ],
   "certificar": [
@@ -31013,6 +31043,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Toma de muestras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-166",
+      "Artículo 166. Derechos y obligaciones del urbanizador."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "cesionario": [
@@ -34417,6 +34459,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-40",
       "Artículo 40. Procesos electorales."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-99",
+      "Artículo 99. Comisión Interadministrativa de Cooperació"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-37",
+      "Artículo 37. Registro."
     ]
   ],
   "cerradas": [
@@ -35187,6 +35247,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejeros elegidos por el sector de los e"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "cerrado": [
@@ -37869,6 +37947,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-48",
+      "Artículo 48. Comisión gestora en casos de incorporación"
     ]
   ],
   "cesado": [
@@ -40855,6 +40945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-258",
       "Artículo 258. Fiscalización e intervención previas de r"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
     ]
   ],
   "celebrarlo": [
@@ -43505,6 +43601,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Vacantes."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "cesa": [
@@ -46133,6 +46241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-56",
       "Artículo 56. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "certificaran": [
@@ -46285,6 +46399,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-96",
       "Artículo 96. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-60",
+      "Artículo 60. Registro Regional de Infractores."
     ]
   ],
   "centrales": [
@@ -48645,6 +48765,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Sistema Estadístico de La Rioja."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title3",
+      "art-22",
+      "Artículo 22. Del Sistema Estadístico de Extremadura"
     ]
   ],
   "certificarse": [
@@ -49353,6 +49485,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-70",
       "Artículo 70. Decomisos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-258",
+      "Artículo 258. Actas de inspección urbanística."
     ]
   ],
   "ceder": [
@@ -52767,6 +52905,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "cedulas": [
@@ -53393,6 +53537,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-60",
       "Artículo 60. Coordinación mediante operación específica"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-24",
+      "Artículo 24. Cédula y certificados urbanísticos."
     ]
   ],
   "cedula": [
@@ -56003,6 +56153,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ],
   "cerveza": [
@@ -58565,6 +58727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-48",
       "Artículo 48. Expedición de certificados por los Ayuntam"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cesionarios": [
@@ -59829,6 +59997,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-132",
       "Artículo 132. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-30",
+      "Artículo 30. Liquidación y extinción."
     ]
   ],
   "cero": [
@@ -60985,6 +61159,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "certifiquen": [
@@ -61979,6 +62165,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-ter",
+      "Artículo 91 ter. Tramitación del plan especial y del pr"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-45",
+      "Artículo 45. Base imponible."
     ]
   ],
   "centesima": [
@@ -66405,6 +66603,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
     ]
   ],
   "cesaron": [
@@ -67865,6 +68069,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-28",
       "Artículo 28. Censo de empresarios o profesionales."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-19",
+      "Artículo 19. Registro Central de Animales de Compañía."
     ]
   ],
   "centrarse": [
@@ -68513,6 +68723,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-25",
       "Artículo 25. Incompatibilidades en la percepción de asi"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "centralizara": [
@@ -70679,6 +70901,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-41",
       "Artículo 41. Vinculación y titularidad del botiquín."
+    ],
+    [
+      "BOE-A-2003-10723",
+      "title1",
+      "art-2",
+      "Artículo 2. Materias susceptibles de transferencia o de"
     ]
   ],
   "cederse": [
@@ -71401,6 +71629,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-39",
       "Artículo 39. Percepciones."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de cesión."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-17",
+      "Artículo 17. Modalidades de cesión y adjudicación."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-91",
+      "Artículo 91. Enajenación o gravamen de bienes patrimoni"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones de los miembros de los órgan"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-63",
+      "Artículo 63. Atribución al Presidente de funciones ejec"
     ]
   ],
   "cercanas": [
@@ -71787,6 +72045,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-40",
       "Artículo 40. Documentación a acompañar a las solicitude"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-22",
+      "Artículo 22. Reglas para la información pública."
     ]
   ],
   "centenario": [
@@ -72701,6 +72965,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "centimetros": [
@@ -73423,6 +73693,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-24",
       "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "cervezas": [
@@ -74599,6 +74881,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-11",
+      "Artículo 11. Destino."
     ]
   ],
   "centralizado": [
@@ -76927,6 +77215,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Enfermedades o epizootias."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "certificadoras": [
@@ -79953,6 +80247,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-95",
       "Artículo 95. Decomiso de artes y piezas capturadas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "centimos": [
@@ -81287,6 +81587,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "centralizadamente": [
@@ -81857,6 +82187,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación de la Ley 7/2014, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-158",
+      "Artículo 158. Gastos de urbanización."
     ]
   ],
   "celula": [
@@ -82247,6 +82583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición, nombramiento y duración del ma"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-17",
+      "Artículo 17. La asamblea de compromisarios."
     ]
   ],
   "censados": [
@@ -83867,6 +84209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibición para uso reproductivo."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "certifican": [
@@ -83935,6 +84283,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-37",
       "Artículo 37. Verificación del cumplimiento del pliego d"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-13",
+      "Artículo 13. Control y certificación de las denominacio"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-17",
+      "Artículo 17. Certificación de las especialidades tradic"
     ]
   ],
   "centrifugacion": [
@@ -84311,6 +84671,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-54",
+      "Artículo 54. Del ciclo biológico y estado poblacional d"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "cerraran": [
@@ -85469,6 +85841,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "centralizaran": [
@@ -85829,6 +86207,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "censado": [
@@ -88121,6 +88505,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-54",
       "Artículo 54. Ejemplares de especies cinegéticas en caut"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-10",
+      "Artículo 10. De la clasificación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-22",
+      "Artículo 22. De los terrenos no cinegéticos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "cenira": [
@@ -88645,6 +89065,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "centigramos": [
@@ -91087,6 +91525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-13",
+      "Artículo 13. De las reservas regionales de caza."
     ]
   ],
   "cercare": [
@@ -92091,6 +92535,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "certera": [
@@ -93231,6 +93681,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "cesario": [
@@ -93899,6 +94355,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-210",
       "Artículo 210. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-227",
+      "Artículo 227. Derecho de readquisición preferente."
     ]
   ],
   "cementosos": [
@@ -94325,6 +94787,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "cercada": [
@@ -94883,6 +95351,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "centilitro": [
@@ -95825,6 +96299,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "cerealistas": [
@@ -97155,6 +97635,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. La Comisión Permanente."
+    ]
+  ],
+  "cercamiento": [
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ]
 };

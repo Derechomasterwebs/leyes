@@ -538,5 +538,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-127",
       "Artículo 127. Remisión de información al Parlamento de "
     ]
+  ],
+  "yen": [
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-12",
+      "Artículo 12. Distribución sectorial del Consejo Escolar"
+    ]
   ]
 };

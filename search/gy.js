@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["gy"] = {
       "art-2",
       "Artículo 2. Objetivos."
     ]
+  ],
+  "gypa": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
   ]
 };

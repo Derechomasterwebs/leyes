@@ -14453,6 +14453,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-35",
       "Artículo 35. Régimen jurídico de los acuerdos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-103",
+      "Artículo 103. Ejecutividad."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejecutividad."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title3",
+      "art-17",
+      "Artículo 17. Ejecutividad."
     ]
   ],
   "ejes": [
@@ -32571,6 +32589,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-40",
       "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-239",
+      "Artículo 239. Ejecutoriedad del acuerdo de suspensión."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-91",
+      "Artículo 91. Ejecutoriedad."
     ]
   ],
   "ejecutan": [
@@ -38245,6 +38275,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-37",
       "Artículo 37. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-quater",
+      "Artículo 91 quáter. Garantías de la ejecución del plane"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-16",
+      "Artículo 16. Modalidades de intervención."
     ]
   ],
   "ejecutase": [
@@ -39523,6 +39565,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4",
       "Artículo 4. El Servicio instructor de los procedimiento"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "ejecute": [
@@ -41757,6 +41811,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-252",
+      "Artículo 252. Procedimiento sancionador."
     ]
   ],
   "ejercio": [
@@ -42487,6 +42547,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-154",
       "Artículo 154."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "ejerciten": [
@@ -44619,6 +44685,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Transferencia de derechos de replantación."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-40",
+      "Artículo 40. Imagen de la mujer y pluralidad de roles."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-8",
+      "Artículo 8. Conservación y defensa."
     ]
   ],
   "ejemplaridad": [
@@ -45859,6 +45937,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-49",
       "Artículo 49. Órgano plenario."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-31",
+      "Artículo 31. Órgano plenario."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-32",
+      "Artículo 32. Órgano de dirección."
     ]
   ],
   "ejerciente": [
@@ -46751,6 +46841,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "ejercitasen": [
@@ -47561,6 +47657,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-115",
       "Artículo 115. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-88",
+      "Artículo 88. De la reparación del daño."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-81",
+      "Artículo 81. Reincidencia y reiteración."
     ]
   ],
   "ejecutaba": [
@@ -50261,6 +50369,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-44",
+      "Artículo 44. Organización y funcionamiento de la Inspec"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-97",
+      "Artículo 97. Competencias municipales."
     ]
   ],
   "ejecutor": [
@@ -50419,6 +50539,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-93",
       "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-45",
+      "Artículo 45. Responsabilidad."
     ]
   ],
   "ejecutores": [
@@ -51129,6 +51255,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-96",
       "Artículo 96. Mejoras."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
     ]
   ],
   "ejerciendolas": [
@@ -52261,6 +52393,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-284",
       "Artículo 284."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-9",
+      "Artículo 9. Órganos urbanísticos y de ordenación del te"
     ]
   ],
   "ejecutora": [
@@ -52377,6 +52515,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-4",
       "Artículo 4. Normativa presupuestaria aplicable."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "ejercito": [
@@ -53519,6 +53663,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-6",
       "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-38",
+      "Artículo 38. Obligaciones de los agentes de la edificac"
     ]
   ],
   "ejercian": [

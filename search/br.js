@@ -8403,6 +8403,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes generales de los titulares de muse"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios de traducción."
     ]
   ],
   "brea": [
@@ -9439,6 +9445,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "brucella": [

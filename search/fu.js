@@ -24517,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-30",
       "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-27",
+      "Artículo 27. Autorizaciones para el acondicionamiento, "
     ]
   ],
   "fundamento": [
@@ -29015,6 +29021,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las personas interesadas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-35",
+      "Artículo 35. Municipios que funcionan en Concejo Abiert"
     ]
   ],
   "fundacion": [
@@ -31285,6 +31297,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-60",
       "Artículo 60. Régimen de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-11",
+      "Artículo 11. Formas de alteración de términos municipal"
     ]
   ],
   "fusionarse": [
@@ -31611,6 +31629,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Autorización."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-27",
+      "Artículo 27. Fusión, escisión, transformación y partici"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "futuros": [
@@ -34125,6 +34155,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-62",
       "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-136",
+      "Artículo 136. Consorcios."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-27",
+      "Artículo 27. Número de Consejeros Generales y sectores "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-28",
+      "Artículo 28. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejeros elegidos por el sector de Corpo"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-31",
+      "Artículo 31. Consejeros designados por el sector de las"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-35",
+      "Artículo 35. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-36",
+      "Artículo 36. Vacantes."
     ]
   ],
   "funcionalidades": [
@@ -39889,6 +39961,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Registro de voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-66",
+      "Artículo 66. Asamblea de Concejales."
     ]
   ],
   "fundacional": [
@@ -42219,6 +42297,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "fundamentar": [
@@ -46239,6 +46323,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-35",
       "Artículo 35. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-septies",
+      "Artículo 74 septies. Modificación, supresión o fusión d"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "fundados": [
@@ -49159,6 +49255,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-11",
+      "Artículo 11. Comienzo de las actividades."
     ]
   ],
   "fundicion": [
@@ -50773,6 +50887,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Función consultiva."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "fundamenten": [
@@ -51225,6 +51345,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. De la situación de suspensión temporal de "
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-17",
+      "Artículo 17. Iniciativa de los vecinos."
     ]
   ],
   "fundamentadas": [
@@ -55579,6 +55705,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-6",
+      "Artículo 6. Las Directrices nacionales de movilidad (DN"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-26",
+      "Artículo 26. Gobierno y administración municipal."
     ]
   ],
   "funerarias": [
@@ -57391,6 +57529,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-12",
+      "Artículo 12. Límites."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "funcionariado": [
@@ -57723,6 +57879,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-33",
       "Artículo 33. Juntas electorales."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación de profesionales."
     ]
   ],
   "fundo": [
@@ -58045,6 +58207,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Profesiones propias del deporte y ámbito fu"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-12",
+      "Artículo 12. Jurado de Expropiación del Principado de A"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-24",
+      "Artículo 24. Centros de adiestramiento."
     ]
   ],
   "funebres": [
@@ -63597,6 +63771,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-56",
       "Artículo 56. Nombramiento."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-21",
+      "Artículo 21. Órganos de gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-28",
+      "Artículo 28. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "futbolisticas": [
@@ -67297,6 +67489,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-8",
       "Artículo 8. Características de los dictámenes."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-32",
+      "Artículo 32. Cuotas, recursos y patrimonio."
     ]
   ],
   "funicular": [
@@ -67501,6 +67699,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-124",
       "Artículo 124. Deducciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-33",
+      "Artículo 33. Deducciones."
     ]
   ],
   "fusiles": [

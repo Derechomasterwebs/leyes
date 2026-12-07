@@ -11023,6 +11023,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-17",
       "Artículo 17. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "bucodental": [
@@ -12185,6 +12191,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación parcial de la Ley 26/1997, de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-20",
+      "Artículo 20. Espacios de gestión integrada."
     ]
   ],
   "buscaran": [
@@ -15921,6 +15933,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-12",
       "Artículo 12. Determinación de los lugares, locales, est"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "buteno": [
@@ -16605,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-112",
       "Artículo 112. Artes de pesca permitidas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "butrones": [
@@ -16649,6 +16673,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "burundiky": [
@@ -16871,6 +16901,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "butanol": [

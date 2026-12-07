@@ -14267,6 +14267,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Sanciones."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuantía de las sanciones."
     ]
   ],
   "evidencia": [
@@ -18561,6 +18573,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificaciones del ámbito de algunas áreas "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-45",
+      "Artículo 45. Determinaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-55",
+      "Artículo 55. Principios generales."
     ]
   ],
   "evita": [
@@ -18943,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-28",
       "Artículo 28. Comunidades castellanas y leonesas asentad"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "evaluen": [
@@ -19299,6 +19329,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-140",
       "Artículo 140. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-5",
+      "Artículo 5. Acciones de la administración."
     ]
   ],
   "evaluarse": [
@@ -19667,6 +19703,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-29",
       "Artículo 29. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-44",
+      "Artículo 44. Ámbito de aplicación."
     ]
   ],
   "evacuar": [
@@ -20545,6 +20587,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-27",
       "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación portuaria."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de aprobación."
     ]
   ],
   "evaluadas": [
@@ -22255,6 +22315,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-39",
       "Artículo 39. Vinos de mesa con derecho a la mención tra"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones leves."
     ]
   ],
   "evacuara": [
@@ -24445,6 +24511,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-14",
       "Artículo 14. Consultas vinculantes."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-24",
+      "Artículo 24. Cédula y certificados urbanísticos."
     ]
   ],
   "evasion": [
@@ -25963,6 +26035,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-48",
       "Artículo 48. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-69",
+      "Artículo 69. Vigencia de las medidas provisionales."
     ]
   ],
   "evaluarle": [
@@ -28103,6 +28181,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-60",
       "Artículo 60. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "evasivas": [
@@ -30359,6 +30443,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas de prevención de infecciones de tr"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos de planificación."
     ]
   ],
   "evaluando": [
@@ -32089,6 +32179,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-149",
       "Artículo 149. Principios de la gestión de los edificios"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "evitaran": [
@@ -32715,6 +32811,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-52",
       "Artículo 52. Servidumbres y ocupaciones temporales de i"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title4",
+      "art-39",
+      "Artículo 39. Formas de prestación de los servicios port"
     ]
   ],
   "eventualidad": [
@@ -33597,6 +33699,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones de la inspección."
     ]
   ],
   "evidenciase": [
@@ -34331,6 +34439,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-18",
+      "Artículo 18. Estudio de evaluación de la movilidad gene"
     ]
   ],
   "evisceracion": [
@@ -34607,6 +34721,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "evocacion": [
@@ -35743,6 +35863,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Asistencia psicosocial por secuelas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicosocial de secuelas."
     ]
   ],
   "evolutiva": [
@@ -37569,6 +37695,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title28",
       "art-90",
       "Artículo 90. Creación de la Autoridad de Transporte Met"
+    ]
+  ],
+  "eves": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-17",
+      "Artículo 17."
     ]
   ]
 };

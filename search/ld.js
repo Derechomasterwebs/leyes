@@ -72,5 +72,13 @@ window.BOE_SEARCH_SHARDS["ld"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "ldlr": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
   ]
 };

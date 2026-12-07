@@ -12215,6 +12215,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-40",
       "Artículo 40. Formalización."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
     ]
   ],
   "operadores": [
@@ -14189,6 +14195,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-16",
+      "Artículo 16. La construcción."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-22",
+      "Artículo 22. Acciones de la administración."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-24",
+      "Artículo 24. Deber de mantenimiento y rehabilitación."
     ]
   ],
   "opciones": [
@@ -19093,6 +19117,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "optara": [
@@ -19557,6 +19587,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-14",
       "Artículo 14. Agilización de plazos en el sistema de act"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-161",
+      "Artículo 161. Actuación en caso de vencimiento del plaz"
     ]
   ],
   "optar": [
@@ -33369,6 +33411,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-6",
+      "Artículo 6. Distribución entre los cabildos insulares y"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-9",
+      "Artículo 9. Estatutos."
     ]
   ],
   "operarse": [
@@ -48895,6 +48949,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-104",
       "Artículo 104. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "opuestos": [
@@ -51295,6 +51355,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-109",
       "Artículo 109. Resolución del pacto sucesorio."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-40",
+      "Artículo 40. Plan General de Transformación."
     ]
   ],
   "opaq": [

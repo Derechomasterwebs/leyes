@@ -7079,6 +7079,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-90",
+      "Artículo 90. De las circunstancias a efectos de graduac"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-93",
+      "Artículo 93. De la retirada de armas o medios."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-80",
+      "Artículo 80. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "agencias": [
@@ -13203,6 +13233,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación de demarcaciones territoriale"
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-14",
+      "Artículo 14. El Observatorio Catalán de la Movilidad."
     ]
   ],
   "agroalimentario": [
@@ -18123,6 +18165,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-53",
+      "Artículo 53. Proyecto."
     ]
   ],
   "agilidad": [
@@ -26691,6 +26739,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-36",
       "Artículo 36. Retribuciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-47",
+      "Artículo 47. Entrega de las obras."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-50",
+      "Artículo 50. Designación de vocales en agregación."
     ]
   ],
   "agravamiento": [
@@ -27137,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-68",
       "Artículo 68. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas provisionales."
     ]
   ],
   "agrupados": [
@@ -30027,6 +30099,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-98",
       "Artículo 98. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-6641",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-6642",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "agenda": [
@@ -34007,6 +34091,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-31",
+      "Artículo 31. Clases de funcionarios de carrera."
     ]
   ],
   "agricultores": [
@@ -35545,6 +35635,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Situaciones de violencia ejercida contra la"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title7",
+      "art-25",
+      "Artículo 25. Intervención administrativa."
     ]
   ],
   "agresiones": [
@@ -36931,6 +37033,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-35",
       "Artículo 35. Prescripción y caducidad en el procedimien"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-220",
+      "Artículo 220. Delimitación de áreas sujetas a los derec"
     ]
   ],
   "agresion": [
@@ -38327,6 +38435,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Segregación de parte del término municipal"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-11",
+      "Artículo 11. Formas de alteración de términos municipal"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-14",
+      "Artículo 14. Agregación."
     ]
   ],
   "aglomeraciones": [
@@ -39683,6 +39803,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-52",
       "Artículo 52. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-49",
+      "Artículo 49. Circunstancias mixtas."
     ]
   ],
   "agilizar": [
@@ -44327,6 +44453,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-109",
       "Artículo 109. Impugnación de las resoluciones del Jurad"
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-7",
+      "Artículo 7. El Presidente."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title4",
+      "art-35",
+      "Artículo 35. Recursos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-36",
+      "Artículo 36. Recursos contra sus actos."
     ]
   ],
   "agruparan": [
@@ -44629,6 +44779,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Ordenación del personal funcionario."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "agilizara": [
@@ -45195,6 +45351,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "agotar": [
@@ -45779,6 +45941,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title3",
+      "art-15",
+      "Artículo 15. Cese de los Consejeros del Consejo Escolar"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-56",
+      "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-39",
+      "Artículo 39. Causas de cese."
     ]
   ],
   "agricultora": [
@@ -45979,6 +46159,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-75",
       "Artículo 75. Estatuto de la mujer agricultora y polític"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-40",
+      "Artículo 40. Plan General de Transformación."
     ]
   ],
   "agricultor": [
@@ -47075,6 +47267,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-82",
       "Artículo 82. Actividades turísticas alternativas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "agrupada": [
@@ -49057,6 +49255,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Registro vitícola."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "agronomica": [
@@ -53667,6 +53871,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-83",
       "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-29",
+      "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-43",
+      "Artículo 43. Proyectos de obras."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-45",
+      "Artículo 45. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-48",
+      "Artículo 48. Declaración de puesta en riego."
     ]
   ],
   "agregara": [
@@ -54307,6 +54547,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Protección de Riberas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-40",
+      "Artículo 40. De los Planes de Ordenación Cinegética y P"
     ]
   ],
   "agotando": [
@@ -54687,6 +54933,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-40",
       "Artículo 40. Indivisibilidad de fincas, parcelas y sola"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-189",
+      "Artículo 189. Parcelación urbanística."
     ]
   ],
   "agroindustriales": [
@@ -54755,6 +55007,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-27",
+      "Artículo 27. Obras de interés agrícola común."
     ]
   ],
   "agaete": [
@@ -54913,6 +55177,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-5",
+      "Artículo 5. Explotación agraria preferente."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title2",
+      "art-7",
+      "Artículo 7. Situaciones de preferencia."
     ]
   ],
   "agroambientales": [
@@ -55151,6 +55427,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-39",
       "Artículo 39. Circunstancias agravantes y atenuantes"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-253",
+      "Artículo 253. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
     ]
   ],
   "aguilas": [
@@ -56241,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-6",
+      "Artículo 6. Transporte de los animales."
     ]
   ],
   "agresividad": [
@@ -57375,6 +57669,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-34",
       "Artículo 34. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-40",
+      "Artículo 40. De los Planes de Ordenación Cinegética y P"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "agresivas": [
@@ -57557,6 +57869,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-92",
       "Artículo 92. Publicidad y televenta ilícitas."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "aglutine": [
@@ -57941,6 +58259,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "aglutinarse": [
@@ -58363,6 +58693,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-34",
       "Artículo 34. Programas de intervención con hombres en r"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-35",
+      "Artículo 35. Seguimiento e información sobre las actuac"
     ]
   ],
   "agroclimaticas": [
@@ -59929,6 +60265,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-94",
       "Artículo 94. Sobre la atención complementaria."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-8",
+      "Artículo 8. Pérdida de la condición."
     ]
   ],
   "agency": [
@@ -61815,6 +62157,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "agrovoltaismo": [
@@ -62011,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-15",
+      "Artículo 15. De los cotos sociales de caza."
     ]
   ],
   "agrocompostaje": [
@@ -62115,6 +62469,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "agonia": [
@@ -62427,6 +62793,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "agallas": [
@@ -62819,6 +63191,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-10-sexies",
       "Artículo 10 sexies. Efectos vinculados a la gestión de "
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-29",
+      "Artículo 29. Procedimiento y plazos."
     ]
   ],
   "aguino": [
@@ -63199,6 +63577,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "agrologia": [
@@ -63485,6 +63869,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "agregaria": [
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-14",
+      "Artículo 14. Agregación."
     ]
   ]
 };

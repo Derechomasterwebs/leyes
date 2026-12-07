@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-43",
       "Artículo 43. Autorizaciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "municipal": [
@@ -10351,6 +10357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-15",
       "Artículo 15. Pieza de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "muestreo": [
@@ -13391,6 +13403,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-14",
       "Artículo 14. Calificación de utilidad pública de la luc"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "multidisciplinares": [
@@ -15779,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-52",
       "Artículo 52. Comportamiento de la ciudadanía."
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title4",
+      "art-28",
+      "Artículo 28. Competencias."
     ]
   ],
   "mutuo": [
@@ -25859,6 +25883,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-41",
       "Artículo 41. Accesos peatonales."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-109",
+      "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "multilaterales": [
@@ -28493,6 +28535,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-23",
       "Artículo 23. Informaciones policiales."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "mutua": [
@@ -31823,6 +31871,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-49",
+      "Artículo 49. Cuota íntegra."
     ]
   ],
   "mutual": [
@@ -32221,6 +32275,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-58",
       "Artículo 58. Fondos y garantías financieras."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-9",
+      "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-10",
+      "Artículo 10. Socios."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos y obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-14",
+      "Artículo 14. La asamblea general."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-33",
+      "Artículo 33. Provisiones técnicas, margen de solvencia,"
     ]
   ],
   "mutualidad": [
@@ -36943,6 +37039,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Definición y funciones."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mutualismo no integrado en la S"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-26",
+      "Artículo 26. Federaciones."
     ]
   ],
   "multisectoriales": [
@@ -38503,6 +38611,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Maestro de Capella."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "municipalizacion": [
@@ -41963,6 +42077,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipo de mutualidades de previsión social."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-12",
+      "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-24",
+      "Artículo 24. Actividad complementaria de carácter mutua"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-31",
+      "Artículo 31. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-40",
+      "Artículo 40. Defensor o defensora del mutualista."
     ]
   ],
   "mugeju": [
@@ -42567,6 +42711,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "muface": [
@@ -43657,6 +43807,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria y tipo de gravamen."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "mueran": [
@@ -44419,6 +44575,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-54",
+      "Artículo 54. Pagos fraccionados a cuenta."
     ]
   ],
   "multigrupo": [
@@ -44961,6 +45123,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-18",
       "Artículo 18. Distribución de resultados."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias en materia de distribución de"
     ]
   ],
   "multiplos": [
@@ -45267,6 +45435,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-75",
       "Artículo 75."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "muelle": [
@@ -45887,6 +46061,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "multiplicacion": [
@@ -51293,6 +51473,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "mutatis": [
@@ -52711,6 +52897,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-61",
+      "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "multidivisa": [
@@ -55569,6 +55773,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "mutacion": [
@@ -56195,6 +56405,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-76",
       "Artículo 76. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-188",
+      "Artículo 188. Bienes de dominio público y expropiación."
     ]
   ],
   "mutilado": [
@@ -58513,6 +58729,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-10",
       "Artículo 10. Contenido del estudio de impacto ambiental"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-11",
+      "Artículo 11. El programa de inversiones."
     ]
   ],
   "murieron": [
@@ -58841,6 +59063,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-61",
+      "Artículo 61. Del transporte y la comercialización de pi"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
     ]
   ],
   "muda": [
@@ -61253,6 +61493,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "murallas": [
@@ -62267,6 +62513,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-88",
       "Artículo 88. Fundaciones y asociaciones de carácter for"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-54",
+      "Artículo 54. Especialidad de las zonas singulares."
     ]
   ],
   "multirriesgo": [
@@ -63497,6 +63767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multilingue": [
@@ -65605,6 +65881,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-75",
       "Artículo 75. Comités Éticos de Investigación Clínica."
+    ]
+  ],
+  "murias": [
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-251",
+      "Artículo 251. Tipos específicos de infracciones y sanci"
     ]
   ]
 };

@@ -10393,6 +10393,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-110",
+      "Artículo 110. Terrenos próximos a la costa."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-130",
+      "Artículo 130. Usos agrícolas y ganaderos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-133",
+      "Artículo 133. Delimitación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-135",
+      "Artículo 135. Determinaciones sobre los usos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "quorum": [
@@ -18451,6 +18487,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Duración del mandato y pérdida de la condi"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-17",
+      "Artículo 17. Elección de los síndicos."
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-22",
+      "Artículo 22. Pérdida de la condición de síndico."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-46",
+      "Artículo 46. Votos y acuerdos."
     ]
   ],
   "quieran": [
@@ -19615,6 +19675,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "quedase": [
@@ -20073,6 +20145,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-122",
       "Artículo 122. Expropiación."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de cesión."
     ]
   ],
   "quedado": [
@@ -22983,6 +23061,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-16",
+      "Artículo 16. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-17",
+      "Artículo 17. De los cotos privados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-18",
+      "Artículo 18. De los cotos intensivos."
     ]
   ],
   "quepa": [
@@ -31515,6 +31611,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-15",
+      "Artículo 15. Asistencia sanitaria."
     ]
   ],
   "queriendo": [
@@ -32281,6 +32383,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-18",
       "Artículo 18. Enajenación, cesión y permuta de bienes de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-218",
+      "Artículo 218. Gestión."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas sobre los terrenos integrantes de l"
     ]
   ],
   "quita": [
@@ -36391,6 +36505,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "quitarle": [
@@ -36833,6 +36953,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-29",
       "Artículo 29. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la programación pública de vivien"
     ]
   ],
   "quinquagesima": [
@@ -37589,6 +37715,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas sancionadoras en materia de consumo."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-232",
+      "Artículo 232. Licencia urbanística y suministro de elec"
     ]
   ],
   "quebraren": [
@@ -38151,6 +38283,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-124",
+      "Artículo 124. Usos para vivienda."
     ]
   ],
   "quina": [
@@ -38507,6 +38645,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "quimioterapia": [
@@ -38659,6 +38803,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "quilometros": [
@@ -39039,6 +39189,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-46",
       "Artículo 46. Determinación de los aprovechamientos comu"
+    ]
+  ],
+  "queratinocitos": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

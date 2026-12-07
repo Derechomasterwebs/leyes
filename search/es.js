@@ -107907,6 +107907,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-43",
       "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "especificadas": [
@@ -131455,6 +131461,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Los sistemas de protección de la calidad ag"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-10",
+      "Artículo 10. Delegación de competencias urbanísticas en"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "estella": [
@@ -132597,6 +132615,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "estrellas": [
@@ -133075,6 +133105,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-12",
+      "Artículo 12. Subvenciones electorales."
     ]
   ],
   "estructuracion": [
@@ -148259,6 +148295,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-18",
       "Artículo 18. Inventario Forestal del Principado de Astu"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title3",
+      "art-29",
+      "Artículo 29. Áreas funcionales."
     ]
   ],
   "estimarse": [
@@ -148999,6 +149041,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-90",
       "Artículo 90. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-87",
+      "Artículo 87. De las faltas o delitos penales."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-82",
+      "Artículo 82. Infracciones muy graves."
     ]
   ],
   "estipulada": [
@@ -149887,6 +149947,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Ámbito de la asistencia psicológica."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "especificada": [
@@ -151792,6 +151858,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
     ],
     [
       "BOE-A-2004-20890",
+      "title2",
+      "art-10",
+      "Artículo 10. Documentación del Plan."
+    ],
+    [
+      "BOE-A-2003-11272",
       "title2",
       "art-10",
       "Artículo 10. Documentación del Plan."
@@ -154875,6 +154947,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-10",
+      "Artículo 10. Denegación de la solicitud."
     ]
   ],
   "escindida": [
@@ -157867,6 +157945,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-21",
       "Artículo 21. Solicitud de la prestación económica por m"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-10",
+      "Artículo 10. El proyecto."
     ]
   ],
   "estanqueidad": [
@@ -158283,6 +158367,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22. Régimen de ruina."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
     ]
   ],
   "estableciera": [
@@ -159289,6 +159385,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title2",
+      "art-5",
+      "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-70",
+      "Artículo 70. Estudios de Detalle."
     ]
   ],
   "estandolo": [
@@ -159411,6 +159525,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-28",
+      "Artículo 28. Porcentajes de representación."
     ]
   ],
   "esencialmente": [
@@ -160969,6 +161089,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-25",
       "Artículo 25. Publicidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-138",
+      "Artículo 138. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "estacionamientos": [
@@ -166865,6 +167003,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-22",
+      "Artículo 22. Denominación geográfica."
     ]
   ],
   "espumosos": [
@@ -174519,6 +174663,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-17",
       "Artículo 17. Embargo de bienes o derechos de reducido v"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-41",
+      "Artículo 41. Comunicación a otros órganos."
     ]
   ],
   "estampilla": [
@@ -177129,6 +177279,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-131",
       "Artículo 131. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-113",
+      "Artículo 113. Deber de información de las Entidades Loc"
     ]
   ],
   "estimaren": [
@@ -180001,6 +180157,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-51",
       "Artículo 51. Vigilancia."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "escasez": [
@@ -180699,6 +180861,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-80",
       "Artículo 80. Uso común especial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-28",
+      "Artículo 28. De los vedados de pesca."
     ]
   ],
   "estimulen": [
@@ -180977,6 +181145,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Educación y sensibilización social."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la participación femenina."
     ]
   ],
   "estampillado": [
@@ -187285,6 +187459,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-159",
       "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-104",
+      "Artículo 104. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-55",
+      "Artículo 55. Realización de estudios y publicidad de su"
     ]
   ],
   "estudiantiles": [
@@ -187705,6 +187891,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-55",
       "Artículo 55. Proyectos de restauración hidrológico-fore"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "estuario": [
@@ -189169,6 +189361,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-54",
       "Artículo 54. Tipificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "espontaneamente": [
@@ -189441,6 +189651,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Concepto de monte."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-79",
+      "Artículo 79. Atenuantes y agravantes."
     ]
   ],
   "estadio": [
@@ -191285,6 +191501,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "estacionado": [
@@ -192939,6 +193161,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "espontaneo": [
@@ -193771,6 +193999,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "estimatorias": [
@@ -195779,6 +196013,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-86",
       "Artículo 86. Utilización de sistemas de inteligencia ar"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-127",
+      "Artículo 127. Realización de actividades al servicio de"
     ]
   ],
   "esclerosis": [
@@ -197545,6 +197785,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinaciones del Plan."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de ordenación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinaciones del Plan."
     ]
   ],
   "estimulantes": [
@@ -198401,6 +198653,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-36",
       "Artículo 36. Ámbito de protección."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "escapes": [
@@ -202913,6 +203177,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-75",
+      "Artículo 75. Ordenanzas Municipales de Edificación y Ur"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "estudiados": [
@@ -204341,6 +204623,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-9",
+      "Artículo 9. Sacrificio y esterilización."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "espaciamiento": [
@@ -205269,6 +205563,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-20",
       "Artículo 20. Menores."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "estimatorios": [
@@ -205439,6 +205739,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-5",
       "Artículo 5. Carácter de urgencia y silencio positivo."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
     ]
   ],
   "estandarizar": [
@@ -205605,6 +205911,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-51",
       "Artículo 51. Importe de las sanciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-78",
+      "Artículo 78. Comiso del beneficio."
     ]
   ],
   "escuchadas": [
@@ -207167,6 +207479,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-7",
       "Artículo 7. Oficina Andaluza de Economía Circular."
+    ],
+    [
+      "BOE-A-2003-9261",
+      "title3",
+      "art-25",
+      "Artículo 25. Estudios de perfeccionamiento profesional."
     ]
   ],
   "escindido": [
@@ -208095,6 +208413,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "escayola": [
@@ -208491,6 +208815,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-63",
       "Artículo 63. Planes específicos de innovación universit"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-61",
+      "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
     ]
   ],
   "escalona": [
@@ -208591,6 +208921,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-27",
       "Artículo 27. Obligaciones de los socios."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la programación pública de vivien"
     ]
   ],
   "esmero": [
@@ -209873,6 +210209,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-29",
       "Artículo 29. Vehículos-taxi para sustituciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-240",
+      "Artículo 240. Legalización de obras sin licencia."
     ]
   ],
   "especulativo": [
@@ -209905,6 +210247,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18",
       "Artículo 18. Enajenación, cesión y permuta de bienes de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-218",
+      "Artículo 218. Gestión."
     ]
   ],
   "estatuido": [
@@ -211277,6 +211625,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "esperan": [
@@ -211497,6 +211857,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Pluralidad de personas mediadoras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-20",
+      "Artículo 20. Espacios de gestión integrada."
     ]
   ],
   "estaria": [
@@ -211827,6 +212193,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "estimandose": [
@@ -212365,6 +212737,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-6",
+      "Artículo 6. Condiciones higiénicas y sanitarias."
     ]
   ],
   "escabechado": [
@@ -212995,6 +213373,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-3",
       "Artículo 3. Símbolos."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "esqueletos": [
@@ -215127,6 +215511,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-bis",
+      "Artículo 91 bis. Actuaciones previas."
     ]
   ],
   "escrupulosamente": [
@@ -216931,6 +217321,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "escaseen": [
@@ -216995,6 +217391,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-67",
       "Artículo 67. Determinación de la modalidad de acogimien"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
     ]
   ],
   "esperaran": [
@@ -218805,6 +219207,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-25",
       "Artículo 25. Programas de radio y televisión."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-5",
+      "Artículo 5. Bienestar en las filmaciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "estatismo": [
@@ -219015,6 +219435,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-24",
       "Artículo 24. Identificación y colocación de la publicid"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones muy graves."
     ]
   ],
   "estereotipados": [
@@ -219923,6 +220349,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-29",
+      "Artículo 29. Cesión de animales abandonados y perdidos."
     ]
   ],
   "esterilizaciones": [
@@ -220585,6 +221017,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-28",
+      "Artículo 28. Refugios para animales abandonados y perdi"
     ]
   ],
   "estresantes": [
@@ -221603,6 +222041,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Contrato-programa."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "espectrometria": [
@@ -223939,6 +224383,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-49",
+      "Artículo 49. Cuota íntegra."
     ]
   ],
   "establos": [
@@ -224421,6 +224871,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-89",
       "Artículo 89. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title6",
+      "art-24",
+      "Artículo 24. Ayudas escolares."
     ]
   ],
   "estivella": [
@@ -224533,6 +224989,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title18",
       "art-25-6",
       "Artículo 25. Medidas relativas a las concesiones para a"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-41",
+      "Artículo 41. Municipios turísticos."
     ]
   ],
   "escollera": [
@@ -226071,6 +226533,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "estriadas": [
@@ -226243,6 +226711,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-57",
       "Artículo 57. Aparcamientos reservados."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "estorbe": [
@@ -226441,6 +226915,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-45",
       "Artículo 45. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "espesa": [
@@ -227711,6 +228191,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-3",
       "Artículo 3. Objetivo y ámbitos."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores de la acción administra"
     ]
   ],
   "estableciesen": [
@@ -228237,6 +228723,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Requerimientos territoriales."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-17",
+      "Artículo 17. Objetivos."
     ]
   ],
   "esgrimida": [
@@ -228819,6 +229311,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "estereos": [
@@ -231369,6 +231867,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "estamos": [
@@ -233393,6 +233897,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-52",
       "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-27",
+      "Artículo 27. Fusión, escisión, transformación y partici"
     ]
   ],
   "esquelas": [
@@ -234155,6 +234665,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "escorca": [
@@ -235197,6 +235713,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-31",
+      "Artículo 31. Determinaciones de las Directrices Regiona"
     ]
   ],
   "estratificado": [
@@ -235687,6 +236209,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Tramitación de la proposición de Ley."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejos reguladores de las denominaciones "
     ]
   ],
   "escuche": [
@@ -235985,6 +236513,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-10",
       "Artículo 10. Relaciones con la comunidad."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios de actuación."
     ]
   ],
   "estropear": [
@@ -236903,6 +237437,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "espantadas": [
@@ -236911,6 +237469,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-45",
       "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
     ]
   ],
   "estepas": [
@@ -240139,6 +240703,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ]
+  ],
+  "escaparaveles": [
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ]
+  ],
+  "establecerle": [
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
+    ]
+  ],
+  "esponjoso": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

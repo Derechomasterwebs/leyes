@@ -12827,6 +12827,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación parcial de la Ley 12/2001, de"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-161",
+      "Artículo 161. Modificación del régimen sancionador de l"
     ]
   ],
   "duplicadas": [
@@ -13649,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "dudar": [
@@ -14953,6 +14971,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-92",
+      "Artículo 92. De la ocupación y comiso."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-22",
+      "Artículo 22. Residencias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-42",
+      "Artículo 42. Decomisos."
     ]
   ],
   "duplicaran": [
@@ -15791,6 +15833,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-26",
       "Artículo 26. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
     ]
   ],
   "dura": [
@@ -16541,6 +16589,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-25",
       "Artículo 25. Extensión del derecho de información."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y finalidad de la Mediación Famili"
     ]
   ],
   "duales": [
@@ -17167,6 +17221,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-28",
       "Artículo 28. Aprobación de operaciones estadísticas no "
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-21",
+      "Artículo 21. Otras estadísticas."
     ]
   ],
   "duros": [
@@ -17365,6 +17425,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-45",
+      "Artículo 45. Base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-52",
+      "Artículo 52. Período impositivo y devengo."
     ]
   ],
   "dulces": [
@@ -17527,6 +17599,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "duplicandose": [
@@ -19301,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "durables": [

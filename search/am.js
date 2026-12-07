@@ -1559,6 +1559,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "ambiente": [
@@ -8115,6 +8151,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-57",
       "Artículo 57. Normas generales."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-73",
+      "Artículo 73. Normas generales."
     ]
   ],
   "ampliara": [
@@ -13625,6 +13667,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Los objetivos del sistema educativo."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la programación pública de vivien"
     ]
   ],
   "amistad": [
@@ -18553,6 +18601,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-60",
       "Artículo 60. Requisitos."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-32",
+      "Artículo 32. Licencia Municipal de Ocupación."
     ]
   ],
   "ampliarse": [
@@ -22425,6 +22479,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
     ]
   ],
   "amortizaciones": [
@@ -26553,6 +26613,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-39",
       "Artículo 39. Duración de las medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-113",
+      "Artículo 113. Deber de información de las Entidades Loc"
     ]
   ],
   "amortizada": [
@@ -28473,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-62",
       "Artículo 62. Especies cinegéticas muertas."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-13",
+      "Artículo 13. Acceso al empleo en condiciones de igualda"
     ]
   ],
   "amortizado": [
@@ -28793,6 +28865,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-147",
       "Artículo 147. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-158",
+      "Artículo 158. Adjudicaciones en propiedad de explotacio"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-48-bis",
+      "Artículo 48 bis. Prórroga de las concesiones otorgadas."
     ]
   ],
   "ampliatorio": [
@@ -29031,6 +29115,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad y difusión de las estadísticas "
+    ],
+    [
+      "BOE-A-2003-9449",
+      "title2",
+      "art-9",
+      "Artículo 9. De la difusión y publicidad."
     ]
   ],
   "ampararan": [
@@ -31027,6 +31117,42 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-124",
       "Artículo 124. Funciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-8",
+      "Artículo 8. Conservación y defensa."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-10",
+      "Artículo 10. Disposición general."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-14",
+      "Artículo 14. Amojonamiento."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-18",
+      "Artículo 18. Deslinde y amojonamiento."
     ]
   ],
   "amarres": [
@@ -31173,6 +31299,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinaciones del Plan."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "ambulante": [
@@ -32521,6 +32665,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Exclusión de especies amenazadas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-42",
+      "Artículo 42. De la orden general de vedas y vedas singu"
     ]
   ],
   "amplian": [
@@ -35311,6 +35461,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-42",
       "Artículo 42. Concesiones de dominio público portuario p"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-62",
+      "Artículo 62. Reversión de terrenos e instalaciones."
     ]
   ],
   "amparadas": [
@@ -36605,6 +36761,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-112",
       "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "ambulatorio": [
@@ -38181,6 +38343,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
     ]
   ],
   "amenace": [
@@ -43195,6 +43363,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "amonestaciones": [
@@ -43263,6 +43437,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-91",
       "Artículo 91. Amonestaciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-75",
+      "Artículo 75. Amonestaciones."
     ]
   ],
   "ampliarlas": [
@@ -43565,6 +43745,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-82",
+      "Artículo 82. Abandono de barcos."
     ]
   ],
   "amarra": [
@@ -44769,6 +44955,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. El informe de sostenibilidad ambiental de "
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "amplificacion": [
@@ -45543,6 +45735,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-9",
       "Artículo 9. Prevención en el ámbito laboral."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "ambientacion": [
@@ -48245,6 +48443,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "amueblamientos": [
@@ -48829,6 +49033,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "amarillos": [
@@ -48975,6 +49185,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-30",
       "Artículo 30. Concentraciones parcelarias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ],
   "amojonamientos": [
@@ -49853,6 +50075,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "amojonar": [
@@ -50781,6 +51009,20 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Documentación a anexar a la solicitud."
+    ]
+  ],
+  "amojonado": [
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-17",
+      "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ]
 };

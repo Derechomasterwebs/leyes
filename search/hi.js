@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-41",
       "Artículo 41. Régimen jurídico de las concesiones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico de las concesiones."
     ]
   ],
   "historico": [
@@ -12593,6 +12599,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-17",
       "Artículo 17. Uso de productos fitosanitarios."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-13",
+      "Artículo 13. Deslindes y Delimitaciones."
     ]
   ],
   "higiene": [
@@ -29103,6 +29121,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-16",
+      "Artículo 16. Rehabilitación de símbolos."
     ]
   ],
   "hicieren": [
@@ -29459,6 +29483,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-104",
       "Artículo 104. Comunidad privada."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "hicieran": [
@@ -30163,6 +30193,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-66",
       "Artículo 66. Responsabilidad por las infracciones"
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-39",
+      "Artículo 39. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-173",
+      "Artículo 173. Incorporaciones y expropiaciones."
     ]
   ],
   "hitos": [
@@ -37427,6 +37469,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-56",
       "Artículo 56. Centrales hidroeléctricas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-58",
+      "Artículo 58. De las centrales hidroeléctricas."
     ]
   ],
   "hidroelectrico": [
@@ -38161,6 +38209,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-63",
       "Artículo 63. Liquidación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "hibridadas": [
@@ -43113,6 +43167,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-7",
       "Artículo 7. Parques y jardines."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-50",
+      "Artículo 50. Deducciones."
     ]
   ],
   "hidromorfologicas": [
@@ -43939,6 +43999,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "hibridado": [
@@ -44445,6 +44517,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Contrato de concesión de obras públicas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "hilados": [
@@ -47975,6 +48059,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-48",
+      "Artículo 48. Declaración de puesta en riego."
     ]
   ],
   "hispanohablante": [
@@ -48937,6 +49027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-113",
       "Artículo 113. Ayudas técnicas y económicas."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-44",
+      "Artículo 44. Clasificación de las obras."
     ]
   ],
   "hidrogeles": [
@@ -49187,6 +49283,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-27",
       "Artículo 27. Deberes."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-7",
+      "Artículo 7. Símbolos."
     ]
   ],
   "historiae": [
@@ -49459,6 +49567,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-72",
       "Artículo 72. Espacios colectivos diurnos."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones."
     ]
   ],
   "hidropuertos": [
@@ -49741,6 +49855,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -50243,6 +50363,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-29",
+      "Artículo 29. De los cotos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "hidrobiologico": [

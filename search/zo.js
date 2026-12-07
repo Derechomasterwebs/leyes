@@ -4961,6 +4961,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-60",
+      "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-67",
+      "Artículo 67. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "zootecnica": [
@@ -5445,6 +5469,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-67",
+      "Artículo 67. De las granjas cinegéticas."
     ]
   ],
   "zootecnicos": [
@@ -6563,6 +6593,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-70",
       "Artículo 70. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoosanitario": [
@@ -7773,6 +7815,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-65",
       "Artículo 65. Establecimientos de dispensación de medica"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-68",
+      "Artículo 68. De la acuicultura."
     ]
   ],
   "zone": [

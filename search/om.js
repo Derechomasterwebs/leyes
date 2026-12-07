@@ -4381,6 +4381,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución o disposición adoptada, notific"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "omitan": [
@@ -5503,6 +5509,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos de violencia."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de violencia de género."
     ]
   ],
   "omitiendose": [
@@ -5729,6 +5741,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-222",
+      "Artículo 222. Obligaciones de los propietarios afectado"
     ]
   ],
   "omnidireccionales": [

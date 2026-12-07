@@ -7095,6 +7095,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Determinación de necesidades básicas."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-6-2",
+      "Artículo 6. bis. Escala operativa del Servicio de Guard"
     ]
   ],
   "canarias": [
@@ -24887,6 +24893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-44",
       "Artículo 44. Personas usuarias con discapacidad o con m"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "capaces": [
@@ -40019,6 +40031,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-48",
       "Artículo 48. Categorías jurídicas de protección."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
     ]
   ],
   "cargadas": [
@@ -40345,6 +40363,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "carecer": [
@@ -48897,6 +48933,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "carnicas": [
@@ -52795,6 +52849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-36",
       "Artículo 36. Dimensiones mínimas."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "canas": [
@@ -52971,6 +53031,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-91",
       "Artículo 91. Comisos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "cancelaciones": [
@@ -53591,6 +53663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-46",
       "Artículo 46. Liquidación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-103",
+      "Artículo 103. Cuotas."
     ]
   ],
   "campanas": [
@@ -65343,6 +65421,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de profesión titulada."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-121",
+      "Artículo 121. Espacios Naturales Protegidos."
     ]
   ],
   "calificaciones": [
@@ -70167,6 +70251,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "capaciten": [
@@ -81745,6 +81835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-46",
       "Artículo 46. Aprobación y modificación de los estatutos"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-124",
+      "Artículo 124. Usos para vivienda."
     ]
   ],
   "causadas": [
@@ -98539,6 +98635,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-99",
       "Artículo 99. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-12",
+      "Artículo 12. Sistemas de control e inspección."
     ]
   ],
   "canje": [
@@ -124583,6 +124685,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Régimen de convivencia."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-71",
+      "Artículo 71. De las licencias administrativas y del exa"
     ]
   ],
   "cancelado": [
@@ -130683,6 +130791,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-83",
       "Artículo 83. Obra social."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-quinquies",
+      "Artículo 14 quinquies. Transformación de cajas de ahorr"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-19",
+      "Artículo 19. Competencias en materia de distribución de"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejeros elegidos por el sector de Corpo"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-34",
+      "Artículo 34. Consejeros designados por el sector de las"
     ]
   ],
   "canalizado": [
@@ -130817,6 +130955,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-15",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-73",
+      "Artículo 73. Instalaciones objeto de regulación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-74",
+      "Artículo 74. Colaboración y coordinación entre administ"
     ]
   ],
   "cartas": [
@@ -137975,6 +138125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "catastroficos": [
@@ -138765,6 +138921,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas en viviendas de nueva construcción."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-7",
+      "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title2",
+      "art-8",
+      "Artículo 8. Infracciones muy graves."
     ]
   ],
   "caracterizarlos": [
@@ -140127,6 +140301,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-23",
       "Artículo 23. Clases de baja y responsabilidad."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-133",
+      "Artículo 133. Delimitación."
     ]
   ],
   "caracterizacion": [
@@ -141265,6 +141445,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-76",
       "Artículo 76. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2004-8719",
+      "title1",
+      "art-9",
+      "Artículo 9. De la segunda actividad."
     ]
   ],
   "causales": [
@@ -144837,6 +145023,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
     ]
   ],
   "cancelen": [
@@ -145647,6 +145839,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-70",
       "Artículo 70. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "calles": [
@@ -146525,6 +146723,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-221",
+      "Artículo 221. Instrumentos y procedimiento de delimitac"
     ]
   ],
   "cargaderos": [
@@ -152519,6 +152723,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "carpinteria": [
@@ -153313,6 +153529,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-134",
+      "Artículo 134. Zona de protección específica."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-135",
+      "Artículo 135. Determinaciones sobre los usos."
     ]
   ],
   "camping": [
@@ -160429,6 +160657,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Entrega de las firmas."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-16",
+      "Artículo 16. Acuerdos de la asamblea general."
     ]
   ],
   "cargados": [
@@ -161183,6 +161417,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "calcularse": [
@@ -163705,6 +163945,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-99",
       "Artículo 99. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "cadiz": [
@@ -166991,6 +167237,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Oferta comercial y prohibición de limitar "
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "calificador": [
@@ -168849,6 +169101,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-15",
+      "Artículo 15. Las Comisiones Territoriales de Seguridad "
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura."
     ]
   ],
   "caben": [
@@ -168997,6 +169261,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-205",
+      "Artículo 205. Plazo para edificar o rehabilitar."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "casuistica": [
@@ -169901,6 +170177,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-25",
       "Artículo 25. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-48",
+      "Artículo 48. Toma de muestras."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-12",
+      "Artículo 12. Caducidad y revocación de la autorización."
     ]
   ],
   "casados": [
@@ -171955,6 +172255,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-99",
       "Artículo 99. Determinación de las competencias."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title6",
+      "art-83",
+      "Artículo 83. Infracciones graves."
     ]
   ],
   "castigado": [
@@ -176583,6 +176895,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-92",
       "Artículo 92. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ],
   "calificarian": [
@@ -176911,6 +177235,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-quater",
+      "Artículo 91 quáter. Garantías de la ejecución del plane"
     ]
   ],
   "cabecera": [
@@ -179245,6 +179575,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-88",
       "Artículo 88. Planificación para la prevención y defensa"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-30",
+      "Artículo 30. El Alcalde."
     ]
   ],
   "cartografico": [
@@ -182181,6 +182517,126 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencias del Gobierno de Canarias."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-2",
+      "Artículo 2. Bloque de Financiación Canario."
+    ],
+    [
+      "BOE-A-2003-10623",
+      "title2",
+      "art-4",
+      "Artículo 4. Distribución entre Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-20",
+      "Artículo 20. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-21",
+      "Artículo 21. Creación, extinción y régimen jurídico de "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-23",
+      "Artículo 23. Funciones de «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-24",
+      "Artículo 24. Órganos de gobierno, gestión y asesoramien"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-25",
+      "Artículo 25. Del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-26",
+      "Artículo 26. Del presidente."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-28",
+      "Artículo 28. Del director gerente."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-29",
+      "Artículo 29. De los directores insulares."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejo Asesor."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos económicos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-32",
+      "Artículo 32. Normas de recaudación."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-33",
+      "Artículo 33. Patrimonio de «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-34",
+      "Artículo 34. Régimen presupuestario y de control."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-35",
+      "Artículo 35. Régimen tributario."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-36",
+      "Artículo 36. Recursos contra sus actos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-37",
+      "Artículo 37. Del personal de «Puertos Canarios»."
     ]
   ],
   "causada": [
@@ -182903,6 +183359,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
     ]
   ],
   "caudal": [
@@ -183993,6 +184455,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-23",
       "Artículo 23. Clases de baja y responsabilidad."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "careciera": [
@@ -190471,6 +190939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-35",
       "Artículo 35. Prescripción y caducidad en el procedimien"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-222",
+      "Artículo 222. Obligaciones de los propietarios afectado"
     ]
   ],
   "campeonato": [
@@ -192691,6 +193165,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-168",
+      "Artículo 168. Potestades de la Administración."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-11",
+      "Artículo 11. Comienzo de las actividades."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-12",
+      "Artículo 12. Caducidad y revocación de la autorización."
     ]
   ],
   "caducado": [
@@ -194693,6 +195185,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "captaciones": [
@@ -195663,6 +196161,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicio de distribución coordinada de ali"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "captadas": [
@@ -201385,6 +201889,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-22",
       "Artículo 22. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-143",
+      "Artículo 143. Límite del deber de conservación y rehabi"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-234",
+      "Artículo 234. Ruina."
     ]
   ],
   "canto": [
@@ -205159,6 +205675,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "cartilla": [
@@ -205407,6 +205935,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas sanitarias."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "camiones": [
@@ -206947,6 +207493,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "carroceria": [
@@ -212417,6 +212969,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-66",
       "Artículo 66. Promoción de actividades feriales."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-41",
+      "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-45",
+      "Artículo 45. Base imponible."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-46",
+      "Artículo 46. Estimación directa de la base imponible."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "cajetilla": [
@@ -213243,6 +213825,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Medidas de promoción de la energía solar."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-23",
+      "Artículo 23. Centros de estética."
     ]
   ],
   "cannabidiol": [
@@ -213839,6 +214427,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-48",
       "Artículo 48. Responsabilidades."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-7",
+      "Artículo 7. Animales de experimentación."
     ]
   ],
   "carril": [
@@ -215663,6 +216263,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes del cazador."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-34",
+      "Artículo 34. De los cotos de pesca fluvial sin muerte."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-49",
+      "Artículo 49. De las piezas de pesca."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-30",
+      "Artículo 30. Estimación indirecta de la base imponible."
     ]
   ],
   "caramelos": [
@@ -220955,6 +221579,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "canalizados": [
@@ -221183,6 +221819,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-30",
       "Artículo 30. Concursos de pesca."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-28",
+      "Artículo 28. Estimación directa de la base imponible."
     ]
   ],
   "calibrar": [
@@ -221565,6 +222207,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-43",
       "Artículo 43. De la relación ordinaria entre la Asamblea"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title5",
+      "art-40",
+      "Artículo 40. Relaciones con el Tribunal de Cuentas."
     ]
   ],
   "cafeteria": [
@@ -224399,6 +225047,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-113",
       "Artículo 113. Investigación, desarrollo e innovación en"
+    ],
+    [
+      "BOE-A-2004-8189",
+      "title5",
+      "art-39",
+      "Artículo 39. Relaciones con los demás sujetos integrant"
     ]
   ],
   "cartucheria": [
@@ -231233,6 +231887,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "califica": [
@@ -231625,6 +232285,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-2003-10729",
+      "title1",
+      "art-2",
+      "Artículo 2. Sujetos responsables."
     ]
   ],
   "canada": [
@@ -231925,6 +232591,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Relaciones entre el planeamiento territori"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-15",
+      "Artículo 15. Relaciones entre el planeamiento territori"
     ]
   ],
   "calificables": [
@@ -232525,6 +233197,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-10",
       "Artículo 10. Receta electrónica."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-257",
+      "Artículo 257. Ejercicio de las funciones de inspección."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-28",
+      "Artículo 28. Refugios para animales abandonados y perdi"
     ]
   ],
   "canjearse": [
@@ -234289,6 +234973,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-43",
       "Artículo 43. Deberes y derechos del titular de la licen"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title5",
+      "art-20",
+      "Artículo 20. Las autoridades territoriales de la movili"
     ]
   ],
   "canalizarse": [
@@ -237485,6 +238175,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
     ]
   ],
   "calibrara": [
@@ -240257,6 +240953,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "cardumenes": [
@@ -240435,6 +241137,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "calarse": [
@@ -243841,6 +244549,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-17",
+      "Artículo 17. Fines."
     ]
   ],
   "canela": [
@@ -244411,6 +245125,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "cargando": [
@@ -246535,6 +247255,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-79",
       "Artículo 79. Definición y requisitos mínimos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "camarote": [
@@ -246549,6 +247275,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-295",
       "Artículo 295. Equipaje."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title2",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cargaron": [
@@ -247207,6 +247939,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-94",
       "Artículo 94. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-75",
+      "Artículo 75. Amonestaciones."
     ]
   ],
   "cambiados": [
@@ -248451,6 +249189,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title21",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "candeladas": [
@@ -249799,6 +250543,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
     ]
   ],
   "causo": [
@@ -250467,6 +251217,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones higiénicas y sanitarias de los "
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-5",
+      "Artículo 5. Identificación."
     ]
   ],
   "carruseles": [
@@ -250711,6 +251467,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipos de vías pecuarias."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title4",
+      "art-35",
+      "Artículo 35. Red Nacional."
     ]
   ],
   "cabalgatas": [
@@ -253915,6 +254683,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-28",
       "Artículo 28. De los usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-32",
+      "Artículo 32. Usos comunes complementarios."
     ]
   ],
   "caballeria": [
@@ -254899,6 +255673,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Principio general de protección de los cons"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuación de las Administraciones Públicas."
     ]
   ],
   "capacitada": [
@@ -256171,6 +256951,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228-bis",
+      "Artículo 228 bis. Declaración responsable en materia de"
     ]
   ],
   "campings": [
@@ -256545,6 +257331,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Cálculo de la capacidad de acogida."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
     ]
   ],
   "cascos": [
@@ -256757,6 +257549,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-18",
+      "Artículo 18. Del trazado como consecuencia de nueva ord"
     ]
   ],
   "cabana": [
@@ -256897,6 +257695,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-9",
+      "Artículo 9. Investigación."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación."
     ]
   ],
   "caninas": [
@@ -256983,6 +257799,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-25",
+      "Artículo 25. Requisitos."
     ]
   ],
   "cancho": [
@@ -258173,6 +258995,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de árboles monumentales y singular"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-72",
+      "Artículo 72. Catálogos urbanísticos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-235",
+      "Artículo 235. Amenaza de ruina física inminente."
     ]
   ],
   "capte": [
@@ -258967,6 +259801,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-37",
       "Artículo 37. Conservación de la riqueza cinegética."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-44",
+      "Artículo 44. De las modalidades tradicionales de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "cazadas": [
@@ -259829,6 +260681,54 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-58",
       "Artículo 58. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-9",
+      "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-47",
+      "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-64",
+      "Artículo 64. Del anillamiento o marcado de especies cin"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-69",
+      "Artículo 69. De los requisitos para cazar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-71",
+      "Artículo 71. De las licencias administrativas y del exa"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "caceria": [
@@ -260095,6 +260995,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-16",
       "Artículo 16. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "carnivoros": [
@@ -260503,6 +261415,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Niveles de protección."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "caloriferos": [
@@ -263145,6 +264063,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title3",
+      "art-25",
+      "Artículo 25. Ámbito objetivo."
     ]
   ],
   "cancelarlas": [
@@ -263721,6 +264645,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-40",
       "Artículo 40. Definición."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-248",
+      "Artículo 248. Clasificación y tipificación de las infra"
     ]
   ],
   "catolico": [
@@ -264589,6 +265519,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-66",
+      "Artículo 66. De la comercialización y transporte de pie"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "caias": [
@@ -266707,6 +267673,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Acción humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios de base."
     ]
   ],
   "calatrava": [
@@ -269159,6 +270131,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "calvario": [
@@ -270663,6 +271641,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "castrillon": [
@@ -272321,6 +273305,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-192",
       "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "catalogaciones": [
@@ -274303,6 +275293,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "cateterismo": [
@@ -274907,6 +275903,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-50",
+      "Artículo 50. De las repoblaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "cazadoras": [
@@ -275377,6 +276385,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "cancias": [
@@ -275591,6 +276605,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-33",
+      "Artículo 33. Retención temporal."
     ]
   ],
   "canten": [
@@ -275783,6 +276803,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "caneras": [
@@ -275809,6 +276835,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "capacitarla": [
@@ -278023,6 +279055,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-40",
       "Artículo 40. Distancias mínimas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "carmenes": [
@@ -278229,6 +279267,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-40",
       "Artículo 40. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-33",
+      "Artículo 33. De los cotos de pesca fluvial intensivos."
     ]
   ],
   "castellfollit": [
@@ -278673,6 +279717,22 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-69",
       "Artículo 69. Planificación de riesgos."
+    ]
+  ],
+  "caminen": [
+    [
+      "BOE-A-2004-7685",
+      "title3",
+      "art-6",
+      "Artículo 6. Información y sensibilización social."
+    ]
+  ],
+  "calota": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

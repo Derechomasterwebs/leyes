@@ -32777,6 +32777,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-19",
       "Artículo 19. Planes de Empleo."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-52",
+      "Artículo 52. De las circunstancias justificativas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-53-bis",
+      "Artículo 53 bis. De las declaraciones responsables."
     ]
   ],
   "juntas": [
@@ -44819,6 +44831,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Vocales."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "juventud": [
@@ -49293,6 +49311,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-18",
+      "Artículo 18. Estudio de evaluación de la movilidad gene"
     ]
   ],
   "jurada": [
@@ -60027,6 +60051,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. De la Dirección de la Abogacía General de l"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-12",
+      "Artículo 12. Jurado de Expropiación del Principado de A"
     ]
   ],
   "juro": [
@@ -60589,6 +60619,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-55",
+      "Artículo 55. Causas de inelegibilidad y de incompatibil"
     ]
   ],
   "juzgar": [
@@ -62115,6 +62151,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Desarrollo de actividades privadas tras"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title12",
+      "art-256",
+      "Artículo 256. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-70",
+      "Artículo 70. Comunicación de riesgos."
     ]
   ],
   "jurados": [
@@ -64407,6 +64455,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. De la mediación familiar y su finalidad."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y finalidad de la Mediación Famili"
     ]
   ],
   "justificarlos": [
@@ -65111,6 +65165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Votaciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-59",
+      "Artículo 59. Determinaciones de carácter general."
     ]
   ],
   "justamente": [
@@ -65209,6 +65269,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-238",
       "Artículo 238."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-190",
+      "Artículo 190. Reparcelación urbanística. Concepto y fun"
     ]
   ],
   "justipreciada": [
@@ -65569,6 +65635,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones leves."
     ]
   ],
   "jugo": [
@@ -65697,6 +65775,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-52",
+      "Artículo 52. Graduación de sanciones."
     ]
   ],
   "juzgase": [
@@ -68167,6 +68251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "juantegui": [

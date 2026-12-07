@@ -38571,6 +38571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-67",
       "Artículo 67. Respeto a la vida familiar como ámbito ade"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-21",
+      "Artículo 21. Acceso a una vivienda temporal."
     ]
   ],
   "test": [
@@ -38831,6 +38837,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-46",
       "Artículo 46. De la iniciativa legislativa del Consejo d"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "terminales": [
@@ -43361,6 +43379,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-50",
       "Artículo 50. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "teorica": [
@@ -56873,6 +56897,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-110",
       "Artículo 110. Situaciones administrativas."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-16",
+      "Artículo 16. De los cotos deportivos de caza."
     ]
   ],
   "testigo": [
@@ -62169,6 +62199,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-61",
       "Artículo 61. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "terminando": [
@@ -65733,6 +65775,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-67",
       "Artículo 67. Extensión de la troncalidad."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "tercios": [
@@ -69467,6 +69515,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-31",
+      "Artículo 31. Suministros."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-136",
+      "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-232",
+      "Artículo 232. Licencia urbanística y suministro de elec"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-37",
+      "Artículo 37. Actuaciones, omisiones o usos en ejecución"
     ]
   ],
   "tenerse": [
@@ -79947,6 +80019,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-43",
       "Artículo 43. Liquidación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-241",
+      "Artículo 241. Actuaciones terminadas sin licencia u ord"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-244",
+      "Artículo 244. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title19",
+      "art-72",
+      "Artículo 72. De la Entidad Valenciana de Vivienda y Sue"
     ]
   ],
   "tenedores": [
@@ -80663,6 +80753,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-62",
       "Artículo 62. Responsabilidad."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "telecomunicacion": [
@@ -84189,6 +84285,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Productos, bienes y servicios objeto de esp"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas de vigilancia especial."
     ]
   ],
   "tema": [
@@ -84929,6 +85031,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Asistencia de expertos."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title2",
+      "art-5",
+      "Artículo 5. Investigación."
     ]
   ],
   "termica": [
@@ -93279,6 +93387,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Pago del justiprecio y adjudicación de par"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-224",
+      "Artículo 224. Pago del justiprecio y adjudicación de la"
     ]
   ],
   "templo": [
@@ -96923,6 +97037,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2003-11273",
+      "title3",
+      "art-14",
+      "Artículo 14. Terminación del proceso de mediación."
     ]
   ],
   "tenerlos": [
@@ -97315,6 +97435,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-42",
       "Artículo 42. Registros de los productos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-69",
+      "Artículo 69. De los requisitos para cazar."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-41",
+      "Artículo 41. Registros de los productos."
     ]
   ],
   "ternas": [
@@ -97631,6 +97763,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2004-885",
+      "title4",
+      "art-15",
+      "Artículo 15. Medios materiales."
+    ],
+    [
+      "BOE-A-2003-10839",
+      "title6",
+      "art-16",
+      "Artículo 16. Recursos financieros."
     ]
   ],
   "terna": [
@@ -101081,6 +101225,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas básicas de Organización."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-30",
+      "Artículo 30. El Alcalde."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-31",
+      "Artículo 31. Los Tenientes de Alcalde y la Comisión de "
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-36",
+      "Artículo 36. Organización."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-37",
+      "Artículo 37. Competencias."
     ]
   ],
   "teruel": [
@@ -102509,6 +102683,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-52",
       "Artículo 52. Verificación de los resultados por medios "
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-7",
+      "Artículo 7. Los planes directores de movilidad (PDM)."
     ]
   ],
   "temprana": [
@@ -104577,6 +104757,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title20",
+      "art-73",
+      "Artículo 73. Instalaciones objeto de regulación."
     ]
   ],
   "tenedora": [
@@ -106129,6 +106315,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-162",
       "Artículo 162. Fines y objetivos de la Agencia."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-8",
+      "Artículo 8. Daños en las viviendas de las personas físi"
     ]
   ],
   "tercerista": [
@@ -108525,6 +108717,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. SEIB-112."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-53",
+      "Artículo 53. Elementos y servicios de los puertos e ins"
     ]
   ],
   "temeraria": [
@@ -110351,6 +110549,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "tendidos": [
@@ -115899,6 +116103,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Otras competencias urbanísticas y en mater"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-120",
+      "Artículo 120. Autorización anticipada de usos industria"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title9",
+      "art-228",
+      "Artículo 228. Licencia urbanística."
     ]
   ],
   "teledisparo": [
@@ -121317,6 +121533,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title5",
+      "art-19",
+      "Artículo 19. Medidas de urgencia."
     ]
   ],
   "temprano": [
@@ -125349,6 +125571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-104",
+      "Artículo 104. Declaración de utilidad pública."
     ]
   ],
   "tendiera": [
@@ -125445,6 +125673,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Enajenación, cesión y permuta de bienes de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title8",
+      "art-218",
+      "Artículo 218. Gestión."
     ]
   ],
   "testimoniados": [
@@ -125539,6 +125773,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-73",
       "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title2",
+      "art-31",
+      "Artículo 31. Elevación a escritura pública, inscripción"
     ]
   ],
   "testimoniara": [
@@ -126385,6 +126625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tejiendo": [
@@ -129609,6 +129855,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-32",
+      "Artículo 32. Deberes de las organizaciones o asociacion"
     ]
   ],
   "telecopia": [
@@ -131003,6 +131255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de la actuación pública en la or"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos básicos de la edificación."
     ]
   ],
   "temporeros": [
@@ -131313,6 +131571,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-57",
       "Artículo 57. Clasificación territorial."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejeros elegidos por el sector de Corpo"
     ]
   ],
   "terraza": [
@@ -132503,6 +132767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-120",
       "Artículo 120. Legitimación para la impugnación de actos"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificaciones estatutarias."
     ]
   ],
   "teratogenia": [
@@ -133947,6 +134217,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-79",
       "Artículo 79. Transferencias a los Territorios Histórico"
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title4",
+      "art-14",
+      "Artículo 14. El Observatorio Catalán de la Movilidad."
     ]
   ],
   "telepeaje": [
@@ -139579,6 +139855,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Mandato."
+    ],
+    [
+      "BOE-A-2003-17779",
+      "title1",
+      "art-10",
+      "Artículo 10. Permanencia en el cargo de Senador."
     ]
   ],
   "tergiversen": [
@@ -139793,6 +140075,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Área de Ordenación."
+    ]
+  ],
+  "tendon": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "teleinformaticos": [
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ]
+  ],
+  "territorializara": [
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14-quinquies",
+      "Artículo 14 quinquies. Transformación de cajas de ahorr"
     ]
   ]
 };

@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-73",
       "Artículo 73. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "ferroviarias": [
@@ -9733,6 +9739,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-103",
       "Artículo 103. Funcionamiento."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-16",
+      "Artículo 16. De los cotos deportivos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title3",
+      "art-26",
+      "Artículo 26. Federaciones."
     ]
   ],
   "federacion": [
@@ -18663,6 +18693,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-28",
+      "Artículo 28. Acceso a las nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la participación femenina."
     ]
   ],
   "fedatario": [
@@ -19247,6 +19295,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-53",
       "Artículo 53. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-17",
+      "Artículo 17. La asamblea de compromisarios."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-48",
+      "Artículo 48. Acta."
     ]
   ],
   "federal": [
@@ -20317,6 +20377,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fermentada": [
@@ -20735,6 +20801,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-22",
       "Artículo 22. Actividades prohibidas a los menores."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "feder": [
@@ -23101,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "federativa": [
@@ -25051,6 +25129,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Estatutos de una organización interprofesio"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-31",
+      "Artículo 31. De los cotos deportivos de pesca fluvial."
     ]
   ],
   "federativo": [
@@ -25281,6 +25365,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title4",
+      "art-39",
+      "Artículo 39. Resolución de conflictos."
     ]
   ],
   "federado": [
@@ -26329,6 +26419,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-21",
       "Artículo 21. Cotos Sociales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-15",
+      "Artículo 15. De los cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-30",
+      "Artículo 30. De los cotos sociales de pesca fluvial."
     ]
   ],
   "federatario": [
@@ -26431,6 +26533,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51. Composición y cargos del órgano de gobiern"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-17",
+      "Artículo 17. La asamblea de compromisarios."
     ]
   ],
   "festival": [
@@ -28577,6 +28685,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-39",
       "Artículo 39. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-12",
+      "Artículo 12. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-14",
+      "Artículo 14. De los cotos de caza."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-21",
+      "Artículo 21. Cruce de vías pecuarias por infraestructur"
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title3",
+      "art-30",
+      "Artículo 30. Uso común, prioritario y específico."
     ]
   ],
   "ferrea": [
@@ -34139,6 +34271,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios orientadores en las intervencion"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "felina": [
@@ -35333,6 +35471,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-59",
       "Artículo 59. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-25",
+      "Artículo 25. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-125",
+      "Artículo 125. Actividades de apoyo para el control y ve"
     ]
   ],
   "fepyme": [
@@ -36343,6 +36493,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-43",
       "Artículo 43. Igualdad en las políticas sociales."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-26",
+      "Artículo 26. La feminización de la pobreza."
     ]
   ],
   "fenecido": [
@@ -36711,6 +36867,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización del proyecto de investigación."
+    ],
+    [
+      "BOE-A-2003-21193",
+      "title1",
+      "art-3",
+      "Artículo 3. Donación y consentimiento informado de los "
     ]
   ],
   "ferrosos": [
@@ -38399,6 +38579,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "femur": [
@@ -38425,6 +38611,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "fevi": [
@@ -38509,6 +38701,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "felinos": [
@@ -38635,6 +38833,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "fepc": [
@@ -39049,6 +39253,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-52",
       "Artículo 52. Salvaguarda y promoción de la lengua."
+    ]
+  ],
+  "fenotipados": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
+    ]
+  ],
+  "fei": [
+    [
+      "BOE-A-2004-1739",
+      "title2",
+      "art-29",
+      "Artículo 29. Estimación objetiva de la base imponible."
     ]
   ]
 };

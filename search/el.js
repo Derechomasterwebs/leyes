@@ -6633,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-25",
+      "Artículo 25. Del Consejo de Administración."
     ]
   ],
   "elaborando": [
@@ -7397,6 +7403,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2004-13062",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title3",
+      "art-28",
+      "Artículo 28. Del director gerente."
     ]
   ],
   "elaboracion": [
@@ -17995,6 +18019,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-45",
       "Artículo 45. Los municipios."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-28",
+      "Artículo 28. Artesanía alimentaria."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title3",
+      "art-12",
+      "Artículo 12. Los planes de servicios."
     ]
   ],
   "eliminar": [
@@ -29667,6 +29709,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. El pleno."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-30",
+      "Artículo 30. Consejeros elegidos por el sector de Impos"
     ]
   ],
   "electorales": [
@@ -36205,6 +36259,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Composición del Consejo de Gobierno y elecc"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-19",
+      "Artículo 19. La junta directiva."
     ]
   ],
   "electos": [
@@ -38701,6 +38761,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-40",
       "Artículo 40. Creación de organismos públicos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-51",
+      "Artículo 51. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-88",
+      "Artículo 88. Aprobación definitiva del Plan General de "
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "eluda": [
@@ -47085,6 +47163,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-31",
       "Artículo 31. Requisitos de elegibilidad y ejercicio del"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "elija": [
@@ -47615,6 +47699,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Persona titular de la Dirección General de"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-153",
+      "Artículo 153. Sistemas de actuación."
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-15",
+      "Artículo 15. Convocatoria y funcionamiento de la asambl"
     ]
   ],
   "electivos": [
@@ -48493,6 +48589,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10-ter",
       "Artículo 10 ter. Retribuciones del personal alto cargo "
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title24",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "elaborarlo": [
@@ -49075,6 +49195,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-173",
       "Artículo 173. Conservatorios elementales y escuelas de "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-72",
+      "Artículo 72. Agravación de la calificación."
     ]
   ],
   "electrica": [
@@ -51755,6 +51881,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-82",
       "Artículo 82. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-15",
+      "Artículo 15. Requisitos de los contratos."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-23",
+      "Artículo 23. Obligación de inscripción para la adjudica"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title1",
+      "art-8",
+      "Artículo 8. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-67",
+      "Artículo 67. Funciones."
     ]
   ],
   "elegidas": [
@@ -53999,6 +54149,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-63",
       "Artículo 63. Funciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-132",
+      "Artículo 132. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-20",
+      "Artículo 20. Oficinas de información al consumidor."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title6",
+      "art-129",
+      "Artículo 129. Procedimiento y aprobación del Programa."
     ]
   ],
   "electas": [
@@ -54825,6 +54993,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-32",
       "Artículo 32. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios de actuación."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "eliminatorias": [
@@ -55279,6 +55459,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-7",
       "Artículo 7. Concepto de infraestructura ferroviaria."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-26",
+      "Artículo 26. Obras de interés agrícola general."
+    ],
+    [
+      "BOE-A-2003-19157",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones e iniciativas."
     ]
   ],
   "electrico": [
@@ -57465,6 +57657,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-129",
       "Artículo 129. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "eliminen": [
@@ -57761,6 +57959,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-16",
       "Artículo 16. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2003-9334",
+      "title2",
+      "art-32",
+      "Artículo 32. Fomento de la participación femenina."
     ]
   ],
   "eliminando": [
@@ -60175,6 +60379,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-42",
       "Artículo 42. Consejería competente en materia de emerge"
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-5",
+      "Artículo 5. Reserva de terrenos para la construcción de"
     ]
   ],
   "eliminarse": [
@@ -60533,6 +60743,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-164",
       "Artículo 164. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title2",
+      "art-14",
+      "Artículo 14. Fusiones de Cajas de Ahorros."
     ]
   ],
   "elcano": [
@@ -62405,6 +62627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-77",
       "Artículo 77. Finalización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
     ]
   ],
   "eliminado": [
@@ -62985,6 +63213,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-81",
       "Artículo 81. Organización."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title7",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-24",
+      "Artículo 24. Programas de educación y formación."
     ]
   ],
   "electromecanicos": [
@@ -63765,6 +64005,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación del suelo no urbanizable."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "electrodomesticos": [
@@ -64745,6 +64991,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Solicitudes de reconocimiento y procedimie"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección de las denominaciones de origen "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-8",
+      "Artículo 8. Consejos reguladores de las denominaciones "
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-9",
+      "Artículo 9. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección de las especialidades tradicion"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-16",
+      "Artículo 16. Solicitudes de reconocimiento de una espec"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-18",
+      "Artículo 18. Marca de calidad alimentaria."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title2",
+      "art-19",
+      "Artículo 19. Procedimiento de reglamentación de los pro"
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "elprimer": [
@@ -68011,6 +68311,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "electroforesis": [
@@ -68843,6 +69149,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Constitución del consejo escolar."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-39",
+      "Artículo 39. Sustitución del Alcalde."
     ]
   ],
   "electrostaticas": [
@@ -69839,6 +70151,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-12",
       "Artículo 12. Otras condiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title4",
+      "art-70",
+      "Artículo 70. De los requisitos para pescar."
     ]
   ],
   "elasticas": [
@@ -70057,6 +70375,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "elsa": [
@@ -71345,6 +71669,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "elec": [

@@ -4811,6 +4811,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas para garantizar el tráfico portuar"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-72",
+      "Artículo 72. Medidas cautelares."
     ]
   ],
   "hundido": [
@@ -9663,6 +9669,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "humeral": [
@@ -9691,6 +9703,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "humedad": [
@@ -10335,6 +10353,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-20",
       "Artículo 20. Cultivo de la vid."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "huida": [
@@ -10511,6 +10535,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-30",
       "Artículo 30. Clasificación de los cotos de caza."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "humanistico": [
@@ -11977,6 +12007,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-38",
       "Artículo 38. Prohibiciones de carácter general."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "humos": [
@@ -12327,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-104",
       "Artículo 104. Comunidad privada."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "humanitaria": [
@@ -17407,6 +17455,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-73",
       "Artículo 73. Inventario de humedales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-19",
+      "Artículo 19. De los espacios naturales con régimen de p"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "huerfanos": [
@@ -19223,6 +19283,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-73",
       "Artículo 73. Inventario de humedales."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "huerfano": [
@@ -22589,6 +22655,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-8",
       "Artículo 8. Contenido mínimo de las ordenanzas de pasto"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-55",
+      "Artículo 55. De la protección de los cultivos."
     ]
   ],
   "hunda": [
@@ -23241,6 +23313,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "huron": [
@@ -25431,6 +25509,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Formas de violencia ejercida contra las muj"
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title1",
+      "art-3",
+      "Artículo 3. Formas de violencia de género."
     ]
   ],
   "hunter": [
@@ -25563,6 +25647,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
     ]
   ],
   "hubbard": [

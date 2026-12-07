@@ -435,6 +435,12 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "pma": [
@@ -485,6 +491,14 @@ window.BOE_SEARCH_SHARDS["pm"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ]
+  ],
+  "pmu": [
+    [
+      "BOE-A-2003-14191",
+      "title2",
+      "art-9",
+      "Artículo 9. Los planes de movilidad urbana (PMU)."
     ]
   ]
 };

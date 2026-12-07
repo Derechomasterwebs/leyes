@@ -7471,6 +7471,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-62",
       "Artículo 62. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejeros elegidos por el sector de Corpo"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-32",
+      "Artículo 32. Consejeros elegidos por el sector de la As"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-51",
+      "Artículo 51. Composición y elección."
     ]
   ],
   "nulo": [
@@ -21043,6 +21061,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-125",
+      "Artículo 125. Actividades de apoyo para el control y ve"
     ]
   ],
   "nutren": [
@@ -26441,6 +26465,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-94",
       "Artículo 94. Resolución de las cuestiones que se vayan "
+    ],
+    [
+      "BOE-A-2004-884",
+      "title1",
+      "art-18",
+      "Artículo 18. Obligación de disponer de libro de quejas "
     ]
   ],
   "numeraran": [
@@ -28051,6 +28081,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de Actuación."
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de colegiación."
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
     ]
   ],
   "nutrir": [
@@ -28723,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-21",
+      "Artículo 21. Establecimientos de venta."
     ]
   ],
   "nutricionalmente": [
@@ -28829,6 +28895,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el ejercicio de la profesió"
+    ],
+    [
+      "BOE-A-2004-13292",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejercicio Profesional."
     ]
   ],
   "nutriendose": [

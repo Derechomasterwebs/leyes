@@ -20771,6 +20771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Interés Regional y Declaración de Interés P"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-64",
+      "Artículo 64. Determinaciones relativas al uso industria"
     ]
   ],
   "planteara": [
@@ -21849,6 +21855,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2004-885",
+      "title2",
+      "art-9",
+      "Artículo 9. Evaluación de la cooperación internacional "
     ]
   ],
   "plantearse": [
@@ -24519,6 +24531,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-59",
       "Artículo 59. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-32",
+      "Artículo 32. Determinaciones de las Directrices Sectori"
+    ],
+    [
+      "BOE-A-2004-1974",
+      "title3",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "pluralidad": [
@@ -26579,6 +26603,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-278-bis",
       "Artículo 278 bis. Supervisión continua del sector públi"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-14",
+      "Artículo 14. La dirección facultativa de las obras."
     ]
   ],
   "plenipotenciario": [
@@ -29117,6 +29147,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de contenidos básicos en relaci"
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-49",
+      "Artículo 49. Naturaleza."
     ]
   ],
   "pluralismo": [
@@ -36067,6 +36103,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-38",
       "Artículo 38. Prohibición de vertidos."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-52",
+      "Artículo 52. Prohibición de vertidos."
     ]
   ],
   "plasma": [
@@ -36327,6 +36369,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "plasmaticas": [
@@ -47837,6 +47885,54 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-33",
       "Artículo 33. Principios de organización y funcionamient"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-97",
+      "Artículo 97. Competencias municipales."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-21",
+      "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-29",
+      "Artículo 29. Estructura colegial."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-30",
+      "Artículo 30. Presidente."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-31",
+      "Artículo 31. Órgano plenario."
+    ],
+    [
+      "BOE-A-2003-23110",
+      "title3",
+      "art-32",
+      "Artículo 32. Órgano de dirección."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-6",
+      "Artículo 6. Nombre y capitalidad."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-25",
+      "Artículo 25. Consultas populares."
     ]
   ],
   "plural": [
@@ -49155,6 +49251,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Clases de académicos."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title2",
+      "art-22",
+      "Artículo 22. Participación de los vecinos."
     ]
   ],
   "plenarios": [
@@ -53983,6 +54085,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-43",
       "Artículo 43. Aparcamientos en playas semirrurales y rur"
+    ],
+    [
+      "BOE-A-2004-1739",
+      "title3",
+      "art-165",
+      "Artículo 165. Modificación de la Ley 12/1999, de 15 de "
     ]
   ],
   "plastica": [
@@ -58549,6 +58657,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-quater",
+      "Artículo 91 quáter. Garantías de la ejecución del plane"
     ]
   ],
   "platica": [
@@ -59889,6 +60003,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-68",
       "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-42",
+      "Artículo 42. De la orden general de vedas y vedas singu"
     ]
   ],
   "platos": [
@@ -62335,6 +62455,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen jurídico del Área de Ordenación Ec"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinaciones del Plan."
     ]
   ],
   "plantearen": [
@@ -63209,6 +63335,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "plantes": [
@@ -64103,6 +64235,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "plasmodium": [

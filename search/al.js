@@ -15253,6 +15253,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. La Construcción."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title25",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "alimenticios": [
@@ -17601,6 +17607,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Autoprotección."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "alimenticias": [
@@ -30769,6 +30787,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-90",
       "Artículo 90. Procedimientos prohibidos para la captura "
+    ],
+    [
+      "BOE-A-2003-21192",
+      "title1",
+      "art-20",
+      "Artículo 20. Protección de los símbolos."
     ]
   ],
   "alegacion": [
@@ -31443,6 +31467,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación de la ordenación especial de ár"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-91-ter",
+      "Artículo 91 ter. Tramitación del plan especial y del pr"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-187",
+      "Artículo 187. Procedimiento de tasación conjunta."
     ]
   ],
   "alertas": [
@@ -43635,6 +43671,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title2",
+      "art-5",
+      "Artículo 5. Acciones de la administración."
     ]
   ],
   "alijen": [
@@ -50813,6 +50855,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-22",
       "Artículo 22. Recursos geológicos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-170",
+      "Artículo 170. Modificación de la calificación del secto"
     ]
   ],
   "alterado": [
@@ -52091,6 +52139,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-156",
       "Artículo 156. Evaluaciones de diagnóstico."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "alineados": [
@@ -52731,6 +52785,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-111",
       "Artículo 111. Permuta por cosa futura."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "alternativamente": [
@@ -54369,6 +54429,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title1",
+      "art-14",
+      "Artículo 14. Autorización de cesión y visado de contrat"
     ]
   ],
   "alusiones": [
@@ -56549,6 +56615,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-63",
       "Artículo 63. Formas de enajenación."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "alzado": [
@@ -57717,6 +57789,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
+    ],
+    [
+      "BOE-A-2004-889",
+      "title3",
+      "art-47",
+      "Artículo 47. Circunstancias agravantes."
     ]
   ],
   "alzando": [
@@ -66711,6 +66795,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-50",
       "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2004-3375",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "alcoholica": [
@@ -68085,6 +68175,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "alquilados": [
@@ -72613,6 +72709,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la Junta Rectora del Patrona"
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-15",
+      "Artículo 15. Las Comisiones Territoriales de Seguridad "
+    ],
+    [
+      "BOE-A-2004-12183",
+      "title2",
+      "art-17",
+      "Artículo 17. Estructura."
     ]
   ],
   "alcanzable": [
@@ -76837,6 +76945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-24",
       "Artículo 24. Sistemas especiales de protección."
+    ],
+    [
+      "BOE-A-2004-7685",
+      "title7",
+      "art-25",
+      "Artículo 25. Intervención administrativa."
     ]
   ],
   "alava": [
@@ -78409,6 +78523,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title4",
+      "art-24",
+      "Artículo 24. Cédula y certificados urbanísticos."
     ]
   ],
   "alarde": [
@@ -80169,6 +80289,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-20",
       "Artículo 20. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-244",
+      "Artículo 244. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2003-9511",
+      "title1",
+      "art-15",
+      "Artículo 15. Infracciones."
     ]
   ],
   "alcaldias": [
@@ -87921,6 +88053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-98",
       "Artículo 98. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "alveo": [
@@ -89077,6 +89215,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-122",
+      "Artículo 122. Categorías de suelo no urbanizable."
     ]
   ],
   "almagro": [
@@ -90087,6 +90231,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-19",
+      "Artículo 19. Becas y ayudas al estudio."
     ]
   ],
   "alzadas": [
@@ -90657,6 +90807,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-64",
       "Artículo 64. Medidas para garantizar el cobro de los in"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title6",
+      "art-83",
+      "Artículo 83. Medidas para garantizar el cobro de los in"
     ]
   ],
   "algas": [
@@ -91741,6 +91897,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-17",
       "Artículo 17. Potestades específicas que se reservan el "
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-29",
+      "Artículo 29. Obras complementarias."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-10",
+      "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "aljibes": [
@@ -92555,6 +92729,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Vinos de pagos."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title4",
+      "art-43",
+      "Artículo 43. Prohibición de los productos no conformes."
     ]
   ],
   "alambiques": [
@@ -94305,6 +94485,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-69",
+      "Artículo 69. Vigencia de las medidas provisionales."
     ]
   ],
   "alteradas": [
@@ -95057,6 +95243,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-71",
+      "Artículo 71. Tipos de infracciones."
     ]
   ],
   "alimentaciones": [
@@ -95919,6 +96111,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-50",
+      "Artículo 50. De las repoblaciones."
     ]
   ],
   "albergar": [
@@ -96713,6 +96911,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title4",
+      "art-32",
+      "Artículo 32. Vigilancia e inspección."
     ]
   ],
   "alimentarias": [
@@ -99183,6 +99387,60 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-16",
       "Artículo 16. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title1",
+      "art-2",
+      "Artículo 2. Clases de ayudas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title2",
+      "art-5",
+      "Artículo 5. Contenido de las indemnizaciones y reparaci"
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-15",
+      "Artículo 15. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-16",
+      "Artículo 16. Asistencia psicológica inmediata."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-17",
+      "Artículo 17. Asistencia psicosocial de secuelas."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title4",
+      "art-18",
+      "Artículo 18. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title5",
+      "art-23",
+      "Artículo 23. Garantía de fondos de solidaridad."
+    ],
+    [
+      "BOE-A-2003-21191",
+      "title1",
+      "art-7",
+      "Artículo 7. Eficacia de la declaración."
     ]
   ],
   "alzarse": [
@@ -99227,6 +99485,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title19",
       "art-302",
       "Artículo 302."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-69",
+      "Artículo 69. Vigencia de las medidas provisionales."
     ]
   ],
   "alterasen": [
@@ -103275,6 +103539,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-54",
       "Artículo 54. Condiciones específicas para la autorizaci"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-60",
+      "Artículo 60. Determinaciones de carácter específico en "
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-70",
+      "Artículo 70. Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title6",
+      "art-114",
+      "Artículo 114. Suelo urbano consolidado y no consolidado"
     ]
   ],
   "alfabeto": [
@@ -108553,6 +108835,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-60",
       "Artículo 60. Delegación de funciones."
+    ],
+    [
+      "BOE-A-2003-10724",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones."
     ]
   ],
   "alzadamente": [
@@ -108923,6 +109211,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-20",
       "Artículo 20. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2004-12396",
+      "title3",
+      "art-42",
+      "Artículo 42. Superficies a transformar a cada propietar"
     ]
   ],
   "alfabeticamente": [
@@ -110161,6 +110455,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-26",
       "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-43",
+      "Artículo 43. Concesiones."
     ]
   ],
   "alba": [
@@ -110703,6 +111003,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación del artículo 39 de la Ley 9/2"
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-238",
+      "Artículo 238. Actuaciones en curso sin ajustarse a las "
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-56",
+      "Artículo 56. Otorgamiento de la concesión."
     ]
   ],
   "albergue": [
@@ -112945,6 +113257,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-50",
+      "Artículo 50. De las repoblaciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "alfanumericas": [
@@ -113333,6 +113663,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title2",
+      "art-24",
+      "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "alhucemas": [
@@ -115689,6 +116031,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-48-bis",
       "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-2003-14191",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "aloctono": [
@@ -117115,6 +117463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-131",
       "Artículo 131. Tipificación y clasificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-66",
+      "Artículo 66. Planes Parciales."
     ]
   ],
   "alterarla": [
@@ -121319,6 +121673,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-35",
       "Artículo 35. Períodos hábiles."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "alejara": [
@@ -122331,6 +122691,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "alumbradas": [
@@ -125147,6 +125513,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "albaricoques": [
@@ -125417,6 +125789,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title2",
+      "art-20",
+      "Artículo 20. Definición."
     ]
   ],
   "alcanzaria": [
@@ -125577,6 +125961,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "aldehidos": [
@@ -126379,6 +126769,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "alfarr": [
@@ -126939,6 +127335,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "alfabeticas": [
@@ -127871,6 +128273,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "aloreactividad": [
@@ -128037,6 +128445,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "alojarlo": [
@@ -128215,6 +128629,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Modificación de las Directrices de Ordenac"
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los «Puertos Canarios»."
     ]
   ],
   "albergarlos": [
@@ -128419,6 +128839,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-7",
+      "Artículo 7. Suspensión de la condición."
     ]
   ],
   "alberguismo": [
@@ -128447,6 +128873,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-42",
       "Artículo 42. Comercialización."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
     ]
   ],
   "albiztur": [

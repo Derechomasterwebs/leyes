@@ -19903,6 +19903,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-84",
       "Artículo 84. Fines preferentes."
+    ],
+    [
+      "BOE-A-2004-13469",
+      "title3",
+      "art-23",
+      "Artículo 23. Vida útil del edificio."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-163",
+      "Artículo 163. Contenido de los Proyectos de Actuación P"
     ]
   ],
   "ticu": [
@@ -22249,6 +22261,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title2",
+      "art-87",
+      "Artículo 87. Prescripción de las infracciones y caducid"
     ]
   ],
   "tipicos": [
@@ -22419,6 +22437,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-31",
       "Artículo 31. Información sobre mercadillos."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-109",
+      "Artículo 109. Adaptación al entorno."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title3",
+      "art-33",
+      "Artículo 33. Inventario de productos de la tierra."
     ]
   ],
   "tic": [
@@ -25609,6 +25639,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "timbres": [
@@ -27893,6 +27929,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-45",
       "Artículo 45. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "titulado": [
@@ -29443,6 +29485,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Acción de cazar."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title5",
+      "art-101",
+      "Artículo 101. Modificación de los instrumentos de orden"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-2",
+      "Artículo 2. De la acción de cazar y pescar."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-14567",
+      "title5",
+      "art-53",
+      "Artículo 53. Tipificación de infracciones."
     ]
   ],
   "tipologicas": [
@@ -30401,6 +30473,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title11",
+      "art-249",
+      "Artículo 249. Responsables."
     ]
   ],
   "titularidades": [
@@ -31135,6 +31213,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-37",
       "Artículo 37. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title3",
+      "art-13",
+      "Artículo 13. Sociedades urbanísticas."
     ]
   ],
   "tireostatico": [
@@ -31781,6 +31865,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title18",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "tiro": [
@@ -32281,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-52",
       "Artículo 52. Transporte, repoblación y suelta de ejempl"
+    ],
+    [
+      "BOE-A-2003-23292",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones."
     ]
   ],
   "titeres": [
@@ -33383,6 +33479,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title4",
+      "art-98",
+      "Artículo 98. Concepto de servicios locales."
     ]
   ],
   "tiva": [
@@ -34603,6 +34705,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-131",
       "Artículo 131. Tipificación y clasificación."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title10",
+      "art-243",
+      "Artículo 243. Actuación municipal en caso de inactivida"
     ]
   ],
   "tirfaa": [
@@ -34653,6 +34761,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos para la calificación como integ"
+    ],
+    [
+      "BOE-A-2003-10722",
+      "title3",
+      "art-74-bis",
+      "Artículo 74 bis. Régimen jurídico de las mancomunidades"
     ]
   ],
   "titulen": [
@@ -34799,6 +34913,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-94",
       "Artículo 94. Prohibiciones en beneficio de la pesca flu"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-43",
+      "Artículo 43. De las prohibiciones en beneficio de la ca"
     ]
   ],
   "tipo1": [
@@ -35903,6 +36023,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-148",
       "Artículo 148. Medidas cautelares."
+    ]
+  ],
+  "tibia": [
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

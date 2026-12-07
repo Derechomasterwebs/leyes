@@ -939,6 +939,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "labor": [
@@ -6123,6 +6135,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-48",
+      "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "laboratorios": [
@@ -8451,6 +8475,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-34",
       "Artículo 34. Conciliación y arbitraje."
+    ],
+    [
+      "BOE-A-2004-884",
+      "title3",
+      "art-99",
+      "Artículo 99. Comisión Interadministrativa de Cooperació"
     ]
   ],
   "lactancia": [
@@ -12755,6 +12785,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-57",
+      "Artículo 57. De las actuaciones en los cauces."
     ]
   ],
   "laboratorio": [
@@ -15517,6 +15553,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title2",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "laicos": [
@@ -15881,6 +15923,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-46",
+      "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2003-14412",
+      "title2",
+      "art-10",
+      "Artículo 10. Socios."
     ]
   ],
   "lamina": [
@@ -16177,6 +16231,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-52",
       "Artículo 52. Urbanizaciones marítimas."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio de los «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-62",
+      "Artículo 62. Reversión de terrenos e instalaciones."
+    ],
+    [
+      "BOE-A-2003-11272",
+      "title5",
+      "art-64",
+      "Artículo 64. Urbanizaciones marítimas."
     ]
   ],
   "lateral": [
@@ -18425,6 +18497,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-29",
       "Artículo 29. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-63",
+      "Artículo 63. De la seguridad en las cacerías."
     ]
   ],
   "lapso": [
@@ -19241,6 +19319,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-101",
       "Artículo 101. Multas coercitivas y ejecución subsidiari"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-95",
+      "Artículo 95. De las multas coercitivas."
+    ],
+    [
+      "BOE-A-2003-11048",
+      "title5",
+      "art-51",
+      "Artículo 51. Multa coercitiva."
     ]
   ],
   "laboratoriales": [
@@ -20595,6 +20685,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-49",
       "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2004-10070",
+      "title7",
+      "art-207",
+      "Artículo 207. Actuación directa y a través de una socie"
+    ],
+    [
+      "BOE-A-2004-1675",
+      "title1",
+      "art-11",
+      "Artículo 11. Ejercicio del derecho."
     ]
   ],
   "latentes": [
@@ -22397,6 +22499,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-51",
       "Artículo 51. Efectos jurídicos de la catalogación."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title1",
+      "art-6",
+      "Artículo 6. De las piezas de caza."
     ]
   ],
   "lazaretos": [
@@ -24511,6 +24619,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2004-2433",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "late": [
@@ -25253,6 +25373,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "lasesa": [
@@ -26463,6 +26589,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2003-16422",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas cautelares en el ámbito del litoral"
     ]
   ],
   "laviana": [
@@ -27655,6 +27787,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-9",
       "Artículo 9. Artes y medios de pesca permitidos."
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title3",
+      "art-51",
+      "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2004-3376",
+      "title7",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "laxantes": [
@@ -29095,6 +29239,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-28",
       "Artículo 28. Régimen de otorgamiento."
+    ],
+    [
+      "BOE-A-2004-12182",
+      "title3",
+      "art-13",
+      "Artículo 13. Concesión."
     ]
   ],
   "laseres": [
