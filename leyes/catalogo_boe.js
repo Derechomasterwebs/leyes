@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-07T17:03:57.076604+00:00",
+  "actualizado": "2026-12-07T18:08:39.497993+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -9103,7 +9103,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "2/2004"
+        "2/2004",
+        "lrhl"
       ]
     },
     "BOE-A-1992-28741": {
@@ -10208,7 +10209,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "34/2007"
+        "34/2007",
+        "lca"
       ]
     },
     "BOE-A-2026-24437": {
@@ -15293,7 +15295,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "2/2006"
+        "2/2006",
+        "loe"
       ]
     },
     "BOE-A-2022-5139": {
@@ -25149,7 +25152,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "35/2006"
+        "35/2006",
+        "lirpf"
       ]
     },
     "BOE-A-2013-12888": {
@@ -26183,7 +26187,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "1/2005"
+        "1/2005",
+        "lde"
       ]
     },
     "BOE-A-2023-15135": {
@@ -27132,7 +27137,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "55/2003"
+        "55/2003",
+        "emps"
       ]
     },
     "BOE-A-2021-4628": {
@@ -42572,7 +42578,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2003"
+        "8/2003",
+        "lsa"
       ]
     },
     "BOE-A-2023-7936": {
@@ -45769,7 +45776,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "42/2006"
+        "42/2006",
+        "lpg"
       ]
     },
     "BOE-A-2008-1264": {
@@ -54127,7 +54135,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "42/2007"
+        "42/2007",
+        "lpn y b"
       ]
     },
     "BOE-A-1995-7241": {
@@ -54683,7 +54692,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2004"
+        "1/2004",
+        "lo"
       ]
     },
     "BOE-A-2008-14855": {
@@ -58017,7 +58027,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2007"
+        "8/2007",
+        "lof"
       ]
     },
     "BOE-A-1862-4073": {
@@ -75596,7 +75607,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "27/2007"
+        "27/2007",
+        "llse"
       ]
     },
     "BOE-A-2003-10715": {
@@ -84114,7 +84126,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "39/2007"
+        "39/2007",
+        "lcm"
       ]
     },
     "BOE-A-1995-18266": {
@@ -91456,7 +91469,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "20/2007"
+        "20/2007",
+        "lta"
       ]
     },
     "BOE-A-2022-14630": {
@@ -99787,7 +99801,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "17/2006"
+        "17/2006",
+        "lrtv"
       ]
     },
     "BOE-A-1991-7736": {
@@ -105194,7 +105209,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "36/2006"
+        "36/2006",
+        "lmpff"
       ]
     },
     "BOE-A-1980-1564": {
@@ -105426,7 +105442,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2007"
+        "43/2007",
+        "lpc"
       ]
     },
     "BOE-A-2010-11410": {
@@ -110665,7 +110682,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2004"
+        "5/2004",
+        "lirnr"
       ]
     },
     "BOE-A-2026-10324": {
@@ -133768,7 +133786,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2006"
+        "8/2006",
+        "ltm"
       ]
     },
     "BOE-A-2021-7352": {
@@ -140655,7 +140674,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "2/2008"
+        "2/2008",
+        "pge"
       ]
     },
     "BOE-A-2006-13555": {
@@ -141102,7 +141122,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "32/2007"
+        "32/2007",
+        "lpa"
       ]
     },
     "BOE-A-2021-20371": {
@@ -143819,7 +143840,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2004"
+        "1/2004",
+        "lci"
       ]
     },
     "BOE-A-2021-11473": {
@@ -155082,7 +155104,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "7/2004"
+        "7/2004",
+        "rdl"
       ]
     },
     "BOE-A-2007-13024": {
@@ -159669,7 +159692,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "11/2007"
+        "11/2007",
+        "logc"
       ]
     },
     "BOE-A-2012-15595": {
@@ -314886,7 +314910,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "54/2007"
+        "54/2007",
+        "lai"
       ]
     },
     "BOE-A-2007-22439": {
@@ -315071,7 +315096,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "55/2007"
+        "55/2007",
+        "lcine"
       ]
     },
     "BOE-A-2007-22111": {
@@ -315321,7 +315347,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "51/2007"
+        "51/2007",
+        "pge"
       ]
     },
     "BOE-A-2007-21916": {
@@ -316689,7 +316716,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "37/2007"
+        "37/2007",
+        "lris"
       ]
     },
     "BOE-A-2007-19879": {
@@ -316736,7 +316764,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "13/2007"
+        "13/2007",
+        "lope"
       ]
     },
     "BOE-A-2007-19881": {
@@ -317856,7 +317885,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "26/2007"
+        "26/2007",
+        "lrm"
       ]
     },
     "BOE-A-2007-18478": {
@@ -318112,7 +318142,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "12/2007"
+        "12/2007",
+        "lodgc"
       ]
     },
     "BOE-A-2007-18397": {
@@ -320937,7 +320968,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/2007"
+        "14/2007",
+        "lib"
       ]
     },
     "BOE-A-2007-12946": {
@@ -321122,7 +321154,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "15/2007"
+        "15/2007",
+        "ldc"
       ]
     },
     "BOE-A-2007-12694": {
@@ -323692,7 +323725,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "2/2007"
+        "2/2007",
+        "lsp"
       ]
     },
     "BOE-A-2007-5587": {
@@ -324582,7 +324616,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2006"
+        "43/2006",
+        "lmce"
       ]
     },
     "BOE-A-2006-22950": {
@@ -324635,7 +324670,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "44/2006"
+        "44/2006",
+        "lpc"
       ]
     },
     "BOE-A-2006-22961": {
@@ -325248,7 +325284,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "38/2006"
+        "38/2006",
+        "lgde"
       ]
     },
     "BOE-A-2006-21407": {
@@ -326319,7 +326356,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "34/2006"
+        "34/2006",
+        "lapa"
       ]
     },
     "BOE-A-2006-18871": {
@@ -328087,7 +328125,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "27/2006"
+        "27/2006",
+        "laia"
       ]
     },
     "BOE-A-2006-12309": {
@@ -328128,7 +328167,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "24/2006"
+        "24/2006",
+        "lmh"
       ]
     },
     "BOE-A-2006-11793": {
@@ -328563,7 +328603,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2006"
+        "22/2006",
+        "lcerem"
       ]
     },
     "BOE-A-2006-9832": {
@@ -329022,7 +329063,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/2006"
+        "14/2006",
+        "ltrha"
       ]
     },
     "BOE-A-2006-9296": {
@@ -331504,7 +331546,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "29/2005"
+        "29/2005",
+        "lpc"
       ]
     },
     "BOE-A-2005-21525": {
@@ -331689,7 +331732,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "30/2005"
+        "30/2005",
+        "lpg"
       ]
     },
     "BOE-A-2005-21261": {
@@ -333146,7 +333190,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2005"
+        "5/2005",
+        "lodn"
       ]
     },
     "BOE-A-2005-18934": {
@@ -336396,7 +336441,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2005"
+        "1/2005",
+        "lo"
       ]
     },
     "BOE-A-2005-7873": {
@@ -338127,7 +338173,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2004"
+        "1/2004",
+        "lhc"
       ]
     },
     "BOE-A-2004-21561": {
@@ -338979,7 +339026,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "2/2004"
+        "2/2004",
+        "lpg"
       ]
     },
     "BOE-A-2004-21221": {
@@ -340192,7 +340240,9 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2004"
+        "6/2004",
+        "lss",
+        "lssp"
       ]
     },
     "BOE-A-2004-17826": {
@@ -344986,7 +345036,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "61/2003"
+        "61/2003",
+        "pge"
       ]
     },
     "BOE-A-2003-21539": {
@@ -352092,7 +352143,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2003"
+        "1/2003",
+        "logd"
       ]
     },
     "BOE-A-2003-4929": {
