@@ -6093,6 +6093,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-114",
       "Artículo 114. Defensa de los intereses comunales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
     ]
   ],
   "ultimacion": [

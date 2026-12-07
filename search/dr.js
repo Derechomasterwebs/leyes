@@ -2229,6 +2229,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "dramaticas": [
@@ -4573,6 +4579,60 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-25",
       "Artículo 25. Ámbito laboral."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-18",
+      "Artículo 18. De los requisitos mínimos de los centros d"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-21",
+      "Artículo 21. De los principios inspiradores."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-22",
+      "Artículo 22. De los niveles de intervención."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-25",
+      "Artículo 25. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-26",
+      "Artículo 26. De los criterios generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-27",
+      "Artículo 27. De las medidas de reinserción."
     ]
   ],
   "droga": [
@@ -4791,6 +4851,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-67",
       "Artículo 67. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "drv": [
@@ -5329,6 +5395,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "drogadiccion": [
@@ -5861,6 +5945,54 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-25",
       "Artículo 25. Ámbito laboral."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-26",
+      "Artículo 26. De los criterios generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-28",
+      "Artículo 28. Del primer nivel."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-30",
+      "Artículo 30. De los centros específicos."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-31",
+      "Artículo 31. Del tercer nivel."
     ]
   ],
   "dramaturgia": [

@@ -619,6 +619,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-63",
       "Artículo 63. Desembarcos de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "municipal": [
@@ -14053,6 +14059,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de actuación en la asistencia a "
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "mundial": [
@@ -32449,6 +32473,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Asamblea General: Composición y facultades"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja de mutualistas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-20",
+      "Artículo 20. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title4",
+      "art-30",
+      "Artículo 30. Resultados económicos."
     ]
   ],
   "mutualidad": [
@@ -34673,6 +34715,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-22",
+      "Artículo 22. Libros de registro e inventario de fondos."
     ]
   ],
   "murales": [
@@ -37225,6 +37273,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Agrupaciones de mutualidades de previsión "
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-16",
+      "Artículo 16. Fomento del mutualismo."
     ]
   ],
   "multisectoriales": [
@@ -40717,6 +40771,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-9",
       "Artículo 9. Principio de colaboración."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-8",
+      "Artículo 8. Fomento y participación de la Comunidad de "
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-23",
+      "Artículo 23. Régimen de visitas."
     ]
   ],
   "mueble": [
@@ -42395,6 +42461,54 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-34",
       "Artículo 34. Normas aplicables y atribución competencia"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones jurídicas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-8",
+      "Artículo 8. Mutualistas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos, deberes y responsabilidades socia"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuotas, derramas y aportaciones."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja de mutualistas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-12",
+      "Artículo 12. Riesgos asegurables."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-14",
+      "Artículo 14. Prestaciones."
     ]
   ],
   "mugeju": [
@@ -44113,6 +44227,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "mueran": [
@@ -45453,6 +45579,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-19",
       "Artículo 19. Competencias en materia de distribución de"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
     ]
   ],
   "multiplos": [
@@ -48535,6 +48667,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos y obligaciones de la integración e"
     ]
   ],
   "museologia": [
@@ -49377,6 +49515,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos y obligaciones de la integración e"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias de la Comunidad de Madrid en "
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos y obligaciones de la integración e"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes generales de los museos y coleccio"
     ]
   ],
   "museisticos": [
@@ -50743,6 +50899,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-68-bis",
       "Artículo 68 bis. Normas especiales."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-9",
+      "Artículo 9. Apoyo de la Comunidad de Madrid a los museo"
     ]
   ],
   "museograficos": [
@@ -59689,6 +59851,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "mutilarlas": [
@@ -63191,6 +63359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-54",
       "Artículo 54. Especialidad de las zonas singulares."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
     ]
   ],
   "multirriesgo": [
@@ -64463,6 +64637,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "multilingue": [
@@ -65032,6 +65212,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2001-23922",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-1999-11986",
       "title2",
       "art-10",
       "Artículo 10. Concepto."
@@ -66681,6 +66867,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "multipuesto": [
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ]
+  ],
+  "multidepartamental": [
+    [
+      "BOE-A-2000-13063",
+      "title2",
+      "art-10",
+      "Artículo 10. Programas de iniciativa privada que pueden"
     ]
   ]
 };

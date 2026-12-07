@@ -23819,6 +23819,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "jugadores": [
@@ -24819,6 +24843,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "jugadas": [
@@ -25001,6 +25049,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-19",
       "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
     ]
   ],
   "justo": [
@@ -57965,6 +58025,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-26",
       "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
     ]
   ],
   "juzgando": [
@@ -60775,6 +60841,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-74",
+      "Artículo 74. Inelegibilidad e incompatibilidad."
     ]
   ],
   "juzgar": [
@@ -64567,6 +64639,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-31",
       "Artículo 31. De la promoción de la adecuada utilización"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-30",
+      "Artículo 30. Establecimientos de conveniencia."
     ]
   ],
   "justos": [
@@ -66475,6 +66553,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-31",
       "Artículo 31. Derechos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "jugados": [
@@ -66817,6 +66907,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "judo": [
@@ -67559,6 +67679,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "juegas": [
@@ -67835,6 +67961,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "junior": [
@@ -68509,6 +68671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10-sexies",
       "Artículo 10 sexies. Limitaciones a las recomendaciones "
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "juantegui": [

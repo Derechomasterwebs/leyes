@@ -1767,6 +1767,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-29",
       "Artículo 29. Contenido del Plan autonómico sobre drogas"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "apoyado": [
@@ -1979,6 +1985,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-10",
       "Artículo 10. Consejo Autonómico de Turismo de Castilla "
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas de fomento de la comarcalización."
     ]
   ],
   "apto": [
@@ -28233,6 +28251,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-79",
       "Artículo 79. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-48",
+      "Artículo 48. Órganos competentes para la imposición de "
     ]
   ],
   "apoyen": [
@@ -32373,6 +32403,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-49",
       "Artículo 49. Infracciones penales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-46",
+      "Artículo 46. De la interrupción del procedimiento sanci"
     ]
   ],
   "aplicara": [
@@ -41531,6 +41567,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-24",
       "Artículo 24. Los Usuarios."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-14",
+      "Artículo 14. Registro General del Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-45",
+      "Artículo 45. Sanciones."
     ]
   ],
   "apreciara": [
@@ -61159,6 +61225,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-84",
       "Artículo 84. División o segregación."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
     ]
   ],
   "aplicarse": [
@@ -62873,6 +62945,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "aprobatorio": [
@@ -85245,6 +85329,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-9",
       "Artículo 9. Aprobación definitiva y revisión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
     ]
   ],
   "aproximado": [
@@ -86735,6 +86825,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-53",
       "Artículo 53. Presidencia ejecutiva."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aparejador": [
@@ -87375,6 +87471,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipos."
     ]
   ],
   "apartamento": [
@@ -88375,6 +88477,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibición y suspensión de espectáculos pú"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "aprovisionamiento": [
@@ -95661,6 +95775,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-36",
       "Artículo 36. Obligaciones generales de los operadores a"
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Normas de procedimiento."
     ]
   ],
   "aporten": [
@@ -96895,6 +97015,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias de los servicios soc"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "apud": [
@@ -105019,6 +105145,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title14",
       "art-30",
       "Artículo 30. Cooperación con la Unión Europea."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "apoyando": [
@@ -105771,6 +105903,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la cooperación."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title2",
+      "art-4",
+      "Artículo 4. Norma general."
     ]
   ],
   "aporofobia": [
@@ -108035,6 +108185,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-42",
+      "Artículo 42. Documentación."
     ]
   ],
   "aplicabilidad": [
@@ -109299,6 +109455,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-92",
       "Artículo 92. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-31",
+      "Artículo 31. Promoción de la educación."
     ]
   ],
   "aprovechables": [
@@ -113475,6 +113637,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la escritura fundaciona"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "apelante": [
@@ -115161,6 +115335,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-17",
       "Artículo 17. Las normas territoriales cautelares."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "aprehendidos": [
@@ -124193,6 +124373,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "aprendiz": [
@@ -127939,6 +128131,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
     ]
   ],
   "apostante": [
@@ -128811,6 +129009,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-8",
+      "Artículo 8. Infraestructuras."
     ]
   ],
   "aproveche": [
@@ -129169,6 +129373,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficinas."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen para la celebración o práctica de e"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-9",
+      "Artículo 9. Intervención administrativa de los establec"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-21",
+      "Artículo 21. Estructura."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-26",
+      "Artículo 26. Oficinas."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
     ]
   ],
   "apm": [
@@ -130165,6 +130399,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "aproximen": [
@@ -130463,6 +130703,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-36",
       "Artículo 36. Financiación pública."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "apercibirse": [
@@ -133141,6 +133387,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "apelo": [
@@ -133631,6 +133883,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "apoyandolos": [
@@ -134153,6 +134411,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "apunta": [
@@ -134611,6 +134875,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-112",
       "Artículo 112. Inspección y control."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
     ]
   ],
   "apr": [
@@ -135921,6 +136191,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-90",
       "Artículo 90. Infracciones graves en materia deportiva."
+    ]
+  ],
+  "apostadores": [
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ]
 };

@@ -7277,6 +7277,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-34",
       "Artículo 34. Formas y efectos de la afectación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "tareas": [
@@ -9239,6 +9245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-21",
       "Artículo 21. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones especiales y derecho de admisi"
     ]
   ],
   "tarde": [
@@ -15243,6 +15255,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title4",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "tabaquica": [
@@ -16581,6 +16599,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Interés metropolitano."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de fondos públicos."
     ]
   ],
   "tardar": [
@@ -31509,6 +31533,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -34283,6 +34319,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Acción pública."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Concursos desarrollados en medios de c"
     ]
   ],
   "tarifarios": [
@@ -37307,6 +37355,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. La Asamblea de Usuarios."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
     ]
   ],
   "tasarse": [
@@ -43311,6 +43365,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "tabaqueros": [

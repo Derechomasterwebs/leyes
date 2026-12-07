@@ -9407,6 +9407,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-59",
       "Artículo 59. Gestión de los residuos en instalaciones g"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-7",
+      "Artículo 7. Acceso a los establecimientos."
     ]
   ],
   "logicamente": [
@@ -12493,6 +12499,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-46",
       "Artículo 46. Participación de los nuevos desarrollos ur"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-26",
+      "Artículo 26. Configuración de la red sociosanitaria."
     ]
   ],
   "lonjas": [
@@ -13287,6 +13299,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "localizados": [
@@ -16247,6 +16265,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Loterías."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y normativa aplicable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-5",
+      "Artículo 5. Juegos y apuestas catalogados."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "logopedas": [
@@ -16573,6 +16627,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-13707",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2000-13707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "log": [
@@ -19265,6 +19331,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios orientadores de la política de c"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "locomocion": [
@@ -26377,6 +26449,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-16",
       "Artículo 16. Loterías."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
     ]
   ],
   "locuciones": [
@@ -27165,6 +27261,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-13707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "logopedia": [
@@ -27353,6 +27455,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-13707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "lorenzo": [

@@ -165,6 +165,12 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "oepm": [

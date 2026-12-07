@@ -2065,6 +2065,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-88",
       "Artículo 88. Lugares de inspección y acceso a los mismo"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "flote": [
@@ -12219,6 +12225,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-12",
       "Artículo 12. De la formación para la ocupación."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de compensación educativa."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de compensación para el alumna"
     ]
   ],
   "fluye": [
@@ -15455,6 +15473,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-18-septies",
       "Artículo 18 septies. Especificaciones técnicas de los v"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title4",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "flojamente": [
@@ -17235,6 +17259,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "floristerias": [
@@ -17737,6 +17767,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14. Planes de saneamiento y mejora de la calid"
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-8",
+      "Artículo 8. El Director o la Directora general."
     ]
   ],
   "fletadoras": [
@@ -17909,6 +17945,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ]
+  ],
+  "floristicos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ]
 };

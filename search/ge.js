@@ -11533,6 +11533,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-118",
+      "Artículo 118. Otras sanciones."
     ]
   ],
   "geograficos": [
@@ -19279,6 +19297,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos ambientales y gestión integrada d"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-90",
+      "Artículo 90. Gestión del fondo."
     ]
   ],
   "gestionan": [
@@ -25893,6 +25917,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-37",
       "Artículo 37. Obligaciones genéricas."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades genéricas y específicas que corr"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "gestionado": [
@@ -30733,6 +30775,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-140",
       "Artículo 140. Infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "generalizado": [
@@ -33289,6 +33337,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-49",
       "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía y custodia de los artículos."
     ]
   ],
   "geotermicos": [
@@ -44147,6 +44207,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Tasa por la expedición de productos de car"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio geotécnico."
     ]
   ],
   "geometrica": [
@@ -44407,6 +44473,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-15",
       "Artículo 15. El comienzo de las obras. El acta de repla"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-7",
+      "Artículo 7. Replanteo de proyecto y visado."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-10",
+      "Artículo 10. Replanteo de la obra."
     ]
   ],
   "generalizar": [
@@ -49929,6 +50007,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Vinos de Calidad Producidos en una Región "
+    ],
+    [
+      "BOE-A-2000-444",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "genital": [
@@ -53711,6 +53795,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "generaria": [
@@ -54231,6 +54327,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "genericamente": [
@@ -54533,6 +54635,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Clases de Asambleas Generales y régimen de"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "geoportal": [
@@ -55675,6 +55783,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-36",
       "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "geoespacial": [
@@ -57317,6 +57431,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-70",
       "Artículo 70. Recursos geológicos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "geologico": [
@@ -59363,6 +59483,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "generaron": [
@@ -62265,6 +62391,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-53",
       "Artículo 53. Contenido de la licencia."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de la acción instituci"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "generalizacion": [
@@ -62897,6 +63035,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de las comarcas."
     ]
   ],
   "generalizaran": [
@@ -66519,6 +66663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-12",
       "Artículo 12. Zona de dominio público adyacente."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio geotécnico."
     ]
   ],
   "generalidades": [
@@ -68195,6 +68345,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "geoparques": [
@@ -68263,6 +68419,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Empresas de ecoturismo."
     ]
   ],
   "georeferenciar": [
@@ -68825,6 +68987,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-38",
       "Artículo 38. Obligaciones de los agentes de la edificac"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title5",
+      "art-26",
+      "Artículo 26. Infracciones muy graves."
     ]
   ],
   "geomecanicas": [
@@ -71055,6 +71223,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "genica": [
@@ -73433,6 +73607,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Denominaciones geoturísticas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-47",
+      "Artículo 47. Denominaciones geoturísticas."
     ]
   ],
   "geriatria": [
@@ -73465,6 +73651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Complemento de productividad extraordinario"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
     ]
   ],
   "germosplasmico": [
@@ -74053,6 +74245,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-40",
       "Artículo 40. Denominaciones geoturísticas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-47",
+      "Artículo 47. Denominaciones geoturísticas."
     ]
   ],
   "gerontologia": [
@@ -74061,6 +74259,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-31",
       "Artículo 31. Profesionales técnicos en los centros."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-32",
+      "Artículo 32. Sensibilización con las personas mayores."
     ]
   ],
   "genesica": [

@@ -12057,6 +12057,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-249",
       "Artículo 249. Responsables."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "volviendo": [
@@ -18161,6 +18167,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-45",
+      "Artículo 45. Ingresos en centros residenciales."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-50",
+      "Artículo 50. Graduación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "volado": [
@@ -25417,6 +25441,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-14",
+      "Artículo 14. De las sustancias volátiles."
     ]
   ],
   "voltio": [
@@ -28723,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "voltreg": [
@@ -29031,6 +29073,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación del juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "vo2019": [

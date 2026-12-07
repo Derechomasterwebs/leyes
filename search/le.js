@@ -14835,6 +14835,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-35",
       "Artículo 35. Actas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
     ]
   ],
   "lenguaje": [
@@ -21341,6 +21347,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades."
     ]
   ],
   "legitimacion": [
@@ -32463,6 +32475,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "legitimos": [
@@ -40331,6 +40355,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "lectora": [
@@ -48239,6 +48269,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Actividad deportiva escolar."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-43",
+      "Artículo 43. El deporte escolar."
     ]
   ],
   "lesionan": [
@@ -50371,6 +50413,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-38",
+      "Artículo 38. Secreto profesional."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-56",
+      "Artículo 56. Libro de Inspección."
     ]
   ],
   "legatarios": [
@@ -58007,6 +58061,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Contenido de las bases."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "lenosas": [
@@ -58515,6 +58575,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "lenguajes": [
@@ -62233,6 +62305,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Publicidad de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-18",
+      "Artículo 18. Salones de juego."
     ]
   ],
   "lea": [
@@ -63825,6 +63903,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de publicidad dinámica."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "legionella": [
@@ -66465,6 +66549,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-20",
       "Artículo 20. Tramitación de las ayudas."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "lecheras": [
@@ -68247,6 +68337,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "leishmaniosis": [

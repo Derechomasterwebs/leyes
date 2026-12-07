@@ -12373,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-27",
       "Artículo 27. Escrutinio general y proclamación del resu"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencia para sancionar."
     ]
   ],
   "gobernadores": [
@@ -13601,6 +13607,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "gonzalo": [
@@ -15393,6 +15411,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "gorodias": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

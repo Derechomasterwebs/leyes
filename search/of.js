@@ -13863,6 +13863,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "ofrecerse": [
@@ -25503,6 +25509,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-49",
       "Artículo 49. Enajenación de bienes y derechos a título "
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-18",
+      "Artículo 18. Información a los interesados."
     ]
   ],
   "ofendida": [
@@ -29385,6 +29397,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Establecimientos hoteleros."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "ofrecerla": [
@@ -30665,6 +30683,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "off": [
@@ -30903,6 +30927,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-24",
       "Artículo 24. Tecnología e innovación."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-6",
+      "Artículo 6. Empresas y establecimientos turísticos."
     ]
   ],
   "ofrecieran": [
@@ -30941,6 +30971,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-61",
       "Artículo 61. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "ofreceria": [
@@ -32269,6 +32305,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-47",
       "Artículo 47. Criterios básicos."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ofensor": [

@@ -7513,6 +7513,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-45",
       "Artículo 45. Cese."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-48",
+      "Artículo 48. Revocación."
     ]
   ],
   "irse": [
@@ -8791,6 +8803,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidades."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-35",
+      "Artículo 35. De la función inspectora."
     ]
   ],
   "irrecurribles": [
@@ -13031,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "irlanda": [
@@ -14295,6 +14319,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ]
+  ],
+  "irregula": [
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-41",
+      "Artículo 41. Intervención y sustitución."
     ]
   ]
 };

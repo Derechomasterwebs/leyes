@@ -30197,6 +30197,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-108",
       "Artículo 108. Ámbito."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19",
+      "Artículo 19. Empresas de turismo activo."
     ]
   ],
   "suma": [
@@ -32609,6 +32615,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Desarrollo del proceso."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-9",
+      "Artículo 9. La Junta de Conciliación Extrajudicial y Ar"
     ]
   ],
   "suspension": [
@@ -60307,6 +60319,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-17",
+      "Artículo 17. Viviendas tuteladas."
     ]
   ],
   "sustituya": [
@@ -72655,6 +72673,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-19",
       "Artículo 19. Acceso."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
     ]
   ],
   "superarse": [
@@ -75795,6 +75819,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-13",
       "Artículo 13. Montes privados."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "suscriben": [
@@ -91425,6 +91455,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de los conciertos."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "subsidiario": [
@@ -117615,6 +117651,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ],
   "suplido": [
@@ -130839,6 +130887,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-18",
       "Artículo 18. Las secretarías autonómicas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de artesanía."
     ]
   ],
   "susciten": [
@@ -149113,6 +149167,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al libre y pleno desarrollo de la "
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de los municipios."
     ]
   ],
   "supramunicipales": [
@@ -150739,6 +150799,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-25",
       "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-9",
+      "Artículo 9. La Junta de Conciliación Extrajudicial y Ar"
     ]
   ],
   "supervisa": [
@@ -152335,6 +152401,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. El capítulo."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-93",
+      "Artículo 93. Información."
     ]
   ],
   "subrogatoria": [
@@ -158131,6 +158203,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "suplementarios": [
@@ -163067,6 +163145,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Los centros de atención a las drogodepende"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-5",
+      "Artículo 5. Proyecto."
     ]
   ],
   "supraempresarial": [
@@ -168041,6 +168125,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-38",
       "Artículo 38. Base imponible."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "suministrarse": [
@@ -170679,6 +170769,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-61-ter",
       "Artículo 61 ter. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
     ]
   ],
   "superavit": [
@@ -178111,6 +178207,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
     ]
   ],
   "supera": [
@@ -183565,6 +183667,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-112",
       "Artículo 112. Calificación de la cooperativa de trabajo"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-27",
+      "Artículo 27. Tipos de financiación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-56",
+      "Artículo 56. Competencias."
     ]
   ],
   "subvencionado": [
@@ -190095,6 +190209,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Ejercicio de la función consultiva."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-37",
+      "Artículo 37. Órganos de colaboración."
     ]
   ],
   "subseccion": [
@@ -196037,6 +196163,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "subsistan": [
@@ -203029,6 +203161,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sustituiran": [
@@ -208907,6 +209045,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "subsiguiente": [
@@ -221859,6 +222003,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-59",
       "Artículo 59. Restauración de vegetación en cauces."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title4",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "subvencionada": [
@@ -229809,6 +229959,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Generalidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-10",
+      "Artículo 10. Replanteo de la obra."
     ]
   ],
   "sustituirle": [
@@ -231537,6 +231699,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-27",
       "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
     ]
   ],
   "sustitutas": [
@@ -236115,6 +236289,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16-bis",
+      "Artículo 16 bis. Inmovilización del vehículo."
     ]
   ],
   "sustitutoria": [
@@ -236969,6 +237149,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-17",
       "Artículo 17. Farmacéutico sustituto."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-83",
+      "Artículo 83. Multas."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-18",
+      "Artículo 18. Centros residenciales."
     ]
   ],
   "suprainsular": [
@@ -237121,6 +237313,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Naturaleza y clases."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sujetar": [
@@ -243707,6 +243911,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-67",
       "Artículo 67. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
     ]
   ],
   "sumariales": [
@@ -244023,6 +244233,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-18",
+      "Artículo 18. Competencias."
     ]
   ],
   "supervisores": [
@@ -252199,6 +252415,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-20",
+      "Artículo 20. Sanciones."
     ]
   ],
   "sujetan": [
@@ -256719,6 +256947,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Suelo afectado."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "sumara": [
@@ -261743,6 +261977,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-29",
       "Artículo 29. El sistema estadístico de las Illes Balear"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-12",
+      "Artículo 12. Museos y colecciones integrantes del siste"
     ]
   ],
   "sustentador": [
@@ -274175,6 +274415,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-17",
       "Artículo 17. Normas especiales en las zonas de dominio "
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19",
+      "Artículo 19. Empresas de turismo activo."
     ]
   ],
   "sustentacion": [
@@ -274751,6 +274997,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-137",
       "Artículo 137. Registro de Atención y Protección a la In"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-21",
+      "Artículo 21. Estructura."
     ]
   ],
   "sublicencias": [
@@ -275017,6 +275269,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-18",
       "Artículo 18. Constancia de la reducción de precios."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "suscitando": [
@@ -275135,6 +275393,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Publicidad del juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "suelos": [
@@ -277819,6 +278083,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-47",
       "Artículo 47. Excepciones a los plazos."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "surcos": [
@@ -279671,6 +279941,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "substituidos": [
@@ -279801,6 +280077,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-102",
       "Artículo 102. Del Registro Autonómico de Infractores de"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de fondos públicos."
     ]
   ],
   "suscribe": [
@@ -285935,6 +286217,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Normas especiales aplicables a todas las c"
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "substituirse": [
@@ -291735,6 +292023,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "subdivision": [
@@ -295215,6 +295509,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-23",
       "Artículo 23. Cesión de dominio público."
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "subidas": [
@@ -298171,6 +298471,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "supediten": [
@@ -300815,6 +301121,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-48",
       "Artículo 48. Órganos autonómicos competentes en materia"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-29",
+      "Artículo 29. Del segundo nivel."
     ]
   ],
   "sucedaneo": [
@@ -306537,6 +306849,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Traspaso de funciones entre Administracion"
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "surmontada": [
@@ -307999,6 +308317,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas correctoras."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "susceptibilidad": [
@@ -308499,6 +308823,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. Supuestos de elaboración."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-29",
+      "Artículo 29. Entidades titulares de salas de bingo."
     ]
   ],
   "subapartados": [
@@ -311243,6 +311573,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Consejo Asesor Regional de "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "suroeste": [
@@ -311281,6 +311617,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "suizos": [
@@ -318309,6 +318651,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "subzona": [
@@ -320003,6 +320351,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "super": [
@@ -320409,6 +320763,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-244",
       "Artículo 244. Restauración de la realidad física altera"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
     ]
   ],
   "sustituyentes": [
@@ -325439,6 +325799,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-20",
       "Artículo 20. Montes Preservados."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "suplemente": [
@@ -326441,6 +326807,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-11",
       "Artículo 11. Potestades genéricas que se reservan el Go"
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades genéricas y específicas que corr"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "subrepresentadas": [
@@ -328199,6 +328583,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-63",
       "Artículo 63. Tipificación y clasificación de las infrac"
+    ]
+  ],
+  "surfing": [
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
+    ]
+  ],
+  "superfie": [
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
+    ]
+  ],
+  "subsidiarimente": [
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-15",
+      "Artículo 15. Programas de actuación."
     ]
   ]
 };

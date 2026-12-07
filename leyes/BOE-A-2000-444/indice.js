@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2000-444 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2000-444"] = {
+  "idBoe": "BOE-A-2000-444",
+  "titulo": "Ley 11/1999, de 30 de noviembre, de creación de la empresa pública Hospital Alto Guadalquivir en Andújar (Jaén).",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "19991130",
+  "fechaPublicacion": "20000111",
+  "fechaVigencia": "19991212",
+  "fechaActualizacionBoe": "20251218T183907Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-an/l/1999/11/30/11",
+  "actualizadoLocal": "2026-12-07",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": true,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Constitución.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Personalidad y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Régimen presupuestario.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Adscripción de bienes.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Control de eficacia.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2000-444/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

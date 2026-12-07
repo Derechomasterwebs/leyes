@@ -12225,6 +12225,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-27",
       "Artículo 27. Sucesión de órganos y organismos."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "motivo": [
@@ -22855,6 +22861,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Atención farmacéutica."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
     ]
   ],
   "modulos": [
@@ -45973,6 +45985,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-22",
       "Artículo 22. De los derechos y deberes."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "monumental": [
@@ -53487,6 +53505,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "mobiliarios": [
@@ -68693,6 +68717,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-6",
+      "Artículo 6. La Dirección General de Deporte."
     ]
   ],
   "monitor": [
@@ -78489,6 +78519,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-444",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "molecular": [
@@ -80091,6 +80127,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-61-ter",
       "Artículo 61 ter. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
     ]
   ],
   "mostrasen": [
@@ -84342,6 +84384,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2001-23922",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-1999-11986",
       "title1",
       "art-3",
       "Artículo 3. Funciones de los museos."
@@ -88683,6 +88731,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones al cese."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-13",
+      "Artículo 13. Competencias del Departamento de Presidenc"
     ]
   ],
   "motw": [
@@ -90435,6 +90489,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Sanciones complementarias."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones urbanísticas."
     ]
   ],
   "motorizadas": [
@@ -92183,6 +92243,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "monforte": [
@@ -97869,6 +97941,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "mortuorio": [
@@ -102007,6 +102085,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title4",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "monederos": [
@@ -103243,6 +103327,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "morsas": [
@@ -103391,6 +103481,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "montemayor": [
@@ -103436,6 +103538,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2005-834",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-13439",
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
@@ -103613,6 +103721,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "mocejon": [
@@ -104589,6 +104703,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-9",
       "Artículo 9. Finalidad de las actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "momentanea": [
@@ -106849,6 +106969,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-34",
       "Artículo 34. Normas aplicables y atribución competencia"
+    ]
+  ],
+  "monja": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

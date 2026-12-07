@@ -13349,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-66",
       "Artículo 66. Responsabilidad por las infracciones"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "salido": [
@@ -33087,6 +33093,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-111",
+      "Artículo 111. Responsabilidad."
     ]
   ],
   "satisfaga": [
@@ -45235,6 +45259,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la Ley."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-24",
+      "Artículo 24. Copias y reproducciones."
     ]
   ],
   "satisfacerla": [
@@ -51975,6 +52005,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-53",
       "Artículo 53. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
     ]
   ],
   "sake": [
@@ -53033,6 +53069,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-22",
       "Artículo 22. Empresas titulares de Salones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-18",
+      "Artículo 18. Salones de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-19",
+      "Artículo 19. Salones recreativos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-20",
+      "Artículo 20. Desarrollo reglamentario."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "sabia": [
@@ -61191,6 +61269,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-15",
       "Artículo 15. Infracciones sancionables."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-38",
+      "Artículo 38. Infracciones administrativas."
     ]
   ],
   "salvado": [
@@ -61667,6 +61751,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-53",
       "Artículo 53. Retribuciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos de exclusión de responsabilidad."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-118",
+      "Artículo 118. Otras sanciones."
     ]
   ],
   "saneen": [
@@ -68089,6 +68185,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-47",
       "Artículo 47. Saldos."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-38",
+      "Artículo 38. Venta de saldos."
     ]
   ],
   "sacarse": [
@@ -69621,6 +69723,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-18",
       "Artículo 18. Sanciones."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-11",
+      "Artículo 11. Graduación de las sanciones."
     ]
   ],
   "sanos": [
@@ -74533,6 +74641,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "satisfaciendose": [
@@ -75305,6 +75419,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sahara": [
@@ -86963,6 +87083,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "sacedon": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

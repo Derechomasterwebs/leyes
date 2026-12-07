@@ -29523,6 +29523,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "criminales": [
@@ -31471,6 +31477,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección del Consejo Comarcal."
     ]
   ],
   "creaciones": [
@@ -32529,6 +32541,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-25",
       "Artículo 25. Precedencias."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-22",
+      "Artículo 22. Libros de registro e inventario de fondos."
     ]
   ],
   "creciente": [
@@ -32987,6 +33005,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de enclaves naturales."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "cruzadas": [
@@ -38201,6 +38225,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "criticamente": [
@@ -39183,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Prioridad y fines."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title8",
+      "art-35",
+      "Artículo 35. Actividades culturales y de ocio."
     ]
   ],
   "cruzamientos": [
@@ -43307,6 +43343,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-53",
       "Artículo 53. Personas responsables."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-40",
+      "Artículo 40. Del régimen sancionador."
     ]
   ],
   "cruceros": [
@@ -43629,6 +43671,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-32",
       "Artículo 32. Obligaciones de los servicios de informaci"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "crien": [
@@ -48041,6 +48089,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-63",
       "Artículo 63. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cruzandola": [
@@ -48763,6 +48817,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-21",
       "Artículo 21. Cruce de vías pecuarias por infraestructur"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cri": [
@@ -50775,6 +50835,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Informe de vulneraciones de derechos humano"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "creatividades": [
@@ -50821,6 +50887,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "creaf": [

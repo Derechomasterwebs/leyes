@@ -7129,6 +7129,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de los juegos y material de jueg"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-35",
+      "Artículo 35. De la función inspectora."
     ]
   ],
   "cliente": [
@@ -25545,6 +25557,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-31",
       "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "claros": [
@@ -35499,6 +35517,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-24",
       "Artículo 24. Clases de empresas turísticas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-8",
+      "Artículo 8. Clases de empresas turísticas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas de intermediación turística."
     ]
   ],
   "clasifique": [
@@ -40605,6 +40635,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "cloracion": [
@@ -40727,6 +40763,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "clandestinidad": [

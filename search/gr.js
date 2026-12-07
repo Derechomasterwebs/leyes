@@ -16957,6 +16957,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-59",
       "Artículo 59. Contrato de subasta."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-50",
+      "Artículo 50. Retribuciones e indemnizaciones."
     ]
   ],
   "gratificaciones": [
@@ -21465,6 +21471,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-11",
+      "Artículo 11. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -31731,6 +31743,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "gravados": [
@@ -39891,6 +39909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-13",
       "Artículo 13. Programación accesible."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "granjas": [
@@ -44403,6 +44427,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "grua": [
@@ -45221,6 +45251,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-47",
       "Artículo 47. Establecimientos de cultivos marinos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "graciosa": [
@@ -48595,6 +48631,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-105",
       "Artículo 105. Condiciones de las disposiciones discipli"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-76",
+      "Artículo 76. Previsiones estatutarias."
     ]
   ],
   "gravasen": [
@@ -49411,6 +49453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-59",
       "Artículo 59. Imposición de cargas y gravámenes."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "graban": [

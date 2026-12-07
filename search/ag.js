@@ -3289,6 +3289,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-19",
       "Artículo 19. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "agrupar": [
@@ -11175,6 +11187,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title5",
+      "art-32",
+      "Artículo 32. Agrupaciones."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-7",
+      "Artículo 7. Oposición."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "agroalimentaria": [
@@ -29809,6 +29839,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-35-bis",
       "Artículo 35 bis. Centros de gestión unificada."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "agrupa": [
@@ -32679,6 +32715,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-16",
       "Artículo 16. Fondos y programas."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "agraria": [
@@ -45181,6 +45223,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-114",
       "Artículo 114. Suelo urbano consolidado y no consolidado"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-91",
+      "Artículo 91. Naturaleza."
     ]
   ],
   "agilizara": [
@@ -45371,6 +45419,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-88",
       "Artículo 88. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-76",
+      "Artículo 76. Previsiones estatutarias."
     ]
   ],
   "agravado": [
@@ -45777,6 +45831,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-84",
+      "Artículo 84. Causas de extinción o modificación de la r"
     ]
   ],
   "agotar": [
@@ -49487,6 +49553,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones en materia de infraestructuras "
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "agronomicas": [
@@ -51641,6 +51713,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Recursos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
     ]
   ],
   "agotasen": [
@@ -55355,6 +55433,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-18",
       "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-32",
+      "Artículo 32. Ventas de promoción."
     ]
   ],
   "agotase": [
@@ -57129,6 +57213,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de los centros de cría."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación de otras medidas."
     ]
   ],
   "agresividad": [
@@ -58535,6 +58631,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y obligaciones de los proveedores "
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "aglutine": [
@@ -59085,6 +59187,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
     ]
   ],
   "agotaron": [
@@ -59555,6 +59663,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-39",
       "Artículo 39. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones especiales y derecho de admisi"
     ]
   ],
   "agrios": [
@@ -59749,6 +59863,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "aguardarse": [
@@ -61067,6 +61187,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "agrupables": [
@@ -62439,6 +62565,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "agostadas": [
@@ -62879,6 +63011,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "agrologica": [
@@ -64387,6 +64525,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "agrologia": [
@@ -64753,6 +64897,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "aguado": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

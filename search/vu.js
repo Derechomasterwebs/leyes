@@ -2833,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-45",
       "Artículo 45. Adquisición de inmuebles consecuencia de t"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
     ]
   ],
   "vulnera": [
@@ -7281,6 +7287,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones."
     ]
   ],
   "vuelta": [
@@ -9351,6 +9363,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-14",
       "Artículo 14. Elección del Presidente."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuotas, derramas y aportaciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vulnerada": [
@@ -9467,6 +9491,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "vulneradas": [

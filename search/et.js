@@ -6755,6 +6755,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones del museo."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
     ]
   ],
   "eticos": [
@@ -9997,6 +10003,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title1",
+      "art-3",
+      "Artículo 3. Población destinataria."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-17",
+      "Artículo 17. Escolarización."
     ]
   ],
   "etilico": [
@@ -10919,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-20",
       "Artículo 20. Declaración."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Empresas de ecoturismo."
     ]
   ],
   "etias": [
@@ -12323,6 +12347,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-48",
       "Artículo 48. Concepto."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-39",
+      "Artículo 39. Venta automática."
     ]
   ],
   "etnica": [

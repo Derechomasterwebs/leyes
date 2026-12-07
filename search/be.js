@@ -5777,6 +5777,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-71",
       "Artículo 71. Clasificación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title6",
+      "art-30",
+      "Artículo 30. Actuaciones en materia de vivienda y urban"
     ]
   ],
   "beneficioso": [
@@ -6067,6 +6073,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-73",
       "Artículo 73. Funciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bellas": [
@@ -6741,6 +6753,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "beneficas": [
@@ -8197,6 +8215,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-75",
       "Artículo 75. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se transfieren."
     ]
   ],
   "becas": [
@@ -16015,6 +16039,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title5",
+      "art-33",
+      "Artículo 33. Aportaciones de la Comunidad Autónoma a la"
     ]
   ],
   "beneficos": [
@@ -16161,6 +16191,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-24",
       "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "beca": [
@@ -23017,6 +23053,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-51",
       "Artículo 51. Apoyo económico por otras Administraciones"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title8",
+      "art-42",
+      "Artículo 42. Medidas de fomento de la comarcalización."
     ]
   ],
   "beneficiocoste": [

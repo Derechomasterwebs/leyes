@@ -2687,6 +2687,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-122",
       "Artículo 122. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
     ]
   ],
   "bloqueada": [
@@ -6733,6 +6739,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "blue": [

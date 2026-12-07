@@ -22239,6 +22239,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-14",
       "Artículo 14. Del alcance de la potestad reglamentaria n"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-17",
+      "Artículo 17. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title6",
+      "art-30",
+      "Artículo 30. Actuaciones en materia de vivienda y urban"
     ]
   ],
   "tutelando": [
@@ -23709,6 +23727,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "tutorias": [
@@ -26803,6 +26827,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-9",
       "Artículo 9. Directrices en planes y proyectos educativo"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones de compensación."
     ]
   ],
   "tutoras": [
@@ -29297,6 +29327,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-24",
       "Artículo 24. Guías de Turismo."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title4",
+      "art-24",
+      "Artículo 24. Concepto."
     ]
   ],
   "tundido": [
@@ -32393,6 +32429,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "tuerce": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

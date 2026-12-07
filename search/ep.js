@@ -541,6 +541,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "epoca": [
@@ -5985,6 +5991,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Conservación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-8",
+      "Artículo 8. De la investigación."
     ]
   ],
   "epizootias": [

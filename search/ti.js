@@ -19151,6 +19151,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-15",
       "Artículo 15. Campamentos de turismo o «camping»."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-30",
+      "Artículo 30. Establecimientos de conveniencia."
     ]
   ],
   "tiendan": [
@@ -30803,6 +30809,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-40",
+      "Artículo 40. Del régimen sancionador."
     ]
   ],
   "titularidades": [
@@ -31699,6 +31711,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "tickets": [
@@ -32755,6 +32773,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Salud y seguridad laboral."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "titeres": [
@@ -34371,6 +34395,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "tiem": [
@@ -35119,6 +35149,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipificación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "tirfaa": [
@@ -36219,6 +36255,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-84",
       "Artículo 84. Promoción de la igualdad en el mercado de "
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatutos de los colegios."
     ]
   ],
   "titularizados": [

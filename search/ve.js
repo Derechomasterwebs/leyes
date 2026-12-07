@@ -25425,6 +25425,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "veinticinco": [
@@ -54199,6 +54205,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-99",
       "Artículo 99. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía y custodia de los artículos."
     ]
   ],
   "ventajosa": [
@@ -58463,6 +58475,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Denuncias."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "vencida": [
@@ -65619,6 +65637,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "venzan": [
@@ -67915,6 +67939,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-48",
+      "Artículo 48. De las competencias de los Ayuntamientos e"
     ]
   ],
   "vendidos": [
@@ -72077,6 +72113,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vecinas": [
@@ -89877,6 +89919,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-67",
       "Artículo 67. Requisitos."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de ventas domiciliarias."
     ]
   ],
   "ventanillas": [
@@ -93071,6 +93119,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vegetativo": [
@@ -97093,6 +97147,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes Especiales de Saneamiento y Depurac"
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "vertidas": [
@@ -100901,6 +100961,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-28",
       "Artículo 28. Ineficacia y nulidad de la carta de nupcia"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibición y suspensión de espectáculos pú"
     ]
   ],
   "velamen": [
@@ -105647,6 +105713,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-146",
       "Artículo 146. Regulación específica de los derechos y d"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "velo": [
@@ -106001,6 +106073,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title20",
       "art-570",
       "Artículo 570."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "venciere": [
@@ -108667,6 +108745,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "vegadeo": [
@@ -108787,6 +108871,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vegeta": [
@@ -110091,6 +110181,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-48",
       "Artículo 48. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-35",
+      "Artículo 35. Ventas en liquidación."
     ]
   ],
   "vehicularidad": [
@@ -111097,6 +111193,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros de venopunción."
+    ]
+  ],
+  "vegones": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "venero": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "veguilla": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

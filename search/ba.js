@@ -5063,6 +5063,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-41",
       "Artículo 41. Dirección e inspección de las obras de car"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "bancarios": [
@@ -25293,6 +25299,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencia."
     ]
   ],
   "barras": [
@@ -34789,6 +34807,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-86",
       "Artículo 86. Programas de actuación de las empresas púb"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "bandas": [
@@ -44089,6 +44113,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-53",
       "Artículo 53. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-17",
+      "Artículo 17. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19",
+      "Artículo 19. Empresas de turismo activo."
     ]
   ],
   "baile": [
@@ -44891,6 +44927,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-10",
+      "Artículo 10. De la publicidad exterior."
     ]
   ],
   "bateas": [
@@ -48247,6 +48289,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "basando": [
@@ -49625,6 +49673,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "ballenera": [
@@ -49725,6 +49779,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "baggiolini": [
@@ -50567,6 +50627,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "bahia": [
@@ -52627,6 +52693,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-23",
       "Artículo 23. Diputados y miembros del Gobierno."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-42",
+      "Artículo 42. Selecciones cántabras."
     ]
   ],
   "balancin": [
@@ -56319,6 +56391,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "balagueras": [
@@ -58135,6 +58213,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-30",
       "Artículo 30. El Alcalde."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "batimetricos": [
@@ -59627,6 +59711,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "barruelo": [
@@ -61379,6 +61475,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "bauhaus": [
@@ -62073,6 +62175,38 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bataneros": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "barrero": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "barrerona": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "basaltica": [
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ]
 };

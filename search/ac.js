@@ -28383,6 +28383,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-12",
       "Artículo 12. Régimen económico-financiero."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title1",
+      "art-1",
+      "Artículo 1. Marco jurídico normativo."
     ]
   ],
   "accidente": [
@@ -81495,6 +81501,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-34",
       "Artículo 34. Formas y efectos de la afectación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-4",
+      "Artículo 4. El Gobierno de la Comunidad Autónoma de Can"
     ]
   ],
   "academicos": [
@@ -87251,6 +87263,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-35",
       "Artículo 35. Apoyo a la formación."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-14",
+      "Artículo 14. Conservación, depósito y actualización del"
     ]
   ],
   "acompane": [
@@ -93043,6 +93061,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-44",
       "Artículo 44. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico."
     ]
   ],
   "acumulables": [
@@ -97753,6 +97777,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-45",
       "Artículo 45. Información pública."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-9",
+      "Artículo 9. Licencias y autorizaciones."
     ]
   ],
   "acogedor": [
@@ -107729,6 +107759,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-80",
       "Artículo 80. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Autorización de la fusión de Cajas de "
     ]
   ],
   "acusar": [
@@ -122593,6 +122629,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title12",
       "art-62",
       "Artículo 62. Objeto."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title4",
+      "art-28",
+      "Artículo 28. Financiación."
     ]
   ],
   "acogerse": [
@@ -123857,6 +123899,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-33",
       "Artículo 33. Provisiones técnicas, margen de solvencia,"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "actuarios": [
@@ -124021,6 +124069,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "actuarial": [
@@ -124677,6 +124731,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-13",
+      "Artículo 13. Operaciones permitidas."
     ]
   ],
   "acaecer": [
@@ -125443,6 +125503,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title7",
       "art-80",
       "Artículo 80. Régimen de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-38",
+      "Artículo 38. Criterios para la calificación."
     ]
   ],
   "acompanando": [
@@ -144185,6 +144251,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "acuda": [
@@ -145173,6 +145245,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-25",
       "Artículo 25. Derecho de información."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-71",
+      "Artículo 71. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-75",
+      "Artículo 75. Incoación del procedimiento."
     ]
   ],
   "aconsejan": [
@@ -146069,6 +146153,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-14-2",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-8",
+      "Artículo 8. Cesión a terceros."
     ]
   ],
   "acudira": [
@@ -154485,6 +154575,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-15",
       "Artículo 15. Campamentos de turismo o «camping»."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-6",
+      "Artículo 6. Empresas y establecimientos turísticos."
     ]
   ],
   "actualidad": [
@@ -157985,6 +158081,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-21",
       "Artículo 21. Inscripción, modificación y cancelación."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
     ]
   ],
   "acreditasen": [
@@ -160215,6 +160317,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "acad": [
@@ -165023,6 +165131,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-16",
       "Artículo 16. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "accione": [
@@ -165567,6 +165681,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-47",
       "Artículo 47. Prestación económica única por daños y sec"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-39",
+      "Artículo 39. Mejora de la calidad."
     ]
   ],
   "accediere": [
@@ -167179,6 +167299,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-100",
+      "Artículo 100. Estatutos."
     ]
   ],
   "actualizar": [
@@ -177707,6 +177833,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-8",
       "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-22",
+      "Artículo 22. Libros de registro e inventario de fondos."
     ]
   ],
   "acercar": [
@@ -184899,6 +185031,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-51",
       "Artículo 51. Salud mental y drogodependencias."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "acabados": [
@@ -198977,6 +199115,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title8",
       "art-80",
       "Artículo 80. Fines."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "acepto": [
@@ -206905,6 +207049,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-48",
       "Artículo 48. Concepto."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-39",
+      "Artículo 39. Venta automática."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "acaben": [
@@ -211099,6 +211255,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-69",
       "Artículo 69. Objetivos."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "acordaron": [
@@ -211353,6 +211515,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "acuariofilia": [
@@ -214187,6 +214355,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "achique": [
@@ -223903,6 +224077,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "acotaciones": [
@@ -224907,6 +225087,14 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "acercandose": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

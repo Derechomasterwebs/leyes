@@ -14743,6 +14743,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Vehículos adaptados para transportar usuar"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "anulacion": [
@@ -27083,6 +27089,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-80",
       "Artículo 80. Inscripción, cancelación y publicidad de l"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-71",
+      "Artículo 71. Inscripción."
     ]
   ],
   "anuncio": [
@@ -28263,6 +28275,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-46",
       "Artículo 46. Venta en rebajas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "anulados": [
@@ -37259,6 +37277,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "analogica": [
@@ -61045,6 +61069,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-41",
       "Artículo 41. Cambios de ubicación excepcionales provisi"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "anormales": [
@@ -62263,6 +62293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Actividad comercial."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "anunciarse": [
@@ -63359,6 +63395,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-43",
       "Artículo 43. Publicidad dirigida a los niños y adolesce"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title4",
+      "art-15",
+      "Artículo 15. Derechos de los espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "antecedente": [
@@ -65655,6 +65703,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "anuarios": [
@@ -68499,6 +68553,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Actuaciones en materia de asistencia."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "anticonceptivos": [
@@ -75821,6 +75881,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido de la información."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de las empresas, cargos direc"
     ]
   ],
   "anuncie": [
@@ -90011,6 +90077,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-56",
       "Artículo 56. Enajenación de derechos reales."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de las empresas, cargos direc"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "anunciadores": [
@@ -90467,6 +90545,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-75",
       "Artículo 75. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-40",
+      "Artículo 40. Del régimen sancionador."
     ]
   ],
   "anexas": [
@@ -92941,6 +93025,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-24",
       "Artículo 24. Regulación del canon por vertidos desde ti"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-29",
+      "Artículo 29. Del segundo nivel."
     ]
   ],
   "anestesia": [
@@ -94497,6 +94587,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Uso compartido de las infraestructuras."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "anilla": [
@@ -99645,6 +99741,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-70",
       "Artículo 70. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de las empresas, cargos direc"
     ]
   ],
   "anada": [
@@ -100191,6 +100293,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Inicio del procedimiento de evaluación amb"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-6",
+      "Artículo 6. Estudio previo de viabilidad."
     ]
   ],
   "ana": [
@@ -104615,6 +104723,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Pago anticipado de viviendas de la Adminis"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "antisepticos": [
@@ -105481,6 +105595,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-49",
       "Artículo 49. Obligaciones de los investigadores en el r"
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de los centros de cría."
     ]
   ],
   "anexara": [
@@ -105919,6 +106039,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-6",
+      "Artículo 6. La Dirección General de Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-59",
+      "Artículo 59. La Comisión Cántabra Anti-dopaje."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-60",
+      "Artículo 60. La obligatoriedad de los controles."
     ]
   ],
   "andorranos": [
@@ -106217,6 +106361,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. El Informe del Servicio Público de Empleo."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas de compensación educativa y socia"
     ]
   ],
   "andana": [
@@ -106355,6 +106505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "ancitipos": [
@@ -111297,6 +111453,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2000-444",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
     ]
   ],
   "angel": [
@@ -114993,6 +115155,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "antano": [

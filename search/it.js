@@ -2081,6 +2081,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios generales."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-19",
+      "Artículo 19. Escolarización."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones compensatorias."
     ]
   ],
   "italia": [
@@ -3573,6 +3585,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-128",
       "Artículo 128. Atención específica a la escuela rural."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones compensatorias."
     ]
   ],
   "its": [

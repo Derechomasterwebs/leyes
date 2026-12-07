@@ -16655,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "urbanizables": [

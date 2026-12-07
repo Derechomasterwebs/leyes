@@ -29817,6 +29817,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-19",
+      "Artículo 19. Convocatoria."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-63",
+      "Artículo 63. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "electorales": [
@@ -36361,6 +36373,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. La junta directiva."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "electos": [
@@ -39277,6 +39295,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-39",
       "Artículo 39. Estimación de la base imponible."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "elabora": [
@@ -49417,6 +49441,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-72",
       "Artículo 72. Agravación de la calificación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-29",
+      "Artículo 29. Clubes deportivos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
     ]
   ],
   "electrica": [
@@ -52145,6 +52181,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-56",
       "Artículo 56. Funciones."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title4",
+      "art-26",
+      "Artículo 26. Cuentas anuales."
     ]
   ],
   "elegidas": [
@@ -55275,6 +55317,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "eliminatorias": [
@@ -55741,6 +55789,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones e iniciativas."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "electrico": [
@@ -63669,6 +63723,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de determinados aspectos de l"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
     ]
   ],
   "electromecanicos": [

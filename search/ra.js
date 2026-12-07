@@ -20593,6 +20593,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-76-ter",
       "Artículo 76 ter. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-80",
+      "Artículo 80. Funciones ejecutivas."
     ]
   ],
   "ratificar": [
@@ -21471,6 +21477,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-30",
       "Artículo 30. Acuerdo Marco de condiciones de concertaci"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-56",
+      "Artículo 56. Competencias."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones del Pleno del Consejo Comarcal."
     ]
   ],
   "rastrojeras": [
@@ -21821,6 +21851,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-7",
+      "Artículo 7. Segregación de términos municipales."
     ]
   ],
   "radiodifusion": [
@@ -26921,6 +26957,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-16",
       "Artículo 16. Subvenciones de cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "ratifican": [
@@ -28737,6 +28779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "radiofonica": [
@@ -30507,6 +30555,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-41",
       "Artículo 41. Excepciones a los plazos de acceso."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-8",
+      "Artículo 8. Cesión a terceros."
     ]
   ],
   "ratio": [
@@ -34033,6 +34087,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuaciones."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title3",
+      "art-11",
+      "Artículo 11. Acuerdos de colaboración."
     ]
   ],
   "ramos": [
@@ -36161,6 +36221,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-45",
+      "Artículo 45. Ingresos en centros residenciales."
     ]
   ],
   "radiactivas": [
@@ -42687,6 +42753,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la escritura fundaciona"
     ]
   ],
   "radioelectrico": [
@@ -45797,6 +45869,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Deber de conservación y colaboración de los"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-52",
+      "Artículo 52. El plan director de instalaciones deportiv"
     ]
   ],
   "ratificando": [
@@ -46693,6 +46771,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "radicare": [
@@ -51099,6 +51183,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "rampas": [
@@ -51455,6 +51557,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "radios": [
@@ -52147,6 +52255,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "raras": [
@@ -58853,6 +58967,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-27",
       "Artículo 27. Centros de cría y venta de animales peligr"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "ratificandola": [

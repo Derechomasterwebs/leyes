@@ -21919,6 +21919,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Salones recreativos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-18",
+      "Artículo 18. Salones de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "publicitarias": [
@@ -34819,6 +34837,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-19",
+      "Artículo 19. Depósito forzoso."
     ]
   ],
   "publicarlos": [
@@ -42723,6 +42747,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Clases: Centros de transporte de mercancía "
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-28",
+      "Artículo 28. Del primer nivel."
     ]
   ],
   "puentes": [
@@ -51495,6 +51531,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-113",
       "Artículo 113. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-18",
+      "Artículo 18. Salones de juego."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-82",
+      "Artículo 82. Sanciones aplicables."
     ]
   ],
   "publicitadas": [
@@ -53315,6 +53375,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Reserva de admisión."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "publicandolas": [
@@ -54463,6 +54529,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-79-sexies",
       "Artículo 79 sexies. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto y contenido del Plan Director de Des"
     ]
   ],
   "puntuaciones": [
@@ -55929,6 +56001,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pusieren": [
@@ -56547,6 +56625,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-11",
+      "Artículo 11. Otras obligaciones de las empresas turísti"
     ]
   ],
   "publi": [
@@ -61023,6 +61107,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "puentelasierra": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

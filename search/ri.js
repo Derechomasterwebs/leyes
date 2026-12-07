@@ -6855,6 +6855,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-84",
       "Artículo 84. Acceso de las personas con discapacidad a "
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-11",
+      "Artículo 11. Programa de la obra."
     ]
   ],
   "rigen": [
@@ -12665,6 +12671,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-40",
       "Artículo 40. Información, promoción y publicidad."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-6",
+      "Artículo 6. Museos y colecciones municipales."
     ]
   ],
   "riqueza": [
@@ -14475,6 +14487,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "rio": [
@@ -16735,6 +16759,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "ritmos": [
@@ -18587,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Entidades cooperativas y formas jurídicas a"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-4",
+      "Artículo 4. Museos y colecciones de titularidad de la C"
     ]
   ],
   "rina": [
@@ -23141,6 +23177,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Clasificación de honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "riojano": [
@@ -24559,6 +24607,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Operaciones de constitución de la nueva Soc"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-41",
+      "Artículo 41. Intervención y sustitución."
     ]
   ],
   "rior": [

@@ -17057,6 +17057,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-52",
       "Artículo 52. Concepto y autorización."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de los municipios."
     ]
   ],
   "ochenta": [
@@ -28263,6 +28269,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-21",
       "Artículo 21. Organización de la atención."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-31",
+      "Artículo 31. Promoción de la educación."
     ]
   ],
   "occitano": [
@@ -29613,6 +29625,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de base."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "ocurrencia": [
@@ -30905,6 +30923,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Autorización e implantación de establecimi"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title3",
+      "art-12",
+      "Artículo 12. La seguridad en la actividad deportiva."
     ]
   ],
   "octiesdecies": [
@@ -40391,6 +40415,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de transporte."
     ]
   ],
   "ocana": [
@@ -42343,6 +42373,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de Parejas de Hecho."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "ocasionase": [

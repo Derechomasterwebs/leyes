@@ -21143,6 +21143,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "obtendra": [
@@ -46873,6 +46885,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Quórum."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-20",
+      "Artículo 20. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
     ]
   ],
   "observado": [
@@ -52083,6 +52107,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-57",
       "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
     ]
   ],
   "obtenerla": [
@@ -60811,6 +60841,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-35",
+      "Artículo 35. Ventas en liquidación."
     ]
   ],
   "obrase": [
@@ -63411,6 +63447,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-69",
       "Artículo 69. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "obligandose": [
@@ -65505,6 +65553,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Prohibiciones de la actividad."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "obtuvo": [
@@ -65933,6 +65987,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-10",
+      "Artículo 10. Período transitorio."
     ]
   ],
   "obteniendo": [
@@ -66439,6 +66499,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-18",
+      "Artículo 18. Estatutos."
     ]
   ],
   "obedecieren": [
@@ -74859,6 +74925,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-43",
+      "Artículo 43. De las infracciones graves."
     ]
   ],
   "observadora": [
@@ -81831,6 +81903,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-40",
+      "Artículo 40. Infracciones graves."
     ]
   ],
   "obstruirlas": [

@@ -1393,6 +1393,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
     ]
   ],
   "olores": [
@@ -3307,6 +3313,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "olfativo": [
@@ -4035,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-14",
       "Artículo 14. Aprovechamiento agrícola y fomento."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "olfatometria": [

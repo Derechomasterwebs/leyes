@@ -17087,6 +17087,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-8",
       "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-48",
+      "Artículo 48. Órganos competentes para la imposición de "
     ]
   ],
   "humedales": [
@@ -22973,6 +22979,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "hunda": [
@@ -25679,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "huete": [
@@ -26141,6 +26159,14 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "humoristas": [
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-6",
+      "Artículo 6. Líneas fundamentales de las acciones instit"
     ]
   ]
 };

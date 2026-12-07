@@ -18087,6 +18087,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-20",
       "Artículo 20. Espacios y lugares públicos de información"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
     ]
   ],
   "atribuiran": [
@@ -18731,6 +18743,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Gerencia."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección del Consejo Comarcal."
     ]
   ],
   "atribuira": [
@@ -24337,6 +24361,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-10",
       "Artículo 10. Agencia para la Administración Digital de "
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title3",
+      "art-11",
+      "Artículo 11. La Consejería competente en materia de coo"
     ]
   ],
   "atendidas": [
@@ -25787,6 +25817,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho al honor, a la intimidad y a la pro"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibición y suspensión de espectáculos pú"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Publicidad."
     ]
   ],
   "atmosferico": [
@@ -29649,6 +29691,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificaciones del Texto Refundido de las "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-24",
+      "Artículo 24. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-88",
+      "Artículo 88. Normas generales."
     ]
   ],
   "atenuantes": [
@@ -34889,6 +34943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Declaración."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ateniendo": [
@@ -38887,6 +38947,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-53",
       "Artículo 53. Competencias del régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
     ]
   ],
   "atenuando": [
@@ -42799,6 +42865,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-10",
+      "Artículo 10. Relaciones con las Administraciones Públic"
     ]
   ],
   "atraviesen": [
@@ -43841,6 +43913,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros recreativos turísticos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
     ]
   ],
   "atarjeas": [
@@ -44937,6 +45027,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-46",
       "Artículo 46. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Adaptación de Estatutos y Reglamentos "
     ]
   ],
   "atrasadas": [
@@ -46025,6 +46121,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-46",
+      "Artículo 46. Fiestas de Interés Turístico Regional."
     ]
   ],
   "atraer": [
@@ -46813,6 +46921,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-10",
+      "Artículo 10. De la publicidad exterior."
     ]
   ],
   "atenuacion": [
@@ -47253,6 +47379,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-21",
       "Artículo 21. Atenuación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-84",
+      "Artículo 84. Causas de extinción o modificación de la r"
     ]
   ],
   "atenderlas": [
@@ -48761,6 +48893,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del adiestramiento."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "aterrizaje": [
@@ -50597,6 +50747,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-22",
       "Artículo 22. Provisión de los órganos de dirección de l"
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "atfm": [
@@ -51321,6 +51477,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-23",
       "Artículo 23. Sacrificio de animales recogidos."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-16",
+      "Artículo 16. Centros de día para mayores."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-19",
+      "Artículo 19. Otras alternativas."
     ]
   ],
   "aticos": [
@@ -51803,6 +51971,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-16",
       "Artículo 16. Perros y gatos errantes."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
     ]
   ],
   "atacados": [
@@ -53193,6 +53367,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
     ]
   ],
   "atestados": [
@@ -53689,6 +53869,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "atrapamiento": [
@@ -57151,6 +57337,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-88",
       "Artículo 88. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-76",
+      "Artículo 76. Previsiones estatutarias."
     ]
   ],
   "atribuyendosele": [
@@ -57443,6 +57635,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-33",
       "Artículo 33. Subvenciones destinadas al mantenimiento d"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "atentatorias": [

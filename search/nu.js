@@ -4697,6 +4697,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "numeracion": [
@@ -17983,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "numericas": [
@@ -25425,6 +25437,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-21",
       "Artículo 21. Recursos materiales."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title4",
+      "art-14",
+      "Artículo 14. Recursos materiales."
     ]
   ],
   "numerario": [
@@ -26031,6 +26049,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "numeran": [

@@ -10779,6 +10779,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "brazatortas": [
@@ -11409,6 +11421,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "brezo": [
@@ -11457,6 +11475,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "brasileiro": [
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ]
 };

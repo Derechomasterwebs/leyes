@@ -8647,6 +8647,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Delimitación de zonas de vuelo."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "canon": [
@@ -37865,6 +37871,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Adquisición, custodia, conservación y dispe"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-35",
+      "Artículo 35. De la función inspectora."
     ]
   ],
   "causen": [
@@ -82111,6 +82123,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
     ]
   ],
   "causadas": [
@@ -92121,6 +92139,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title7",
+      "art-41",
+      "Artículo 41. Sociedades y consorcios de interés comarca"
     ]
   ],
   "carentes": [
@@ -101407,6 +101431,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-34",
       "Artículo 34. Otras formas de publicidad."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-41",
+      "Artículo 41. Medidas."
     ]
   ],
   "camara": [
@@ -104053,6 +104089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Ceses y vacantes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "casinos": [
@@ -131259,6 +131301,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-74",
       "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-60",
+      "Artículo 60. Adscripción de recursos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-88",
+      "Artículo 88. Normas generales."
     ]
   ],
   "canalizado": [
@@ -139395,6 +139461,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-5",
+      "Artículo 5. Proyecto."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-13",
+      "Artículo 13. Libro del Edificio."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-17",
+      "Artículo 17. Publicidad de las ofertas."
     ]
   ],
   "caracterizarlos": [
@@ -145605,6 +145689,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
     ]
   ],
   "cancelen": [
@@ -145889,6 +145979,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-2",
       "Artículo 2. Nombramiento."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "campione": [
@@ -154261,6 +154357,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Campamentos de turismo o «camping»."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se transfieren."
     ]
   ],
   "camping": [
@@ -154455,6 +154557,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Campamentos de turismo o «camping»."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "casa": [
@@ -162239,6 +162347,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-17",
+      "Artículo 17. Salas de bingo."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "calcularse": [
@@ -164827,6 +164953,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "cadiz": [
@@ -170087,6 +170219,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title4",
+      "art-22",
+      "Artículo 22. Recursos y actos presuntos."
     ]
   ],
   "caduque": [
@@ -170197,6 +170335,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-122",
       "Artículo 122. El procedimiento extraordinario."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-41",
+      "Artículo 41. De la prescripción de las infracciones y s"
     ]
   ],
   "casuistica": [
@@ -171137,6 +171281,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-23",
       "Artículo 23. Conservación y custodia de la información."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-10",
+      "Artículo 10. Período transitorio."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title7",
+      "art-41",
+      "Artículo 41. Sociedades y consorcios de interés comarca"
     ]
   ],
   "casados": [
@@ -173233,6 +173389,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-13",
       "Artículo 13. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "castigado": [
@@ -178225,6 +178387,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-91-quater",
       "Artículo 91 quáter. Garantías de la ejecución del plane"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Actividades Artesanas."
     ]
   ],
   "cabecera": [
@@ -181269,6 +181437,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title2",
+      "art-14",
+      "Artículo 14. Delimitación."
     ]
   ],
   "catastrales": [
@@ -182669,6 +182849,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "canalicen": [
@@ -191571,6 +191757,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-70",
       "Artículo 70. Planes rectores de uso y gestión."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "capacitismo": [
@@ -192713,6 +192905,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "cantado": [
@@ -194305,6 +194503,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-26",
       "Artículo 26. Definición."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "caducado": [
@@ -206881,6 +207091,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-65",
       "Artículo 65. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-10",
+      "Artículo 10. Normas sobre las adjudicaciones."
     ]
   ],
   "cartilla": [
@@ -211817,6 +212039,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "categoricamente": [
@@ -213233,6 +213461,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-51",
       "Artículo 51. Contenido."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
     ]
   ],
   "calentadas": [
@@ -216247,6 +216481,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "catenaria": [
@@ -217875,6 +218115,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "capacitar": [
@@ -224011,6 +224257,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-9",
       "Artículo 9. Estímulo de la investigación y la formación"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-32",
+      "Artículo 32. Sensibilización con las personas mayores."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "cableados": [
@@ -226001,6 +226259,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "calientes": [
@@ -229353,6 +229617,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-44",
       "Artículo 44. Competencias administrativas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title3",
+      "art-15",
+      "Artículo 15. El patrocinio deportivo."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
     ]
   ],
   "castigo": [
@@ -231963,6 +232239,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Establecimientos de Juegos Colectivos de Di"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-28",
+      "Artículo 28. Entidades o empresas titulares de casinos."
     ]
   ],
   "cabia": [
@@ -234057,6 +234351,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "castor": [
@@ -236737,6 +237043,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-38",
       "Artículo 38. De la promoción de un entorno urbano adecu"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "canalizarse": [
@@ -236899,6 +237211,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-13",
+      "Artículo 13. Competencias del Departamento de Presidenc"
     ]
   ],
   "calados": [
@@ -240961,6 +241279,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-11-2",
       "Artículo 11. El Consejo de la Oficina de Calidad Alimen"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-43",
+      "Artículo 43. El deporte escolar."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title6",
+      "art-47",
+      "Artículo 47. Escuela Cántabra del Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-73",
+      "Artículo 73. Ámbito de aplicación."
     ]
   ],
   "cantabras": [
@@ -241119,6 +241461,180 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-100",
       "Artículo 100. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-4",
+      "Artículo 4. El Gobierno de la Comunidad Autónoma de Can"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-6",
+      "Artículo 6. La Dirección General de Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-9",
+      "Artículo 9. La Junta de Conciliación Extrajudicial y Ar"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title3",
+      "art-10",
+      "Artículo 10. Protección del deportista."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-20",
+      "Artículo 20. Concepto, naturaleza y atribuciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-21",
+      "Artículo 21. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-23",
+      "Artículo 23. Órganos de gobierno y representación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-24",
+      "Artículo 24. Elecciones federativas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-25",
+      "Artículo 25. Integración en las federaciones españolas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen económico-contable y documental."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-28",
+      "Artículo 28. Extinción."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-33",
+      "Artículo 33. Clubes de entidades no deportivas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-41",
+      "Artículo 41. Expedición de las licencias deportivas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-42",
+      "Artículo 42. Selecciones cántabras."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-43",
+      "Artículo 43. El deporte escolar."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-58",
+      "Artículo 58. Control de las sustancias y métodos prohib"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-59",
+      "Artículo 59. La Comisión Cántabra Anti-dopaje."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-60",
+      "Artículo 60. La obligatoriedad de los controles."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-61",
+      "Artículo 61. La prevención de la violencia en el deport"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-73",
+      "Artículo 73. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-79",
+      "Artículo 79. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-80",
+      "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-82",
+      "Artículo 82. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-90",
+      "Artículo 90. Competencias."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-91",
+      "Artículo 91. Régimen de funcionamiento."
     ]
   ],
   "cantabro": [
@@ -245061,6 +245577,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-24",
       "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-16",
+      "Artículo 16. Acciones de compensación del alumnado del "
     ]
   ],
   "casilla": [
@@ -246949,6 +247471,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "cargando": [
@@ -250273,6 +250801,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
     ]
   ],
   "caberle": [
@@ -252553,6 +253087,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-5",
+      "Artículo 5. Juegos y apuestas catalogados."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "causo": [
@@ -253761,6 +254307,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-9",
+      "Artículo 9. Apoyo familiar."
     ]
   ],
   "calibrados": [
@@ -258705,6 +259257,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cadmio": [
@@ -259685,6 +260243,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-18",
       "Artículo 18. Planes Generales Municipales."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "cabana": [
@@ -265971,6 +266535,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "castell": [
@@ -267305,6 +267875,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación de otras medidas."
     ]
   ],
   "caquexia": [
@@ -272393,6 +272969,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "campeon": [
@@ -272859,6 +273441,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-57",
       "Artículo 57. Servicio de intervención familiar."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-6",
+      "Artículo 6. Líneas fundamentales de las acciones instit"
     ]
   ],
   "cabuyeria": [
@@ -273007,6 +273595,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-12",
       "Artículo 12. Locales de Apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
     ]
   ],
   "caiss": [
@@ -274685,6 +275279,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cazalegas": [
@@ -276627,6 +277227,78 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12-2",
       "Artículo 12. Funciones de la Dirección."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-4",
+      "Artículo 4. El Gobierno de la Comunidad Autónoma de Can"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-6",
+      "Artículo 6. La Dirección General de Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-8",
+      "Artículo 8. La Comisión Cántabra del Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-21",
+      "Artículo 21. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-28",
+      "Artículo 28. Extinción."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-39",
+      "Artículo 39. Competiciones deportivas oficiales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-40",
+      "Artículo 40. Licencia deportiva personal."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title6",
+      "art-47",
+      "Artículo 47. Escuela Cántabra del Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-53",
+      "Artículo 53. Propuesta y aprobación del plan director d"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-59",
+      "Artículo 59. La Comisión Cántabra Anti-dopaje."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-60",
+      "Artículo 60. La obligatoriedad de los controles."
     ]
   ],
   "causaban": [
@@ -280421,6 +281093,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "capitaneen": [
@@ -281921,6 +282599,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "cantamuda": [
@@ -283093,6 +283777,46 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ]
+  ],
+  "calabozo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "carranque": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "carcavas": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "carretero": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "capituloi": [
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

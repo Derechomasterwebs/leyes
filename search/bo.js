@@ -16089,6 +16089,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "bombas": [
@@ -17229,6 +17235,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "bocamangas": [
@@ -18555,6 +18567,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-29-bis",
       "Artículo 29 bis. Establecimientos y actividades de inte"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "bolsos": [
@@ -20887,6 +20905,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-20",
       "Artículo 20. Loterías y juego de boletos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
     ]
   ],
   "boletos": [
@@ -21369,6 +21393,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-5",
+      "Artículo 5. Juegos y apuestas catalogados."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "bocadillos": [
@@ -22133,6 +22181,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "bombeadas": [
@@ -23867,6 +23927,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-93",
       "Artículo 93. Insignias."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "bobinas": [
@@ -24291,6 +24357,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "bolera": [
@@ -24447,6 +24525,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "bona": [
@@ -25275,6 +25359,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "borgona": [
@@ -25543,6 +25633,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "borriol": [
@@ -26283,6 +26385,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "boc": [
@@ -26637,6 +26745,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "bocaminas": [
@@ -26997,6 +27111,44 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "bonoloto": [
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
+    ]
+  ],
+  "bordear": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "bordea": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "boyales": [
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies incluidas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ]
 };

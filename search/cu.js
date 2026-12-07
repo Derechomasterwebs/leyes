@@ -83919,6 +83919,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-24",
       "Artículo 24. Requisitos para la elección de los Conseje"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-8",
+      "Artículo 8. Fomento y participación de la Comunidad de "
     ]
   ],
   "cuartas": [
@@ -85201,6 +85207,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-22",
       "Artículo 22. Capacidad para otorgar carta de nupcias o "
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-47",
+      "Artículo 47. Actuación del tutor o curador."
     ]
   ],
   "curatela": [
@@ -89483,6 +89495,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-33",
       "Artículo 33. Supuestos de autorización y condiciones de"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "curva": [
@@ -89743,6 +89761,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cursara": [
@@ -99325,6 +99349,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-12",
+      "Artículo 12. Riesgos asegurables."
     ]
   ],
   "cuarter": [
@@ -104783,6 +104813,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Pérdida de la condición de Consejero y susp"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-49",
+      "Artículo 49. Vacantes."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-26",
+      "Artículo 26. Configuración de la red sociosanitaria."
     ]
   ],
   "cubre": [
@@ -111417,6 +111459,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-28",
       "Artículo 28. Tarifa del canon."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "cup": [
@@ -113155,6 +113203,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-112",
       "Artículo 112. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-82",
+      "Artículo 82. Sanciones aplicables."
     ]
   ],
   "cuatrienal": [
@@ -113907,6 +113961,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-19",
       "Artículo 19. Congreso de las Comunidades Aragonesas del"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-35",
+      "Artículo 35. De la función inspectora."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación de la cooperación para el des"
     ]
   ],
   "cuadriciclos": [
@@ -115061,6 +115127,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-78",
       "Artículo 78. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
     ]
   ],
   "culpas": [
@@ -119617,6 +119689,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-24",
       "Artículo 24. Requisitos."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-26",
+      "Artículo 26. Personal y dirección."
     ]
   ],
   "cursarla": [
@@ -120257,6 +120335,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-51",
       "Artículo 51. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title5",
+      "art-27",
+      "Artículo 27. Creación y contenido del Registro."
     ]
   ],
   "cumplirlo": [
@@ -122843,6 +122927,102 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-75",
       "Artículo 75. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-24",
+      "Artículo 24. Distribución de excedentes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-28",
+      "Artículo 28. Retribución de las cuotas participativas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54-bis",
+      "Artículo 54 bis. Derecho de información de los cuotapar"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-55",
+      "Artículo 55. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-65",
+      "Artículo 65. Asamblea General ordinaria."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-66",
+      "Artículo 66. Asamblea General extraordinaria."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-82",
+      "Artículo 82. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86-bis",
+      "Artículo 86 bis. Comisión de Obra Social."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-88",
+      "Artículo 88. Normas generales."
     ]
   ],
   "cuidadores": [
@@ -123355,6 +123535,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento del consentimiento por sustitu"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-9",
+      "Artículo 9. Apoyo familiar."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-16",
+      "Artículo 16. Centros de día para mayores."
     ]
   ],
   "cundo": [
@@ -127545,6 +127737,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Vinos con denominación de origen calificad"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-38",
+      "Artículo 38. Mejora de la competitividad."
     ]
   ],
   "cuatrocientos": [
@@ -130951,6 +131149,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-47",
+      "Artículo 47. Actuación del tutor o curador."
     ]
   ],
   "cuadradosy": [
@@ -131311,6 +131521,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-36",
       "Artículo 36. Establecimientos dedicados exclusivamente "
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "cultivan": [
@@ -133761,6 +133977,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Explotación agraria prioritaria de carácter"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ],
   "cul": [
@@ -134845,6 +135067,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "culaton": [
@@ -135429,6 +135657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-61-bis",
       "Artículo 61 bis. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
     ]
   ],
   "cumulonimbo": [
@@ -135799,6 +136033,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-37",
       "Artículo 37. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-9",
+      "Artículo 9. Apoyo familiar."
     ]
   ],
   "cuidadosa": [
@@ -136915,6 +137155,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cubicaje": [

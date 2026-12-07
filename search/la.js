@@ -10269,6 +10269,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-32",
       "Artículo 32. Horario en días laborables."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-26",
+      "Artículo 26. Horario en días laborables."
     ]
   ],
   "laborable": [
@@ -19929,6 +19935,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-222",
       "Artículo 222."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "laboreo": [
@@ -25427,6 +25439,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "lasanas": [
@@ -25683,6 +25701,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-24",
+      "Artículo 24. Personas responsables de las infracciones."
     ]
   ],
   "lavadero": [
@@ -27591,6 +27615,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo General."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-6",
+      "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title3",
+      "art-11",
+      "Artículo 11. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title3",
+      "art-12",
+      "Artículo 12. Personal del LABORA."
     ]
   ],
   "lasentidades": [
@@ -27907,6 +27961,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "laminar": [

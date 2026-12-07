@@ -31675,6 +31675,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "especifica": [
@@ -83385,6 +83391,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-34",
+      "Artículo 34. Ventas en rebajas."
     ]
   ],
   "escalamiento": [
@@ -90739,6 +90757,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-22",
       "Artículo 22. De los demás órganos de la Administración "
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación."
     ]
   ],
   "estructuradas": [
@@ -129243,6 +129267,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-48",
       "Artículo 48. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
     ]
   ],
   "especimenes": [
@@ -131665,6 +131695,30 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los Programas de Rehabilitaci"
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title4",
+      "art-21",
+      "Artículo 21. Sujeción al Derecho Administrativo."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "estella": [
@@ -149461,6 +149515,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-113",
+      "Artículo 113. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title7",
+      "art-41",
+      "Artículo 41. Sociedades y consorcios de interés comarca"
     ]
   ],
   "estipulada": [
@@ -155651,6 +155717,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-13",
       "Artículo 13. Creación por escisión de sección de crédit"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
     ]
   ],
   "estuvieren": [
@@ -160005,6 +160077,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "esencialmente": [
@@ -161587,6 +161665,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-21",
       "Artículo 21. Casas Rurales."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Publicidad."
     ]
   ],
   "estacionamientos": [
@@ -163095,6 +163185,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-4",
+      "Artículo 4. Protectorado y principios inspiradores."
     ]
   ],
   "escape": [
@@ -164969,6 +165065,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "estimable": [
@@ -169003,6 +169105,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-44",
       "Artículo 44. La salud pública."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-26",
+      "Artículo 26. Comisión Especial de Cuentas."
     ]
   ],
   "esquejes": [
@@ -179911,6 +180019,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14",
       "Artículo 14. Escalas y categorías."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación."
     ]
   ],
   "estructuralmente": [
@@ -180449,6 +180563,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-27",
       "Artículo 27. Promoción y garantía del derecho a la educ"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de compensación educativa."
     ]
   ],
   "esperas": [
@@ -184207,6 +184327,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-53",
       "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
     ]
   ],
   "estamental": [
@@ -184403,6 +184529,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-42",
       "Artículo 42. Medicamentos estupefacientes y psicótropos"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
     ]
   ],
   "especificarse": [
@@ -191041,6 +191173,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-48",
       "Artículo 48. Protección de los derechos de los artistas"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los Programas de Rehabilitaci"
     ]
   ],
   "especifican": [
@@ -192275,6 +192413,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimiento comercial."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto."
     ]
   ],
   "estacionado": [
@@ -194279,6 +194423,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-117",
       "Artículo 117. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-84",
+      "Artículo 84. Causas de extinción o modificación de la r"
     ]
   ],
   "estimarla": [
@@ -194687,6 +194837,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de fondos públicos."
     ]
   ],
   "estudiado": [
@@ -198159,6 +198315,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-46",
       "Artículo 46. Principios generales de la educación básic"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas de compensación educativa y socia"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de compensación educativa."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas de compensación socioeducati"
     ]
   ],
   "estandarizacion": [
@@ -202847,6 +203021,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-123",
       "Artículo 123. Gratuidad de los servicios complementario"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-19",
+      "Artículo 19. Escolarización."
     ]
   ],
   "estetico": [
@@ -206059,6 +206245,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "estaticos": [
@@ -209323,6 +209515,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-24",
       "Artículo 24. Autorización Previa."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "esporadica": [
@@ -209553,6 +209751,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-26",
+      "Artículo 26. Empresas de juego."
     ]
   ],
   "escayola": [
@@ -209955,6 +210159,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-61",
       "Artículo 61. Ejecución forzosa y estímulos al cumplimie"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "escalona": [
@@ -210351,6 +210561,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-105",
       "Artículo 105. Régimen de la escisión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
     ]
   ],
   "esperarse": [
@@ -211373,6 +211589,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-87",
       "Artículo 87. Derecho de separación del socio."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-9",
+      "Artículo 9. Intervención administrativa de los establec"
     ]
   ],
   "especulativo": [
@@ -214861,6 +215083,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "escenica": [
@@ -217593,6 +217821,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-8",
       "Artículo 8. Competencias, funciones y servicios que se "
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "escrupuloso": [
@@ -217697,6 +217931,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de los colegiados."
     ]
   ],
   "esponjas": [
@@ -221013,6 +221259,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "estiercoles": [
@@ -222551,6 +222803,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-93",
       "Artículo 93. Publicidad y televenta prohibidas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "espirado": [
@@ -222879,6 +223137,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-2",
+      "Artículo 2. Políticas de desarrollo rural."
     ]
   ],
   "estimulados": [
@@ -223267,6 +223531,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "espesantes": [
@@ -228103,6 +228373,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Condiciones de prestación del servicio"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "estorbe": [
@@ -229091,6 +229367,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-12",
       "Artículo 12. Informe para la integración, transformació"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
     ]
   ],
   "escindidas": [
@@ -230661,6 +230943,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Cantabria 2/2014,"
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
     ]
   ],
   "estancada": [
@@ -232125,6 +232413,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones urbanísticas."
     ]
   ],
   "estra": [
@@ -234659,6 +234953,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "estanteria": [
@@ -238779,6 +239079,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-11",
       "Artículo 11. Criterios de escolarización en las diversa"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-8",
+      "Artículo 8. Modalidades de escolarización."
     ]
   ],
   "esteroles": [
@@ -239101,6 +239407,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-19",
       "Artículo 19. Salud."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-43",
+      "Artículo 43. El deporte escolar."
     ]
   ],
   "estigmatizadas": [
@@ -241049,6 +241361,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-122",
       "Artículo 122. Detección y planificación de la respuesta"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones compensatorias."
     ]
   ],
   "estigmatizado": [
@@ -242431,6 +242749,14 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ]
+  ],
+  "esparragal": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

@@ -4785,6 +4785,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-19",
       "Artículo 19. Declaración de utilidad pública e interés "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "isabelle": [
@@ -5463,6 +5469,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "isotermos": [
@@ -5889,6 +5913,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "isabela": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

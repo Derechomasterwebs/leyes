@@ -15593,6 +15593,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-29",
       "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se transfieren."
     ]
   ],
   "ampliaciones": [
@@ -18703,6 +18709,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición, fomento y control."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
     ]
   ],
   "ampliarse": [
@@ -37423,6 +37435,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-49",
       "Artículo 49. Atención especializada."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "amistosos": [
@@ -37751,6 +37769,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de la aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
     ]
   ],
   "ambulantes": [
@@ -37999,6 +38023,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-50",
       "Artículo 50. Concepto."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-14",
+      "Artículo 14. Registro General de Comerciantes Ambulante"
     ]
   ],
   "amparar": [
@@ -39349,6 +39379,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Personal y dirección."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-44",
+      "Artículo 44. Situaciones de maltrato."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-47",
+      "Artículo 47. Actuación del tutor o curador."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-4",
+      "Artículo 4. Museos y colecciones de titularidad de la C"
     ]
   ],
   "amiotrofica": [
@@ -44071,6 +44119,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-69",
       "Artículo 69. Los acogimientos residenciales especiales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "amarras": [
@@ -44593,6 +44647,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "ambientalmente": [
@@ -49827,6 +49887,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-35",
       "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "amics": [

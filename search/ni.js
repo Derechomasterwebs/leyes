@@ -8935,6 +8935,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-56-ter",
       "Artículo 56 ter. Requisitos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "nietos": [
@@ -12489,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-10",
+      "Artículo 10. De la publicidad exterior."
     ]
   ],
   "nieguen": [
@@ -15663,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "nisr": [
@@ -15995,6 +16019,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "nitarias": [

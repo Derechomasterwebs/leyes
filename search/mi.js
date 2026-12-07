@@ -30949,6 +30949,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-56",
       "Artículo 56. Organización del deporte federado."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-21",
+      "Artículo 21. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas de compensación socioeducati"
     ]
   ],
   "mitigacion": [
@@ -35399,6 +35417,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title1",
+      "art-3",
+      "Artículo 3. Población destinataria."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-17",
+      "Artículo 17. Escolarización."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "microfilmes": [
@@ -36249,6 +36285,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
     ]
   ],
   "minorado": [
@@ -47727,6 +47769,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-30",
       "Artículo 30. El Pleno."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "minorando": [
@@ -53837,6 +53885,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-26",
       "Artículo 26. Naturaleza de los bienes y derechos que fo"
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "mida": [
@@ -62443,6 +62497,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-32",
       "Artículo 32. Inscripciones registrales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "miteco": [
@@ -68065,6 +68125,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Representación del sector público autonómic"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "misteri": [

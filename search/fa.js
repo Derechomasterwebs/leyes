@@ -10543,6 +10543,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-41",
       "Artículo 41. Repercusión."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-11",
+      "Artículo 11. Otras obligaciones de las empresas turísti"
     ]
   ],
   "facultativo": [
@@ -23725,6 +23731,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Consultas facultativas de las Corporaciones"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title4",
+      "art-23",
+      "Artículo 23. Intervención en elementos comunes."
     ]
   ],
   "fase": [
@@ -37539,6 +37551,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "falsa": [
@@ -45731,6 +45749,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-9",
       "Artículo 9. Las Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias y composición."
     ]
   ],
   "facilitarles": [
@@ -74127,6 +74151,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-37",
       "Artículo 37. Definición de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "falseando": [
@@ -75757,6 +75787,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición y funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-58",
+      "Artículo 58. Control de las sustancias y métodos prohib"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-59",
+      "Artículo 59. La Comisión Cántabra Anti-dopaje."
     ]
   ],
   "falseen": [
@@ -83299,6 +83347,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-27",
       "Artículo 27. Abastecimientos no medidos por contador."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones."
     ]
   ],
   "facturando": [
@@ -88605,6 +88659,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-16",
       "Artículo 16. Ámbito laboral."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-25",
+      "Artículo 25. De los criterios de actuación en el ámbito"
     ]
   ],
   "favorece": [
@@ -89793,6 +89853,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-15",
+      "Artículo 15. De la información de psicofármacos."
     ]
   ],
   "favorecedora": [
@@ -90287,6 +90353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "factoria": [
@@ -91665,6 +91737,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-20",
       "Artículo 20. Libro de Honor de La Rioja."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "favorecerse": [
@@ -94323,6 +94401,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios que rigen la instalación de los"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "facultando": [
@@ -94573,6 +94657,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "fallecieran": [
@@ -97023,6 +97113,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-16",
       "Artículo 16. Programa de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-41",
+      "Artículo 41. Medidas."
     ]
   ],
   "faciales": [
@@ -99175,6 +99271,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-74",
       "Artículo 74. Solicitud de información."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54-bis",
+      "Artículo 54 bis. Derecho de información de los cuotapar"
     ]
   ],
   "favoreciese": [
@@ -99799,6 +99907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-73",
       "Artículo 73. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
     ]
   ],
   "fallara": [
@@ -100689,6 +100803,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Áreas Naturales de Especial Interés."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "facturable": [
@@ -101621,6 +101741,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "falcar": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

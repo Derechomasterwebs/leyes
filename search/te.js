@@ -30297,6 +30297,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-65",
       "Artículo 65. Guarda a solicitud de los padres o de quie"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley y principios de actuación."
     ]
   ],
   "terrorismo": [
@@ -38879,6 +38885,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "terminales": [
@@ -41573,6 +41585,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6. Asistencia y cooperación con los municipios"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "telematico": [
@@ -43625,6 +43643,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "teorica": [
@@ -45095,6 +45131,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13-ter",
       "Artículo 13 ter. Contenido."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-6",
+      "Artículo 6. Museos y colecciones municipales."
     ]
   ],
   "tercio": [
@@ -47971,6 +48025,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-18",
       "Artículo 18. Los programas anuales de estadística."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución de depósitos."
     ]
   ],
   "tenido": [
@@ -54971,6 +55031,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-63",
+      "Artículo 63. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "temas": [
@@ -61805,6 +61877,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "telefericos": [
@@ -62649,6 +62727,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-45",
       "Artículo 45. Comunicaciones telefónicas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Concursos desarrollados en medios de c"
     ]
   ],
   "terminando": [
@@ -71903,6 +71987,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22. Juventud y Sociedad de la Información."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "telematicamente": [
@@ -85565,6 +85655,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-11",
       "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-8",
+      "Artículo 8. De la investigación."
     ]
   ],
   "termica": [
@@ -93179,6 +93275,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-17",
       "Artículo 17. De la habilitación del pescador."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación."
     ]
   ],
   "termalismo": [
@@ -98387,6 +98489,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-9",
       "Artículo 9. Las Entidades Locales de Navarra."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-14",
+      "Artículo 14. Clasificación."
     ]
   ],
   "terna": [
@@ -102295,6 +102403,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Encomienda de gestión."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-48",
+      "Artículo 48. Órganos competentes para la imposición de "
     ]
   ],
   "tendente": [
@@ -103511,6 +103625,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Los planes directores de movilidad (PDM)."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title5",
+      "art-32",
+      "Artículo 32. Transferencias de la Comunidad Autónoma de"
     ]
   ],
   "temprana": [
@@ -105199,6 +105319,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Grandes Establecimientos Comerciales."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title4",
+      "art-14",
+      "Artículo 14. Programas y estudios de rehabilitación."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros recreativos turísticos."
     ]
   ],
   "tensiones": [
@@ -123001,6 +123133,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-18",
+      "Artículo 18. De los requisitos mínimos de los centros d"
     ]
   ],
   "textuales": [
@@ -124469,6 +124607,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas de compensación socioeducati"
     ]
   ],
   "tecnologos": [
@@ -127425,6 +127569,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-15",
       "Artículo 15. Solicitud de autorización de vertidos no d"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-16",
+      "Artículo 16. Concepto."
     ]
   ],
   "telescopicas": [
@@ -130163,6 +130313,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación de las administraci"
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-30",
+      "Artículo 30. De los centros específicos."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-31",
+      "Artículo 31. Del tercer nivel."
     ]
   ],
   "televisivos": [
@@ -130507,6 +130675,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-27",
       "Artículo 27. De las limitaciones a la publicidad."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "tenadas": [
@@ -131519,6 +131693,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo."
     ]
   ],
   "telepromocion": [
@@ -132273,6 +132453,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-41",
+      "Artículo 41. Medidas."
     ]
   ],
   "tender": [
@@ -132527,6 +132713,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Características de las instalaciones y los "
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
     ]
   ],
   "temporeros": [
@@ -132849,6 +133041,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title5",
+      "art-32",
+      "Artículo 32. Transferencias de la Comunidad Autónoma de"
     ]
   ],
   "terraza": [
@@ -137015,6 +137213,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Los entrenadores profesionales."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-4",
+      "Artículo 4. Control de los centros de cría."
     ]
   ],
   "tentaderos": [
@@ -140597,6 +140801,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-174",
       "Artículo 174. Ámbitos de actuación y fórmulas de colabo"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-20",
+      "Artículo 20. Actuaciones compensatorias."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title3",
+      "art-24",
+      "Artículo 24. De la Administración Local."
     ]
   ],
   "testimonian": [

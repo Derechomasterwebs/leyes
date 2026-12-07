@@ -37453,6 +37453,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-8",
+      "Artículo 8. Modalidades de escolarización."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-21",
+      "Artículo 21. Escolarización."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones de compensación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-31",
+      "Artículo 31. Promoción de la educación."
     ]
   ],
   "audiovisuales": [
@@ -39077,6 +39107,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. La prevención de las drogodependencias en "
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de compensación para el alumna"
     ]
   ],
   "automaticas": [
@@ -39769,6 +39811,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-39",
+      "Artículo 39. Venta automática."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "auxiliar": [
@@ -42603,6 +42657,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-21",
+      "Artículo 21. Estructura."
     ]
   ],
   "automaticamente": [
@@ -51389,6 +51455,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
     ]
   ],
   "auditors": [
@@ -53659,6 +53743,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-32",
       "Artículo 32. Medios instrumentales."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdo de fusión."
     ]
   ],
   "aumentar": [
@@ -64729,6 +64819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-28",
       "Artículo 28. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de fondos públicos."
     ]
   ],
   "autorizarla": [
@@ -70683,6 +70779,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. De los derechos del cargo."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-50",
+      "Artículo 50. Retribuciones e indemnizaciones."
     ]
   ],
   "autoctona": [
@@ -73361,6 +73469,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-21",
       "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-63-bis",
+      "Artículo 63 bis. Nombramiento de los Consejeros General"
     ]
   ],
   "autoliquidaran": [
@@ -75035,6 +75155,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-84",
       "Artículo 84. De la financiación de las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title4",
+      "art-28",
+      "Artículo 28. Financiación."
     ]
   ],
   "auditivas": [
@@ -76319,6 +76445,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-7-2",
       "Artículo 7. Director."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-5",
+      "Artículo 5. La Consejería."
     ]
   ],
   "autocartera": [
@@ -77391,6 +77529,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-85",
       "Artículo 85. Concurso de infracciones."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y funcionamiento."
     ]
   ],
   "aumenta": [
@@ -79379,6 +79523,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdo de fusión."
     ]
   ],
   "autoconsumidos": [
@@ -81459,6 +81609,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-40",
       "Artículo 40. Requisitos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-74",
+      "Artículo 74. Inelegibilidad e incompatibilidad."
     ]
   ],
   "autoproductores": [
@@ -86783,6 +86951,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Elecciones: Principios rectores."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de actuación."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo."
     ]
   ],
   "autoctonos": [
@@ -87301,6 +87481,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
     ]
   ],
   "automocion": [
@@ -91831,6 +92017,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "autopromocion": [
@@ -93233,6 +93425,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "audiciones": [
@@ -95685,6 +95883,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Modalidades de publicidad dinámica."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "aumentativas": [
@@ -97353,6 +97557,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-36",
       "Artículo 36. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de la acción instituci"
     ]
   ],
   "autentificadas": [
@@ -97779,6 +97989,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-41",
       "Artículo 41. Incumplimiento de las condiciones esencial"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Publicidad."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "aurata": [
@@ -102151,6 +102379,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-64",
       "Artículo 64. De la formación en drogodependencias y otr"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación."
     ]
   ],
   "autocuidados": [
@@ -104407,6 +104641,44 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "autoprohibidos": [
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ]
+  ],
+  "autotest": [
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ]
+  ],
+  "aulencia": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "autoregulacion": [
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ]
 };

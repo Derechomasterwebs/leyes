@@ -16023,6 +16023,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-28",
       "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-8",
+      "Artículo 8. Clases de empresas turísticas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Empresas de ecoturismo."
     ]
   ],
   "ecirpfm": [

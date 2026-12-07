@@ -32199,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-89",
+      "Artículo 89. Composición."
     ]
   ],
   "limiten": [
@@ -37055,6 +37061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-61-bis",
       "Artículo 61 bis. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
     ]
   ],
   "liquidar": [
@@ -55573,6 +55585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-78",
       "Artículo 78. Arbitraje."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-9",
+      "Artículo 9. La Junta de Conciliación Extrajudicial y Ar"
     ]
   ],
   "licitadoras": [
@@ -57135,6 +57153,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-41",
       "Artículo 41. Características."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-14",
+      "Artículo 14. De las sustancias volátiles."
     ]
   ],
   "licitante": [
@@ -65585,6 +65609,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-26",
       "Artículo 26. De las funciones del Consejo Asesor del Li"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "licitos": [
@@ -68683,6 +68713,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbito."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "litigar": [
@@ -81719,6 +81755,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-8",
       "Artículo 8. Inscripción de los pactos de convivencia."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "liberalizadoras": [
@@ -81817,6 +81859,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-6",
       "Artículo 6. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2000-13707",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-11471",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-7355",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "liquidatoria": [
@@ -92549,6 +92615,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-49",
       "Artículo 49. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "life": [
@@ -92775,6 +92847,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-16",
       "Artículo 16. Recursos financieros."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-12",
+      "Artículo 12. Informe anual."
     ]
   ],
   "libraran": [
@@ -97817,6 +97895,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-11",
       "Artículo 11. Explotaciones asociativas:"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ],
   "lisimetricas": [

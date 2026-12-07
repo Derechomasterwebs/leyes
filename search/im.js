@@ -38537,6 +38537,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-31",
       "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
     ]
   ],
   "impartirse": [
@@ -44601,6 +44607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-6",
+      "Artículo 6. Líneas fundamentales de las acciones instit"
     ]
   ],
   "implementarse": [
@@ -63159,6 +63171,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-61",
       "Artículo 61. Comisión Electoral."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones."
     ]
   ],
   "imponerse": [
@@ -91699,6 +91717,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-52",
       "Artículo 52. Restauración del medio e indemnización."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-85",
+      "Artículo 85. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "imposibilitada": [
@@ -92755,6 +92785,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-56",
       "Artículo 56. Reintegración en la familia."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "imperiosa": [
@@ -94357,6 +94393,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación o suspensión de la autorizaci"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-9",
+      "Artículo 9. Garantía y custodia de los artículos."
     ]
   ],
   "implicase": [
@@ -111081,6 +111123,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-96",
       "Artículo 96. Liquidación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-18",
+      "Artículo 18. Liquidación."
     ]
   ],
   "imputa": [
@@ -117607,6 +117655,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos, limitaciones y exclusiones de l"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "impulsados": [
@@ -119801,6 +119855,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-113",
+      "Artículo 113. Infracciones muy graves."
     ]
   ],
   "imperantes": [
@@ -123143,6 +123203,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-19",
       "Artículo 19. Autorización e implantación de establecimi"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
     ]
   ],
   "impositora": [
@@ -123181,6 +123247,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-52",
       "Artículo 52. Requisitos para ser compromisario o compro"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos."
     ]
   ],
   "impugna": [
@@ -123911,6 +123983,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-60",
       "Artículo 60. Tipificación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-56",
+      "Artículo 56. Requisitos de idoneidad para la apertura y"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
     ]
   ],
   "imprevistos": [
@@ -131901,6 +131985,102 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-10",
+      "Artículo 10. Período transitorio."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Autorización de la fusión de Cajas de "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15",
+      "Artículo 15. Órganos de gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-49",
+      "Artículo 49. Vacantes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-116",
+      "Artículo 116. Responsabilidad de los miembros de la Com"
     ]
   ],
   "impositor": [
@@ -131933,6 +132113,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23",
       "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-43",
+      "Artículo 43. Requisitos."
     ]
   ],
   "impacten": [
@@ -134213,6 +134399,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-32",
       "Artículo 32. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "impedidas": [

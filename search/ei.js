@@ -1157,6 +1157,120 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se transfieren."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos para el ejercicio de la potestad in"
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-6",
+      "Artículo 6. De los registros."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-7",
+      "Artículo 7. Formas de coordinación e información mutua."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-10",
+      "Artículo 10. Control de la legalidad e impugnación de l"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "einecs": [

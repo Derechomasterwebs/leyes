@@ -14757,6 +14757,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-25",
       "Artículo 25. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "absorcion": [
@@ -23303,6 +23309,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-84",
       "Artículo 84. Corporaciones locales."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas de compensación educativa y socia"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title3",
+      "art-24",
+      "Artículo 24. De la Administración Local."
     ]
   ],
   "abarca": [
@@ -30175,6 +30193,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
     ]
   ],
   "abiertas": [
@@ -36945,6 +36969,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-90",
       "Artículo 90. Escisión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-11",
+      "Artículo 11. Clases de fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
     ]
   ],
   "abonos": [
@@ -41749,6 +41785,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "abstenciones": [
@@ -43685,6 +43727,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-37",
       "Artículo 37. Separación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "abreviado": [
@@ -45213,6 +45261,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
     ]
   ],
   "absolucion": [
@@ -46737,6 +46791,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "abstendra": [
@@ -48121,6 +48181,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-60",
       "Artículo 60. Principios del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-9",
+      "Artículo 9. Tramitación."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-72",
+      "Artículo 72. Cancelación."
     ]
   ],
   "abstenga": [
@@ -51627,6 +51699,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-28",
       "Artículo 28. Tarifa del canon."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales de la acción instituci"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "abreviados": [
@@ -52231,6 +52315,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15",
+      "Artículo 15. Órganos de gobierno de las Cajas de Ahorro"
     ]
   ],
   "abreviaturas": [
@@ -53839,6 +53929,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-24",
       "Artículo 24. Presas y escalas."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "abonasen": [
@@ -54933,6 +55029,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-27",
       "Artículo 27. Abastecimientos no medidos por contador."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "absolviendo": [
@@ -56409,6 +56511,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "abastecidas": [
@@ -56613,6 +56721,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "abertura": [
@@ -61347,6 +61467,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Tipos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "abe": [
@@ -67555,6 +67681,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-25",
+      "Artículo 25. De los criterios de actuación en el ámbito"
     ]
   ],
   "abres": [
@@ -70143,6 +70275,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "abedulares": [
@@ -70239,6 +70377,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "abandonandolo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

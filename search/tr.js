@@ -43203,6 +43203,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-7",
       "Artículo 7. Consejo de Concertación Social y Económica."
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "trazabilidad": [
@@ -58159,6 +58171,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-13",
       "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-5",
+      "Artículo 5. Fundación."
     ]
   ],
   "transmisibles": [
@@ -77651,6 +77669,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-20",
       "Artículo 20. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-117",
+      "Artículo 117. Sanciones."
     ]
   ],
   "transmisiones": [
@@ -81621,6 +81651,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-137",
       "Artículo 137. Infracciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "trabajan": [
@@ -86913,6 +86949,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-39",
       "Artículo 39. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
     ]
   ],
   "transcripcion": [
@@ -92387,6 +92429,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-51",
       "Artículo 51. Propietarios."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "transformarse": [
@@ -94331,6 +94379,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de sociedades en cooperativ"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "trienal": [
@@ -99477,6 +99531,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-74",
       "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "transfiera": [
@@ -118899,6 +118959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-19",
+      "Artículo 19. Escolarización."
     ]
   ],
   "traspasando": [
@@ -121063,6 +121129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-130",
       "Artículo 130. Cooperativas de segundo grado."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-11",
+      "Artículo 11. Clases de fusión."
     ]
   ],
   "transformarlo": [
@@ -121829,6 +121901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-25-ter",
       "Artículo 25 ter. Modificación de datos y condiciones."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución de depósitos."
     ]
   ],
   "trayectorias": [
@@ -129837,6 +129915,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-66",
       "Artículo 66. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
     ]
   ],
   "tributacion": [
@@ -133981,6 +134065,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios Rectores."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-3",
+      "Artículo 3. De los sujetos protegidos."
     ]
   ],
   "traductores": [
@@ -135233,6 +135323,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Adscripción de bienes de dominio público."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
     ]
   ],
   "trofeos": [
@@ -137233,6 +137329,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "trayectos": [
@@ -143397,6 +143499,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title13",
       "art-21",
       "Artículo 21. Bienes, derechos y obligaciones que se tra"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales."
     ]
   ],
   "traspasado": [
@@ -146135,6 +146249,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Autorización de la replantación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-109",
+      "Artículo 109. Informe anual."
     ]
   ],
   "transitos": [
@@ -147367,6 +147487,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16-bis",
+      "Artículo 16 bis. Inmovilización del vehículo."
     ]
   ],
   "tramitador": [
@@ -149835,6 +149961,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Generación de crédito."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de creación."
     ]
   ],
   "tramitarla": [
@@ -156615,6 +156747,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Impuesto sobre Sucesiones y Donaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "tranquilidad": [
@@ -157055,6 +157193,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-45",
       "Artículo 45. Servicio público nocturno de limpieza y re"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-31",
+      "Artículo 31. Medidas provisionales."
     ]
   ],
   "trajera": [
@@ -160633,6 +160777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Áreas Territoriales de Prestación Conjunta"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-12",
+      "Artículo 12. Áreas Territoriales de Prestación Conjunta"
     ]
   ],
   "transcendencia": [
@@ -161109,6 +161259,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-13",
       "Artículo 13. Sanciones."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "transforman": [
@@ -171751,6 +171907,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-92",
       "Artículo 92. Transformación de sociedades en cooperativ"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "tranvias": [
@@ -172523,6 +172685,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-9098",
+      "title1",
+      "art-4",
+      "Artículo 4. Plan de actuación, informe y memoria anual."
     ]
   ],
   "transcurren": [
@@ -179859,6 +180027,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies incluidas."
     ]
   ],
   "transmitirlas": [
@@ -181905,6 +182085,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-17",
       "Artículo 17. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación material."
     ]
   ],
   "trasversal": [
@@ -186041,6 +186227,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-50",
       "Artículo 50. Declaración de caducidad."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia."
     ]
   ],
   "traera": [
@@ -189183,6 +189375,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-57",
       "Artículo 57. Ventas con descuento."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-32",
+      "Artículo 32. Ventas de promoción."
     ]
   ],
   "tra": [
@@ -192427,6 +192625,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias que se transfieren."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "transformara": [
@@ -194883,6 +195099,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-33",
       "Artículo 33. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "transportador": [
@@ -204127,6 +204349,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "troposfera": [
@@ -210439,6 +210667,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-24",
       "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo General."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "trasmitirsela": [
@@ -214005,6 +214245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "transcantabrico": [
@@ -214439,6 +214685,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-14-2",
       "Artículo 14. Recursos económicos."
+    ]
+  ],
+  "traviesa": [
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
     ]
   ]
 };

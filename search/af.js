@@ -21689,6 +21689,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-67",
       "Artículo 67. Características de los centros de protecci"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-26",
+      "Artículo 26. Empresas de juego."
     ]
   ],
   "afloren": [
@@ -22191,6 +22197,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-88",
       "Artículo 88. Atribuciones de la Dirección General compe"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
     ]
   ],
   "afectarlo": [
@@ -22535,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-29",
+      "Artículo 29. Clubes deportivos."
     ]
   ],
   "aforamiento": [
@@ -24713,6 +24731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title5",
+      "art-26",
+      "Artículo 26. Infracciones muy graves."
     ]
   ],
   "afrontar": [
@@ -28015,6 +28039,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-61",
       "Artículo 61. Control de la demanda de tráfico."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-13",
+      "Artículo 13. Competencias del Departamento de Presidenc"
     ]
   ],
   "afecciones": [
@@ -29875,6 +29905,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-39",
       "Artículo 39. Aprovechamientos forestales."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-4",
+      "Artículo 4. Museos y colecciones de titularidad de la C"
     ]
   ],
   "afirma": [
@@ -35169,6 +35205,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Concepto."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-16",
+      "Artículo 16. Centros de día para mayores."
     ]
   ],
   "afd614": [

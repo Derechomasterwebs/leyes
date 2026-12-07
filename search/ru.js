@@ -15385,6 +15385,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "rutina": [
@@ -16759,6 +16765,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-17",
       "Artículo 17. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "rubiales": [
@@ -16791,6 +16803,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "ruana": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

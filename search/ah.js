@@ -2233,6 +2233,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-2",
       "Artículo 2. Retribuciones especiales por sustituciones "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ahuyentar": [
@@ -2347,6 +2353,14 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "ahondando": [
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ]
 };

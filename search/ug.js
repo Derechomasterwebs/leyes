@@ -291,6 +291,48 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-7",
+      "Artículo 7. Segregación de términos municipales."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-9",
+      "Artículo 9. Orden de preferencia en la adjudicación."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-10",
+      "Artículo 10. Normas sobre las adjudicaciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-12",
+      "Artículo 12. Fijación de precios."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-14",
+      "Artículo 14. Publicidad."
     ]
   ],
   "ugms": [

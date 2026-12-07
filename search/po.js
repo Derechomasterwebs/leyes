@@ -16381,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "posterior": [
@@ -27705,6 +27711,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-31",
       "Artículo 31. Sanciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "posibiliten": [
@@ -32655,6 +32667,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "porcinos": [
@@ -52273,6 +52291,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-9",
       "Artículo 9. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "portados": [
@@ -53923,6 +53947,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-70",
       "Artículo 70. Otras formas de financiación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "potenciara": [
@@ -80461,6 +80491,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-38",
       "Artículo 38. Obligación de suelo especifico comercial p"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos y obligaciones de la integración e"
     ]
   ],
   "ponderados": [
@@ -82967,6 +83003,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-10",
       "Artículo 10. Finalidad de la intervención en medio abie"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Empresas de ecoturismo."
     ]
   ],
   "postor": [
@@ -102771,6 +102813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-38",
+      "Artículo 38. Mejora de la competitividad."
     ]
   ],
   "potencien": [
@@ -103361,6 +103409,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-14",
       "Artículo 14. La prevención desde los servicios sociales"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "potencialidades": [
@@ -103873,6 +103927,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title2",
+      "art-5",
+      "Artículo 5. Plan Director de Desarrollo Rural de La Rio"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title2",
+      "art-6",
+      "Artículo 6. Objeto y contenido del Plan Director de Des"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "poseidos": [
@@ -104427,6 +104499,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Modificación del artículo 18 del texto úni"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-21",
+      "Artículo 21. Constitución, reconocimiento e inscripción"
     ]
   ],
   "ponderando": [
@@ -105189,6 +105267,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Composición del consejo rector."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-5",
+      "Artículo 5. Denominación."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "posposicion": [
@@ -106961,6 +107051,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-33",
       "Artículo 33. Publicidad en medios de comunicación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "postes": [
@@ -115125,6 +115221,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
     ]
   ],
   "poliuretano": [
@@ -120735,6 +120837,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-38",
       "Artículo 38. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones."
     ]
   ],
   "poquer": [
@@ -120821,6 +120929,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. Catálogo de juegos de azar autorizados en "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "poblacionales": [
@@ -121699,6 +121813,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "postergara": [
@@ -122613,6 +122733,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-60",
       "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "pollen": [
@@ -127607,6 +127733,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "portantes": [
@@ -127955,6 +128087,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección y colaboración."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos comunitarios."
     ]
   ],
   "postre": [
@@ -130253,6 +130391,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
     ]
   ],
   "posologia": [
@@ -130539,6 +130683,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "positrones": [
@@ -130773,6 +130947,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
     ]
   ],
   "porteadas": [
@@ -134251,6 +134431,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-50",
       "Artículo 50. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "pollos": [
@@ -136033,6 +136219,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-11",
       "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación."
     ]
   ],
   "pontedeume": [
@@ -136147,6 +136339,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ponche": [
@@ -139939,6 +140137,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "porma": [

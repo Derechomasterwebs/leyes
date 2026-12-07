@@ -28993,6 +28993,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title10",
       "art-118",
       "Artículo 118. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2000-444",
+      "title1",
+      "art-5",
+      "Artículo 5. Adscripción de bienes."
     ]
   ],
   "adscriba": [
@@ -50189,6 +50195,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-38",
       "Artículo 38. Inspección."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title2",
+      "art-6",
+      "Artículo 6. Modalidades de gestión."
     ]
   ],
   "admitido": [
@@ -62841,6 +62853,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Inscripción de la mutualidad de previsión s"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-21",
+      "Artículo 21. Constitución, reconocimiento e inscripción"
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y constitución."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-15",
+      "Artículo 15. Los consejos de colegios."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "adoptado": [
@@ -76631,6 +76667,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-20",
+      "Artículo 20. Acuerdo y aprobación."
     ]
   ],
   "adherirse": [
@@ -98485,6 +98527,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Agrupaciones de mutualidades de previsión "
+    ],
+    [
+      "BOE-A-2000-13530",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2000-10566",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-16",
+      "Artículo 16. Procedimiento de creación."
     ]
   ],
   "advirtiendole": [
@@ -102583,6 +102649,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión Asesora sobre la Publicidad Instit"
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines de los colegios."
     ]
   ],
   "administran": [
@@ -107019,6 +107091,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-12",
       "Artículo 12. Prohibición de ventas al por menor."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones y restricciones al comercio."
     ]
   ],
   "admisibles": [
@@ -113857,6 +113935,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-16",
       "Artículo 16. Creación de una tasa específica para la ut"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-19",
+      "Artículo 19. Responsables."
     ]
   ],
   "adjudiquen": [
@@ -121583,6 +121667,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-54",
       "Artículo 54. Responsabilidad."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-44",
+      "Artículo 44. Supuestos de exclusión de responsabilidad."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "adjuntara": [
@@ -123949,6 +124045,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-7",
       "Artículo 7. Documentación a presentar junto con la soli"
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-6",
+      "Artículo 6. Estatuto personal de los miembros del Conse"
     ]
   ],
   "advertiran": [
@@ -125885,6 +125987,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-5",
+      "Artículo 5. Proyecto."
     ]
   ],
   "admitieran": [
@@ -129383,6 +129491,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-15",
       "Artículo 15. Establecimientos comerciales colectivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "adaptadores": [
@@ -131165,6 +131279,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "administracionespublicas": [
@@ -131295,6 +131415,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-14",
       "Artículo 14. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización."
     ]
   ],
   "adecuara": [
@@ -150659,6 +150785,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ],
   "administradas": [
@@ -158475,6 +158607,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbitos judicial y penitenciario."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "adictivo": [
@@ -160489,6 +160627,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a operaciones financieras con"
     ]
   ],
   "adjudicada": [
@@ -163937,6 +164081,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Definición de servicios de bibliotecas."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "adverbios": [
@@ -170969,6 +171125,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-47",
       "Artículo 47. De los perros."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "adriana": [
@@ -171207,6 +171369,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis. Ejercicio indirecto de la actividad fin"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Ejercicio indirecto de la actividad fi"
     ]
   ],
   "adrian": [
@@ -172421,6 +172589,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 3/2001, de "
+    ],
+    [
+      "BOE-A-2000-9792",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 1/1986, de 10 de abr"
     ]
   ],
   "admitirlo": [
@@ -174785,6 +174959,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-25",
       "Artículo 25. Del ocio y la cultura."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title8",
+      "art-37",
+      "Artículo 37. Actividades deportivas."
     ]
   ],
   "adecuandose": [
@@ -176157,6 +176337,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección jurídica."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-45",
+      "Artículo 45. Ingresos en centros residenciales."
     ]
   ],
   "aderezos": [
@@ -177595,6 +177781,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-38",
+      "Artículo 38. Mejora de la competitividad."
     ]
   ],
   "adiestrada": [
@@ -179833,6 +180025,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja de mutualistas."
     ]
   ],
   "adeje": [
@@ -181843,6 +182041,14 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "aditamentos": [
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ]
 };

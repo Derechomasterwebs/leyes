@@ -1569,6 +1569,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-31",
       "Artículo 31. Derechos de las organizaciones o asociacio"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "ilegal": [
@@ -9617,6 +9623,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
     ]
   ],
   "ilustrada": [
@@ -10507,6 +10537,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-15",
       "Artículo 15. Potestad de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "ilmo": [

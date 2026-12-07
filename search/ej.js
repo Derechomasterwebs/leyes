@@ -44823,6 +44823,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-21",
       "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-15",
+      "Artículo 15. Programas de actuación."
     ]
   ],
   "ejemplaridad": [
@@ -49009,6 +49021,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-257",
       "Artículo 257."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-88",
+      "Artículo 88. Normas generales."
     ]
   ],
   "ejercitados": [
@@ -49989,6 +50007,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-48",
       "Artículo 48. Protección de los derechos de los artistas"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-24",
+      "Artículo 24. Personas responsables de las infracciones."
     ]
   ],
   "ejecutorio": [
@@ -53677,6 +53707,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ejercitarlos": [

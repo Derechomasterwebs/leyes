@@ -8197,6 +8197,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Utilización de denominaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-22",
+      "Artículo 22. Reserva de denominación."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -8397,6 +8421,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rodante": [
@@ -10659,6 +10689,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "romanos": [
@@ -13979,6 +14015,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-51",
       "Artículo 51. Rodaje de obras cinematográficas y audiovi"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-9",
+      "Artículo 9. Potenciación de las acciones institucionale"
     ]
   ],
   "roce": [
@@ -15363,6 +15405,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "roda": [
@@ -15513,6 +15561,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-7",
       "Artículo 7. Información de programación y productos no "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "rompedores": [
@@ -15789,6 +15843,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-14",
       "Artículo 14. Área de presentación y distancias de separ"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "romanticismo": [
@@ -15995,6 +16055,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "rosal": [
@@ -16025,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "rosanes": [
@@ -16697,6 +16775,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "rottweiler": [
@@ -16705,6 +16789,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "rotundifolia": [
@@ -16951,6 +17041,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Capitalidad."
+    ]
+  ],
+  "rompientes": [
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
+    ]
+  ],
+  "rodeandola": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "rosendin": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

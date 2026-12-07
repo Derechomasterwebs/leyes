@@ -8851,6 +8851,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-16",
       "Artículo 16. Loterías."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-23",
+      "Artículo 23. Juego de loterías y boletos."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title4",
+      "art-15",
+      "Artículo 15. Derechos de los espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-21",
+      "Artículo 21. Infracciones leves."
     ]
   ],
   "billetes": [
@@ -27081,6 +27099,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. De la integridad de la persona."
+    ],
+    [
+      "BOE-A-2000-11471",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "biopsicosocial": [
@@ -30529,6 +30553,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Red Natural de Aragón."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19-bis",
+      "Artículo 19 bis. Empresas de ecoturismo."
     ]
   ],
   "bilbao": [
@@ -31943,6 +31973,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2000-11471",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2000-11471",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "biocida": [
@@ -33455,6 +33497,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-38",
       "Artículo 38. De la promoción de un entorno urbano adecu"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "biosimilar": [
@@ -35809,6 +35857,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-26",
       "Artículo 26. Planes comarcales de aprovechamiento cineg"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "biotransformacion": [
@@ -38599,6 +38653,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "biologo": [
+    [
+      "BOE-A-2000-11471",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ]
+  ],
+  "bifurcacion": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

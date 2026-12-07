@@ -26843,6 +26843,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Dirección, planificación y programación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title6",
+      "art-46",
+      "Artículo 46. Regulación de las enseñanzas de técnicos d"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-36",
+      "Artículo 36. Del Consejo Regional sobre las Drogodepend"
     ]
   ],
   "matricula": [
@@ -62211,6 +62223,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-14",
       "Artículo 14. Deliberaciones y acuerdos."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title5",
+      "art-31",
+      "Artículo 31. Federaciones de mutualidades."
     ]
   ],
   "mandatarios": [
@@ -75255,6 +75273,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title14",
       "art-31",
       "Artículo 31. Cooperación con Hispanoamérica."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de la política de cooperación "
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-13",
+      "Artículo 13. Distintivo de carácter artesanal."
     ]
   ],
   "madrid": [
@@ -76459,6 +76489,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Desarrollo del proceso."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-9",
+      "Artículo 9. Declaración responsable."
     ]
   ],
   "manifestado": [
@@ -94743,6 +94779,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-42",
       "Artículo 42. Competencias."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de la política de cooperación "
     ]
   ],
   "manifestados": [
@@ -104551,6 +104593,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-74",
       "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-12",
+      "Artículo 12. Objetivo de los Servicios Sociales Comunit"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "maltratadas": [
@@ -106489,6 +106543,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-30",
       "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "marital": [
@@ -108557,6 +108617,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Amojonamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "magistrado": [
@@ -111361,6 +111427,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
     ]
   ],
   "mantenida": [
@@ -111819,6 +111891,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-122",
       "Artículo 122. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-45",
+      "Artículo 45. Ingresos en centros residenciales."
     ]
   ],
   "mancomunen": [
@@ -114267,6 +114345,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "materializa": [
@@ -115825,6 +115909,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "magnetico": [
@@ -117327,6 +117417,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-30",
       "Artículo 30. Uso común, prioritario y específico."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "mantenerlo": [
@@ -125055,6 +125151,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-123",
       "Artículo 123. Devengo."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-21",
+      "Artículo 21. Escolarización."
     ]
   ],
   "matriculen": [
@@ -127265,6 +127367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "mayorista": [
@@ -130091,6 +130199,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "mamparas": [
@@ -132653,6 +132773,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "marquista": [
@@ -141313,6 +141439,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Plan de desarrollo sostenible y programas "
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo General."
     ]
   ],
   "masivos": [
@@ -150017,6 +150155,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "manacor": [
@@ -150591,6 +150741,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-27",
       "Artículo 27. Responsabilidad de los socios."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-14",
+      "Artículo 14. Traspaso de competencias de mancomunidades"
     ]
   ],
   "maltratarlos": [
@@ -152173,6 +152329,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "manantial": [
@@ -153311,6 +153473,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "matea": [
@@ -155317,6 +155485,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-20",
       "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "marchas": [
@@ -157273,6 +157447,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "maratones": [
@@ -159891,6 +160071,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "marchena": [
@@ -164361,6 +164547,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "magenta": [
@@ -168529,6 +168721,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-33",
       "Artículo 33. Utensilios, armas, municiones, calibres y "
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "manchego": [
@@ -169233,6 +169431,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-135",
       "Artículo 135. Convenios."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de la política de cooperación "
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-16",
+      "Artículo 16. Fomento de la cooperación para el desarrol"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "madrilena": [
@@ -169523,6 +169739,48 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestación de servicios comunes a las mutu"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos de la cooperación para el desa"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-16",
+      "Artículo 16. Fomento de la cooperación para el desarrol"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-17",
+      "Artículo 17. Las organizaciones no gubernamentales de d"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-18",
+      "Artículo 18. Participación de la empresa en la cooperac"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-21",
+      "Artículo 21. Promoción de la educación para desarrollo "
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "machacar": [
@@ -170357,6 +170615,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "malabares": [
@@ -171231,6 +171495,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "manifestandolas": [
@@ -171871,6 +172141,62 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "mancigordo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "majunquera": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "malpaga": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "mariagua": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "mari": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "matillas": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "majo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

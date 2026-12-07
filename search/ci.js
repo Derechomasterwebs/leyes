@@ -25097,6 +25097,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-45",
       "Artículo 45. Remisión a la normativa estatal."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades."
     ]
   ],
   "ciclica": [
@@ -31381,6 +31387,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Impositores."
+    ],
+    [
+      "BOE-A-2000-15269",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "circunscripcion": [
@@ -38035,6 +38047,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio geotécnico."
     ]
   ],
   "citacion": [
@@ -43711,6 +43729,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "cientificas": [
@@ -52289,6 +52313,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones del Jurado de Defensa de la Compe"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "ciclista": [
@@ -53931,6 +53961,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-23",
       "Artículo 23. Control de las emisiones urbanas no indust"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "circenses": [
@@ -56857,6 +56893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-67",
       "Artículo 67. Titularidad y gestión."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "citarse": [
@@ -57221,6 +57263,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-261",
       "Artículo 261. Reparos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "circula": [
@@ -57373,6 +57421,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cimentaciones": [
@@ -58903,6 +58957,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-33",
       "Artículo 33. Mutualidades de previsión social sujetas."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-63-bis",
+      "Artículo 63 bis. Nombramiento de los Consejeros General"
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "circulados": [
@@ -61027,6 +61099,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-49",
       "Artículo 49. Leyes de bases y textos refundidos."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-37",
+      "Artículo 37. De las instituciones públicas y privadas."
     ]
   ],
   "cierres": [
@@ -61743,6 +61821,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-21",
       "Artículo 21. Oficinas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-21",
+      "Artículo 21. Estructura."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-26",
+      "Artículo 26. Oficinas."
     ]
   ],
   "ciemat": [
@@ -62085,6 +62175,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-26",
       "Artículo 26. Planes parciales y programas."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "cil": [
@@ -68645,6 +68741,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-56",
       "Artículo 56. Zona de no edificación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "circunvalaciones": [
@@ -70107,6 +70209,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "cisns": [

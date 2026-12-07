@@ -709,6 +709,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-41",
+      "Artículo 41. Medidas."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ceuta": [
@@ -20017,6 +20035,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "certificara": [
@@ -32949,6 +32979,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Asamblea constituyente."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de ventas domiciliarias."
     ]
   ],
   "cesar": [
@@ -34681,6 +34717,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-52",
+      "Artículo 52. Formalidades de los sorteos y de las elecc"
     ]
   ],
   "cerradas": [
@@ -35505,6 +35547,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de las Administraciones públic"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "cerrado": [
@@ -39679,6 +39727,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-129-quinquies",
       "Artículo 129 quinquies. Cooperativas de energía."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-19",
+      "Artículo 19. Responsables."
     ]
   ],
   "cesionarias": [
@@ -46589,6 +46643,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-69",
       "Artículo 69. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
     ]
   ],
   "certificaran": [
@@ -53301,6 +53361,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-8",
+      "Artículo 8. Cesión a terceros."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-18",
+      "Artículo 18. Información a los interesados."
     ]
   ],
   "cedulas": [
@@ -56567,6 +56639,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-64",
       "Artículo 64. Uso de las restantes zonas de protección."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los Programas de Rehabilitaci"
     ]
   ],
   "cerveza": [
@@ -64703,6 +64781,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Transporte."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-3",
+      "Artículo 3. Registros."
     ]
   ],
   "centrara": [
@@ -64921,6 +65005,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8-ter",
       "Artículo 8 ter. Transformación de Cajas de Ahorro en fu"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
     ]
   ],
   "cesaran": [
@@ -69347,6 +69437,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "centralizara": [
@@ -70385,6 +70481,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Servicios Ferroviarios Convencionales de An"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cef": [
@@ -70659,6 +70761,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Dirección del Instituto de la Mujer."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86",
+      "Artículo 86. Comisión Electoral."
     ]
   ],
   "centraran": [
@@ -72385,6 +72493,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-64",
       "Artículo 64. Prohibiciones."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-87",
+      "Artículo 87. Director general o asimilado."
     ]
   ],
   "cercanas": [
@@ -74455,6 +74575,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Señalización de terrenos cerrados a efecto"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "cervezas": [
@@ -77399,6 +77525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
     ]
   ],
   "cerramiento": [
@@ -79627,6 +79759,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-78",
       "Artículo 78. Órganos de contratación."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibición y suspensión de espectáculos pú"
     ]
   ],
   "cerrara": [
@@ -80939,6 +81077,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "cederlas": [
@@ -83061,6 +83205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-553-56",
       "Artículo 553-55. Elementos comunes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
     ]
   ],
   "cediendo": [
@@ -86131,6 +86281,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cepilleria": [
@@ -86781,6 +86937,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "centimetro": [
@@ -88155,6 +88317,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. De los medios de comunicación y otras medid"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen para la celebración o práctica de e"
     ]
   ],
   "certificante": [
@@ -90717,6 +90891,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-23",
       "Artículo 23. Concepto de formación juvenil."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "cercenadas": [
@@ -92653,6 +92833,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "cercare": [
@@ -95623,6 +95809,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "certificables": [
@@ -98743,6 +98935,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "celorno": [
@@ -98931,6 +99129,22 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "certificantes": [
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-82",
+      "Artículo 82. Composición y nombramiento."
+    ]
+  ],
+  "centenaza": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

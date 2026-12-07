@@ -13937,6 +13937,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-15",
+      "Artículo 15. De la información de psicofármacos."
     ]
   ],
   "psa": [
@@ -15887,6 +15893,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. La figura del mediador."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "psicotecnico": [
@@ -16165,6 +16177,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-15",
+      "Artículo 15. De la información de psicofármacos."
     ]
   ],
   "psicotropas": [

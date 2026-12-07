@@ -763,6 +763,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-82",
       "Artículo 82. Abandono de barcos."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "fondeados": [
@@ -28295,6 +28301,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-21",
+      "Artículo 21. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones y restricciones al comercio."
     ]
   ],
   "formados": [
@@ -47125,6 +47155,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-89",
+      "Artículo 89. Presupuesto."
     ]
   ],
   "formadas": [
@@ -67357,6 +67393,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Instrucciones previas."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-9",
+      "Artículo 9. Control de la obra."
     ]
   ],
   "forzoso": [
@@ -70517,6 +70559,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Acreditación del derecho de sufragio."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "formulase": [
@@ -80941,6 +80995,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "foso": [
@@ -81023,6 +81089,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación de la zona de reestructuració"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección del Consejo Comarcal."
     ]
   ],
   "fosas": [
@@ -88007,6 +88079,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Hallazgos fortuitos."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y requisitos."
     ]
   ],
   "fondeadero": [
@@ -89467,6 +89545,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "forrajeros": [

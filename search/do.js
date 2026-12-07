@@ -6491,6 +6491,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de excedentes en grupos cons"
     ]
   ],
   "documentos": [
@@ -24791,6 +24803,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-33",
       "Artículo 33. Apertura en domingos y festivos."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
     ]
   ],
   "domingo": [
@@ -25911,6 +25935,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-16",
       "Artículo 16. Infracciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-25",
+      "Artículo 25. Principios generales."
     ]
   ],
   "dotados": [
@@ -36573,6 +36603,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-52",
       "Artículo 52. Venta a domicilio."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-27",
+      "Artículo 27. De las prestaciones sociosanitarias."
     ]
   ],
   "domiciliada": [
@@ -53265,6 +53307,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
     ]
   ],
   "domesticos": [
@@ -57685,6 +57733,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1988, de 5 de julio, de Tasas y Preci"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "domiciliarias": [
@@ -57891,6 +57945,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-66",
       "Artículo 66. Concepto."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de ventas domiciliarias."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-37",
+      "Artículo 37. Publicidad en las ventas domiciliarias."
     ]
   ],
   "domina": [
@@ -61671,6 +61737,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Inserción social y programas específicos."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión por la comarca de servicios autonó"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-13",
+      "Artículo 13. Gestión por los municipios de servicios co"
     ]
   ],
   "dor": [
@@ -63825,6 +63903,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. La planificación urbanística de los centro"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
     ]
   ],
   "dorado": [
@@ -64571,6 +64655,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-47",
       "Artículo 47. Pasos superiores."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
     ]
   ],
   "dops": [
@@ -69497,6 +69587,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-54",
       "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-4",
+      "Artículo 4. Programas de compensación educativa y socia"
     ]
   ],
   "dorada": [
@@ -73491,6 +73587,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "dobermann": [
@@ -73499,6 +73601,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "dotmcc": [

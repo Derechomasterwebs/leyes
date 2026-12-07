@@ -36209,6 +36209,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "perjuicios": [
@@ -48513,6 +48519,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-60",
       "Artículo 60. Recurso de alzada."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-primero",
+      "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades genéricas y específicas que corr"
     ]
   ],
   "peculiaridades": [
@@ -64743,6 +64779,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la libertad ideológica."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo."
     ]
   ],
   "persiguen": [
@@ -83163,6 +83205,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuotas tributarias."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-50",
+      "Artículo 50. Retribuciones e indemnizaciones."
     ]
   ],
   "percibida": [
@@ -87291,6 +87339,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-32",
       "Artículo 32. Régimen de los conciertos."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-25",
+      "Artículo 25. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title7",
+      "art-41",
+      "Artículo 41. Sociedades y consorcios de interés comarca"
     ]
   ],
   "perpetuacion": [
@@ -93531,6 +93591,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "perteneciere": [
@@ -102953,6 +103019,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title3",
+      "art-11",
+      "Artículo 11. Ayudas."
     ]
   ],
   "personificado": [
@@ -106665,6 +106737,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-90",
       "Artículo 90. Organización de los centros de acogimiento"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-13",
+      "Artículo 13. Recursos comunitarios."
     ]
   ],
   "penalidad": [
@@ -108207,6 +108285,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-87",
       "Artículo 87. De las faltas o delitos penales."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-32",
+      "Artículo 32. Anotación de infracciones y sanciones."
     ]
   ],
   "penas": [
@@ -116457,6 +116541,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Interés general comunitario."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-10",
+      "Artículo 10. Competencias transferidas o delegadas."
     ]
   ],
   "percibiran": [
@@ -136761,6 +136851,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Configuración."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación material."
     ]
   ],
   "penultimo": [
@@ -143923,6 +144019,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-68",
       "Artículo 68. Información."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-37",
+      "Artículo 37. Publicidad en las ventas domiciliarias."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-42",
+      "Artículo 42. Documentación."
     ]
   ],
   "personandose": [
@@ -145723,6 +145831,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-12",
       "Artículo 12. Prohibición de ventas al por menor."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibiciones y restricciones al comercio."
     ]
   ],
   "petroleos": [
@@ -155791,6 +155905,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-24",
       "Artículo 24. Ámbitos judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
     ]
   ],
   "perseguibles": [
@@ -156661,6 +156781,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-11",
+      "Artículo 11. Baja de mutualistas."
     ]
   ],
   "perturbaren": [
@@ -159803,6 +159929,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-94",
       "Artículo 94. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-121",
+      "Artículo 121. Prescripción."
     ]
   ],
   "pericia": [
@@ -160117,6 +160249,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-83",
       "Artículo 83. Otros responsables."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "perderan": [
@@ -161691,6 +161829,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "permutas": [
@@ -164103,6 +164247,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-33",
       "Artículo 33. Efectos de la declaración de utilidad públ"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "pertenecieran": [
@@ -170687,6 +170837,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "peligrosa": [
@@ -174999,6 +175155,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-6",
+      "Artículo 6. Museos y colecciones municipales."
     ]
   ],
   "permitiesen": [
@@ -176321,6 +176483,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Espacios libres y dotaciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-8",
+      "Artículo 8. Infraestructuras."
     ]
   ],
   "perimetros": [
@@ -181575,6 +181743,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-32",
       "Artículo 32. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "perceptible": [
@@ -189331,6 +189511,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-44",
       "Artículo 44. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "pet": [
@@ -190293,6 +190479,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-30",
       "Artículo 30. De la promoción de la cultura para los niñ"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
     ]
   ],
   "pedagogicos": [
@@ -193475,6 +193667,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-77",
       "Artículo 77. Prevención de riesgos."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title4",
+      "art-22",
+      "Artículo 22. Deber de conservación."
     ]
   ],
   "peritacion": [
@@ -193699,6 +193897,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-16",
       "Artículo 16. Escritura de constitución."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-13",
+      "Artículo 13. Reclamación de daños."
     ]
   ],
   "personalista": [
@@ -193865,6 +194069,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-51",
       "Artículo 51. Principios registrales."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-48",
+      "Artículo 48. Revocación."
     ]
   ],
   "pendera": [
@@ -200465,6 +200675,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-8",
       "Artículo 8. Prohibiciones de la actividad."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "permeables": [
@@ -207833,6 +208049,48 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-35",
       "Artículo 35. Concepto."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-3",
+      "Artículo 3. Órganos administrativos."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies incluidas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-7",
+      "Artículo 7. Segregación de términos municipales."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-12",
+      "Artículo 12. Fijación de precios."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-17",
+      "Artículo 17. Recursos."
     ]
   ],
   "perteneciese": [
@@ -212563,6 +212821,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "perdiera": [
@@ -215417,6 +215681,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "perpetuo": [
@@ -216777,6 +217047,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "peldanos": [
@@ -216887,6 +217163,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-43",
       "Artículo 43. Inclusión de La Pereda 220 como nudo de tr"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pensados": [
@@ -222983,6 +223265,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de utilidad pública."
     ]
   ],
   "peroxido": [
@@ -223241,6 +223529,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Sanciones a médicos, médicas y demás perso"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-82",
+      "Artículo 82. Sanciones aplicables."
     ]
   ],
   "perceptivos": [
@@ -223487,6 +223781,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "petromyzon": [
@@ -228413,6 +228713,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-62",
       "Artículo 62. Albergues turísticos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "periglaciares": [
@@ -228717,6 +229023,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-67",
       "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "permeabilicen": [
@@ -229149,6 +229461,38 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "penalobera": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "penaca": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "peralera": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "pellejera": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

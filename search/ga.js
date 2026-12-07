@@ -29297,6 +29297,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-17",
+      "Artículo 17. Publicidad de las ofertas."
     ]
   ],
   "galvanicos": [
@@ -34405,6 +34411,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-33",
       "Artículo 33. Registro."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-6",
+      "Artículo 6. Líneas fundamentales de las acciones instit"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "gallegas": [
@@ -36455,6 +36479,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title4",
+      "art-30",
+      "Artículo 30. Resultados económicos."
     ]
   ],
   "gama": [
@@ -38329,6 +38359,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-12",
+      "Artículo 12. Riesgos asegurables."
     ]
   ],
   "garantizarlo": [
@@ -42775,6 +42811,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "garantir": [
@@ -44405,6 +44447,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "galianas": [
@@ -45159,6 +45207,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-9",
+      "Artículo 9. Orden de preferencia en la adjudicación."
     ]
   ],
   "galgas": [
@@ -47511,6 +47565,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "gador": [
@@ -47785,6 +47851,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-32",
       "Artículo 32. Marcas de excelencia turística e incentivo"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-45",
+      "Artículo 45. Incentivos."
     ]
   ],
   "gargantillo": [
@@ -49823,6 +49901,14 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "gasco": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

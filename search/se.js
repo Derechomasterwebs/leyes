@@ -39523,6 +39523,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-36",
+      "Artículo 36. Concepto de ventas domiciliarias."
     ]
   ],
   "separar": [
@@ -50929,6 +50935,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-36",
       "Artículo 36. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-1999-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "servidores": [
@@ -53995,6 +54007,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title7",
+      "art-52",
+      "Artículo 52. Creación y funciones de la Comisión Técnic"
     ]
   ],
   "semipresencial": [
@@ -76415,6 +76433,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "sello": [
@@ -87199,6 +87223,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-91",
       "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "separase": [
@@ -87473,6 +87503,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Inspección y control."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "servido": [
@@ -88691,6 +88727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-56",
       "Artículo 56. Del aprovechamiento hidráulico."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "senalizadas": [
@@ -89269,6 +89311,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "senalizada": [
@@ -104207,6 +104255,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "segregada": [
@@ -107501,6 +107555,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-9",
+      "Artículo 9. Orden de preferencia en la adjudicación."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "secretas": [
@@ -128187,6 +128259,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-38",
+      "Artículo 38. Venta de saldos."
     ]
   ],
   "sendos": [
@@ -130011,6 +130089,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-7",
+      "Artículo 7. Segregación de términos municipales."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "segregarse": [
@@ -130585,6 +130675,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos registrales."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "segregue": [
@@ -131681,6 +131789,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-57",
       "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-31",
+      "Artículo 31. Clubes deportivos básicos."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-26",
+      "Artículo 26. Personal y dirección."
     ]
   ],
   "sectorialmente": [
@@ -135345,6 +135465,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-42",
+      "Artículo 42. Selecciones cántabras."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "serofobia": [
@@ -136861,6 +136999,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-38",
+      "Artículo 38. Mejora de la competitividad."
     ]
   ],
   "sepa": [
@@ -140945,6 +141089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "seiscientos": [
@@ -145411,6 +145561,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "seprona": [
@@ -149497,6 +149653,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "senas": [
@@ -150219,6 +150387,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-15",
       "Artículo 15. Clasificación de las carreteras."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sepi": [
@@ -153845,6 +154019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-60",
       "Artículo 60. Limitaciones a la circulación."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "semirremolque": [
@@ -156275,6 +156455,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "semaforico": [
@@ -157993,6 +158179,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "seriales": [
@@ -158331,6 +158523,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Amojonar los límites."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
     ]
   ],
   "semen": [
@@ -161853,6 +162051,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-37",
       "Artículo 37. Conservación de la riqueza cinegética."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "semiconfinado": [
@@ -164247,6 +164451,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso público a los montes."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "semiequipadas": [
@@ -165391,6 +165601,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-236",
       "Artículo 236. Inscripción de la escisión."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-28",
+      "Artículo 28. Del primer nivel."
     ]
   ],
   "sexties": [
@@ -165863,6 +166079,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-87",
       "Artículo 87. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "selecta": [
@@ -170495,6 +170717,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-18",
+      "Artículo 18. Actuaciones de compensación."
     ]
   ],
   "sente": [
@@ -170537,6 +170765,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "servera": [
@@ -172895,6 +173135,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "secanos": [
@@ -172903,6 +173149,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sexuados": [
@@ -175743,6 +175995,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "seniles": [
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-32",
+      "Artículo 32. Sensibilización con las personas mayores."
     ]
   ]
 };

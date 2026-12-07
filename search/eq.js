@@ -14851,6 +14851,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-84",
+      "Artículo 84. Incompatibilidades y limitaciones de los m"
     ]
   ],
   "equitativo": [
@@ -17295,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-27",
       "Artículo 27. Provisión de puestos de trabajo."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
     ]
   ],
   "equiparable": [
@@ -19893,6 +19905,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-12226",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "equiparadas": [
@@ -22251,6 +22269,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-136",
       "Artículo 136. Núcleos rurales."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-8",
+      "Artículo 8. Adjudicación de pastos."
     ]
   ],
   "equino": [
@@ -24069,6 +24093,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. La prevención en la familia."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "equidos": [
@@ -25743,6 +25773,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-44",
       "Artículo 44. Composición."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "equitacion": [
@@ -26077,6 +26113,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "equinos": [
@@ -27221,6 +27263,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación funcional: la red regional de"
+    ]
+  ],
+  "equiparandolo": [
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

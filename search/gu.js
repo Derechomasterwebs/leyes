@@ -7553,6 +7553,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-57",
       "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "guardar": [
@@ -12615,6 +12621,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-8",
       "Artículo 8. Ayudas públicas al audiovisual."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "guion": [
@@ -17367,6 +17379,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-53",
       "Artículo 53. Notificación y comunicación al Ministerio "
+    ],
+    [
+      "BOE-A-2000-9792",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 1/1986, de 10 de abr"
     ]
   ],
   "guinovart": [
@@ -18892,6 +18910,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
     ],
     [
       "BOE-A-2006-14194",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2000-444",
       "title1",
       "art-1",
       "Artículo 1. Creación."
@@ -20601,6 +20625,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-265",
       "Artículo 265."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-3",
+      "Artículo 3. Registros."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
     ]
   ],
   "guide": [
@@ -20745,6 +20781,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-13",
       "Artículo 13. Modificación de la Ley 20/1999, de 3 de ma"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-6",
+      "Artículo 6. Aprovechamientos e indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones urbanísticas."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title2",
+      "art-11",
+      "Artículo 11. Plan de Ordenación de los Recursos Natural"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias."
     ]
   ],
   "guadiamar": [
@@ -22987,6 +23071,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "guijo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

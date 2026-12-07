@@ -30109,6 +30109,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-28",
       "Artículo 28. Comisión de Atención Farmacéutica."
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo General."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-62",
+      "Artículo 62. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "partidas": [
@@ -65279,6 +65297,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Derechos de los ciudadanos en relación con"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-27",
+      "Artículo 27. De las prestaciones sociosanitarias."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-28",
+      "Artículo 28. Del primer nivel."
     ]
   ],
   "pareja": [
@@ -67561,6 +67591,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-97",
       "Artículo 97. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "parental": [
@@ -83199,6 +83235,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
     ]
   ],
   "parques": [
@@ -86787,6 +86829,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Vías de servicio."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "participa": [
@@ -98821,6 +98869,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-61-sexies",
       "Artículo 61 sexies. Derecho de información."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-27",
+      "Artículo 27. Tipos de financiación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-28",
+      "Artículo 28. Retribución de las cuotas participativas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54-bis",
+      "Artículo 54 bis. Derecho de información de los cuotapar"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-56",
+      "Artículo 56. Competencias."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-82",
+      "Artículo 82. Composición y nombramiento."
     ]
   ],
   "pasan": [
@@ -106517,6 +106625,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-22",
       "Artículo 22. Derechos de los socios."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "participada": [
@@ -109147,6 +109261,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-165",
       "Artículo 165. Tramitación paralela del planeamiento urb"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "padecidos": [
@@ -112681,6 +112801,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipamientos culturales y deportivos (B)."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "papeles": [
@@ -113315,6 +113441,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-62",
       "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "pagadas": [
@@ -114663,6 +114795,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-63",
       "Artículo 63. Tipificación y clasificación de las infrac"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "partituras": [
@@ -123527,6 +123665,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos y obligaciones de los mutualistas"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-79",
+      "Artículo 79. Infracciones leves."
     ]
   ],
   "paternidad": [
@@ -128107,6 +128251,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-47",
       "Artículo 47. Juego patológico y otros productos adictiv"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
     ]
   ],
   "participasen": [
@@ -140745,6 +140895,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-78",
       "Artículo 78. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuotas, derramas y aportaciones."
     ]
   ],
   "pagan": [
@@ -141377,6 +141533,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-33",
       "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación de otras medidas."
     ]
   ],
   "paralisis": [
@@ -145759,6 +145921,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title4",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "pala": [
@@ -149783,6 +149951,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "parametrizados": [
@@ -155719,6 +155893,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-69",
       "Artículo 69. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "parteria": [
@@ -156987,6 +157167,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución de depósitos."
     ]
   ],
   "parpadeo": [
@@ -158195,6 +158381,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-121",
       "Artículo 121. Espacios Naturales Protegidos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "parajes": [
@@ -158617,6 +158809,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Patrimonio histórico-artístico de Santiago"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "parcelaciones": [
@@ -160379,6 +160583,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-28",
       "Artículo 28. Absorción de otras entidades."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-26",
+      "Artículo 26. Personal y dirección."
     ]
   ],
   "patologica": [
@@ -161019,6 +161229,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-64",
       "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "parcelarios": [
@@ -164757,6 +164973,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-65",
       "Artículo 65. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies incluidas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "pasten": [
@@ -166035,6 +166263,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "pausa": [
@@ -166291,6 +166531,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-36",
       "Artículo 36. Plazos de prescripción."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-85",
+      "Artículo 85. Prescripción de infracciones y sanciones."
     ]
   ],
   "patinetes": [
@@ -166593,6 +166839,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "paros": [
@@ -166951,6 +167203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-26",
       "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "palmas": [
@@ -167433,6 +167691,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-tercero",
+      "Artículo tercero."
     ]
   ],
   "palinurus": [
@@ -167547,6 +167817,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "pano": [
@@ -168731,6 +169007,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "patentados": [
@@ -171287,6 +171569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "paulatino": [
@@ -173443,6 +173731,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
     ]
   ],
   "patogeno": [
@@ -173937,6 +174231,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "patrocinadas": [
@@ -177255,6 +177555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "paramento": [
@@ -177639,6 +177945,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "paliarlas": [
@@ -180975,6 +181287,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-70",
       "Artículo 70. Iniciación."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-7",
+      "Artículo 7. Segregación de términos municipales."
     ]
   ],
   "pastorean": [
@@ -182187,6 +182505,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-22",
       "Artículo 22. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pancarta": [
@@ -183505,6 +183829,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-33",
       "Artículo 33. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title4",
+      "art-23",
+      "Artículo 23. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title2",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "paraplejia": [
@@ -184917,6 +185253,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "padecieren": [
@@ -185635,6 +185977,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pajara": [
@@ -186375,6 +186729,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "pactaron": [
@@ -189023,6 +189383,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-44",
       "Artículo 44. Áreas territoriales de prestación conjunta"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "panaran": [
@@ -190395,6 +190761,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "pahis": [
@@ -190791,6 +191181,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-30",
       "Artículo 30. Acceso a pastos de aprovechamiento común."
+    ]
+  ],
+  "pajarillos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "pacheca": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "parralejo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "parquelagos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "pastelerias": [
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ]
+  ],
+  "panaderias": [
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ]
 };

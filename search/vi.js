@@ -47383,6 +47383,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "visiblemente": [
@@ -62455,6 +62461,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-23",
       "Artículo 23. Planes sectoriales y planes territoriales "
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "visitas": [
@@ -63869,6 +63881,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Otros órganos facultativos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-71",
+      "Artículo 71. Presidente, Vicepresidentes, Secretario y "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-73",
+      "Artículo 73. Funcionamiento."
     ]
   ],
   "visado": [
@@ -65169,6 +65199,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-186",
       "Artículo 186. Liberación de expropiaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-46",
+      "Artículo 46. Cese."
     ]
   ],
   "vivas": [
@@ -73717,6 +73753,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-6",
+      "Artículo 6. Estatuto personal de los miembros del Conse"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "videocasetes": [
@@ -81409,6 +81469,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-6",
+      "Artículo 6. Aprovechamientos e indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-59",
+      "Artículo 59. Vinculaciones con el orden jurisdiccional "
     ]
   ],
   "vinculandose": [
@@ -84585,6 +84657,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito judicial y penitenciario."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
     ]
   ],
   "visibilidad": [
@@ -88021,6 +88099,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-36",
       "Artículo 36. Mesa de Contratación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-67",
+      "Artículo 67. Funcionamiento y derecho de asistencia."
     ]
   ],
   "vitales": [
@@ -89657,6 +89741,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-42",
       "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-30",
+      "Artículo 30. Establecimientos de conveniencia."
     ]
   ],
   "victimizacion": [
@@ -94341,6 +94431,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-16",
       "Artículo 16. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "viernes": [
@@ -98869,6 +98965,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "virgen": [
@@ -101617,6 +101719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Medios materiales."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "visitan": [
@@ -102229,6 +102337,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Segundo nivel."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-24",
+      "Artículo 24. De los criterios de actuación en el ámbito"
     ]
   ],
   "visor": [
@@ -106505,6 +106619,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "viticola": [
@@ -110011,6 +110131,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-58",
       "Artículo 58. La promoción turística."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
     ]
   ],
   "viceconsejeria": [
@@ -114579,6 +114711,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-7",
+      "Artículo 7. Replanteo de proyecto y visado."
     ]
   ],
   "viso": [
@@ -115503,6 +115641,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vilafranca": [
@@ -115597,6 +115747,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "villafranca": [
@@ -115635,6 +115791,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "villaviciosa": [
@@ -115661,6 +115823,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vila": [
@@ -117015,6 +117189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantías de la competición."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-39",
+      "Artículo 39. Competiciones deportivas oficiales."
     ]
   ],
   "violando": [
@@ -118173,6 +118353,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vicario": [
@@ -129877,6 +130063,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "videograma": [
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ]
 };

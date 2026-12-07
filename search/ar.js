@@ -547,6 +547,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-69",
       "Artículo 69. Lista de sustancias y métodos de dopaje de"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-4",
+      "Artículo 4. El Gobierno de la Comunidad Autónoma de Can"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title8",
+      "art-58",
+      "Artículo 58. Control de las sustancias y métodos prohib"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "artificiales": [
@@ -18471,6 +18489,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-17",
+      "Artículo 17. Las organizaciones no gubernamentales de d"
     ]
   ],
   "articularan": [
@@ -28019,6 +28043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Escritura de constitución y estatutos."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-33",
+      "Artículo 33. Preparación a la jubilación."
     ]
   ],
   "aras": [
@@ -35049,6 +35079,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-133",
       "Artículo 133. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidades."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo."
     ]
   ],
   "araneses": [
@@ -37811,6 +37853,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Interés general comunitario."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "archiveros": [
@@ -40775,6 +40835,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-38",
       "Artículo 38. Concentración por explotaciones agrarias."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-76-bis",
+      "Artículo 76 bis. Comisión de Retribuciones y Nombramien"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones."
     ]
   ],
   "armonizadas": [
@@ -42219,6 +42291,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Requisitos."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-11",
+      "Artículo 11. Inspección y control."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación."
     ]
   ],
   "armonizada": [
@@ -50581,6 +50665,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "arruina": [
@@ -51403,6 +51493,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. De los terrenos cinegéticos sometidos a ré"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
     ]
   ],
   "arrendador": [
@@ -61931,6 +62027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-46",
       "Artículo 46. Caza con arco y caza con aves de cetrería."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arbitren": [
@@ -65311,6 +65413,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Registro de Artesanía de Canarias."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Actividades Artesanas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Asociaciones Artesanas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-9",
+      "Artículo 9. Publicidad de los Registros."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-10",
+      "Artículo 10. Carné de Artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-11",
+      "Artículo 11. Carta de Empresa Artesana."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "archipielagos": [
@@ -72743,6 +72899,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-75",
+      "Artículo 75. Delegación de funciones."
     ]
   ],
   "armonico": [
@@ -73339,6 +73501,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-14",
       "Artículo 14. Medios de actuación."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-7",
+      "Artículo 7. Fomento de la actividad comercial."
     ]
   ],
   "arroje": [
@@ -74159,6 +74327,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Continuidad del suministro."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arrastren": [
@@ -77469,6 +77643,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-40",
       "Artículo 40. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "arrendataria": [
@@ -82033,6 +82213,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "articulo134": [
@@ -86655,6 +86841,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universidad."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
     ]
   ],
   "archivandose": [
@@ -91355,6 +91547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41. Clasificación geográfica."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arrendar": [
@@ -92041,6 +92239,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-13-2",
       "Artículo 13. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-8",
+      "Artículo 8. El Director o la Directora general."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-17",
+      "Artículo 17. Infracciones muy graves."
     ]
   ],
   "arrendando": [
@@ -93509,6 +93719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones especiales y derecho de admisi"
     ]
   ],
   "articulo15": [
@@ -99011,6 +99227,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Monitor artesano o maestro artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de actividades y oficios artesan"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-5",
+      "Artículo 5. Condición de artesano y de empresa artesana"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-8",
+      "Artículo 8. Registro de Asociaciones Artesanas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-10",
+      "Artículo 10. Carné de Artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-11",
+      "Artículo 11. Carta de Empresa Artesana."
     ]
   ],
   "arreglistas": [
@@ -100047,6 +100299,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Documento de calificación de empresa artes"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-5",
+      "Artículo 5. Condición de artesano y de empresa artesana"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Actividades Artesanas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-11",
+      "Artículo 11. Carta de Empresa Artesana."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-13",
+      "Artículo 13. Distintivo de carácter artesanal."
     ]
   ],
   "arredramiento": [
@@ -100801,6 +101089,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "articulo102": [
@@ -104703,6 +104997,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arquitecturas": [
@@ -105849,6 +106149,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de enclaves naturales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arboreo": [
@@ -109023,6 +109329,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de enclaves naturales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "aridez": [
@@ -111867,6 +112179,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Monitor artesano o maestro artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de actividades y oficios artesan"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-5",
+      "Artículo 5. Condición de artesano y de empresa artesana"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Actividades Artesanas."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-10",
+      "Artículo 10. Carné de Artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-11",
+      "Artículo 11. Carta de Empresa Artesana."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-13",
+      "Artículo 13. Distintivo de carácter artesanal."
     ]
   ],
   "aromatizado": [
@@ -112547,6 +112913,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Distintivo de calidad «Artesanías de Casti"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "artillero": [
@@ -113317,6 +113689,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-117",
       "Artículo 117. Criterios de proporcionalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-84",
+      "Artículo 84. Causas de extinción o modificación de la r"
     ]
   ],
   "aramidica": [
@@ -113377,6 +113755,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "arico": [
@@ -115397,6 +115787,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Locales de Apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "artificializacio": [
@@ -115419,6 +115815,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "arrorro": [
@@ -115931,6 +116333,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. Comisión de Artesanía Alimentaria Catalana"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "aralar": [
@@ -116301,6 +116709,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Sanciones a técnicos, técnicas, jueces, ju"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
     ]
   ],
   "arrendable": [
@@ -116561,6 +116975,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Perros."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "articulata": [
@@ -117185,6 +117605,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-4",
+      "Artículo 4. Fines."
     ]
   ],
   "arens": [

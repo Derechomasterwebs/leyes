@@ -16079,6 +16079,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
     ]
   ],
   "valores": [
@@ -32609,6 +32615,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-5",
+      "Artículo 5. Proyecto."
     ]
   ],
   "variar": [
@@ -47973,6 +47985,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-1999-12497",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "valuable": [
@@ -52691,6 +52709,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vallado": [
@@ -57599,6 +57629,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-49",
       "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
     ]
   ],
   "vacunacion": [
@@ -60695,6 +60731,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "valoran": [
@@ -63161,6 +63203,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "vanos": [
@@ -71415,6 +71463,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "vallirana": [
@@ -72081,6 +72135,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-14",
+      "Artículo 14. De las sustancias volátiles."
     ]
   ],
   "vaquerias": [
@@ -73135,6 +73201,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-20",
       "Artículo 20. El juego y la apuesta en los Centros de Oc"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "valdebezana": [
@@ -73447,6 +73519,46 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "valmayor": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "valdefuente": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "valdecobachos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "vaciasilos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "valenoso": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

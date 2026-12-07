@@ -35963,6 +35963,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. De las funciones y obligaciones."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "empleara": [
@@ -43777,6 +43783,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "embriaguez": [
@@ -49689,6 +49701,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13-ter",
       "Artículo 13 ter. Contenido."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-10",
+      "Artículo 10. Financiación."
     ]
   ],
   "emitida": [
@@ -65175,6 +65193,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Fiscalización del Patrimonio."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title3",
+      "art-9",
+      "Artículo 9. Recursos económicos."
     ]
   ],
   "embarcar": [
@@ -66553,6 +66577,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "emocional": [
@@ -71687,6 +71717,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-15",
       "Artículo 15. Normativa reguladora."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-4",
+      "Artículo 4. Normativa reguladora."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "emitiera": [
@@ -75391,6 +75433,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Cuota tributaria y tipo de gravamen."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "embarcaderos": [
@@ -85263,6 +85311,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "empaquetados": [
@@ -87545,6 +87599,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Contenido del Plan Territorial de Desplieg"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "embalados": [
@@ -94323,6 +94383,22 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "empujes": [
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio geotécnico."
+    ]
+  ],
+  "emanantes": [
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-33",
+      "Artículo 33. De la Consejería de Bienestar Social."
     ]
   ]
 };

@@ -8151,6 +8151,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-36",
       "Artículo 36. Organización territorial de los Servicios "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title2",
+      "art-12",
+      "Artículo 12. Plan Rector de Uso y Gestión."
     ]
   ],
   "zooplancton": [
@@ -8453,6 +8459,14 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "zorrera": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

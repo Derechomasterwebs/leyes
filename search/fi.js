@@ -56647,6 +56647,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-46",
+      "Artículo 46. Fiestas de Interés Turístico Regional."
     ]
   ],
   "finalizara": [
@@ -62947,6 +62959,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-19",
       "Artículo 19. La junta directiva."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-7",
+      "Artículo 7. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "fijando": [
@@ -64379,6 +64397,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Licencias y autorizaciones de pesca de rec"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title4",
+      "art-14",
+      "Artículo 14. Recursos materiales."
     ]
   ],
   "ficheros": [
@@ -73035,6 +73059,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-26",
+      "Artículo 26. Empresas de juego."
     ]
   ],
   "figuras": [
@@ -83517,6 +83547,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-25-bis",
       "Artículo 25 bis. Venta con descuento preferencial."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "figuraban": [
@@ -85929,6 +85965,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Libro de explotación ganadera."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-46",
+      "Artículo 46. Cese."
     ]
   ],
   "financien": [
@@ -91265,6 +91307,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title9",
       "art-91",
       "Artículo 91. Acciones institucionales de la Generalitat"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "fijarlo": [
@@ -98725,6 +98773,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-71",
       "Artículo 71. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-27",
+      "Artículo 27. Tipos de financiación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-56",
+      "Artículo 56. Competencias."
     ]
   ],
   "fiscalice": [
@@ -99669,6 +99729,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Facultades urbanísticas."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones del Pleno del Consejo Comarcal."
     ]
   ],
   "finalizaran": [
@@ -112079,6 +112145,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-69",
       "Artículo 69. Deberes de colaboración."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ficticia": [
@@ -112705,6 +112777,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-9",
+      "Artículo 9. Potenciación de las acciones institucionale"
     ]
   ],
   "filmoteca": [
@@ -113773,6 +113851,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Consulta."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "figuradas": [
@@ -115057,6 +115141,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-51",
       "Artículo 51. Utilización de animales en procedimientos "
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fiscalizada": [
@@ -115369,6 +115459,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "fiiapp": [
@@ -116035,6 +116131,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "firmarlas": [
@@ -117281,6 +117383,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "filantropicas": [
@@ -117968,6 +118112,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2001-23922",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-11986",
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
@@ -119609,6 +119759,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de colegiación."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-7354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fisioterapico": [
@@ -120857,6 +121025,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "fibromialgia": [
@@ -121199,6 +121373,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "filmes": [
+    [
+      "BOE-A-1999-19687",
+      "title3",
+      "art-10",
+      "Artículo 10. Promoción y difusión."
     ]
   ]
 };

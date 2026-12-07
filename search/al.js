@@ -17637,6 +17637,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Mantenimiento temporal."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-7",
+      "Artículo 7. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-14",
+      "Artículo 14. Naturaleza jurídica de los bienes."
     ]
   ],
   "alimenticias": [
@@ -20551,6 +20569,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-45",
       "Artículo 45. Consejeros Generales representantes de imp"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
     ]
   ],
   "algoritmos": [
@@ -54513,6 +54537,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-14",
       "Artículo 14. Autorización de cesión y visado de contrat"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-49",
+      "Artículo 49. Procedimiento."
     ]
   ],
   "alusiones": [
@@ -56717,6 +56747,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-57",
       "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
     ]
   ],
   "alzado": [
@@ -62371,6 +62407,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-99",
       "Artículo 99. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "aland": [
@@ -88419,6 +88461,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-70",
+      "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-75",
+      "Artículo 75. Delegación de funciones."
     ]
   ],
   "alveo": [
@@ -94931,6 +94991,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-46",
       "Artículo 46. La prestación de servicios de protección d"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "allanare": [
@@ -96249,6 +96315,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-10",
+      "Artículo 10. De la publicidad exterior."
     ]
   ],
   "alcaloides": [
@@ -97571,6 +97643,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorización de instalaciones."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-9",
+      "Artículo 9. Intervención administrativa de los establec"
     ]
   ],
   "alimentarias": [
@@ -101625,6 +101709,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-124",
       "Artículo 124. Reducción del precio público de determina"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenación de las enseñanzas para el alumna"
     ]
   ],
   "alumnas": [
@@ -109627,6 +109717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-75",
+      "Artículo 75. Delegación de funciones."
     ]
   ],
   "alzadamente": [
@@ -110009,6 +110105,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Presidente."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "alfabeticamente": [
@@ -110077,6 +110179,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-57",
       "Artículo 57. Proceso electoral del Consejo Rector y la "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "alzamientos": [
@@ -111837,6 +111945,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Otorgamiento de la concesión."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios que deben ser observados en la re"
     ]
   ],
   "albergue": [
@@ -119887,6 +120001,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-60",
       "Artículo 60. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
     ]
   ],
   "alfalfa": [
@@ -120819,6 +120939,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-6",
       "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "almanzora": [
@@ -122637,6 +122769,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
     ]
   ],
   "alelicas": [
@@ -129739,6 +129877,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-81",
       "Artículo 81. Modificación de la cubierta vegetal y dive"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "alegan": [
@@ -129999,6 +130143,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-178",
       "Artículo 178. Zonificación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos de tanteo y retracto."
     ]
   ],
   "albergarlas": [
@@ -130647,6 +130797,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones urbanísticas."
     ]
   ],
   "alargue": [
@@ -131569,6 +131725,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ]
+  ],
+  "almacenillos": [
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ]
 };

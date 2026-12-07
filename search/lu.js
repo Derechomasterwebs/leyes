@@ -6443,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
     ]
   ],
   "lugano": [
@@ -11625,6 +11631,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-31",
       "Artículo 31. De la promoción de la adecuada utilización"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de los museos."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title2",
+      "art-13",
+      "Artículo 13. Efectos y obligaciones de la integración e"
     ]
   ],
   "lujo": [
@@ -12053,6 +12071,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "ludicos": [
@@ -13533,6 +13557,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los miembros de las comunidades"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
     ]
   ],
   "lumbreras": [
@@ -13867,6 +13897,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title6",
+      "art-50",
+      "Artículo 50. Creación."
     ]
   ],
   "luminosa": [
@@ -14583,6 +14619,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-26-ter",
       "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "lumbares": [
@@ -14655,6 +14697,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-41",
       "Artículo 41. Medalla Carlos Luis de Cuenca y González O"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "lunas": [

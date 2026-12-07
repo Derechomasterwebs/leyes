@@ -3195,6 +3195,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title5",
+      "art-27",
+      "Artículo 27. Infracciones graves."
     ]
   ],
   "omitido": [

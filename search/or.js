@@ -33671,6 +33671,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-16",
       "Artículo 16. Loterías."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "organizan": [
@@ -44787,6 +44793,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-21",
       "Artículo 21. Sanciones administrativas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-66",
+      "Artículo 66. Sanciones administrativas."
     ]
   ],
   "organiza": [
@@ -48011,6 +48023,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la Ley."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "organizaran": [
@@ -53033,6 +53051,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "oro": [
@@ -63771,6 +63795,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-22",
       "Artículo 22. Corporaciones municipales."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "originalidad": [
@@ -65453,6 +65483,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Planes Especiales de Saneamiento y Depurac"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "ornamentacion": [
@@ -73197,6 +73239,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-6-2",
       "Artículo 6. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-82",
+      "Artículo 82. Composición y nombramiento."
     ]
   ],
   "ordinal": [
@@ -76027,6 +76081,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-64",
       "Artículo 64. Régimen de comunicación previa de las acti"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-41",
+      "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligaciones de los espectadores y asisten"
     ]
   ],
   "organizada": [
@@ -78485,6 +78551,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ordeno": [
@@ -82541,6 +82613,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-61",
       "Artículo 61. Traslado de derechos y situaciones jurídic"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16-bis",
+      "Artículo 16 bis. Inmovilización del vehículo."
     ]
   ],
   "orientativo": [
@@ -84371,6 +84449,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-40",
       "Artículo 40. Presupuesto."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "ortogonal": [
@@ -85581,6 +85665,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-53",
       "Artículo 53. Asamblea general de Delegados."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
     ]
   ],
   "ortopedica": [
@@ -87111,6 +87201,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10-sexies",
       "Artículo 10 sexies. Limitaciones a las recomendaciones "
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "origenes": [
@@ -88265,6 +88361,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
     ]
   ],
   "ortofotografias": [
@@ -89239,6 +89341,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "originaren": [
@@ -90223,6 +90331,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "orotava": [
@@ -95849,6 +95963,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title4",
+      "art-15",
+      "Artículo 15. Condiciones ambientales."
     ]
   ],
   "oretracto": [

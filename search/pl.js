@@ -17517,6 +17517,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Otros museos de titularidad pública."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-6",
+      "Artículo 6. Museos y colecciones municipales."
     ]
   ],
   "planteadas": [
@@ -20807,6 +20819,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-8",
+      "Artículo 8. Infraestructuras."
     ]
   ],
   "planteara": [
@@ -21253,6 +21271,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-43",
       "Artículo 43. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-1999-12497",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-4",
+      "Artículo 4. Repertorio de actividades y oficios artesan"
     ]
   ],
   "planteados": [
@@ -21915,6 +21945,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-39",
+      "Artículo 39. De las subvenciones."
     ]
   ],
   "plantearse": [
@@ -29261,6 +29297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "pluralismo": [
@@ -44007,6 +44049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-19",
       "Artículo 19. Asistencia en el ámbito laboral."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pluripatologias": [
@@ -49679,6 +49727,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29. Tramitación de los dictámenes relativos a "
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title3",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "plurianualidad": [
@@ -51005,6 +51059,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-13",
       "Artículo 13. Apoyo a la familia."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-6",
+      "Artículo 6. Reconocimiento por la Comunidad de Madrid d"
     ]
   ],
   "planificadas": [
@@ -57125,6 +57185,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de violencia machista."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title6",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "planificados": [
@@ -57433,6 +57505,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones del Instituto Asturiano de Preven"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "pleamar": [
@@ -57639,6 +57717,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-26",
       "Artículo 26. Conflictos de competencias."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-28",
+      "Artículo 28. Del primer nivel."
     ]
   ],
   "pliegue": [
@@ -59029,6 +59113,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "platica": [
@@ -60683,6 +60779,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-47",
       "Artículo 47. Clases de establecimientos."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "pluridisciplinares": [
@@ -61965,6 +62067,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
     ]
   ],
   "pluvio": [
@@ -64941,6 +65049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones legales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "ploteada": [

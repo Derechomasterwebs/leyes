@@ -19975,6 +19975,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-33",
       "Artículo 33. Hospitalización de niños y adolescentes."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-21",
+      "Artículo 21. Escolarización."
     ]
   ],
   "homogeneas": [
@@ -31449,6 +31455,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-35",
+      "Artículo 35. Escuelas deportivas."
     ]
   ],
   "homologada": [
@@ -34075,6 +34093,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-11",
       "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-14",
+      "Artículo 14. Concepto."
     ]
   ],
   "homologables": [
@@ -44069,6 +44093,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantía de los principios rectores del mod"
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidades."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de actuación."
     ]
   ],
   "hollin": [
@@ -44737,6 +44773,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros recreativos turísticos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
     ]
   ],
   "homogeneizados": [
@@ -45169,6 +45229,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-21",
+      "Artículo 21. Escolarización."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones de compensación."
     ]
   ],
   "homonimas": [
@@ -45349,6 +45421,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26-ter",
       "Artículo 26 ter. Terminales de apuestas en establecimie"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "homogeneizaciones": [
@@ -47349,6 +47427,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-21",
       "Artículo 21. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipos."
     ]
   ],
   "hormigonado": [
@@ -50773,6 +50857,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-40",
+      "Artículo 40. Licencia deportiva personal."
     ]
   ],
   "hour": [
@@ -51105,6 +51195,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "holgura": [

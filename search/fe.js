@@ -5123,6 +5123,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Investigación."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-8",
+      "Artículo 8. De la investigación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "fermentacion": [
@@ -9895,6 +9913,66 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-75",
       "Artículo 75. Formas, organización y funciones."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title5",
+      "art-31",
+      "Artículo 31. Federaciones de mutualidades."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-73",
+      "Artículo 73. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-75",
+      "Artículo 75. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title6",
+      "art-90",
+      "Artículo 90. Gestión del fondo."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-95",
+      "Artículo 95. Consejo General."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-96",
+      "Artículo 96. Estatuto personal."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-100",
+      "Artículo 100. Estatutos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-102",
+      "Artículo 102. Naturaleza y funciones."
     ]
   ],
   "federacion": [
@@ -16351,6 +16429,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-19",
       "Artículo 19. Documentación para el traslado. Guía de or"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de los municipios."
     ]
   ],
   "ferroviarios": [
@@ -19493,6 +19577,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Iniciativa."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
     ]
   ],
   "federal": [
@@ -19591,6 +19681,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-101",
+      "Artículo 101. Presupuesto y memoria."
     ]
   ],
   "fecundado": [
@@ -23079,6 +23175,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-112",
       "Artículo 112. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-24",
+      "Artículo 24. Elecciones federativas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-90",
+      "Artículo 90. Competencias."
     ]
   ],
   "fes": [
@@ -25121,6 +25247,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-126",
       "Artículo 126. Competencias."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-80",
+      "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-90",
+      "Artículo 90. Competencias."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-97",
+      "Artículo 97. Funcionamiento."
     ]
   ],
   "federada": [
@@ -25489,6 +25645,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-67",
       "Artículo 67. Seguros."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-96",
+      "Artículo 96. Estatuto personal."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-97",
+      "Artículo 97. Funcionamiento."
     ]
   ],
   "federativo": [
@@ -25737,6 +25905,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-128",
       "Artículo 128. Ámbito federativo."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "federado": [
@@ -26405,6 +26579,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-56",
       "Artículo 56. Organización del deporte federado."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-84",
+      "Artículo 84. Causas de extinción o modificación de la r"
     ]
   ],
   "federados": [
@@ -26827,6 +27007,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-39",
+      "Artículo 39. Competiciones deportivas oficiales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-42",
+      "Artículo 42. Selecciones cántabras."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-73",
+      "Artículo 73. Ámbito de aplicación."
     ]
   ],
   "federatario": [
@@ -29335,6 +29533,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "fecales": [
@@ -38541,6 +38745,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Articulo 6. Criterios para determinar los proyectos que"
+    ],
+    [
+      "BOE-A-2000-9098",
+      "title1",
+      "art-6",
+      "Artículo 6. Miembros del Consejo Rector."
     ]
   ],
   "feminizados": [
@@ -39459,6 +39669,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "feriantes": [

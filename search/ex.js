@@ -55383,6 +55383,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29-bis",
       "Artículo 29 bis. Fundaciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "exigido": [
@@ -61717,6 +61723,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "externo": [
@@ -74475,6 +74493,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-32",
       "Artículo 32. Diligencias previas."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "examinar": [
@@ -136701,6 +136725,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Principio de gratuidad."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
     ]
   ],
   "expresen": [
@@ -149579,6 +149609,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "expoliacion": [
@@ -149713,6 +149749,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Protección jurídica."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-46",
+      "Artículo 46. Expoliación patrimonial."
     ]
   ],
   "extienda": [
@@ -151941,6 +151983,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-111-3",
       "Artículo 111-3. Territorialidad."
+    ],
+    [
+      "BOE-A-1999-17588",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "expresarse": [
@@ -156435,6 +156483,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-228",
       "Artículo 228. Licencia urbanística."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "expropiaciones": [
@@ -162079,6 +162145,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-59",
       "Artículo 59. Presidencia y Secretaría."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-19",
+      "Artículo 19. Convocatoria."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title3",
+      "art-19",
+      "Artículo 19. Estructura y funcionamiento."
     ]
   ],
   "extrajudicialmente": [
@@ -162447,6 +162525,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-128",
       "Artículo 128. Ámbito federativo."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-9",
+      "Artículo 9. La Junta de Conciliación Extrajudicial y Ar"
     ]
   ],
   "expedirse": [
@@ -164119,6 +164203,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-102",
       "Artículo 102. Suspensión de pagos y quiebra."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
     ]
   ],
   "expedidas": [
@@ -166029,6 +166119,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-17",
       "Artículo 17. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-13",
+      "Artículo 13. Fusión o segregación de colegios de igual "
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-14",
+      "Artículo 14. Disolución de los colegios."
     ]
   ],
   "extinguida": [
@@ -174299,6 +174401,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-28",
       "Artículo 28. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdo de fusión."
     ]
   ],
   "explicacion": [
@@ -178397,6 +178505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-76",
+      "Artículo 76. Previsiones estatutarias."
     ]
   ],
   "exceptuadas": [
@@ -182163,6 +182277,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-21",
       "Artículo 21. Obligaciones de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title5",
+      "art-35",
+      "Artículo 35. Obligaciones."
     ]
   ],
   "expida": [
@@ -190263,6 +190383,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Relaciones entre los socios y la entidad e"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "examinen": [
@@ -192557,6 +192683,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-9",
       "Artículo 9. Colaboración de personas y entidades privad"
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies incluidas."
     ]
   ],
   "expondran": [
@@ -193075,6 +193207,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Desarrollo del proceso."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-14",
+      "Artículo 14. Publicidad."
     ]
   ],
   "explotados": [
@@ -212131,6 +212269,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-3",
+      "Artículo 3. Creación y constitución."
     ]
   ],
   "extravio": [
@@ -216707,6 +216851,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Explotación agraria prioritaria de carácter"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-10",
+      "Artículo 10. Carné de Artesano."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title2",
+      "art-11",
+      "Artículo 11. Carta de Empresa Artesana."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "expulsada": [
@@ -227701,6 +227869,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-9",
+      "Artículo 9. Intervención administrativa de los establec"
     ]
   ],
   "exigiendo": [
@@ -230205,6 +230379,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-38",
       "Artículo 38. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title1",
+      "art-4",
+      "Artículo 4. Multas coercitivas."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-42",
+      "Artículo 42. Documentación."
     ]
   ],
   "eximen": [
@@ -231853,6 +232039,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones tras el ingreso."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-71",
+      "Artículo 71. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-75",
+      "Artículo 75. Incoación del procedimiento."
     ]
   ],
   "examinadas": [
@@ -235055,6 +235253,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-28",
       "Artículo 28. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-18",
+      "Artículo 18. Liquidación."
     ]
   ],
   "expresan": [
@@ -236979,6 +237183,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-87",
+      "Artículo 87. Director general o asimilado."
+    ],
+    [
+      "BOE-A-1999-17588",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "examinando": [
@@ -238351,6 +238567,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-69",
       "Artículo 69. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "eximida": [
@@ -240735,6 +240957,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-9",
+      "Artículo 9. Apoyo familiar."
     ]
   ],
   "excede": [
@@ -243841,6 +244069,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title4",
+      "art-25",
+      "Artículo 25. Determinación de excedentes en grupos cons"
     ]
   ],
   "extrapresupuestario": [
@@ -245481,6 +245715,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-38",
       "Artículo 38. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-27",
+      "Artículo 27. Fianzas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-28",
+      "Artículo 28. Entidades o empresas titulares de casinos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-29",
+      "Artículo 29. Entidades titulares de salas de bingo."
     ]
   ],
   "expresivos": [
@@ -246205,6 +246457,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title3",
+      "art-10",
+      "Artículo 10. Promoción y difusión."
     ]
   ],
   "externamente": [
@@ -248197,6 +248455,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "expiro": [
@@ -249697,6 +249961,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-77",
       "Artículo 77. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-39",
+      "Artículo 39. Competiciones deportivas oficiales."
     ]
   ],
   "exponiendose": [
@@ -252475,6 +252745,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-21",
       "Artículo 21. Establecimientos de venta."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones muy graves."
     ]
   ],
   "exhibidos": [
@@ -257109,6 +257385,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-96",
       "Artículo 96. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones muy graves."
     ]
   ],
   "eximirla": [
@@ -258099,6 +258381,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "expropiatorio": [
@@ -258695,6 +258983,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento expropiatorio."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-4",
+      "Artículo 4. Declaración de utilidad pública."
     ]
   ],
   "expropiar": [
@@ -262379,6 +262673,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-28",
+      "Artículo 28. Entidades o empresas titulares de casinos."
     ]
   ],
   "expropiatorios": [
@@ -264521,6 +264827,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-35",
       "Artículo 35. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "extensivos": [
@@ -266533,6 +266845,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Museos y colecciones."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-2",
+      "Artículo 2. Museos y colecciones."
     ]
   ],
   "exhibido": [
@@ -266661,6 +266979,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-51",
       "Artículo 51. Guardias."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-18",
+      "Artículo 18. Constitución de depósitos."
     ]
   ],
   "expositivo": [
@@ -268491,6 +268815,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "extendiendo": [
@@ -271133,6 +271469,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "extrapolar": [
@@ -273365,6 +273707,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Reunión inicial."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-32",
+      "Artículo 32. Personas jugadoras."
     ]
   ],
   "extraeuropea": [
@@ -281745,6 +282093,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title13",
       "art-23",
       "Artículo 23. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "extensa": [
@@ -292807,6 +293167,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-20",
       "Artículo 20. Venta en rebajas."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-34",
+      "Artículo 34. Ventas en rebajas."
     ]
   ],
   "exigian": [
@@ -293381,6 +293747,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-34",
       "Artículo 34. Facultades y deberes."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-53",
+      "Artículo 53. Ejercicio de cargo."
     ]
   ],
   "expectante": [
@@ -293875,6 +294247,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "explotaron": [
@@ -294053,6 +294431,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-74",
       "Artículo 74. Explotación por medio de organismo público"
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-15",
+      "Artículo 15. Promotores."
     ]
   ],
   "exhibiendo": [
@@ -294187,6 +294571,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-34",
+      "Artículo 34. Ventas en rebajas."
     ]
   ],
   "exhortacion": [
@@ -297757,6 +298147,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencias ejecutivas."
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades genéricas y específicas que corr"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "extraviare": [
@@ -299617,6 +300025,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos sectoriales de la política de des"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "extricto": [
@@ -301113,6 +301527,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-54",
       "Artículo 54. Modalidades."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-15",
+      "Artículo 15. Tipos."
     ]
   ],
   "exteriorizado": [
@@ -301951,6 +302371,14 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ]
+  ],
+  "explosionar": [
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ]
 };

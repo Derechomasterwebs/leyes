@@ -8109,6 +8109,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-17",
       "Artículo 17. Prohibiciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-46",
+      "Artículo 46. Cese."
     ]
   ],
   "oscilara": [
@@ -11183,6 +11189,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-48",
       "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-1999-12497",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "oseas": [
@@ -11581,6 +11593,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ostatu": [

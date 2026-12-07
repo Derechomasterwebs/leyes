@@ -14217,6 +14217,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-89",
       "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-116",
+      "Artículo 116. Responsabilidad de los miembros de la Com"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-63",
+      "Artículo 63. Infracciones muy graves."
     ]
   ],
   "normalidad": [
@@ -39239,6 +39251,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-39",
       "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias y composición."
     ]
   ],
   "nominativas": [
@@ -40689,6 +40707,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-26",
       "Artículo 26. Concesión."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "normativos": [
@@ -49051,6 +49075,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-17",
+      "Artículo 17. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-61",
+      "Artículo 61. Infracciones leves."
     ]
   ],
   "nominados": [
@@ -53069,6 +53105,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "noches": [
@@ -57851,6 +57893,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-62",
       "Artículo 62. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-5",
+      "Artículo 5. Duración del mandato de los miembros."
     ]
   ],
   "nombradas": [
@@ -59687,6 +59735,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-252",
       "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86",
+      "Artículo 86. Comisión Electoral."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86-bis",
+      "Artículo 86 bis. Comisión de Obra Social."
     ]
   ],
   "nombrada": [
@@ -61171,6 +61231,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-107",
       "Artículo 107. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-80",
+      "Artículo 80. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -61537,6 +61603,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Dictámenes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86",
+      "Artículo 86. Comisión Electoral."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-86-bis",
+      "Artículo 86 bis. Comisión de Obra Social."
     ]
   ],
   "nominas": [
@@ -63585,6 +63663,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-15",
       "Artículo 15. Inscripción."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "notificarla": [
@@ -66651,6 +66735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-13",
+      "Artículo 13. Competencias del Departamento de Presidenc"
     ]
   ],
   "notoriedad": [
@@ -71387,6 +71477,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "notificarselo": [
@@ -72315,6 +72411,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "nomenclaturas": [
@@ -73999,6 +74101,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "novillas": [
@@ -74433,6 +74541,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-116",
       "Artículo 116. Cesiones gratuitas de bienes muebles."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "notificadores": [
@@ -77745,6 +77859,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido de la información."
+    ]
+  ],
+  "noreste": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

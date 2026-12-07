@@ -2471,6 +2471,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-48-ter",
       "Artículo 48 ter. Encargos a los medios propios personif"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "uniformes": [
@@ -16953,6 +16959,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-32",
       "Artículo 32. Memoria, balance y cuenta de resultados."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-20",
+      "Artículo 20. Ventas sobre plano."
     ]
   ],
   "uniones": [
@@ -37989,6 +38001,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title10",
       "art-116",
       "Artículo 116. Fines."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title7",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "unira": [

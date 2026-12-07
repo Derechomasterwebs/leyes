@@ -4437,6 +4437,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-37",
       "Artículo 37. Clases de alojamientos de turismo rural."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-4",
+      "Artículo 4. Estudio geotécnico."
     ]
   ],
   "ubicaciones": [
@@ -8139,6 +8145,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. Gestión de los archivos comarcales."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-20",
+      "Artículo 20. Centros recreativos turísticos."
     ]
   ],
   "ubicado": [
@@ -10313,6 +10331,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-3",
+      "Artículo 3. Ubicación del edificio."
     ]
   ],
   "ubicuidad": [
@@ -10539,6 +10563,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-32",
       "Artículo 32. Cierre temporal."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title2",
+      "art-3",
+      "Artículo 3. Ubicación del edificio."
     ]
   ],
   "ubicua": [

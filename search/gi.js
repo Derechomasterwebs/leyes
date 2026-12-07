@@ -849,6 +849,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-56",
       "Artículo 56. Dirección o Gerencia."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-70",
+      "Artículo 70. Funciones."
     ]
   ],
   "girar": [
@@ -1109,6 +1115,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "giros": [
@@ -1491,6 +1503,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-48-bis",
       "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-17",
+      "Artículo 17. Escolarización."
     ]
   ],
   "gire": [
@@ -1981,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-61",
       "Artículo 61. Infracciones en el dominio público."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "gigajulios": [
@@ -2863,6 +2887,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ginecologicas": [
@@ -4763,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "girandose": [

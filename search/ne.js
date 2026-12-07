@@ -25589,6 +25589,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-31",
       "Artículo 31. Otras estadísticas no incluidas en el Plan"
+    ],
+    [
+      "BOE-A-2000-13530",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-13531",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligatoriedad de la colegiación."
     ]
   ],
   "negociadores": [
@@ -26497,6 +26509,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-17",
       "Artículo 17. Los agentes de la cooperación internaciona"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title5",
+      "art-17",
+      "Artículo 17. Las organizaciones no gubernamentales de d"
     ]
   ],
   "negociara": [
@@ -32457,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-59",
       "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title5",
+      "art-27",
+      "Artículo 27. De las medidas de reinserción."
     ]
   ],
   "negativas": [
@@ -35323,6 +35347,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-7",
+      "Artículo 7. Acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-43",
+      "Artículo 43. De las infracciones graves."
     ]
   ],
   "negociable": [

@@ -31695,6 +31695,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Informe para la integración, transformació"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-11",
+      "Artículo 11. Clases de fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Autorización de la fusión de Cajas de "
     ]
   ],
   "futuros": [
@@ -34287,6 +34305,66 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido mínimo de la escritura fundaciona"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-49",
+      "Artículo 49. Vacantes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-57",
+      "Artículo 57. Composición."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-62",
+      "Artículo 62. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-63",
+      "Artículo 63. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-83",
+      "Artículo 83. Funciones."
     ]
   ],
   "funcionalidades": [
@@ -34943,6 +35021,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-49-quinquies",
       "Artículo 49 quinquies. Protección de la salud pública a"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-33",
+      "Artículo 33. Servicio de control de acceso y llevanza d"
     ]
   ],
   "funcionar": [
@@ -36065,6 +36155,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Preferencia del derecho de los no fumadore"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "fumar": [
@@ -44263,6 +44359,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Determinación de la situación jurídica de "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-107",
+      "Artículo 107. Procedimiento."
     ]
   ],
   "fundadamente": [
@@ -49579,6 +49681,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Creación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-30",
+      "Artículo 30. Clubes deportivos elementales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title4",
+      "art-31",
+      "Artículo 31. Clubes deportivos básicos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-5",
+      "Artículo 5. Fundación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-62",
+      "Artículo 62. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "fundicion": [
@@ -56083,6 +56209,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Gobierno y administración municipal."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
     ]
   ],
   "funerarias": [
@@ -57967,6 +58099,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos registrales."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-14-ter",
+      "Artículo 14 ter. Autorización de fusiones entre Cajas d"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Ejercicio indirecto de la actividad fi"
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "funcionariado": [
@@ -60303,6 +60471,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-51",
       "Artículo 51. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-31",
+      "Artículo 31. Declaración de Zona de Gran Afluencia Turí"
     ]
   ],
   "funerarios": [
@@ -63121,6 +63295,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-33",
       "Artículo 33. Funciones de Protectorado."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-5",
+      "Artículo 5. Fundación."
     ]
   ],
   "fusione": [
@@ -64377,6 +64557,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-24",
       "Artículo 24. Entidades fundadoras."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-46",
+      "Artículo 46. Cese."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-62",
+      "Artículo 62. Nombramiento de los Consejeros Generales r"
     ]
   ],
   "futbolisticas": [
@@ -64887,6 +65091,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-39",
+      "Artículo 39. Venta automática."
     ]
   ],
   "fusiona": [
@@ -68749,6 +68959,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ]
+  ],
+  "fuentecilla": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

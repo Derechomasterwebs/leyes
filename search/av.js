@@ -5705,6 +5705,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-14",
       "Artículo 14. Derechos relacionados con la calidad asist"
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-5",
+      "Artículo 5. Regulación del adiestramiento."
     ]
   ],
   "avanza": [
@@ -20983,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "averiguando": [
@@ -22765,6 +22777,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-53",
       "Artículo 53. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-39",
+      "Artículo 39. Competiciones deportivas oficiales."
     ]
   ],
   "avalan": [

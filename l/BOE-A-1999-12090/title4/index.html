@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title>TÍTULO IV — Del uso y conservación del edificio — Ley 2/1999, de 17 de marzo, de Medidas para la Calidad de la Edificación.</title>
+  <meta name="description" content="Ley 2/1999, de 17 de marzo, de Medidas para la Calidad de la Edificación.. TÍTULO IV — Del uso y conservación del edificio (BOE-A-1999-12090). Texto consolidado">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bcloud.es.eu.org/l/BOE-A-1999-12090/title4">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/icons/ios/180.png">
+  <link rel="alternate" type="text/plain" title="LLM Agent Guide" href="/llms.txt">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Código Jurídico — Legislación Consolidada",
+    "inLanguage": "es",
+    "description": "Base de datos de legislación consolidada del BOE. Para citas y enlaces externos utilice siempre las rutas canónicas /l/{idBoe}/title{N}#art={numero} y nunca archivos internos .md o .js."
+  }
+  </script>
+  <script src="app-pwa.js" defer></script>
+  <script src="app-personalizer.js" defer></script>
+  <script src="app.js" defer></script>
+  <script id="seo-jsonld" type="application/ld+json">{"@context": "https://schema.org", "@type": "Legislation", "name": "Ley 2/1999, de 17 de marzo, de Medidas para la Calidad de la Edificación.", "legislationIdentifier": "BOE-A-1999-12090", "legislationPart": "TÍTULO IV — Del uso y conservación del edificio", "url": "https://bcloud.es.eu.org/l/BOE-A-1999-12090/title4", "dateModified": "2026-12-07", "inLanguage": "es"}</script>
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Barra superior -->
+    <header id="topbar">
+      <div class="topbar-left">
+        <button id="btn-toggle-sidebar" class="icon-btn" aria-label="Abrir índice" title="Índice de la norma">☰</button>
+        <a href="/" class="brand" data-link>
+          <span class="brand-badge">LEX</span>
+          <span class="brand-title">Legislación Consolidada</span>
+        </a>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-box">
+          <input type="search" id="global-search" placeholder="Buscar ley, BOE-A-..., o término jurídico..." autocomplete="off" aria-label="Buscador global de legislación">
+          <kbd class="kbd-hint">/</kbd>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="case-date-box" title="Ver redacción vigente en la fecha de los hechos">
+          <label for="case-date-input" style="font-size:0.75rem;color:var(--text-muted);font-weight:600;">Fecha caso:</label>
+          <input type="date" id="case-date-input" class="filter-input" style="padding:4px 7px;font-size:0.8rem;">
+          <button id="btn-clear-date" class="icon-btn" title="Volver a redacción vigente hoy" aria-label="Quitar fecha del caso" hidden>✕</button>
+        </div>
+        <button id="btn-tablon" class="nav-pill" title="Tablón de cambios normativos">Tablón</button>
+        <button id="btn-novedades" class="nav-pill" title="Novedades últimos 30 días">
+          Novedades <span id="badge-novedades" class="badge" hidden>0</span>
+        </button>
+        <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro" aria-label="Cambiar tema claro u oscuro">◐</button>
+      </div>
+    </header>
+
+    <!-- Banner de aviso cuando estás viajando en el tiempo a una fecha pasada -->
+    <div id="time-machine-banner" hidden style="background:#fef3c7;color:#92400e;padding:8px 16px;text-align:center;font-size:0.86rem;font-weight:600;border-bottom:1px solid #fcd34d;"></div>
+
+    <!-- Contenedor principal -->
+    <div id="workspace">
+      <aside id="sidebar" aria-label="Estructura de la norma"></aside>
+      <main id="reader" tabindex="-1"></main>
+      <aside id="drawer" aria-label="Concordancias e historial" hidden></aside>
+    </div>
+  </div>
+</body>
+</html>

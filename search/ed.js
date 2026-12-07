@@ -3351,6 +3351,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-124",
       "Artículo 124. Asistencia."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "educacion": [
@@ -21707,6 +21713,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación."
     ]
   ],
   "ede": [
@@ -24551,6 +24563,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "edu": [
@@ -25185,6 +25203,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-137",
       "Artículo 137. Requisitos para la delimitación de núcleo"
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
     ]
   ],
   "edafologia": [
@@ -26975,6 +26999,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-25",
       "Artículo 25. Recursos edáficos y geológicos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "educadora": [

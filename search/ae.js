@@ -21509,6 +21509,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-19",
       "Artículo 19. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title2",
+      "art-8",
+      "Artículo 8. Coordinación de la política de cooperación "
     ]
   ],
   "aeroes": [

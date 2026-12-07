@@ -2369,6 +2369,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-68",
       "Artículo 68. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones a operaciones financieras con"
     ]
   ],
   "uso": [
@@ -7993,6 +7999,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "usando": [
@@ -13567,6 +13579,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
     ]
   ],
   "usa": [
@@ -15819,6 +15837,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-14",
       "Artículo 14. Potestad de recuperación de oficio de la p"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "usurpados": [

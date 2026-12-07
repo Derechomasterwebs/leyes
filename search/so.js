@@ -34511,6 +34511,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-12",
       "Artículo 12. Elecciones: Principios rectores."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-52",
+      "Artículo 52. Formalidades de los sorteos y de las elecc"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-59",
+      "Artículo 59. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
     ]
   ],
   "solicitada": [
@@ -36009,6 +36039,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-46",
       "Artículo 46. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-69",
+      "Artículo 69. Criterios para la graduación."
     ]
   ],
   "solvencia": [
@@ -41087,6 +41123,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-21",
       "Artículo 21. Módulo de población."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "solicitaran": [
@@ -53815,6 +53857,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-31",
       "Artículo 31. Liquidación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones urbanísticas."
     ]
   ],
   "solidaridad": [
@@ -64849,6 +64897,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y finalidades."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-10",
+      "Artículo 10. De la publicidad exterior."
     ]
   ],
   "someterla": [
@@ -72583,6 +72643,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-9",
+      "Artículo 9. Licencias y autorizaciones."
     ]
   ],
   "sobrepasara": [
@@ -76831,6 +76897,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Formas de iniciación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "solicitarlos": [
@@ -79589,6 +79661,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-136",
       "Artículo 136. Constitución e inscripción."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "sondeos": [
@@ -84689,6 +84767,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "soja": [
@@ -92261,6 +92345,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-85",
       "Artículo 85. Instituto Aragonés de Servicios Sociales."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-16",
+      "Artículo 16. Acciones de compensación del alumnado del "
     ]
   ],
   "societario": [
@@ -92773,6 +92863,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-34",
       "Artículo 34. Normas aplicables y atribución competencia"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones jurídicas."
     ]
   ],
   "soberana": [
@@ -100805,6 +100901,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-13",
+      "Artículo 13. Acuerdo de fusión."
     ]
   ],
   "sordociegas": [
@@ -102265,6 +102367,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-55",
       "Artículo 55. Reintegro del sobrecoste, sobreprecio o so"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
     ]
   ],
   "sobrepasare": [
@@ -106515,6 +106629,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Centros específicos para menores y jóvenes"
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-11",
+      "Artículo 11. Otras medidas de compensación socioeducati"
     ]
   ],
   "sofia": [
@@ -106983,6 +107103,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-5",
+      "Artículo 5. De las obligaciones de los poderes públicos"
     ]
   ],
   "sociocultural": [
@@ -107477,6 +107603,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-13",
       "Artículo 13. Modalidades de Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title1",
+      "art-3",
+      "Artículo 3. Población destinataria."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-13",
+      "Artículo 13. Oferta educativa."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de compensación para el alumna"
     ]
   ],
   "socioeducativas": [
@@ -111085,6 +111235,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-21",
       "Artículo 21. Organización de la atención."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-9",
+      "Artículo 9. Apoyo familiar."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-25",
+      "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-27",
+      "Artículo 27. De las prestaciones sociosanitarias."
     ]
   ],
   "soportando": [
@@ -112467,6 +112635,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-58",
       "Artículo 58. Prejudicialidad del orden penal."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-59",
+      "Artículo 59. Vinculaciones con el orden jurisdiccional "
     ]
   ],
   "solapes": [
@@ -113617,6 +113791,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "soportarlos": [
@@ -114925,6 +115105,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
     ]
   ],
   "solados": [
@@ -116521,6 +116707,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-16",
       "Artículo 16. Las Comisiones de Trabajo."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-29",
+      "Artículo 29. Consulta a los Ayuntamientos."
     ]
   ],
   "solventes": [
@@ -118279,6 +118471,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sobordo": [
@@ -118971,6 +119169,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. El paisaje como recurso turístico."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la actividad audiov"
     ]
   ],
   "sospechoso": [
@@ -119483,6 +119687,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "sobrevivir": [
@@ -120881,6 +121091,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-24",
+      "Artículo 24. Definición del sistema de atención sociosa"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-27",
+      "Artículo 27. De las prestaciones sociosanitarias."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-20",
+      "Artículo 20. De los derechos de los drogodependientes s"
     ]
   ],
   "sobrepeso": [
@@ -121863,6 +122097,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "sobro": [
@@ -123527,6 +123767,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-14",
+      "Artículo 14. Actuaciones de compensación para el alumna"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-24",
+      "Artículo 24. Definición del sistema de atención sociosa"
     ]
   ],
   "sometiera": [
@@ -123621,6 +123879,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "sobreexplotadas": [
@@ -124235,6 +124499,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Precio de las viviendas protegidas."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "sobreviviera": [
@@ -130957,6 +131227,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-12",
       "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-6",
+      "Artículo 6. Aplicación de otras medidas."
     ]
   ],
   "sociocomunitarias": [
@@ -131107,6 +131383,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho a la educación."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-6",
+      "Artículo 6. Atención temprana."
+    ],
+    [
+      "BOE-A-1999-24195",
+      "title2",
+      "art-12",
+      "Artículo 12. Alumnado con sobredotación de capacidades "
     ]
   ],
   "socioambientalmente": [
@@ -131275,6 +131563,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Investigación para el esclarecimiento de la"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-9",
+      "Artículo 9. Intervención administrativa de los establec"
     ]
   ],
   "sobretarifacion": [
@@ -131753,6 +132047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-56",
       "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2000-14001",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "socializador": [
@@ -133717,6 +134017,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "sotillo": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

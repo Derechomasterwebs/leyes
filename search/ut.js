@@ -11603,6 +11603,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidades."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-10",
+      "Artículo 10. Condiciones de los establecimientos."
     ]
   ],
   "utilizada": [
@@ -16337,6 +16343,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-76",
       "Artículo 76. Prohibición de acceso."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title1",
+      "art-7",
+      "Artículo 7. Creación y autorización de museos y colecci"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de transporte."
     ]
   ],
   "utensilios": [
@@ -17005,6 +17023,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-32",
       "Artículo 32. Acciones complementarias en extinción de f"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title4",
+      "art-35",
+      "Artículo 35. De la función inspectora."
     ]
   ],
   "utilizo": [
@@ -19761,6 +19785,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-6",
+      "Artículo 6. Material para la práctica de juegos y apues"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "utilizaciones": [
@@ -20737,6 +20773,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-21",
       "Artículo 21. De los locales e instalaciones de las ofic"
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de artesanía."
     ]
   ],
   "uterinos": [

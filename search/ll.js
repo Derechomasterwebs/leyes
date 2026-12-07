@@ -14419,6 +14419,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-91",
       "Artículo 91. Ley de creación."
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title4",
+      "art-15",
+      "Artículo 15. Convenios de rehabilitación."
     ]
   ],
   "llegasen": [
@@ -15967,6 +15973,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-95",
       "Artículo 95. La reactivación de la cooperativa."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "llegado": [
@@ -21905,6 +21917,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "llamando": [
@@ -23561,6 +23579,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-24",
       "Artículo 24. Traslados."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-17",
+      "Artículo 17. Empresas de intermediación turística."
     ]
   ],
   "llevare": [
@@ -23937,6 +23961,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-18",
       "Artículo 18. Requisitos generales."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-32",
+      "Artículo 32. Ventas de promoción."
     ]
   ],
   "llevarlos": [
@@ -24257,6 +24287,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -25207,6 +25249,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-10",
       "Artículo 10. Determinación de lugares, establecimientos"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title2",
+      "art-11",
+      "Artículo 11. Inspección y control."
     ]
   ],
   "llenadores": [
@@ -25549,6 +25597,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-107",
       "Artículo 107. Socios en situación de prueba."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-53",
+      "Artículo 53. Procesos electorales."
     ]
   ],
   "llano": [
@@ -27487,6 +27541,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-12",
       "Artículo 12. Elección y proclamación de los Consejeros."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title4",
+      "art-21",
+      "Artículo 21. Elección del Consejo Comarcal."
     ]
   ],
   "llubi": [
@@ -29441,6 +29501,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-21",
       "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "llenador": [
@@ -29631,6 +29697,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-45",
       "Artículo 45. Supuestos especiales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "llevaba": [
@@ -30475,6 +30547,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-33",
+      "Artículo 33. Preparación a la jubilación."
     ]
   ],
   "llodio": [

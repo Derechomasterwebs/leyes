@@ -57561,6 +57561,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-15",
       "Artículo 15. Formas de terminación."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-29",
+      "Artículo 29. Competencia para sancionar."
     ]
   ],
   "meras": [
@@ -58437,6 +58443,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-24",
       "Artículo 24. De los cercados y vallados."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "medicion": [
@@ -63809,6 +63821,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicios y actuaciones metropolitanas."
+    ],
+    [
+      "BOE-A-2000-15269",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "medicina": [
@@ -70785,6 +70803,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-44",
       "Artículo 44. Lista de asistentes."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
     ]
   ],
   "medir": [
@@ -78577,6 +78601,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title2",
+      "art-8",
+      "Artículo 8. El Director o la Directora general."
     ]
   ],
   "mencionar": [
@@ -84595,6 +84625,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-31",
       "Artículo 31. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title8",
+      "art-45",
+      "Artículo 45. Incentivos."
     ]
   ],
   "mecenazgo": [
@@ -86851,6 +86899,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
     ]
   ],
   "mezclados": [
@@ -89807,6 +89867,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-19",
       "Artículo 19. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "mencione": [
@@ -99187,6 +99253,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-19",
       "Artículo 19. Objetivos generales."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "mejoraran": [
@@ -100909,6 +100981,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "mediatica": [
@@ -109235,6 +109313,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-33",
       "Artículo 33. Registro."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title5",
+      "art-25",
+      "Artículo 25. Datos registrales."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-13",
+      "Artículo 13. Registro de Empresas y Establecimientos Tu"
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "menoscabara": [
@@ -110323,6 +110425,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-27",
       "Artículo 27. Abastecimientos no medidos por contador."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos y clases de locales."
     ]
   ],
   "metodologico": [
@@ -120311,6 +120419,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de protección y promoción."
     ]
   ],
   "mejorandolas": [
@@ -121203,6 +121323,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-18",
       "Artículo 18. Revocación."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
     ]
   ],
   "mercadotecnia": [
@@ -122201,6 +122327,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "metanfetaminas": [
@@ -127907,6 +128039,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-137",
       "Artículo 137. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "medevac": [
@@ -128643,6 +128781,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-182",
       "Artículo 182. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-61",
+      "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "memorialista": [
@@ -129031,6 +129181,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía."
+    ],
+    [
+      "BOE-A-1999-11712",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de artesanía."
     ]
   ],
   "metafilaxis": [

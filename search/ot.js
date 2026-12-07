@@ -11179,6 +11179,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-65",
+      "Artículo 65. Tipificación de las infracciones."
     ]
   ],
   "otorgante": [
@@ -16957,6 +16963,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-33",
       "Artículo 33. Quórum."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-68",
+      "Artículo 68. Quórum y acuerdos."
     ]
   ],
   "otc": [

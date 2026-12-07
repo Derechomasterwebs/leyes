@@ -3807,6 +3807,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de preferencia."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title3",
+      "art-9",
+      "Artículo 9. Licencias y autorizaciones."
     ]
   ],
   "pierdan": [
@@ -4397,6 +4403,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-23",
       "Artículo 23. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-8",
+      "Artículo 8. Autorizaciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
     ]
   ],
   "piden": [
@@ -6125,6 +6143,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-21",
       "Artículo 21. Organización de la atención."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-22",
+      "Artículo 22. De los niveles de intervención."
     ]
   ],
   "pignoraticios": [
@@ -7931,6 +7961,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Distintivos."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "pinturas": [
@@ -11445,6 +11481,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-251",
       "Artículo 251. Tipos específicos de infracciones y sanci"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "piezometros": [
@@ -12639,6 +12681,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "pivat": [
@@ -17321,6 +17369,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pipa": [
@@ -18825,6 +18879,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "pignorado": [
@@ -18907,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "piscifactorias": [
@@ -19611,6 +19677,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pintoresca": [
@@ -22535,6 +22607,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "piezometrico": [
@@ -24853,6 +24931,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Utilización de denominaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-22",
+      "Artículo 22. Reserva de denominación."
     ]
   ],
   "pignorada": [
@@ -26169,6 +26259,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-55",
       "Artículo 55. Venta en cadena o pirámide."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "picos": [
@@ -26757,6 +26853,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pinsapares": [
@@ -28885,6 +28987,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "pituitaria": [

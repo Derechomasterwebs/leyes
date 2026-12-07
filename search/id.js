@@ -30437,6 +30437,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento de inspección."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones y servicios mínimos"
     ]
   ],
   "idiomaticos": [
@@ -31403,6 +31409,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-3",
       "Artículo 3. Características de la Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
     ]
   ],
   "identifican": [
@@ -34845,6 +34857,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la actividad audiov"
     ]
   ],
   "ideologicos": [
@@ -35235,6 +35253,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Definiciones."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "identificaron": [
@@ -35967,6 +35991,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones."
+    ]
+  ],
+  "identicadas": [
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ]
 };

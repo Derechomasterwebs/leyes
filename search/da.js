@@ -13359,6 +13359,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-71",
       "Artículo 71. Bienes obsoletos, de aprovechamiento impos"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title8",
+      "art-108",
+      "Artículo 108. Desestimiento y rectificación."
     ]
   ],
   "danoso": [
@@ -17271,6 +17277,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-7",
       "Artículo 7. Medidas judiciales."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-53",
+      "Artículo 53. Infracciones muy graves."
     ]
   ],
   "dane": [
@@ -18337,6 +18349,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-42",
       "Artículo 42. Prensa y medios audiovisuales."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-20",
+      "Artículo 20. Restauración de fondos."
     ]
   ],
   "danando": [
@@ -22085,6 +22103,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-14",
       "Artículo 14. Otorgamiento del consentimiento por sustit"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-10",
+      "Artículo 10. Cuotas, derramas y aportaciones."
     ]
   ],
   "davis": [
@@ -23917,6 +23941,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-41",
       "Artículo 41. Autorización de aprovechamientos maderable"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "daciones": [

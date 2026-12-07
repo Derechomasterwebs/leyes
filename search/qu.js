@@ -6633,6 +6633,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-59",
       "Artículo 59. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones leves."
     ]
   ],
   "quedara": [
@@ -9797,6 +9803,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definición."
+    ],
+    [
+      "BOE-A-1999-12497",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "quinientos": [
@@ -15909,6 +15921,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-48",
       "Artículo 48. Funcionamiento."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-7",
+      "Artículo 7. Oposición."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "queja": [
@@ -18697,6 +18721,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-39",
       "Artículo 39. Convocatoria, quórum y votación."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-6",
+      "Artículo 6. Iniciativa."
     ]
   ],
   "quieran": [
@@ -19909,6 +19939,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-15",
       "Artículo 15. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-42",
+      "Artículo 42. Órganos de gobierno."
     ]
   ],
   "quedase": [
@@ -23337,6 +23379,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-68",
+      "Artículo 68. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-82",
+      "Artículo 82. Sanciones aplicables."
     ]
   ],
   "quepa": [
@@ -27349,6 +27403,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-19",
+      "Artículo 19. Convocatoria."
     ]
   ],
   "quitas": [
@@ -29901,6 +29961,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-41",
       "Artículo 41. Repercusión."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-44",
+      "Artículo 44. Incompatibilidades."
     ]
   ],
   "quieres": [
@@ -32025,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-1999-12497",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "queriendo": [
@@ -33511,6 +33583,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "quieren": [
@@ -34605,6 +34683,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-62",
       "Artículo 62. Definición y tipos de infracciones."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-11",
+      "Artículo 11. Normas sobre los aprovechamientos."
     ]
   ],
   "quebrante": [
@@ -36787,6 +36871,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-40",
       "Artículo 40. Exclusiones a la percepción de indemnizaci"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones muy graves."
     ]
   ],
   "quebrantaren": [
@@ -37425,6 +37515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-144",
       "Artículo 144. Resolución."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-65",
+      "Artículo 65. Tipificación de las infracciones."
     ]
   ],
   "quebrantados": [

@@ -27959,6 +27959,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-12",
+      "Artículo 12. Riesgos asegurables."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title6",
+      "art-30",
+      "Artículo 30. Actuaciones en materia de vivienda y urban"
     ]
   ],
   "habilitantes": [
@@ -31425,6 +31437,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-6",
+      "Artículo 6. Estatuto personal de los miembros del Conse"
     ]
   ],
   "habilidades": [
@@ -37263,6 +37281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-6",
+      "Artículo 6. Segregación de fincas."
     ]
   ],
   "habituales": [
@@ -41119,6 +41143,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-13",
       "Artículo 13. Visita, comprobación y actuaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "haberle": [
@@ -52463,6 +52493,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-54",
       "Artículo 54. De la no colaboración en la ejecución de l"
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title4",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "habersela": [
@@ -56069,6 +56105,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-34",
       "Artículo 34. Órganos de la Administración General."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
     ]
   ],
   "hayanse": [
@@ -57229,6 +57271,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-30",
       "Artículo 30. Empresas de alojamiento turístico."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-26",
+      "Artículo 26. Criterios para la imposición de sanciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-16",
+      "Artículo 16. Infracciones y sanciones."
     ]
   ],
   "habiendolos": [
@@ -69773,6 +69827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios rectores y circunstancias espec"
     ]
   ],
   "hacerle": [
@@ -70953,6 +71013,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-16",
       "Artículo 16. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title5",
+      "art-32",
+      "Artículo 32. Transferencias de la Comunidad Autónoma de"
     ]
   ],
   "hallaba": [
@@ -72195,6 +72261,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-13",
       "Artículo 13. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes generales de los museos y coleccio"
     ]
   ],
   "habilitarla": [
@@ -75813,6 +75885,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-21",
+      "Artículo 21. Máquinas de juego."
     ]
   ],
   "haciendolas": [

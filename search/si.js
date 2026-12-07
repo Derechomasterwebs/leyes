@@ -17403,6 +17403,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-78",
       "Artículo 78. Concepto."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial minorista."
     ]
   ],
   "significar": [
@@ -18199,6 +18205,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-18",
+      "Artículo 18. Infracciones."
     ]
   ],
   "signos": [
@@ -35509,6 +35521,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "similar": [
@@ -38163,6 +38181,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-24",
       "Artículo 24. Del ejercicio de las profesiones colegiada"
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos y deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-16379",
+      "title1",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "sigilo": [
@@ -60907,6 +60937,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Declaración de espacio protegido y finalida"
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
     ]
   ],
   "siquiera": [
@@ -72229,6 +72271,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-38",
+      "Artículo 38. De la financiación."
     ]
   ],
   "sistemicos": [
@@ -77385,6 +77433,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de las administraciones insula"
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "sirvieren": [
@@ -77707,6 +77761,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Gestión y plan de calidad."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-19",
+      "Artículo 19. Empresas de turismo activo."
     ]
   ],
   "singularizados": [
@@ -78449,6 +78509,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-62",
       "Artículo 62. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title3",
+      "art-14",
+      "Artículo 14. Naturaleza jurídica de los bienes."
     ]
   ],
   "sistematicamente": [
@@ -79833,6 +79899,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-segundo",
+      "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-13081",
+      "title1",
+      "articulo-cuarto",
+      "Artículo cuarto."
     ]
   ],
   "simplificada": [
@@ -86687,6 +86765,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-21",
       "Artículo 21. Disposición general."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15",
+      "Artículo 15. Órganos de gobierno de las Cajas de Ahorro"
     ]
   ],
   "siguiere": [
@@ -89791,6 +89875,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title9",
+      "art-66",
+      "Artículo 66. Sanciones administrativas."
     ]
   ],
   "sincrona": [
@@ -89921,6 +90011,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-24",
       "Artículo 24. Tramitación y aprobación de las relaciones"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-49",
+      "Artículo 49. El censo cántabro de instalaciones deporti"
     ]
   ],
   "sirviendo": [
@@ -90373,6 +90469,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios y programas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "simulaciones": [
@@ -93725,6 +93827,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Saber."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
     ]
   ],
   "sincronizada": [
@@ -93769,6 +93877,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
     ]
   ],
   "silos": [
@@ -94275,6 +94389,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-1999-15802",
+      "title1",
+      "art-3-2",
+      "Artículo 3. Relaciones con la Administración. [Sic]"
+    ],
+    [
+      "BOE-A-1999-11986",
+      "title4",
+      "art-21",
+      "Artículo 21. Deberes generales de los museos y coleccio"
     ]
   ],
   "siguiera": [
@@ -98409,6 +98535,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Vivienda libre de precio limitado."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title3",
+      "art-11",
+      "Artículo 11. Ayudas."
     ]
   ],
   "sinergicas": [
@@ -103255,6 +103387,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-18",
       "Artículo 18. Presupuesto."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-15",
+      "Artículo 15. Recursos económicos."
     ]
   ],
   "sidenor": [
@@ -104809,6 +104947,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-18",
       "Artículo 18. Sistema de seguimiento del transporte públ"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title2",
+      "art-5",
+      "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
     ]
   ],
   "simetrica": [
@@ -104871,6 +105015,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-16",
       "Artículo 16. Formación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-49",
+      "Artículo 49. De las competencias de la Consejería de Bi"
     ]
   ],
   "siva": [
@@ -105659,6 +105809,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-54",
       "Artículo 54. Del aprovechamiento de pastos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-9",
+      "Artículo 9. Normas generales de protección."
     ]
   ],
   "sitex": [
@@ -107085,6 +107241,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-9",
       "Artículo 9. Capital social mínimo."
+    ]
+  ],
+  "sinuosa": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

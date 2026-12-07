@@ -7137,6 +7137,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Garantía de la información."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
     ]
   ],
   "asistencia": [
@@ -82145,6 +82151,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-39",
       "Artículo 39. Nombramiento."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-9",
+      "Artículo 9. Orden de preferencia en la adjudicación."
     ]
   ],
   "aseguradores": [
@@ -85531,6 +85543,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Riesgos asegurables."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-12",
+      "Artículo 12. Riesgos asegurables."
     ]
   ],
   "asimilaran": [
@@ -94203,6 +94221,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-73",
+      "Artículo 73. Funcionamiento."
     ]
   ],
   "ascendido": [
@@ -97937,6 +97961,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de actuación de las administraci"
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto."
     ]
   ],
   "asumiendolas": [
@@ -103657,6 +103687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-112",
       "Artículo 112. Calificación de la cooperativa de trabajo"
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias y composición."
     ]
   ],
   "aseguraba": [
@@ -104239,6 +104275,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-82",
+      "Artículo 82. Composición y nombramiento."
     ]
   ],
   "asistiera": [
@@ -104987,6 +105035,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-21",
+      "Artículo 21. Infracciones leves."
     ]
   ],
   "asesoras": [
@@ -106575,6 +106629,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-114",
       "Artículo 114. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "asociase": [
@@ -107911,6 +107971,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-35",
       "Artículo 35. El Presidente."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-73",
+      "Artículo 73. Funcionamiento."
     ]
   ],
   "asequibles": [
@@ -111609,6 +111675,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2000-13439",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "asistiesen": [
@@ -112075,6 +112147,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "aspiradoras": [
@@ -112629,6 +112707,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-1999-11708",
+      "title1",
+      "art-8",
+      "Artículo 8. Coste efectivo."
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "asimilar": [
@@ -113463,6 +113553,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y principios rectores de la polít"
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title3",
+      "art-14",
+      "Artículo 14. Traspaso de competencias de mancomunidades"
     ]
   ],
   "aspiracion": [
@@ -114375,6 +114477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Condiciones de la publicidad."
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "asesoraran": [
@@ -114673,6 +114781,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-40",
       "Artículo 40. Incorporación y fijación del valor individ"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
     ]
   ],
   "asimilen": [
@@ -115761,6 +115875,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-74",
       "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-2000-15269",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2000-15269",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2000-15269",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "asturianos": [
@@ -118321,6 +118453,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Duración de mandatos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-47",
+      "Artículo 47. Mandato y reelección."
     ]
   ],
   "asintomatica": [
@@ -122471,6 +122609,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-24",
       "Artículo 24. Casinos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "asambleistas": [
@@ -124637,6 +124781,22 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16. Principios que rigen la instalación de los"
+    ]
+  ],
+  "asperones": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "asumieren": [
+    [
+      "BOE-A-1999-11981",
+      "title5",
+      "art-31",
+      "Artículo 31. Ingresos de la comarca."
     ]
   ]
 };

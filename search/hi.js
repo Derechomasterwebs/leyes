@@ -12683,6 +12683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de ganadería extensiva."
     ]
   ],
   "higiene": [
@@ -25127,6 +25133,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-64",
       "Artículo 64. Derechos de acceso a la historia clínica."
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-10",
+      "Artículo 10. Aportaciones de fondos públicos."
     ]
   ],
   "hipotecados": [
@@ -38365,6 +38377,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-55",
       "Artículo 55. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-54",
+      "Artículo 54. Criterios de funcionamiento."
     ]
   ],
   "hibridadas": [
@@ -44245,6 +44263,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos y servicios de los puertos e ins"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "hibridado": [
@@ -45019,6 +45043,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho al honor, a la intimidad y a la pro"
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-20",
+      "Artículo 20. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title11",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "hipodermicas": [
@@ -47393,6 +47429,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "hipotequen": [
@@ -49061,6 +49103,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12. Locales de Apuestas."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
     ]
   ],
   "histidina": [
@@ -49631,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Símbolos."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title5",
+      "art-42",
+      "Artículo 42. Selecciones cántabras."
     ]
   ],
   "historiae": [

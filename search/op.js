@@ -32567,6 +32567,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-49",
+      "Artículo 49. El censo cántabro de instalaciones deporti"
+    ],
+    [
+      "BOE-A-2000-9724",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title5",
+      "art-26",
+      "Artículo 26. Configuración de la red sociosanitaria."
     ]
   ],
   "optarse": [
@@ -38351,6 +38369,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-73",
       "Artículo 73. Acogimiento provisional."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-7",
+      "Artículo 7. Oposición."
     ]
   ],
   "opusiere": [
@@ -39117,6 +39141,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-51",
       "Artículo 51. Responsabilidad."
+    ],
+    [
+      "BOE-A-1999-11981",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento."
     ]
   ],
   "optimizar": [
@@ -42847,6 +42877,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-28",
       "Artículo 28. Censo de empresarios o profesionales."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-30",
+      "Artículo 30. Empresas operadoras de máquinas de juego."
     ]
   ],
   "optima": [
@@ -49081,6 +49117,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "opuestos": [
@@ -49725,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-67",
       "Artículo 67. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
     ]
   ],
   "optimiza": [

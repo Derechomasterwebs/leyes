@@ -4283,6 +4283,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-122",
       "Artículo 122. Sometimiento a la legislación administrat"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "igualitario": [
@@ -7159,6 +7171,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-96",
       "Artículo 96. Mejora de las infraestructuras municipales"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "ignorarlas": [

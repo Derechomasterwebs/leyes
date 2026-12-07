@@ -34831,6 +34831,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title10",
+      "art-45",
+      "Artículo 45. Ingresos en centros residenciales."
     ]
   ],
   "envolturas": [
@@ -35513,6 +35519,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-21",
       "Artículo 21. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-45",
+      "Artículo 45. Criterios para la determinación de la comp"
     ]
   ],
   "encuentran": [
@@ -39787,6 +39805,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-25",
       "Artículo 25. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title7",
+      "art-31",
+      "Artículo 31. Promoción de la educación."
     ]
   ],
   "enviar": [
@@ -47429,6 +47453,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-113",
       "Artículo 113. Principios generales."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios, objetivos y prioridades de la p"
     ]
   ],
   "engloba": [
@@ -47701,6 +47731,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-38",
       "Artículo 38. Contenido y naturaleza."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-7",
+      "Artículo 7. Norma general."
     ]
   ],
   "encaminada": [
@@ -48579,6 +48615,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-51",
       "Artículo 51. Tipificación y calificación."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes de los usuarios."
     ]
   ],
   "enmarcadas": [
@@ -54799,6 +54841,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13",
       "Artículo 13. Zonas y aglomeraciones urbanas."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-50",
+      "Artículo 50. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-58",
+      "Artículo 58. Nombramiento de Consejeros Generales repre"
     ]
   ],
   "entregando": [
@@ -58157,6 +58211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "enferma": [
@@ -86505,6 +86565,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-13",
       "Artículo 13. Animales indocumentados."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-9",
+      "Artículo 9. Causas de inhabilitación."
     ]
   ],
   "enumeren": [
@@ -88287,6 +88353,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-36",
       "Artículo 36. Establecimientos dedicados exclusivamente "
+    ],
+    [
+      "BOE-A-2000-11537",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos."
     ]
   ],
   "ensayo": [
@@ -90971,6 +91043,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-62",
+      "Artículo 62. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "encargos": [
@@ -92297,6 +92381,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimientos con silencio desestimatorio."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-15-bis",
+      "Artículo 15 bis. Integración en sistemas institucionale"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16",
+      "Artículo 16. Escisión o cesión global del activo y pasi"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Ejercicio indirecto de la actividad fi"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Transformación en fundaciones de carác"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title2",
+      "art-18",
+      "Artículo 18. Liquidación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title3",
+      "art-21-ter",
+      "Artículo 21 ter. Plazos para resolver."
     ]
   ],
   "encontraran": [
@@ -96431,6 +96551,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-76",
       "Artículo 76. Propuesta de acogimiento y adopción."
+    ],
+    [
+      "BOE-A-2000-9098",
+      "title1",
+      "art-4",
+      "Artículo 4. Plan de actuación, informe y memoria anual."
     ]
   ],
   "enumeraran": [
@@ -102041,6 +102167,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "enfermos": [
@@ -104111,6 +104243,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "entregarlos": [
@@ -111989,6 +112133,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos de la atención sanitaria."
     ]
   ],
   "encauzar": [
@@ -124497,6 +124647,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-39",
       "Artículo 39. Actividades prohibidas a los niños y adole"
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-19",
+      "Artículo 19. Infracciones leves."
     ]
   ],
   "energeticas": [
@@ -126155,6 +126311,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-49",
       "Artículo 49. Enajenación de bienes y derechos a título "
+    ],
+    [
+      "BOE-A-2000-12607",
+      "title3",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "enaire": [
@@ -128119,6 +128281,48 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-24",
       "Artículo 24. Los Usuarios."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title2",
+      "art-6",
+      "Artículo 6. La Dirección General de Deporte."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-75",
+      "Artículo 75. Potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-79",
+      "Artículo 79. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-80",
+      "Artículo 80. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-81",
+      "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-83",
+      "Artículo 83. Multas."
     ]
   ],
   "entrenadoras": [
@@ -128277,6 +128481,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-22",
       "Artículo 22. Responsabilidad de deportistas y de su ent"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title3",
+      "art-31",
+      "Artículo 31. Prohibiciones subjetivas."
     ]
   ],
   "enajene": [
@@ -129133,6 +129343,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios de actuación en la inserción soc"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "entrelazados": [
@@ -130037,6 +130253,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-113",
       "Artículo 113. Sanciones por la comisión de infracciones"
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title10",
+      "art-75",
+      "Artículo 75. Potestad disciplinaria."
     ]
   ],
   "entrenador": [
@@ -132861,6 +133083,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-31",
       "Artículo 31. Derechos de las organizaciones o asociacio"
+    ],
+    [
+      "BOE-A-2000-1009",
+      "title5",
+      "art-20",
+      "Artículo 20. Infracciones graves."
     ]
   ],
   "entablados": [
@@ -134763,6 +134991,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-21",
       "Artículo 21. Cultura."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-17",
+      "Artículo 17. Definición y tipología de centros de atenc"
     ]
   ],
   "encuadrara": [
@@ -143315,6 +143549,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-20",
       "Artículo 20. Ejecución de obras en la zona de servicio "
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title3",
+      "art-22",
+      "Artículo 22. Requisitos mínimos de los centros recreati"
     ]
   ],
   "enterrados": [
@@ -152237,6 +152477,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-61-ter",
       "Artículo 61 ter. Derechos de representación de los Cuot"
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title5",
+      "art-72",
+      "Artículo 72. Composición y nombramiento."
     ]
   ],
   "envite": [
@@ -152971,6 +153217,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones en la Ley 13/1990, de 29 de "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación conceptual."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-5",
+      "Artículo 5. Juegos y apuestas catalogados."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-25",
+      "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title5",
+      "art-39",
+      "Artículo 39. Infracciones muy graves."
     ]
   ],
   "enmarcaran": [
@@ -153693,6 +153963,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-59",
       "Artículo 59. Inducción y encubrimiento."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title9",
+      "art-65",
+      "Artículo 65. Tipificación de las infracciones."
     ]
   ],
   "entablan": [
@@ -153979,6 +154255,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-53-bis",
       "Artículo 53 bis. Medidas preventivas y planes de mejora"
+    ],
+    [
+      "BOE-A-2000-15062",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "endosados": [
@@ -154625,6 +154907,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-49",
       "Artículo 49. Ventas con obsequio."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title4",
+      "art-33",
+      "Artículo 33. Ventas con obsequio. Requisitos y autoriza"
     ]
   ],
   "encubrirla": [
@@ -157201,6 +157489,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-25",
       "Artículo 25. Adición del artículo 22 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "entrevistarse": [
@@ -158541,6 +158835,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-1999-19687",
+      "title2",
+      "art-8",
+      "Artículo 8. De los objetivos de las actividades de fome"
     ]
   ],
   "enajenante": [
@@ -161911,6 +162211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones."
+    ],
+    [
+      "BOE-A-2000-1652",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones de los colegios."
     ]
   ],
   "enlazado": [
@@ -165645,6 +165951,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-23",
       "Artículo 23. Protección de enclaves naturales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "encallado": [
@@ -165965,6 +166277,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "envasen": [
@@ -168717,6 +169035,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-1",
+      "Artículo 1. Parque Regional."
     ]
   ],
   "ene": [
@@ -169723,6 +170047,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title1",
+      "art-1",
+      "Artículo 1. Del objeto de la Ley."
     ]
   ],
   "endex": [
@@ -170613,6 +170943,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Aprobación y revisión de los planes autonóm"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-6",
+      "Artículo 6. De las prioridades de actuación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-38",
+      "Artículo 38. De la financiación."
     ]
   ],
   "encaste": [
@@ -172885,6 +173227,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-11",
       "Artículo 11. Formación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-7",
+      "Artículo 7. De la formación."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-39",
+      "Artículo 39. De las subvenciones."
     ]
   ],
   "entrasen": [
@@ -173959,6 +174313,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-227",
       "Artículo 227. Derecho de readquisición preferente."
+    ],
+    [
+      "BOE-A-1999-12090",
+      "title3",
+      "art-15",
+      "Artículo 15. Promotores."
     ]
   ],
   "enerva": [
@@ -175723,6 +176083,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-13",
       "Artículo 13. Modalidades de Cooperación al Desarrollo."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos sectoriales de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-15801",
+      "title1",
+      "art-3",
+      "Artículo 3. Áreas de actuación preferente."
     ]
   ],
   "enlatadas": [
@@ -175901,6 +176273,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "entrevistado": [
@@ -176467,6 +176845,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "entomologia": [
@@ -177605,6 +177989,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1999-16377",
+      "title7",
+      "art-39",
+      "Artículo 39. Mejora de la calidad."
     ]
   ],
   "encuadraban": [
@@ -178659,6 +179049,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-1999-11711",
+      "title5",
+      "art-18",
+      "Artículo 18. Infracciones graves."
     ]
   ],
   "enausa": [
@@ -180569,6 +180965,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Área de Protección."
+    ],
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "enebral": [
@@ -182571,6 +182973,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-33",
       "Artículo 33. Infraestructuras portuarias susceptibles d"
+    ],
+    [
+      "BOE-A-2000-2768",
+      "title2",
+      "art-5",
+      "Artículo 5. Construcción y explotación de infraestructu"
     ]
   ],
   "encarezca": [
@@ -182657,6 +183065,14 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-80",
       "Artículo 80. Zonas y términos municipales."
+    ]
+  ],
+  "entrealamos": [
+    [
+      "BOE-A-1999-17642",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

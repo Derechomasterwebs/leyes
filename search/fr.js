@@ -8107,6 +8107,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17. Apertura de sucursales."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title5",
+      "art-39",
+      "Artículo 39. Venta automática."
     ]
   ],
   "francos": [
@@ -9023,6 +9029,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-113",
+      "Artículo 113. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-1011",
+      "title9",
+      "art-114",
+      "Artículo 114. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title7",
+      "art-43",
+      "Artículo 43. De las infracciones graves."
     ]
   ],
   "francas": [
@@ -10019,6 +10043,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-73",
       "Artículo 73. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias del Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title6",
+      "art-49",
+      "Artículo 49. Medidas cautelares."
     ]
   ],
   "fraudes": [
@@ -10387,6 +10423,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-37",
       "Artículo 37. Principios rectores de la actividad de jue"
+    ],
+    [
+      "BOE-A-1999-11709",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "frecuencia": [
@@ -11699,6 +11741,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-38",
       "Artículo 38. De la promoción de un entorno urbano adecu"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-13",
+      "Artículo 13. De las limitaciones al consumo."
     ]
   ],
   "fraccionadas": [
@@ -12887,6 +12935,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Características de la información previa al"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "francesa": [
@@ -13099,6 +13153,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Casinos de Juego."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-16",
+      "Artículo 16. Casinos de juego."
     ]
   ],
   "francia": [
@@ -16601,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title4",
+      "art-16",
+      "Artículo 16. De la atención a los drogodependientes."
     ]
   ],
   "frutas": [
@@ -19143,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-10",
+      "Artículo 10. Funciones del Consejo."
     ]
   ],
   "fronterizo": [
@@ -27377,6 +27449,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2000-13063",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines de la política de desarrollo rural."
+    ],
+    [
+      "BOE-A-1999-19448",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "frutales": [
@@ -27589,6 +27673,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-17590",
+      "title1",
+      "art-5",
+      "Artículo 5. Superficies excluidas."
     ]
   ],
   "fructificaciones": [
@@ -27841,6 +27931,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-22",
+      "Artículo 22. Requisitos de las máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title3",
+      "art-12",
+      "Artículo 12. De las limitaciones a la venta, dispensaci"
     ]
   ],
   "fruto": [
@@ -30715,6 +30817,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-22",
       "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2000-10784",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "fruncirse": [
@@ -34397,6 +34505,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-1999-17589",
+      "title3",
+      "art-29",
+      "Artículo 29. Establecimientos con libertad horaria."
     ]
   ],
   "fresas": [
@@ -35035,6 +35149,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasa Fiscal sobre los Juegos de Suerte, Env"
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title2",
+      "art-24",
+      "Artículo 24. Apuestas."
+    ],
+    [
+      "BOE-A-2000-14000",
+      "title7",
+      "art-50",
+      "Artículo 50. Instalaciones deportivas de uso público."
     ]
   ],
   "francobordo": [

@@ -5345,6 +5345,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición del Consejo."
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title6",
+      "art-38",
+      "Artículo 38. De la financiación."
     ]
   ],
   "onoro": [

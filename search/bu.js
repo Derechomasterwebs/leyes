@@ -13393,6 +13393,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-10567",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "burlon": [
@@ -16029,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos específicos."
+    ],
+    [
+      "BOE-A-2000-14238",
+      "title1",
+      "art-12",
+      "Artículo 12. Publicidad, patrocinio y promoción de las "
     ]
   ],
   "bubalus": [
@@ -17253,6 +17265,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-1999-11832",
+      "title2",
+      "art-9",
+      "Artículo 9. De las limitaciones a la publicidad en los "
     ]
   ],
   "bull": [
@@ -17261,6 +17279,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "burdeos": [
@@ -17275,6 +17299,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ],
   "bullmastif": [
@@ -17495,6 +17525,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-27",
       "Artículo 27. Criterios de planificación."
+    ]
+  ],
+  "bullmastiff": [
+    [
+      "BOE-A-1999-18004",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición."
     ]
   ]
 };
