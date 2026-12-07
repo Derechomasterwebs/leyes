@@ -142,7 +142,7 @@
   async function initServiceWorker() {
     if (!('serviceWorker' in navigator)) return null;
     try {
-      const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+      const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' });
       if (isStandalone && navigator.storage && navigator.storage.persist) {
         navigator.storage.persist().catch(() => {});
       }

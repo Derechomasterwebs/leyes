@@ -1300,6 +1300,7 @@
           ${!esCompleta
             ? `<a href="/l/${idBoe}/completa" class="nav-pill" data-link>Ver toda la ley deslizable</a>`
             : `<a href="/l/${idBoe}/title1" class="nav-pill" data-link>Volver a vista por Títulos</a>`}
+          <button type="button" id="btn-download-pdf" class="nav-pill" title="Descargar toda la ley en PDF (versión actual o fecha del caso)">📄 Descargar PDF</button>
           <a href="https://www.boe.es/buscar/act.php?id=${encodeURIComponent(idBoe)}" target="_blank" rel="noopener noreferrer" class="nav-pill" title="Abrir texto consolidado oficial en BOE.es">BOE.es ↗</a>
         </div>
       </header>
@@ -1327,6 +1328,75 @@
         btnFav.classList.toggle("active", added);
         if (added && window.LEX_PERSONALIZER) {
           window.LEX_PERSONALIZER.recordInteraction(idBoe, metaCombinada, 3.0, bloqueActivo.nombre);
+        }
+      };
+    }
+
+    const btnPdf = document.getElementById("btn-download-pdf");
+    if (btnPdf) {
+      btnPdf.onclick = async () => {
+        if (btnPdf.disabled) return;
+        const prevText = btnPdf.textContent;
+        btnPdf.disabled = true;
+        try {
+          const bloques = indice.bloques || [];
+          const bloquesData = [];
+          for (let i = 0; i < bloques.length; i++) {
+            btnPdf.textContent = `⏳ Preparando PDF (${i + 1}/${bloques.length})...`;
+            const b = bloques[i];
+            const artsHtml = [];
+            for (const artItem of b.articulos || []) {
+              const rawArtMd = await fetchArticuloFromBloque(`leyes/${idBoe}/${b.slug}.md`, artItem.id);
+              if (!rawArtMd || rawArtMd === "__OFFLINE_NOT_CACHED__") continue;
+              const fFutArt = normalizarFechaIso(artItem.proximaVigencia || "");
+              const ver = resolverVersionPorFecha(
+                rawArtMd,
+                STATE.caseDate,
+                fechaPubIso,
+                fechaBajaIso,
+                fechaVigInicioIso,
+                fFutArt
+              );
+              if (STATE.caseDate && ver.noExistiaEnFecha) continue;
+              const esDer = ver.noExistiaEnFecha || yaDerogadaEnFecha || ver.esDerogado || (!STATE.caseDate && (artItem.derogado || normaDerogadaHoy));
+              artsHtml.push(`<article class="pdf-art ${esDer ? "pdf-derogado" : ""}">${renderMarkdown(ver.vigenteMd || `# ${artItem.titulo}`)}</article>`);
+            }
+            if (artsHtml.length) {
+              bloquesData.push(`<h2 class="pdf-bloque-title">${escapeHtml(b.nombre)}</h2>${artsHtml.join("")}`);
+            }
+          }
+
+          let sheet = document.getElementById("pdf-print-sheet");
+          if (sheet) sheet.remove();
+          sheet = document.createElement("section");
+          sheet.id = "pdf-print-sheet";
+          const fechaEtiqueta = STATE.caseDate
+            ? `Máquina del tiempo (redacción vigente a ${formatearFechaHumana(STATE.caseDate)})`
+            : `Redacción vigente actual (${formatearFechaHumana(hoyIsoLocal())})`;
+          sheet.innerHTML = `
+            <div class="pdf-header">
+              <h1>${escapeHtml(metaCombinada.titulo || idBoe)}</h1>
+              <div class="pdf-meta">
+                <strong>${escapeHtml(idBoe)}</strong> · ${escapeHtml(fechaEtiqueta)} · Fuente: https://bcloud.es.eu.org/l/${escapeHtml(idBoe)}/title1
+              </div>
+            </div>
+            ${bloquesData.join("")}
+          `;
+          document.body.appendChild(sheet);
+
+          const cleanup = () => {
+            const s = document.getElementById("pdf-print-sheet");
+            if (s) s.remove();
+            window.removeEventListener("afterprint", cleanup);
+          };
+          window.addEventListener("afterprint", cleanup);
+          setTimeout(cleanup, 60000);
+          window.print();
+        } catch (err) {
+          alert("No se pudo generar el PDF completo: " + (err && err.message ? err.message : err));
+        } finally {
+          btnPdf.disabled = false;
+          btnPdf.textContent = prevText;
         }
       };
     }

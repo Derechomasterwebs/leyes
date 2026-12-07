@@ -6,6 +6,7 @@ on:
       - main
     paths-ignore:
       - "scripts/**"
+      - "store/**"
       - ".github/**"
       - "README.md"
   workflow_call:
@@ -31,7 +32,7 @@ jobs:
         run: |
           git clone --depth=1 --branch "${{ github.ref_name }}" \
             "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
-          rm -rf .git scripts .github
+          rm -rf .git scripts .github store
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5

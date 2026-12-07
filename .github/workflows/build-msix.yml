@@ -1,0 +1,154 @@
+name: Empaquetar y Probar MSIX (Edge WebView2) para Microsoft Store
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-and-test-msix:
+    runs-on: windows-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Laboratorio 1 — Comprobar que el portal responde online
+        shell: pwsh
+        env:
+          CF_LAB_BYPASS: ${{ secrets.CF_LAB_BYPASS }}
+        run: |
+          $headers = @{}
+          if ($env:CF_LAB_BYPASS) {
+            $headers["Cookie"] = "cf_lab_bypass=$($env:CF_LAB_BYPASS)"
+          }
+          $resp = Invoke-WebRequest -Uri "https://bcloud.es.eu.org/index.html" -Headers $headers -SkipHttpErrorCheck -TimeoutSec 20
+          if ($resp.Content -match '(?is)Just a moment|Enable JavaScript and cookies to continue|/cdn-cgi/challenge-platform/') {
+            Write-Warning "Cloudflare presentó un desafío anti-bot al runner; se omite únicamente esta comprobación y continúa la prueba del MSIX."
+          } elseif ($resp.StatusCode -eq 200 -and $resp.Content.Length -ge 200) {
+            Write-Host "✅ Portal accesible online: HTTP $($resp.StatusCode) ($($resp.Content.Length) bytes)"
+          } else {
+            throw "El portal no respondió HTML válido (HTTP $($resp.StatusCode), $($resp.Content.Length) bytes)."
+          }
+
+      - name: Compilar contenedor nativo Edge WebView2 (x64)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path build_pkg\Assets, build_pkg\app | Out-Null
+          New-Item -ItemType Directory -Force -Path lab_site | Out-Null
+
+          git archive --format=tar --output=lab_site.tar HEAD -- . ':(exclude).github/**' ':(exclude)store/**' ':(exclude)leyes/**' ':(exclude)l/**' ':(exclude)api/**' ':(exclude)search/**'
+          if ($LASTEXITCODE -ne 0) { throw "Error preparando la copia local del sitio" }
+          tar -xf lab_site.tar -C lab_site
+          if ($LASTEXITCODE -ne 0) { throw "Error extrayendo la copia local del sitio" }
+          Remove-Item lab_site.tar
+          foreach ($file in @("index.html", "sw.js", "manifest.json", "app-pwa.js")) {
+            if (-not (Test-Path "lab_site\$file")) {
+              throw "Falta $file en la copia local del sitio para el laboratorio WebView2"
+            }
+          }
+
+          dotnet publish store\app\bcloud-portal.csproj -c Release -r win-x64 -o build_pkg\app
+          if ($LASTEXITCODE -ne 0) { throw "Error compilando bcloud-portal.csproj" }
+
+          if (-not (Test-Path "build_pkg\app\WebView2Loader.dll")) {
+            $loader = Get-ChildItem "build_pkg\app" -Recurse -Filter "WebView2Loader.dll" | Select-Object -First 1
+            if ($loader) { Copy-Item $loader.FullName "build_pkg\app\WebView2Loader.dll" -Force }
+          }
+          if (-not (Test-Path "build_pkg\app\WebView2Loader.dll")) {
+            throw "Falta WebView2Loader.dll en build_pkg\app"
+          }
+          Get-ChildItem "build_pkg\app" -Filter "*.pdb" | Remove-Item -Force
+
+          Copy-Item store\AppxManifest.xml build_pkg\AppxManifest.xml
+          Copy-Item icons\windows\StoreLogo.scale-100.png build_pkg\Assets\StoreLogo.png
+          Copy-Item icons\windows\Square150x150Logo.scale-100.png build_pkg\Assets\Square150x150Logo.png
+          Copy-Item icons\windows\Square44x44Logo.scale-100.png build_pkg\Assets\Square44x44Logo.png
+          Copy-Item icons\windows\Wide310x150Logo.scale-100.png build_pkg\Assets\Wide310x150Logo.png
+
+      - name: Laboratorio 2 — Empaquetar MSIX con validación estricta (sin /nv)
+        shell: pwsh
+        run: |
+          $makeappx = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName -Descending | Select-Object -First 1
+          if (-not $makeappx) { throw "No se encontró makeappx.exe" }
+          & $makeappx.FullName pack /d build_pkg /p bcloud-portal.msix /o
+          if ($LASTEXITCODE -ne 0) { throw "makeappx.exe rechazó el paquete MSIX en validación estricta" }
+          Write-Host "✅ MSIX validado y compilado: $((Get-Item bcloud-portal.msix).Length) bytes"
+
+      - name: Laboratorio 3 — Instalar el MSIX real en Windows (prueba de despliegue)
+        shell: pwsh
+        run: |
+          New-Item -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock" -Force | Out-Null
+          Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock" -Name "AllowAllTrustedApps" -Value 1 -Type DWord
+
+          Copy-Item bcloud-portal.msix bcloud-portal-test.msix -Force
+
+          $cert = New-SelfSignedCertificate -Type Custom `
+            -Subject "CN=DB8E1B4C-DD16-44BB-96CE-C37080DA8211" `
+            -KeyUsage DigitalSignature `
+            -FriendlyName "MBC Lab Cert" `
+            -CertStoreLocation "Cert:\CurrentUser\My" `
+            -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}")
+
+          Export-Certificate -Cert $cert -FilePath test-cert.cer | Out-Null
+          Import-Certificate -FilePath test-cert.cer -CertStoreLocation "Cert:\LocalMachine\Root" | Out-Null
+
+          $signtool = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe" | Sort-Object FullName -Descending | Select-Object -First 1
+          if (-not $signtool) { throw "No se encontró signtool.exe" }
+
+          & $signtool.FullName sign /fd SHA256 /sha1 $cert.Thumbprint bcloud-portal-test.msix
+          if ($LASTEXITCODE -ne 0) { throw "Error firmando el MSIX de pruebas" }
+
+          Add-AppxPackage -Path (Resolve-Path bcloud-portal-test.msix).Path
+          $pkg = Get-AppxPackage -Name "ManuelBernal.bcloudportal"
+          if (-not $pkg) { throw "El paquete MSIX no quedó instalado en Windows" }
+
+          Write-Host "✅ MSIX instalado correctamente en Windows: $($pkg.PackageFullName)"
+          Remove-AppxPackage -Package $pkg.PackageFullName
+
+      - name: Laboratorio 4 — Renderizar copia local PWA en Edge WebView2 + captura PNG
+        shell: pwsh
+        env:
+          CF_LAB_BYPASS: ${{ secrets.CF_LAB_BYPASS }}
+        run: |
+          $wv2Key = "HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"
+          if (-not (Test-Path $wv2Key)) {
+            Write-Host "Instalando Microsoft Edge WebView2 Runtime en el runner..."
+            Invoke-WebRequest -Uri "https://go.microsoft.com/fwlink/p/?LinkId=2124703" -OutFile "MicrosoftEdgeWebview2Setup.exe"
+            Start-Process -FilePath ".\MicrosoftEdgeWebview2Setup.exe" -ArgumentList "/silent /install" -Wait
+          }
+
+          $labOut = (New-Item -ItemType Directory -Force -Path "$PWD\lab_results").FullName
+          $exePath = (Resolve-Path "build_pkg\app\bcloud-portal.exe").Path
+          $env:BCLOUD_SELFTEST_SITE = (Resolve-Path "lab_site").Path
+
+          try {
+            $proc = Start-Process -FilePath $exePath -ArgumentList "--self-test `"$labOut`"" -Wait -PassThru
+          } finally {
+            Remove-Item Env:BCLOUD_SELFTEST_SITE
+          }
+
+          $reportFile = Join-Path $labOut "selftest-report.txt"
+          if (Test-Path $reportFile) {
+            Write-Host "=== INFORME DE LABORATORIO WEBVIEW2 ==="
+            Get-Content $reportFile | ForEach-Object { Write-Host $_ }
+          } else {
+            throw "No se generó selftest-report.txt (ExitCode=$($proc.ExitCode))"
+          }
+
+          if ($proc.ExitCode -ne 0) {
+            throw "❌ La prueba real de renderizado WebView2 falló (ExitCode=$($proc.ExitCode))."
+          }
+          Write-Host "✅ Renderizado WebView2, DOM, Service Worker y localStorage verificados."
+
+      - name: Subir captura e informe del laboratorio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: laboratorio-pruebas-webview2
+          path: |
+            lab_results/selftest-report.txt
+            lab_results/screenshot.png
+
+      - name: Subir bcloud-portal.msix limpio para Microsoft Store
+        uses: actions/upload-artifact@v4
+        with:
+          name: bcloud-portal-store-package
+          path: bcloud-portal.msix
