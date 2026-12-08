@@ -1,0 +1,17 @@
+# RESPONSABILIDAD CIVIL
+
+**Crónica TS:** 2024-2025 · **Órgano:** Sala 2ª · **Resolución:** STS 08-01-2025 (Rc 4876/2022) · **ECLI:** `ECLI:ES:TS:2025:48`
+
+
+
+En la STS 08-01-2025 (Rc 4876/2022) ECLI:ES:TS:2025:48 se señala, respecto del delito contra la Seguridad Social, que la responsabilidad civil derivada de la conducta criminal se agota con el importe del fraude. No procede incrementar la responsabilidad civil derivada del delito, ni con deudas nacidas para la sociedad en años distintos a los que han determinado la responsabilidad delictiva, ni con deudas personales de los acusados a la Seguridad Social derivadas de años distintos a los recogidos en la sentencia de instancia, ni con el importe de multas cuyo origen no se ha acreditado y no consta por ello vinculado a los hechos objeto de condena.
+
+En la STS 19-02-2025 (Rc 6434/2022) ECLI:ES:TS:2025:699 se señala, en relación con la responsabilidad del artículo 120 CP, que esta norma no precisa el contenido y extensión del término "establecimiento", aceptando la jurisprudencia que comprende a los establecimientos público y privados y, dentro de éstos, a establecimientos dedicados a cualquier género de actividad mercantil, comercial, industrial o de servicios. Resulta difícil negar que el sistema informático y los medios tecnológicos utilizados habitualmente por el empresario o sus empleados, pese a que se utilizan en las sedes físicas donde se desarrolla la actividad propia de concesionario de automóviles, no queden abarcados por el término "establecimiento".
+
+5. COSTAS
+
+La STS 2-10-2024 (Rc 3376/2022) ECLI:ES:TS:2024:4870 considera que el ejercicio de la actuación penal de la acusación popular que, en este caso, resultó sin consistencia, ni relevancia, y que finalmente dio lugar al dictado de una sentencia absolutoria ante la evidente falta de responsabilidad penal de la querellada, se efectuó por temeridad o mala fe dando lugar a que una persona tuviese que enfrentarse a un proceso penal y asumir sus gastos de defensa. Dispone que en este caso se deberán asumir, por parte de la acusación popular, las consecuencias económicas de esa actuación en concepto de costas, exclusivamente respecto a las originadas con relación a la misma. Destaca, como elementos a tener en cuenta para la apreciación de la temeridad y mala fe, que éstas han de ser notorias y evidentes, correspondiendo su prueba a quien solicita la imposición, la cual deberá estar bien motivada, según las circunstancias concurrentes en cada caso, teniendo en cuenta que, en todo caso, pueden aparecer en cualquier momento de la causa, sin que sea preciso que se aprecien desde el inicio de la misma.
+
+En la STS 04-03-2025 (Rc 5762/2022) ECLI:ES:TS:2025:930 se señala que no es obstáculo para apreciar la temeridad que el proceso haya llegado hasta la fase de juicio, superando los filtros previos establecidos en la ley, pero
+
+en este caso esos filtros fueron especialmente intensos y relevantes, dado que desde el primer momento se cuestionó la existencia de indicios y el tribunal de apelación en la fase de instrucción hizo por dos veces una valoración singularizada de los mismos considerando que existían y que era procedente la continuación del proceso; por lo que el hecho de que no se aportaran pruebas adicionales en el juicio o de que finalmente la sentencia haya sido absolutoria no es un indicador suficiente para apreciar la temeridad en la conducta procesal de la acusación particular durante el juicio.

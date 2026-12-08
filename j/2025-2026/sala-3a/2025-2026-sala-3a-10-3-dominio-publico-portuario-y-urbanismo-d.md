@@ -1,0 +1,7 @@
+# Dominio público portuario y urbanismo. Delimitación de espacios y
+
+**Crónica TS:** 2025-2026 · **Órgano:** Sala 3ª · **Resolución:** STS de 5 de noviembre de 2025 (RC 1970/2023)
+
+
+
+usos portuarios y planes especiales de ordenación de la zona de servicio del puerto En un relevante y complejo pronunciamiento, la STS de 5 de noviembre de 2025 (RC 1970/2023), ECLI:ES:TS:2025, aborda un problema clásico en la articulación entre la competencia estatal sobre la delimitación de espacios y usos portuarios y la competencia autonómica para aprobar los planes especiales que ordenan la zona de servicio del puerto. El núcleo del litigio reside en determinar si la Autoridad Portuaria puede formular un plan especial o su modificación cuando la DEUP aún no ha sido aprobada, o si, por el contrario, la aprobación de la DEUP debe preceder necesariamente a la formulación del plan. La sentencia declara literalmente que no es causa de nulidad que la DEUP no esté aprobada en el momento de la formulación del plan especial, siempre que el plan aprobado definitivamente se ajuste a la delimitación vigente en ese momento. La Sala afirma expresamente que “lo exigido por el artículo 56.2.a) es que las determinaciones del plan especial aprobado no se extiendan más allá de la zona de servicio delimitada por el instrumento vigente en el momento de su aprobación, lo que permite la tramitación simultánea de ambos instrumentos”.

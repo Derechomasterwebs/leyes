@@ -1,0 +1,11 @@
+# Derecho a la inviolabilidad del domicilio
+
+**Crónica TS:** 2025-2026 · **Órgano:** Sala 2ª · **Resolución:** STS de 6 de abril de 2026 (RC 10648/2025) · **ECLI:** `ECLI:ES:TS:2026:484`
+
+
+
+La STS 4 de febrero de 2026 (RC 1852/2023) ECLI:ES:TS:2026:484, tras citar la jurisprudencia contencioso administrativa que describe los requisitos para la autorización judicial de entrada y registro en dicho orden, entiende que la injerencia no tuvo carácter prospectivo desde la perspectiva del proceso penal, ya que la autorización estuvo fundamentada en un conjunto de indicios sobre la posible concurrencia de fraude tributario, y se trató de una decisión motivada que valoró la necesidad, idoneidad y proporcionalidad, sin que se aprecie infracción del derecho a la tutela judicial efectiva.
+
+La STS de 6 de abril de 2026 (RC 10648/2025) ECLI:ES:TS:2026:1661 declara que la proporcionalidad, exigida en toda medida jurisdiccional limitativa de derechos fundamentales, no se ve alterada por la entrada y registro en horario anticipado al señalado por el juez de instrucción, con el fin de garantizar la seguridad de la comisión judicial y la efectividad del registro. No existe dato alguno en el supuesto que permita afirmar que esa desviación horaria incrementó cualitativamente la intensidad de la injerencia, que amplió el ámbito material del registro judicialmente definido o que agravó la afectación de los moradores.
+
+La STS de 6 de mayo de 2026 (RC 3698/2023) ECLI:ES:TS:2026:1998 resalta que el derecho a la inviolabilidad del domicilio, a efectos del artículo 18.2 de la Constitución, no protege únicamente una cama o un cuarto, sino un ámbito de privacidad personal, extendiéndose, por tanto, a toda la vivienda, aunque no sea de estancia permanente. La sentencia añade que la legitimación para autorizar la entrada y el registro del domicilio, en una situación de convivencia normal, corresponde a todos los moradores del mismo, porque la convivencia implica la aceptación de entradas consentidas por otros moradores. El límite, sin embargo, aparece cuando, excepcionalmente, concurre una contraposición de intereses entre quien consiente y quien resulta afectado por el registro, ya que en tal caso el consentimiento del primero deja de ser idóneo para enervar la garantía constitucional del segundo.
