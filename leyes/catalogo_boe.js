@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-08T17:34:02.018423+00:00",
+  "actualizado": "2026-12-08T18:50:11.307457+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -19825,7 +19825,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "14/2011"
+        "14/2011",
+        "lcti"
       ]
     },
     "BOE-A-2008-19174": {
@@ -21643,7 +21644,10 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "10/2010"
+        "10/2010",
+        "lpbct",
+        "lpbc",
+        "lpc"
       ]
     },
     "BOE-A-2022-23049": {
@@ -22172,7 +22176,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "16/2011"
+        "16/2011",
+        "lcc"
       ]
     },
     "BOE-A-2019-3814": {
@@ -23319,7 +23324,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "33/2011"
+        "33/2011",
+        "lgsp"
       ]
     },
     "BOE-A-2025-15652": {
@@ -37118,7 +37124,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "2/2012"
+        "2/2012",
+        "loes"
       ]
     },
     "BOE-A-2020-12215": {
@@ -43014,7 +43021,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "13/2011"
+        "13/2011",
+        "lrj"
       ]
     },
     "BOE-A-2013-13811": {
@@ -48476,7 +48484,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "17/2011"
+        "17/2011",
+        "lsan"
       ]
     },
     "BOE-A-1995-24292": {
@@ -49587,7 +49596,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2011"
+        "5/2011",
+        "les"
       ]
     },
     "BOE-A-1985-11672": {
@@ -74707,7 +74717,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2013"
+        "1/2013",
+        "lgdpd"
       ]
     },
     "BOE-A-2026-8283": {
@@ -76129,7 +76140,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "26/2011"
+        "26/2011",
+        "ladpd"
       ]
     },
     "BOE-A-1960-10906": {
@@ -80341,7 +80353,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "15/2012"
+        "15/2012",
+        "lmfse"
       ]
     },
     "BOE-A-2026-16011": {
@@ -85328,7 +85341,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "9/2011"
+        "9/2011",
+        "lomdfa"
       ]
     },
     "BOE-A-2024-22935": {
@@ -92535,7 +92549,8 @@ window.BOE_CATALOGO = {
         "lrjs",
         "jurisdiccion social",
         "ley 36/2011",
-        "36/2011"
+        "36/2011",
+        "ljs"
       ]
     },
     "BOE-A-2022-23046": {
@@ -137485,7 +137500,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "26/2009"
+        "26/2009",
+        "lpgs"
       ]
     },
     "BOE-A-2008-591": {
@@ -155427,7 +155443,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "20/2011"
+        "20/2011",
+        "lrc"
       ]
     },
     "BOE-A-1984-17387": {
@@ -157164,7 +157181,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2011"
+        "8/2011",
+        "lipc"
       ]
     },
     "BOE-A-2011-8849": {
@@ -258408,7 +258426,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2013"
+        "6/2013",
+        "lorf"
       ]
     },
     "BOE-A-2013-11331": {
@@ -269453,7 +269472,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2012"
+        "5/2012",
+        "lmcm"
       ]
     },
     "BOE-A-2012-9110": {
@@ -278832,7 +278852,8 @@ window.BOE_CATALOGO = {
       "relevancia": 3,
       "alias": [
         "11/2011",
-        "9/2011"
+        "9/2011",
+        "lo"
       ]
     },
     "BOE-A-2011-13317": {
@@ -279082,7 +279103,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "23/2011"
+        "23/2011",
+        "ldl"
       ]
     },
     "BOE-A-2011-13242": {
@@ -279447,7 +279469,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "21/2011"
+        "21/2011",
+        "lde"
       ]
     },
     "BOE-A-2011-12629": {
@@ -281104,7 +281127,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "12/2011"
+        "12/2011",
+        "lrcn"
       ]
     },
     "BOE-A-2011-8910": {
@@ -283450,7 +283474,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "3/2011"
+        "3/2011",
+        "lsc"
       ]
     },
     "BOE-A-2011-4293": {
@@ -285462,7 +285487,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2010"
+        "43/2010",
+        "lspu"
       ]
     },
     "BOE-A-2010-20140": {
@@ -286272,7 +286298,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "39/2010"
+        "39/2010",
+        "lpge"
       ]
     },
     "BOE-A-2010-19335": {
@@ -288322,7 +288349,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "35/2010"
+        "35/2010",
+        "lmt"
       ]
     },
     "BOE-A-2010-14199": {
@@ -290591,7 +290619,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/2010"
+        "14/2010",
+        "lisig"
       ]
     },
     "BOE-A-2010-10544": {
@@ -293452,7 +293481,9 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "4/2010"
+        "4/2010",
+        "lordcnp",
+        "lrdcnp"
       ]
     },
     "BOE-A-2010-7714": {
@@ -294153,7 +294184,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "9/2010"
+        "9/2010",
+        "lsta"
       ]
     },
     "BOE-A-2010-6044": {
@@ -302536,7 +302568,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "4/2009"
+        "4/2009",
+        "lcpd"
       ]
     },
     "BOE-A-2009-9837": {
