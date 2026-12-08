@@ -241,15 +241,11 @@ def trocear_notas(texto: str) -> list[dict]:
         num_epigrafe = m.group(1).strip()
         titulo_epigrafe = re.sub(r"\s+", " ", m.group(2).strip())
 
-        # Descartar líneas del índice/sumario inicial (sin desarrollo ni ECLI/STS)
-        tiene_resolucion = bool(RX_ECLI.search(cuerpo) or RX_RESOLUCION.search(cuerpo))
-        if len(cuerpo) < 220 and not tiene_resolucion:
-            continue
-        if len(cuerpo) < 120:
-            continue
-
+        # Exigir ECLI obligatorio para descartar introducciones, índices o trozos inocuos
         m_ecli = RX_ECLI.search(cuerpo)
-        ecli = m_ecli.group(1).upper() if m_ecli else ""
+        if not m_ecli:
+            continue
+        ecli = m_ecli.group(1).upper()
 
         m_res = RX_RESOLUCION.search(cuerpo)
         resolucion = re.sub(r"\s+", " ", m_res.group(1).strip()) if m_res else ""
@@ -270,13 +266,15 @@ def trocear_notas(texto: str) -> list[dict]:
             if len(b) < 220:
                 continue
             m_ecli = RX_ECLI.search(b)
+            if not m_ecli:
+                continue
             m_res = RX_RESOLUCION.search(b)
             primera_linea = b.splitlines()[0][:140].strip()
             notas.append({
                 "epigrafe": str(idx),
                 "titulo": primera_linea,
                 "cuerpo": b,
-                "ecli": m_ecli.group(1).upper() if m_ecli else "",
+                "ecli": m_ecli.group(1).upper(),
                 "resolucion": re.sub(r"\s+", " ", m_res.group(1).strip()) if m_res else "",
             })
 
@@ -409,17 +407,20 @@ def consultar_groq_nota(
         },
     }
 
-    payload = {
+    payload: dict = {
         "model": modelo,
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": recorte},
         ],
         "response_format": {"type": "json_schema", "json_schema": schema},
-        "temperature": 0.1,
-        "max_tokens": 450,
+        "temperature": 0,
+        "max_completion_tokens": 700,
     }
-    if "gpt-oss" in modelo or "qwen" in modelo:
+    if "gpt-oss" in modelo.lower():
+        payload["reasoning_effort"] = "low"
+        payload["include_reasoning"] = False
+    elif "qwen" in modelo.lower():
         payload["reasoning_effort"] = "low"
 
     req = urllib.request.Request(
@@ -428,14 +429,19 @@ def consultar_groq_nota(
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
-            "User-Agent": "DerechoMaster-Jurisprudencia/1.0",
+            "User-Agent": "CodigoJuridicoBOE/1.0",
         },
         method="POST",
     )
 
-    with urllib.request.urlopen(req, timeout=35) as resp:
+    with urllib.request.urlopen(req, timeout=45) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-        content = data["choices"][0]["message"]["content"]
+        choices = data.get("choices") or []
+        if not choices:
+            raise RuntimeError("Respuesta de Groq sin 'choices'.")
+        content = (choices[0].get("message") or {}).get("content") or ""
+        if not content.strip():
+            raise RuntimeError("Respuesta de Groq con 'content' vacío.")
         return json.loads(content)
 
 
@@ -573,7 +579,8 @@ def main() -> int:
                                     generales.append(id_boe_ia)
                         time.sleep(PAUSA_GROQ_SEG)
                     except urllib.error.HTTPError as exc:
-                        print(f"    [IA] HTTP {exc.code} en {nota_id}; se aplaza IA y se continúa con regex.")
+                        detalle = exc.read().decode("utf-8", errors="ignore")[:180]
+                        print(f"    [IA] HTTP {exc.code} en {nota_id} ({detalle}); se continúa con regex.")
                         ia_pendiente = True
                         if exc.code in (401, 403, 429):
                             ia_bloqueada = True
