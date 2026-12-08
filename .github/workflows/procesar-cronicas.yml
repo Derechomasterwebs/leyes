@@ -1,0 +1,57 @@
+name: Procesar Crónicas de Jurisprudencia TS
+
+on:
+  workflow_dispatch:
+    inputs:
+      usar_ia:
+        description: "Usar Groq API en notas huérfanas o largas"
+        type: boolean
+        required: true
+        default: true
+      max_ia:
+        description: "Máximo de consultas a Groq en esta ejecución"
+        type: string
+        required: false
+        default: "40"
+
+permissions:
+  contents: write
+
+jobs:
+  procesar-cronicas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio (soporte nativo SHA-256, depth=1)
+        run: |
+          git clone --depth=1 --branch "${{ github.ref_name }}" \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar PyMuPDF
+        run: pip install --quiet pymupdf
+
+      - name: Ejecutar procesador de crónicas TS
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          ARGS="--max-ia ${{ inputs.max_ia }}"
+          if [ "${{ inputs.usar_ia }}" = "true" ]; then
+            ARGS="--usar-ia $ARGS"
+          fi
+          python3 scripts/09_cronicas_ts.py $ARGS
+
+      - name: Guardar cambios en /j/ y eliminar PDFs procesados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios que guardar."
+          else
+            git commit -m "feat(jurisprudencia): procesar crónicas TS en /j/"
+            git push
+          fi

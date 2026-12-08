@@ -35,6 +35,8 @@ jobs:
             ':(exclude)search/**' \
             ':(exclude)l/**' \
             ':(exclude)api/**' \
+            ':(exclude)j/**' \
+            ':(exclude)entradas_cronicas/**' \
             ':(exclude)BOE-*/**' \
             ':(exclude)sitemap.xml' \
             ':(exclude)robots.txt' \
@@ -49,6 +51,8 @@ jobs:
             ':(exclude)search/**' \
             ':(exclude)l/**' \
             ':(exclude)api/**' \
+            ':(exclude)j/**' \
+            ':(exclude)entradas_cronicas/**' \
             ':(exclude)BOE-*/**' \
             ':(exclude)sitemap.xml' \
             ':(exclude)robots.txt' \
