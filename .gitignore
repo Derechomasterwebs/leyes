@@ -1,2 +1,4 @@
 __pycache__/
 *.py[cod]
+entradas_cronicas/*.pdf
+

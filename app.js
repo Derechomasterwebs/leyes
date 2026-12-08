@@ -5,6 +5,7 @@
     catalogo: null,
     indices: {},
     remisiones: null,
+    notasTs: null,
     novedades: null,
     tablon: null,
     loadedScripts: new Set(),
@@ -136,6 +137,80 @@
       }
     }
     return STATE.remisiones;
+  }
+
+  async function ensureNotasTs() {
+    if (!STATE.notasTs) {
+      try {
+        await loadScriptOnce("j/notas_ts.js");
+        STATE.notasTs = window.BOE_NOTAS_TS || { notas: {}, normas: {} };
+      } catch {
+        STATE.notasTs = { notas: {}, normas: {} };
+      }
+    }
+    return STATE.notasTs;
+  }
+
+  function obtenerAnioNota(n) {
+    if (!n) return 0;
+    const mEcli = String(n.ecli || "").match(/ECLI:ES:TS:(\d{4}):/i);
+    if (mEcli) return Number(mEcli[1]);
+    const mAnio = String(n.anio || "").match(/(\d{4})$/);
+    return mAnio ? Number(mAnio[1]) : 0;
+  }
+
+  function filtrarNotasPorFecha(notaIds, notasDict) {
+    const lista = Array.isArray(notaIds) ? [...notaIds] : [];
+    let filtrada = lista;
+    if (STATE.caseDate) {
+      const anioCorte = Number(String(STATE.caseDate).slice(0, 4));
+      if (anioCorte) {
+        filtrada = lista.filter((id) => {
+          const n = notasDict[id];
+          if (!n) return false;
+          const anioNota = obtenerAnioNota(n);
+          return !anioNota || anioNota <= anioCorte;
+        });
+      }
+    }
+    return filtrada.sort((idA, idB) => {
+      const a = notasDict[idA];
+      const b = notasDict[idB];
+      const diff = obtenerAnioNota(b) - obtenerAnioNota(a);
+      if (diff !== 0) return diff;
+      return String((b && b.ecli) || "").localeCompare(String((a && a.ecli) || ""));
+    });
+  }
+
+  function renderJurisprudenciaItemsHtml(notaIds, notasDict) {
+    const anioRef = STATE.caseDate
+      ? Number(String(STATE.caseDate).slice(0, 4)) || new Date().getFullYear()
+      : new Date().getFullYear();
+    return (notaIds || []).map((id) => {
+      const n = notasDict[id];
+      if (!n) return "";
+      const anioNota = obtenerAnioNota(n);
+      const esAntigua = anioNota > 0 && (anioRef - anioNota) >= 3;
+      return `
+        <div class="jurisprudencia-card">
+          <div class="jurisprudencia-meta">
+            <span class="jurisprudencia-badge">Crónica ${escapeHtml(n.anio || "")}</span>
+            <span class="jurisprudencia-badge">${escapeHtml(n.sala || "TS")}</span>
+            ${n.resolucion ? `<span class="jurisprudencia-res">${escapeHtml(n.resolucion)}</span>` : ""}
+            ${n.ecli ? `<button type="button" class="art-btn btn-copy-ecli" data-ecli="${escapeHtml(n.ecli)}" title="Copiar ECLI">${escapeHtml(n.ecli)}</button>` : ""}
+          </div>
+          <div class="jurisprudencia-title">${escapeHtml(n.titulo || "")}</div>
+          ${n.ideaClave ? `<div class="jurisprudencia-idea">${escapeHtml(n.ideaClave)}</div>` : ""}
+          ${esAntigua ? `<div class="jurisprudencia-aviso">Doctrina de ${escapeHtml(n.anio)} · comprobar posibles reformas posteriores.</div>` : ""}
+          ${n.archivo ? `
+            <details class="jurisprudencia-full" data-archivo="${escapeHtml(n.archivo)}">
+              <summary>Ver reseña completa</summary>
+              <div class="jurisprudencia-full-body">Cargando reseña...</div>
+            </details>
+          ` : ""}
+        </div>
+      `;
+    }).join("");
   }
 
   async function ensureNovedades() {
@@ -1305,6 +1380,7 @@
         </div>
       </header>
 
+      <div id="jurisprudencia-general-container"></div>
       <div id="articles-container"></div>
       <div id="scroll-sentinel" style="height:24px;"></div>
 
@@ -1483,10 +1559,28 @@
     }
 
     const container = document.getElementById("articles-container");
-    const remisionesData = await ensureRemisiones();
+    const [remisionesData, notasTsData] = await Promise.all([
+      ensureRemisiones(),
+      ensureNotasTs(),
+    ]);
     if (token !== STATE.renderToken) return;
 
     const remNorma = (remisionesData.normas && remisionesData.normas[idBoe]) || {};
+    const notasNorma = (notasTsData.normas && notasTsData.normas[idBoe]) || {};
+    const notasDict = notasTsData.notas || {};
+
+    const genContainer = document.getElementById("jurisprudencia-general-container");
+    const notasGeneralesFiltradas = filtrarNotasPorFecha(notasNorma.generales, notasDict);
+    if (genContainer && notasGeneralesFiltradas.length) {
+      genContainer.innerHTML = `
+        <details class="jurisprudencia-details jurisprudencia-general">
+          <summary>⚖️ Jurisprudencia TS sobre esta norma (${notasGeneralesFiltradas.length})</summary>
+          <div class="jurisprudencia-list">
+            ${renderJurisprudenciaItemsHtml(notasGeneralesFiltradas, notasDict)}
+          </div>
+        </details>
+      `;
+    }
     const initialTerms = highlightQuery ? highlightQuery.split(/\s+/).filter((w) => w.length >= 3) : [];
 
     let renderedCount = 0;
@@ -1590,6 +1684,11 @@
           ? ""
           : `<div class="articulo-body">${renderMarkdown(versionResuelta.vigenteMd, initialTerms)}</div>`;
 
+        const notasArtIds = filtrarNotasPorFecha(
+          notasNorma.articulos && notasNorma.articulos[art.id],
+          notasDict
+        );
+
         card.innerHTML = `
           <div class="articulo-head">
             <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
@@ -1607,6 +1706,14 @@
             <details class="historial-details">
               <summary>📜 Ver redacciones anteriores ${STATE.caseDate ? `(anteriores a ${escapeHtml(formatearFechaHumana(STATE.caseDate))})` : "(Historial de vigencias)"}</summary>
               <div class="historial-content">${renderMarkdown(versionResuelta.historialPrevioMd)}</div>
+            </details>
+          ` : ""}
+          ${notasArtIds.length ? `
+            <details class="jurisprudencia-details">
+              <summary>⚖️ Jurisprudencia TS (${notasArtIds.length})</summary>
+              <div class="jurisprudencia-list">
+                ${renderJurisprudenciaItemsHtml(notasArtIds, notasDict)}
+              </div>
             </details>
           ` : ""}
         `;
@@ -1702,6 +1809,40 @@
         openConcordanciasDrawer(idBoe, btnConc.dataset.art, remNorma);
       }
     });
+
+    const handleJurisEvents = (rootEl) => {
+      if (!rootEl) return;
+      rootEl.addEventListener("click", (ev) => {
+        const btnEcli = ev.target.closest(".btn-copy-ecli");
+        if (!btnEcli) return;
+        const ecli = btnEcli.dataset.ecli || "";
+        if (!ecli) return;
+        navigator.clipboard.writeText(ecli);
+        btnEcli.textContent = "ECLI copiado ✓";
+        setTimeout(() => { btnEcli.textContent = ecli; }, 1600);
+      });
+
+      rootEl.addEventListener("toggle", async (ev) => {
+        const det = ev.target;
+        if (!det.classList || !det.classList.contains("jurisprudencia-full") || !det.open) return;
+        if (det.dataset.loaded === "1") return;
+        const archivo = det.dataset.archivo;
+        const bodyEl = det.querySelector(".jurisprudencia-full-body");
+        if (!archivo || !bodyEl) return;
+
+        const md = await ensureBloqueFileLoaded(archivo);
+        if (!md || md === "__OFFLINE_NOT_CACHED__") {
+          bodyEl.textContent = "No se pudo cargar la reseña completa.";
+          return;
+        }
+        const sinTitulo = md.replace(/^#\s+.*\n+/, "");
+        bodyEl.innerHTML = renderMarkdown(sinTitulo);
+        det.dataset.loaded = "1";
+      }, true);
+    };
+
+    handleJurisEvents(container);
+    handleJurisEvents(genContainer);
   }
 
   function focusArticle(artSlug) {

@@ -1,0 +1,4 @@
+Carpeta de entrada para Crónicas Anuales de Jurisprudencia del Tribunal Supremo.
+1. Coloca aquí los archivos .pdf descargados (ej. '20260722 CrónicaJurisprudencia 2025-2026 Sala 1.pdf').
+2. Ejecuta `python3 scripts/09_cronicas_ts.py` (o la GitHub Action manual).
+3. Cada PDF procesado se convierte en notas .md dentro de /j/ y el PDF se borra automáticamente.
