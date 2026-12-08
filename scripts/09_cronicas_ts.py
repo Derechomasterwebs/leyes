@@ -214,14 +214,14 @@ def detectar_anio_y_sala(nombre_archivo: str, texto_inicio: str) -> tuple[str, s
             "quinta": "Sala 5ª", "5": "Sala 5ª", "5ª": "Sala 5ª", "5a": "Sala 5ª",
         }
         sala = mapa.get(val, f"Sala {m_sala.group(1)}")
-    elif re.search(r"art[íi]culo\s+38\s+LOPJ|Conflictos\s+de\s+Jurisdicci[óo]n", muestra, re.IGNORECASE):
-        sala = "Tribunal Conflictos (art. 38 LOPJ)"
-    elif re.search(r"art[íi]culo\s+39\s+LOPJ", muestra, re.IGNORECASE):
+    elif re.search(r"art[íi]culo\s+39\s+LOPJ|Sala\s+de\s+Conflictos", muestra, re.IGNORECASE):
         sala = "Sala Conflictos (art. 39 LOPJ)"
     elif re.search(r"art[íi]culo\s+42\s+LOPJ", muestra, re.IGNORECASE):
         sala = "Sala Especial (art. 42 LOPJ)"
     elif re.search(r"art[íi]culo\s+61\s+LOPJ", muestra, re.IGNORECASE):
         sala = "Sala Especial (art. 61 LOPJ)"
+    elif re.search(r"art[íi]culo\s+38\s+LOPJ|Tribunal\s+de\s+Conflictos", muestra, re.IGNORECASE):
+        sala = "Tribunal Conflictos (art. 38 LOPJ)"
 
     return anio, sala
 
@@ -241,15 +241,11 @@ def trocear_notas(texto: str) -> list[dict]:
         num_epigrafe = m.group(1).strip()
         titulo_epigrafe = re.sub(r"\s+", " ", m.group(2).strip())
 
-        # Descartar líneas del índice/sumario inicial (sin desarrollo ni ECLI/STS)
-        tiene_resolucion = bool(RX_ECLI.search(cuerpo) or RX_RESOLUCION.search(cuerpo))
-        if len(cuerpo) < 220 and not tiene_resolucion:
-            continue
-        if len(cuerpo) < 120:
-            continue
-
+        # Exigir ECLI obligatorio para descartar introducciones, índices o trozos inocuos
         m_ecli = RX_ECLI.search(cuerpo)
-        ecli = m_ecli.group(1).upper() if m_ecli else ""
+        if not m_ecli:
+            continue
+        ecli = m_ecli.group(1).upper()
 
         m_res = RX_RESOLUCION.search(cuerpo)
         resolucion = re.sub(r"\s+", " ", m_res.group(1).strip()) if m_res else ""
@@ -270,13 +266,15 @@ def trocear_notas(texto: str) -> list[dict]:
             if len(b) < 220:
                 continue
             m_ecli = RX_ECLI.search(b)
+            if not m_ecli:
+                continue
             m_res = RX_RESOLUCION.search(b)
             primera_linea = b.splitlines()[0][:140].strip()
             notas.append({
                 "epigrafe": str(idx),
                 "titulo": primera_linea,
                 "cuerpo": b,
-                "ecli": m_ecli.group(1).upper() if m_ecli else "",
+                "ecli": m_ecli.group(1).upper(),
                 "resolucion": re.sub(r"\s+", " ", m_res.group(1).strip()) if m_res else "",
             })
 
@@ -377,11 +375,10 @@ def consultar_groq_nota(
     """
     recorte = f"{titulo}\n\n{cuerpo}"[:MAX_CHARS_GROQ]
     system_prompt = (
-        "Eres un jurista español experto en jurisprudencia del Tribunal Supremo. "
-        "Analiza esta reseña de Crónica del TS y extrae exclusivamente:\n"
-        "1) tituloCorto: titular claro de máx. 12 palabras.\n"
-        "2) ideaClave: 1 o 2 frases con la doctrina o criterio fijado por el TS.\n"
-        "3) citas: lista de normas y artículos clave mencionados (ej. ley='CP' o 'Ley 57/1968', articulo='178' o '' si es general)."
+        "Eres un jurista español experto en legislación del BOE y jurisprudencia del TS. "
+        "Analiza este fragmento de Crónica del TS y extrae exclusivamente:\n"
+        "1) tituloCorto: titular descriptivo breve (máx. 12 palabras) sin resumir ni alterar el contenido.\n"
+        "2) citas: lista de leyes y artículos españoles aplicables o citados (ej. ley='CP' o 'Ley 57/1968', articulo='178' o '' si es general)."
     )
     schema = {
         "name": "nota_jurisprudencia_ts",
@@ -390,7 +387,6 @@ def consultar_groq_nota(
             "type": "object",
             "properties": {
                 "tituloCorto": {"type": "string"},
-                "ideaClave": {"type": "string"},
                 "citas": {
                     "type": "array",
                     "items": {
@@ -404,22 +400,25 @@ def consultar_groq_nota(
                     },
                 },
             },
-            "required": ["tituloCorto", "ideaClave", "citas"],
+            "required": ["tituloCorto", "citas"],
             "additionalProperties": False,
         },
     }
 
-    payload = {
+    payload: dict = {
         "model": modelo,
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": recorte},
         ],
         "response_format": {"type": "json_schema", "json_schema": schema},
-        "temperature": 0.1,
-        "max_tokens": 450,
+        "temperature": 0,
+        "max_completion_tokens": 700,
     }
-    if "gpt-oss" in modelo or "qwen" in modelo:
+    if "gpt-oss" in modelo.lower():
+        payload["reasoning_effort"] = "low"
+        payload["include_reasoning"] = False
+    elif "qwen" in modelo.lower():
         payload["reasoning_effort"] = "low"
 
     req = urllib.request.Request(
@@ -428,14 +427,19 @@ def consultar_groq_nota(
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
-            "User-Agent": "DerechoMaster-Jurisprudencia/1.0",
+            "User-Agent": "CodigoJuridicoBOE/1.0",
         },
         method="POST",
     )
 
-    with urllib.request.urlopen(req, timeout=35) as resp:
+    with urllib.request.urlopen(req, timeout=45) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-        content = data["choices"][0]["message"]["content"]
+        choices = data.get("choices") or []
+        if not choices:
+            raise RuntimeError("Respuesta de Groq sin 'choices'.")
+        content = (choices[0].get("message") or {}).get("content") or ""
+        if not content.strip():
+            raise RuntimeError("Respuesta de Groq con 'content' vacío.")
         return json.loads(content)
 
 
@@ -492,14 +496,51 @@ def registrar_vinculo(indice: dict, id_boe: str, art_slug: str | None, nota_id: 
             nodo["generales"].append(nota_id)
 
 
+def purgar_notas_sin_ecli(indice: dict) -> int:
+    """Elimina notas antiguas sin ECLI (introducciones/trozos inocuos) y sus .md asociados."""
+    notas = indice.get("notas") or {}
+    ids_sin_ecli = [nid for nid, meta in notas.items() if not str(meta.get("ecli") or "").strip()]
+    if not ids_sin_ecli:
+        return 0
+
+    conjunto_borrar = set(ids_sin_ecli)
+    for nid in ids_sin_ecli:
+        meta = notas.pop(nid, {})
+        archivo = meta.get("archivo")
+        if archivo:
+            ruta_md = core.BASE_DIR / archivo
+            if ruta_md.exists():
+                ruta_md.unlink()
+
+    normas = indice.get("normas") or {}
+    for id_boe in list(normas.keys()):
+        nodo = normas[id_boe]
+        nodo["generales"] = [nid for nid in (nodo.get("generales") or []) if nid not in conjunto_borrar]
+        arts = nodo.get("articulos") or {}
+        for art_slug in list(arts.keys()):
+            arts[art_slug] = [nid for nid in arts[art_slug] if nid not in conjunto_borrar]
+            if not arts[art_slug]:
+                del arts[art_slug]
+        if not nodo["generales"] and not arts:
+            del normas[id_boe]
+
+    guardar_indice_notas(indice)
+    return len(ids_sin_ecli)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Procesador de Crónicas de Jurisprudencia TS")
-    parser.add_argument("--usar-ia", action="store_true", help="Usar Groq API en notas huérfanas o largas")
+    parser.add_argument("--usar-ia", action="store_true", help="Usar Groq API solo en notas huérfanas sin cita detectada")
     parser.add_argument("--completar-ia", action="store_true", help="Reintentar notas previas con iaPendiente")
     parser.add_argument("--max-ia", type=int, default=40, help="Máximo de llamadas a Groq por ejecución")
     args = parser.parse_args()
 
     inicializar_entorno_entradas()
+
+    indice = cargar_indice_notas()
+    purgadas = purgar_notas_sin_ecli(indice)
+    if purgadas:
+        print(f"Limpieza: {purgadas} nota(s) antiguas sin ECLI eliminadas de /j/.")
 
     api_key = os.environ.get("GROQ_API_KEY", "").strip()
     usar_ia = bool(args.usar_ia and api_key)
@@ -517,7 +558,6 @@ def main() -> int:
         return 1
 
     por_num_ano, alias_map = construir_indices_normas(catalogo)
-    indice = cargar_indice_notas()
 
     llamadas_ia = 0
     ia_bloqueada = False
@@ -545,21 +585,18 @@ def main() -> int:
                     f"{item['titulo']}\n{item['cuerpo']}", por_num_ano, alias_map
                 )
                 es_huerfana = (not generales and not por_art)
-                es_larga = len(item["cuerpo"]) > 600
 
                 titulo_corto = item["titulo"][:110].rstrip(".")
                 idea_clave = ""
                 ia_pendiente = False
 
-                if usar_ia and not ia_bloqueada and (es_huerfana or es_larga) and llamadas_ia < args.max_ia:
+                if usar_ia and not ia_bloqueada and es_huerfana and llamadas_ia < args.max_ia:
                     try:
                         res_ia = consultar_groq_nota(api_key, DEFAULT_MODEL, item["titulo"], item["cuerpo"])
                         llamadas_ia += 1
                         if res_ia:
                             if res_ia.get("tituloCorto"):
                                 titulo_corto = res_ia["tituloCorto"].strip()[:120]
-                            if res_ia.get("ideaClave"):
-                                idea_clave = res_ia["ideaClave"].strip()[:360]
                             for cita in res_ia.get("citas") or []:
                                 id_boe_ia = resolver_norma(cita.get("ley", ""), por_num_ano, alias_map)
                                 if not id_boe_ia:
@@ -573,14 +610,15 @@ def main() -> int:
                                     generales.append(id_boe_ia)
                         time.sleep(PAUSA_GROQ_SEG)
                     except urllib.error.HTTPError as exc:
-                        print(f"    [IA] HTTP {exc.code} en {nota_id}; se aplaza IA y se continúa con regex.")
+                        detalle = exc.read().decode("utf-8", errors="ignore")[:180]
+                        print(f"    [IA] HTTP {exc.code} en {nota_id} ({detalle}); se continúa con regex.")
                         ia_pendiente = True
                         if exc.code in (401, 403, 429):
                             ia_bloqueada = True
                     except Exception as exc:
                         print(f"    [IA] Error en {nota_id}: {exc}")
                         ia_pendiente = True
-                elif es_huerfana or es_larga:
+                elif es_huerfana:
                     ia_pendiente = True
 
                 item_completo = {**item, "tituloCorto": titulo_corto, "ideaClave": idea_clave}

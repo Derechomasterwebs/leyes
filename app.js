@@ -704,6 +704,62 @@
     return highlightTerms(out.join("\n"), searchTerms);
   }
 
+  function renderInlineMd(texto) {
+    let html = escapeHtml(texto || "");
+    html = html.replace(/`([^`\n]+)`/g, "<code>$1</code>");
+    html = html.replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/(^|[\s(])\*([^*\n]+)\*(?=$|[\s).,;:])/g, "$1<em>$2</em>");
+    return html;
+  }
+
+  function renderJurisprudenciaMarkdown(md) {
+    const lines = String(md || "").split(/\r?\n/);
+    const out = [];
+    let inList = false;
+
+    const flushList = () => {
+      if (inList) {
+        out.push("</ul>");
+        inList = false;
+      }
+    };
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (!line) {
+        flushList();
+        continue;
+      }
+      if (i === 0 && line.startsWith("# ")) continue;
+
+      if (line.startsWith("- ")) {
+        if (!inList) {
+          out.push("<ul>");
+          inList = true;
+        }
+        out.push(`<li>${renderInlineMd(line.slice(2))}</li>`);
+        continue;
+      } else {
+        flushList();
+      }
+
+      if (line.startsWith("### ")) {
+        out.push(`<h4>${renderInlineMd(line.slice(4))}</h4>`);
+      } else if (line.startsWith("## ")) {
+        out.push(`<h3>${renderInlineMd(line.slice(3))}</h3>`);
+      } else if (line.startsWith("> ")) {
+        out.push(`<blockquote>${renderInlineMd(line.slice(2))}</blockquote>`);
+      } else if (line === "---") {
+        out.push("<hr>");
+      } else {
+        out.push(`<p>${renderInlineMd(line)}</p>`);
+      }
+    }
+
+    flushList();
+    return out.join("\n");
+  }
+
   function limpiarTextoPlanoParaCita(rawMd) {
     return (rawMd || "")
       .replace(/^#[^\n]*\n+/, "")
@@ -1836,7 +1892,7 @@
           return;
         }
         const sinTitulo = md.replace(/^#\s+.*\n+/, "");
-        bodyEl.innerHTML = renderMarkdown(sinTitulo);
+        bodyEl.innerHTML = renderJurisprudenciaMarkdown(sinTitulo);
         det.dataset.loaded = "1";
       }, true);
     };
