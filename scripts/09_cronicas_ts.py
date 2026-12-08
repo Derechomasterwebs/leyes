@@ -214,14 +214,14 @@ def detectar_anio_y_sala(nombre_archivo: str, texto_inicio: str) -> tuple[str, s
             "quinta": "Sala 5ª", "5": "Sala 5ª", "5ª": "Sala 5ª", "5a": "Sala 5ª",
         }
         sala = mapa.get(val, f"Sala {m_sala.group(1)}")
-    elif re.search(r"art[íi]culo\s+38\s+LOPJ|Conflictos\s+de\s+Jurisdicci[óo]n", muestra, re.IGNORECASE):
-        sala = "Tribunal Conflictos (art. 38 LOPJ)"
-    elif re.search(r"art[íi]culo\s+39\s+LOPJ", muestra, re.IGNORECASE):
+    elif re.search(r"art[íi]culo\s+39\s+LOPJ|Sala\s+de\s+Conflictos", muestra, re.IGNORECASE):
         sala = "Sala Conflictos (art. 39 LOPJ)"
     elif re.search(r"art[íi]culo\s+42\s+LOPJ", muestra, re.IGNORECASE):
         sala = "Sala Especial (art. 42 LOPJ)"
     elif re.search(r"art[íi]culo\s+61\s+LOPJ", muestra, re.IGNORECASE):
         sala = "Sala Especial (art. 61 LOPJ)"
+    elif re.search(r"art[íi]culo\s+38\s+LOPJ|Tribunal\s+de\s+Conflictos", muestra, re.IGNORECASE):
+        sala = "Tribunal Conflictos (art. 38 LOPJ)"
 
     return anio, sala
 
