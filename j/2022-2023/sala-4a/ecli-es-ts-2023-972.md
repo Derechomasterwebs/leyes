@@ -1,0 +1,19 @@
+# Reclamación al Estado del pago de salarios de tramitación
+
+**Crónica TS:** 2022-2023 · **Órgano:** Sala 4ª · **ECLI:** `ECLI:ES:TS:2023:972`
+
+
+
+### 10.8.3. Reclamación al Estado del pago de salarios de tramitación.
+
+
+
+Como es sabido, el art. 119 de la LRJS contiene unas excepciones concretas al principio general de abono de los salarios de tramitación por el Estado cuando la sentencia se dicte después de 90 días hábiles, pero, entre ellas, no se encuentra el supuesto en el que las actuaciones han estado suspendidas para la ampliación de la demanda frente a la administración concursal de las empresas codemandadas. Así las cosas, la STS 21-3-23 (Rc 731/20) ECLI:ES:TS:2023:972, atendiendo al hecho de que una vez ampliada la demanda el Juzgado no procedió al señalamiento del juicio dentro del plazo de diez días siguientes a la fecha de suspensión tal y como establece el art. 83.1 LRJS, tal proceder excluye cualquier atisbo de responsabilidad de los trabajadores en el retraso del procedimiento y evidencia un palmario supuesto de anormal funcionamiento de la administración de justicia, del que debe responder el Estado por mandato del art. 56.5 ET.
+
+Las SSTS 11-4-23 (Rc 569/20) ECLI:ES:TS:2023:1603; 19-4-23 (Rc 938/20) ECLI:ES:TS:2023:1649 señalan que el día inicial del plazo de prescripción para reclamar al Estado los salarios de tramitación es aquel en que se efectúa por el empresario el pago de los salarios a que asciende la condena, siendo ese momento, el del pago de los salarios, el que determina el nacimiento de la acción, al ser cuando el empresario sufre la disminución patrimonial ocasionada por el abono de los salarios  de tramitación correspondientes al tiempo de la indebida dilación del procedimiento. La referencia del art. 4.1 del RD 418/2014 a la “firmeza de la sentencia” debe ser entendida no como la fijación del dies a quo para el ejercicio de la reclamación o solicitud al Estado, sino como el condicionamiento de que tal solicitud exige, ineludiblemente, la firmeza de la sentencia condenatoria de los salarios de tramitación.
+
+Y sobre la determinación del día inicial del plazo de prescripción anual aplicable a la reclamación de salarios de trámite al Estado cuando la declaración del concurso es anterior a la fecha en que fue dictada la sentencia calificando la improcedencia del despido, y al auto acordando la extinción de la relación laboral entre las partes, se pronuncia la STS 11-4-23(Rc 3030/20) ECLI:ES:TS:2023:1583,
+
+que en una elaborada resolución declara que para el ejercicio de la acción no es suficiente con el Auto que declaró el concurso, ni la aislada declaración de improcedencia del despido siendo necesario adicionar la declaración de extinción de la relación laboral, momento en que nace la obligación empresarial de abonarlos, porque solo desde su dictado puede el trabajador reclamar al Estado los salarios que excedían de los 90 días desde la presentación de la demanda de despido.
+
+Finalmente, la STS 14-3-23, Rec 141/20 ECLI:ES:TS:2023:961 afirma que una interpretación conjunta de los arts. 56.2 del ET y 118.2 de la LRJS lleva a entender que la responsabilidad del Estado sólo alcanza al abono de los salarios de trámite pagados por el empresario para resarcir al trabajador de los daños causados por la superación de los plazos de trámite previstos en la Ley, pero entre estos no se encuentran aquellos que coincidan en el tiempo con período trabajado y retribuido por otras empresas. De este modo, han de descontarse de los salarios de tramitación las percepciones que el trabajador haya percibido en otro empleo en cuanto a las cantidades coincidentes, pero no la totalidad del periodo trabajado en otra empresa cuando se acredita que el salario percibido es inferior al fijado en la sentencia por el despido improcedente, en cuyo caso el Estado responderá de la diferencia.

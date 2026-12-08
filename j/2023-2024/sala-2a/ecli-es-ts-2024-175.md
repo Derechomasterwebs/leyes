@@ -1,0 +1,15 @@
+# Delitos contra la vida e integridad física
+
+**Crónica TS:** 2023-2024 · **Órgano:** Sala 2ª · **Resolución:** STS 28-9-2023 (Rc 5816/2021) · **ECLI:** `ECLI:ES:TS:2024:175`
+
+
+
+En la STS 25-1-24 (Rc 10871/2023) ECLI:ES:TS:2024:175 se ratifica la condena por un delito de asesinato de persona especialmente vulnerable, con alevosía por desvalimiento y se rechaza la calificación alternativa como cooperación activa a la muerte de otra persona del art. 143.3 y 4 CP. El tratamiento ultraprivilegiado de quien coopera activamente en la muerte de una persona que sufre un padecimiento grave e incurable, con sufrimientos físicos o psíquicos constantes e insoportables, por no ajustarse a los presupuestos y condiciones fijadas en la Ley Orgánica 3/2021, de regulación de la eutanasia, exige que se pruebe que la decisión de morir la tomó la persona que se encontraba en dicha situación, en condiciones de plena competencia -de manera libre, inequívoca, reflexiva-. Los hechos declarados probados descartan dicha solicitud y permiten afirmar que la recurrente no participó ejecutivamente en el suicidio de la víctima. El modo, cruel, en que se causó la muerte, el sofisticado plan de ejecución trazado y el modo en que se pretendió deshacer del cadáver, patentizan una intención homicida, muy alejada de la compasión y del respeto por la autonomía y la dignidad personal que fundan el tratamiento ultraprivilegiado de la cooperación ejecutiva en el suicidio. Se confirma, así mismo, la imposición de la prisión permanente revisable, como ajustada a los presupuestos de tipicidad y antijuricidad precisados en la norma, descartándose toda infracción del principio de doble valoración.
+
+La STS 28-9-2023 (Rc 5816/2021) ECLI:ES:TS:2023:3986 cataloga como imprudencia grave la actuación de un policía local que, al practicar la detención de una persona, que presentaba resistencia, junto con un compañero, lo cogió con el brazo por el cuello con tanta intensidad y durante un largo tiempo que le causó la muerte. Expone que la diferencia entre la imprudencia grave y menos grave está en la intensidad o relevancia en la infracción del deber de cuidado.
+
+La STS 15-11-2023 (Rc 7227/2021) ECLI:ES:TS:2023:4881 confirmó la condena por delito de lesiones por imprudencia menos grave a varios acusados, por su responsabilidad en una estampida producida en el Metro de Valencia.
+
+La STS 20-6-2024 (Rc 2078/2022) ECLI:ES:TS:2024:3623 entiende que concurre imprudencia grave en el caso de lesiones causadas por un perro, que se abalanza sobre una niña de 5 años que juega en un parque infantil con su abuelo.
+
+La STS 26-10-2023 (Rc 5997/2021) ECLI:ES:TS:2023:4558 considera que es plausible la condena del acusado, que se encontraba en condiciones reales de impedir y no permitir la comisión de los hechos, consistentes en contemplar como un agente propinaba varias patadas a un detenido, sin la existencia de razón alguna o peligro que impidiera su intervención inmediata y eficaz, para poder poner fin a la conducta de su compañero subordinado. Se aplica la comisión por omisión, como una cooperación omisiva necesaria.

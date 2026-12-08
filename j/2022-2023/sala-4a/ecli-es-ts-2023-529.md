@@ -1,0 +1,13 @@
+# Defectos del recurso
+
+**Crónica TS:** 2022-2023 · **Órgano:** Sala 4ª · **Resolución:** STS 14-2-2023 · **ECLI:** `ECLI:ES:TS:2023:529`
+
+
+
+### 5.2. Defectos del recurso.
+
+
+
+Es destacable el número de sentencias que se pronuncian sobre los incumplimientos de los requisitos formales del recurso de casación ordinaria. En concreto, sobre la falta de fundamentación de las infracciones denunciadas, la STS 14-2-2023, R. 153/20 (ECLI:ES:TS:2023:529) desestima el recurso de casación por incumplirse los requisitos formales del escrito de interposición del recurso exigidos por el art. 210.2 LRJS. Tras remitirse a la necesaria flexibilización de las exigencias formales en aras de respetar el derecho al acceso a los recursos garantizado por el art. 24 CE, concluye que en el caso enjuiciado se construye el recurso sobre presupuestos distintos a los concurrentes y a la cuestión litigiosa planteada, sin fundamentar las infracciones objeto de recurso. Además, las sentencias invocadas para justificar la infracción de la jurisprudencia o son de Tribunales Superiores de Justicia que no tienen la condición de jurisprudencia. Y la STS 28-2-2019, R. 211/2017, también invocada en apoyo de la tesis del recurrente, contiene doctrina concordante con la plasmada en la sentencia recurrida. Se aplica el mismo criterio en la STS 23-5-2023, R. 3/2021 (ECLI:ES:TS:2023:2237). Y la misma conclusión relativa a la falta de cita o fundamentación de la infracción legal denunciada en la interposición del recurso se alcanza en las SSTS Pleno de 23-6-2022, R. 274/2021 (ECLI:ES:TS:2022:2947) y de Pleno 20-7-2022, R. 91/22 (ECLI:ES:TS:2022:3153). En la STS 12-1-2023, R. 18/21 (ECLI:ES:TS:2023:133) se insiste en que el recurso de casación, por su carácter de extraordinario, no permite su viabilidad con el simple apoyo de que la resolución impugnada perjudica al recurrente, ni tampoco puede fundarse, exclusivamente, en la modificación de los hechos probados de la sentencia recurrida, pues tal modificación, por relevante que sea, no permite variar el fallo de la sentencia, sin una alegación -precisa y clara- de las normas o de la jurisprudencia infringidas que posibilitarían analizar
+
+la aplicación del derecho efectuado por la sentencia recurrida y, en su caso, su casación y anulación. Sin embargo, en otras varias sentencias dictadas en el periodo contemplado, si bien se advierte la defectuosa o insuficiente fundamentación jurídica del recurso y en aras del respeto estricto a la tutela judicial, se entra a resolver el fondo de la cuestión planteada. SSTS 13-7-2022, R. 18/2020 (ECLI:ES:TS:2022:2959) y STS Pleno 23-6-2022, R. (ECLI:ES:TS:2022:2657) y 7-9-2022, R. 166/20 (ECLI:ES:TS:2022:3376).

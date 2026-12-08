@@ -1,0 +1,7 @@
+# En definitiva, este criterio y la referida reforma legislativa no hacen
+
+**Crónica TS:** 2023-2024 · **Órgano:** Sala 3ª · **Resolución:** ATS 25-4-2023 (Rc 21/22) · **ECLI:** `ECLI:ES:TS:2023:5030A`
+
+
+
+sino confirmar en toda su dimensión la exclusión de conocimiento de los órganos del orden social sobre las materias relacionadas con los denominados «actos de encuadramiento», en los términos contemplados en el art. 3.f) LRJS, ya que no parece razonable que la revisión de los mismos a instancia de la autoridad laboral haya de dilucidarse ante un orden jurisdiccional distinto del competente para su impugnación. Tras la reiteración de tal  doctrina, fijada en el ATS 25-4-2023 (Rc 21/22) ECLI:ES:TS:2023:5030A, añade ahora la sala nuevos argumentos derivados de la reforma operada en el apartado 5 del art. 16 LGSS por la disposición final 4.1 del RDL 1/2023, en cuyo preámbulo se explica que las reformas introducidas en este y otros preceptos de la LGSS se realizan «a fin de incorporar […] las facultades de revisión de oficio que corresponden a la Administración de la Seguridad Social en materia de actos de encuadramiento ante incumplimientos de las prescripciones legales aplicables al respecto», añadiendo que esta nueva regulación evita que la impugnación de los actos de encuadramiento sea trasladada al orden social y se mantenga en la jurisdicción competente, la contencioso-administrativa, ante la que pueden impugnarse aquellos actos en garantía de la tutela judicial efectiva que corresponde a empresarios y trabajadores.

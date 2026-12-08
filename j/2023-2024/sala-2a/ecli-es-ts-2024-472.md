@@ -1,0 +1,23 @@
+# Sentencias del Pleno de la Sala en asuntos con interés casacional
+
+**Crónica TS:** 2023-2024 · **Órgano:** Sala 2ª · **Resolución:** STS 26-1-2024 (Rc 6731/2021) · **ECLI:** `ECLI:ES:TS:2024:472`
+
+
+
+La reforma de la LECRIM por Ley 41/2015, de 5 de octubre, supuso una profunda modificación del ámbito de los recursos en el procedimiento penal; ya que reguló la instauración general de la segunda instancia, la ampliación del recurso de casación a todos los procesos por delitos y la reforma del recurso extraordinario de revisión.
+
+En el caso concreto de la casación, permitió la interposición de tal recurso contra las sentencias dictadas en apelación por las Audiencias Provinciales resolviendo recursos interpuestos frente a las sentencias dictadas en instancia por los Juzgados de lo Penal. La regulación del recurso de casación en este ámbito concreto ha permitido a la Sala de lo Penal conocer y resolver determinados asuntos con una pretensión de unificar doctrina, en relación con delitos de difícil acceso a la casación, atendiendo a su gravedad. Se trata de los asuntos en los que se plantea un problema jurídico-penal que justifique su interés casacional, que de conformidad con la jurisprudencia de esta Sala concurre en los supuestos siguientes: a) si la sentencia recurrida se opone abiertamente a la doctrina jurisprudencial emanada del Tribunal Supremo; b) si resuelve cuestiones sobre las que exista jurisprudencia contradictoria de las Audiencias Provinciales; c) si aplica normas que no lleven más de cinco años en vigor, siempre que, en este último caso, no existiese una doctrina jurisprudencial del Tribunal Supremo ya consolidada relativa a normas anteriores de igual o similar contenido.
+
+Tales asuntos se han resuelto por parte de la Sala, que ha dictado las siguientes sentencias.
+
+1) La STS 26-1-2024 (Rc 6731/2021) ECLI:ES:TS:2024:472 trata sobre la falsedad en documento oficial, en el caso de un soporte material totalmente falso de un permiso de conducir, en el que tanto la fotografía como todas las circunstancias y datos de identidad que se plasman en el mismo son verdaderas. La falsedad del soporte material del documento no incide en la veracidad de los datos e información que éste incorpora. Se trata de una falsedad meramente formal sin trascendencia para el tráfico jurídico.
+
+2) La STS 26-1-2024 (Rc 5756/2021) ECLI:ES:TS:2024:1795 considera que no es posible deducir una atenuante analógica respecto al artículo 183 bis CP; sin perjuicio de que las circunstancias personales del autor reveladas en
+
+1 La Crónica de la Sala de lo Penal ha sido elaborada por los/las Letrados/das del Gabinete Técnico de Tribunal Supremo Dª Pilar BARÉS BONILLA, Dª María Luisa SILVA CASTAÑO, Dª Cristina FERNÁNDEZ DE SEVILLA DE LA CRUZ, D. Fernando PINTO PALACIOS y Dª Leticia Adelaida JIMÉNEZ JIMÉNEZ, con la coordinación del Magistrado Coordinador del Gabinete Técnico del Tribunal Supremo, D. Miguel Ángel ENCINAR DEL POZO; y bajo la dirección y supervisión del Excmo. Sr. D. Manuel MARCHENA GÓMEZ, Presidente de la Sala de lo Penal del Tribunal Supremo.
+
+el juicio, también las relativas a su edad y grado de madurez, puedan ser tomadas en cuenta como elementos de  individualización.
+
+3) La STS 18-3-2024 (Rc 3725/2021) ECLI:ES:TS:2024:2001 define el concepto de llaves falsas del 239.2 CP y fija la siguiente doctrina: la apropiación de unas llaves que no están a disposición del autor y que serán utilizadas para abrir una caja de caudales supone su obtención por un medio que constituye infracción penal, a los efectos de ser consideradas llaves falsas.
+
+4) La STS 18-3-2024 (Rc 7379/2021) ECLI:ES:TS:2024:2000 aborda la cuestión de la aplicación de la reincidencia en el caso de que se haya llevado a efecto una acumulación de condenas. Establece los criterios siguientes: (i) La acumulación jurídica de penas es un bloque unitario de cara a la aplicación al penado de determinados beneficios (art. 78 CP), pero no puede partirse de esa premisa, en su perjuicio, en los aspectos que la norma no contempla: no se puede aplicar como fecha de extinción de la condena la fecha correspondiente al máximo de cumplimiento (resultante de la acumulación). (ii) Si consta la fecha de la extinción de la condena en el conjunto de la acumulación jurídica, a ella se debe estar. (iii) En caso contrario puede partirse de la fecha de la firmeza de la sentencia, adicionarle la duración de la pena impuesta (con reducción de la situación de preventivo, si constare) y sumarle el plazo de cancelación del art. 136 del Código Penal. (iv) Si nada de ello consta, falta un dato sustancial -que es la fecha de extinción de la condena-, como dato para verificar el cómputo de la reincidencia, por lo que no se puede estimar aplicable.

@@ -1,0 +1,9 @@
+# Defectos en la preparación e interposición
+
+**Crónica TS:** 2022-2023 · **Órgano:** Sala 4ª · **Resolución:** STS 29-6-2022 · **ECLI:** `ECLI:ES:TS:2022:6124A`
+
+
+
+Los defectos en los escritos de preparación e interposición del recurso de casación para unificación de doctrina también han sido objeto de análisis en números pronunciamientos de la Sala IV, incluso cuando las sentencias ofrecidas de contraste son contradictorias. Así, la STS 29-6-2022, R. 729/19 (ECLI:ES:TS:2022:6124A) aprecia la falta de fundamentación del recurso, que es el defecto formal que se aprecia con más frecuencia, porque, a pesar de aludirse en el recurso a los efectos de cosa juzgada, la parte omite cualquier referencia al precepto legal infringido. En el mismo sentido, STS 6-7-2022, R. 2309/19 (ECLI:ES:TS:2022:2810) y STS 13-9-2022, R. (ECLI:ES:TS:2022:3351), 22-5-2023, R. 766/2021 (ECLI:ES:TS:2023:2146). También se advierte en las SSTS 22-6-2021, R. 1888/21 (ECLI:ES:TS:2022:2583) y 13-9-2022, R. 2009/21 (ECLI:ES:TS:2022:3377) que la mera invocación de infracción de un artículo concreto no es suficiente a efectos de tener por cumplido el requisito formal, pues es necesaria la fundamentación de la infracción legal; exigencia que no puede suplirse con la mera remisión a los argumentos de la sentencia de contraste, como indica la STS 20-12-2022, R. 3007/19 (ECLI:ES:TS:2022:4816). Tampoco lo es la
+
+invocación genérica a las normas sustantivas o procesales infringidas, como indica la STS 12-7-2022, R. 104/19 (ECLI:ES:TS:2022:3091) Y se reitera el necesario cumplimiento de incluir en el escrito de interposición del recurso el análisis pormenorizado de la contradicción, esto es, la comparación de hechos, fundamentos y pretensiones de las sentencias comparadas en las STS 11-7-2022, R. 3340/21 (ECLI:ES:TS:2022:3821) y 2610-2022, R. 1828/19 (ECLI:ES:TS:2022:3880).
