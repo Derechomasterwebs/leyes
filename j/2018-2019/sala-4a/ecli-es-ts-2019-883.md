@@ -1,0 +1,9 @@
+# FOGASA.- Opción por indemnización en juicio de despido
+
+**Crónica TS:** 2018-2019 · **Órgano:** Sala 4ª · **ECLI:** `ECLI:ES:TS:2019:883`
+
+
+
+En el marco de despidos objetivos por cierre de la empresa, la cuestión que se aborda en las SSTS 5-3-2019 (RC 620/18), ECLI:ES:TS:2019:883; 4-4-2019 (Rc 40642017) ECLI:ES:TS:2019:1615, es la de determinar si el FOGASA, -- en sustitución de la empresa, cuando ésta no comparezca y la misma sea la titular del derecho de opción --, puede en el acto del juicio de despido y para el supuesto que éste fuera declarado improcedente, optar por la extinción contractual indemnizada cuando la readmisión no sea posible, con la finalidad de reducir, en su caso, el futuro abono de prestaciones de garantía salarial a su cargo al deberse calcular en tal supuesto la indemnización hasta la fecha del despido y evitar el pago de salarios de tramitación. Y el TS alcanza una respuesta afirmativa, declarando la limitación de la responsabilidad del Fondo en
+
+los salarios devengados por los trabajadores accionantes hasta la fecha de su cese efectivo en la empresa. Se fundan estas decisiones en el hecho de que el art. 23.2 de la LRJS autoriza al Fondo a instar en el proceso "lo que convenga en Derecho", siempre que concurran simultáneamente las siguientes circunstancias, como ha sido el caso: 1) que la empresa no haya comparecido en el acto del juicio; 2) que estemos en presencia de alguno de los supuestos previstos en el artículo 23.2 LRJS, esto es, que se trate de empresas incursas en procedimientos concursales, declaradas insolventes o desaparecidas, siempre que conste que la empresa ha cerrado sus actividades, siendo, en consecuencia, imposible o de difícil realización la readmisión; 3) que se trate de un supuesto en el que el titular de la opción fuere el empresario, 4) que el FOGASA haya comparecido en el procedimiento en el momento de efectuar la opción.

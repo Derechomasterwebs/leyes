@@ -1,0 +1,11 @@
+# Fusión por absorción: efectos
+
+**Crónica TS:** 2017-2018 · **Órgano:** Sala 4ª · **Resolución:** STS 30-1-2017 · **ECLI:** `ECLI:ES:TS:2018:540`
+
+
+
+### 13. Fusión por absorción: efectos.
+
+
+
+La STS 30-1-2017, (Rc 9/17) ECLI:ES:TS:2018:540 analiza diversas cuestiones relativas a la existencia de sucesión de empresas ex ET art 44, perjuicio de los trabajadores y determinación del convenio colectivo de aplicación, en un supuesto de fusión por absorción. La fusión por absorción supone la extinción de la entidad absorbida y no un mero cambio de denominación de una misma sociedad, lo que comporta la extinción de la personalidad de la sociedad absorbida. Se ha producido una autentica sucesión de empresas puesto que la absorbente adquiere el patrimonio de la sociedad absorbida y se ocasiona la adquisición por sucesión universal de los derechos y obligaciones de la absorbida. Por otra parte, no se aprecia indicio alguno de fraude para negar la existencia de sucesión de empresas. Finalmente, y atendiendo a la actividad principal de la empresa tras la fusión, al ámbito de aplicación de ambos convenios y a la definición de empresas y actividades realizadas, se concluye que es de aplicación el Convenio de recuperación y reciclado, pues la actividad de la empresa no se limita al tratamiento de agentes químicos, sino que tiene perfecto encaje en el de recuperación y reciclado. Asimismo, se recuerda que el principio de continuidad en la relación de trabajo no impone una absoluta congelación de las condiciones de trabajo anteriores a la sucesión, que condenaría al fracaso cualquier intento de regulación homogénea en supuestos de integración en la misma entidad de distintos grupos de trabajadores. La empresa ha respetado la obligación de garantizar a los trabajadores de los que se hizo cargo el disfrute de la integridad de las condiciones laborales derivadas del Convenio anterior, en tanto éste no sea sustituido por otro. Sin embrago, no se puede reconocer el derecho al mantenimiento de las condiciones preexistentes, con base en lo dispuesto en el art 44.1 y 4 ET, en relación con la doctrina contenida en la STS de 22/11/14 (Rc. 264/2014), por no darse en el caso las circunstancias en ella contempladas.

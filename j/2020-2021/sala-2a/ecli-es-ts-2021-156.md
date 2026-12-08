@@ -1,0 +1,13 @@
+# Atenuantes
+
+**Crónica TS:** 2020-2021 · **Órgano:** Sala 2ª · **Resolución:** STS 30-6-2021 (Rc 3479/2019) · **ECLI:** `ECLI:ES:TS:2021:156`
+
+
+
+La STS 30-6-2021 (Rc 3479/2019) mantiene la jurisprudencia restrictiva sobre la aplicación de la atenuante de reparación del daño a los delitos contra la salud pública.
+
+La STS 18-1-2021 (Rc 944/2019) ECLI:ES:TS:2021:156 considera que la apreciación de la circunstancia atenuante de dilaciones indebidas debe partir del tiempo total de duración del proceso y ponerlo en relación con el adecuado desarrollo de las actuaciones seguidas. Para ello, deben valorarse el número y la necesidad de las diligencias practicas a la luz del objeto del proceso, la conducta procesal de la parte y la propia regularidad en el impulso y la dirección procesal. Por otro lado, la sentencia asume la doctrina del Tribunal Europeo de Derechos Humanos que rechaza expresamente la fragmentación de los términos a la hora de valorar la dilación del proceso, debiendo computarse el tiempo transcurrido en espera de la decisión de revisión por parte del tribunal superior.
+
+La STS 28-1-2021 (Rc 10638/2020) ECLI: ES:TS:2021:232 reitera la jurisprudencia anterior según la cual el incumplimiento de los plazos procesales no justifica, por sí mismo, la apreciación de una atenuante de dilaciones indebidas. Para apreciar dicha circunstancia atenuante, se exige, en primer lugar, el carácter indebido y extraordinario del tiempo transcurrido; y, en segundo lugar, una tasa significativa de aflictividad para la persona afectada que supere la que puede esperarse del desarrollo del todo el proceso en el que está en juego la libertad personal.
+
+La STS 20-1-2021 (Rc 1273/2019) ECLI:ES:TS:2021:79 reitera la doctrina sobre la atenuante analógica de cuasiprescripción cuyo reconocimiento parte de dos postulados: i) que el período de prescripción del delito estuviera próximo a culminarse; y ii) que la parte perjudicada haya recurrido a una dosificada estrategia para servirse del sistema estatal de depuración de la responsabilidad criminal como instrumento que potencie la incertidumbre del autor del hecho delictivo, bien como instrumento de presión para una negociación extrajudicial, bien como mecanismo con el que potenciar la vindicación del perjuicio sufrido. En el caso analizado, la sentencia rechaza la apreciación de esta atenuante porque el transcurso de seis años desde que el denunciante alcanzó su mayoría de edad hasta que denunció los abusos sexuales constituyen una mínima demora en relación con el plazo de prescripción del delito (20 años) y, además, porque esa demora redundó a favor del penado y nunca se instrumentalizó en contra de sus intereses.

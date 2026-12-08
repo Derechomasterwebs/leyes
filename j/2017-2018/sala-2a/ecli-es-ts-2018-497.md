@@ -1,0 +1,13 @@
+# Motivación
+
+**Crónica TS:** 2017-2018 · **Órgano:** Sala 2ª · **Resolución:** STS 23-02-2018 (Rc 1304/2017) · **ECLI:** `ECLI:ES:TS:2018:497`
+
+
+
+La STS 23-02-2018 (Rc 1304/2017) ECLI:ES:TS:2018:497 se pronuncia en el sentido de considerar que el deber de motivación tiene por finalidad ilustrar a terceros sobre la razón de ser de la decisión, pero también permitir al Tribunal Casacional un control sobre la racionalización del discurso motivador de su decisión. Tal deber no se satisface con la mera indicación de las fuentes y los medios de prueba llevados a cabo al juicio, «sin aportar la menor información acerca del contenido de las mismas». En definitiva, el deber de motivar los elementos fácticos de las resoluciones, tiene -entre otras- las siguientes conclusiones: 1º) No es posible una simple valoración conjunta de la prueba, sin dar cuenta el Tribunal de las fuentes probatorias concretas de las que se ha servido para obtener su convicción judicial. 2º) Que tal deber no se satisface con la mera indicación de las fuentes y los medios de prueba llevados a cabo al juicio, «sin aportar la menor información acerca del contenido de las mismas».  3º) Que, en el caso de tratarse de diversos acusados, deben individualizarse los mecanismos de apreciación probatoria, uno por uno, y no en forma globalizada. 4º) Que, en caso de tratarse de prueba indirecta, han de recogerse pormenorizadamente los indicios resultantes de la prueba directa, de donde deducir, después, motivadamente la incriminación de los acusados. 5º) Que en el supuesto de que tales pruebas se refieran a observaciones telefónicas, no basta con una referencia genérica a la documental de la causa, o a sus transcripciones, sino que debe indicarse cuáles son las frases concretas de donde se deduce, por prueba directa o indirecta, la participación de cada acusado en cuestión.
+
+3.3. Costas
+
+La STS 21-12-2017 (Rc 819/2017) ECLI:ES:TS:2017:4598 aborda la doctrina sentada en torno a las especiales en materia de costas en el proceso penal frente al proceso civil. Pese a la similitud de naturaleza de fondo de las costas, existe una regulación específica en la LECRIM que excluye la previsión del art. 4 de la LEC, ya que la regla que inspira la regulación del proceso penal no es el vencimiento objetivo en caso de absolución. La sentencia incurre en incongruencia al incluir pronunciamientos no pedidos por las partes legitimadas en exclusiva para hacerlo, ya que la condena en costas a la acusación particular necesita de petición expresa
+
+en el momento procesal oportuno, sin que pueda estimarse como tal el del informe final.

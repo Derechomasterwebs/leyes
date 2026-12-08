@@ -1,0 +1,7 @@
+# Otros supuestos concretos
+
+**Crónica TS:** 2018-2019 · **Órgano:** Sala 4ª · **ECLI:** `ECLI:ES:TS:2019:984`
+
+
+
+Aprecia la cosa juzgada positiva del art. 222.4 LEC la STS Pleno de 27-2-19 (Rec. 3597/2017 ECLI:ES:TS:2019:984), en el caso de reclamación por el FOGASA de reintegro de prestaciones indebidamente percibidas, cuando hay una sentencia firme que declara el derecho a las mismas reconocido previamente por el citado organismo en virtud de silencio positivo. Igualmente, entre otras, la STS 25-4-18 (R. 711/2016 ECLI:ES:TS:2018:1992), que lo hace de oficio en un caso de recargo de prestaciones por falta de medidas de seguridad, fijado en vía administrativa y confirmado en instancia y en suplicación, ante la existencia de una sentencia posterior y firme del orden social aportada durante la sustanciación del recurso de casación para la unificación de doctrina al amparo de art. 233.1 LRJS, en la que se anulaba la sanción impuesta a la empresa en materia de prevención de riesgos laborales por deberse el accidente a imprudencia temeraria del trabajador. En el mismo sentido, la STS 29-5-18 (Rc 2333/2016 ECLI:ES:TS:2018:2345), que la aprecia de oficio porque el derecho reclamado por los delegados de prevención de riesgos laborales del centro de control aéreo de ENAIRE en el aeropuerto de Gran Canaria, de garantía de crédito horario para el desempeño de sus funciones, había sido reconocido con carácter firme en proceso anterior entre las mismas partes. (Ver conflicto colectivo)

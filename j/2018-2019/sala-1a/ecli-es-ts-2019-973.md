@@ -1,0 +1,15 @@
+# Derechos fundamentales
+
+**Crónica TS:** 2018-2019 · **Órgano:** Sala 1ª · **ECLI:** `ECLI:ES:TS:2019:973`
+
+
+
+### 5. Derechos fundamentales.
+
+
+
+5.1. – La STS- 3-4-2019 (Rc 2013/18, ECLI:ES:TS:2019:973) examina un supuesto de conflicto entre libertad de expresión y derecho al honor, por el comentario de una concejala animalista en su cuenta de Facebook sobre la muerte de un torero en la plaza de toros, en el que aludía al «aspecto positivo» de la noticia y se calificaba al fallecido como «asesino». La sala recuerda que la prevalencia de la libertad de expresión sobre el derecho al honor no es absoluta sino funcional, en la medida en que se ejercite conforme a su naturaleza y función, de acuerdo con los parámetros constitucionales, esto es, cuando contribuye al debate público en una sociedad democrática y no se vulnere grave e innecesariamente el ámbito protegido por los derechos de la personalidad. En el concreto caso examinado, considera la sala que el juicio de ponderación
+
+justifica la desestimación del recurso porque las manifestaciones de la demandada no consistieron en una crítica de la tauromaquia o de los toreros en general, sino que se referían a una persona que acababa de morir de un modo traumático. De manera que en las mismas no solo no mostraba una mínima compasión, sino que manifestaba un sentimiento de alegría o alivio por la muerte de quien tachaba de «asesino» y cuya muerte, manifestaba, tenía «aspectos positivos». Considera la sala que no puede trivializarse el uso de la expresión "asesino", tanto por el momento en que se produjo como por el tono vejatorio del comentario. Por lo que, en consecuencia, la restricción de la libertad expresión, en el caso examinado, resulta proporcionada.
+
+5.2.- De la misma forma, la STS- 3-4-2019 (Rc 2106/18, ECLI: ES:TS:2019:1142), examina un supuesto en el que se plantea conflicto entre el derecho al honor y la libertad de expresión, y que trae causa de demanda promovida por la Generalitat de Cataluña contra un periodista, en defensa del honor del pueblo de Cataluña, en un programa de radio, luego difundido en televisión. La sala Primera, en primer lugar, reconoce la legitimación del Govern de la Generalitat y del Molt Honorable President de la Generalitat para accionar en defensa de la dignidad del pueblo catalán, dado que el pueblo de Cataluña, su ciudadanía, como tal, carece de capacidad para ser parte en un proceso porque no se encuentra en ninguno de los supuestos del art. 6 LEC. No obstante lo anterior, cuestión distinta es que la actuación del Molt Honorable President y del Govern de la Generalitat de Catalunya, representados por el Abogado de la Generalitat, tenga por finalidad la defensa de los intereses de la ciudadanía de Cataluña y, más exactamente, del "honor del pueblo catalán". Por tanto, se confunde una parte con el todo, pues no puede estimarse afectado el "honor del pueblo catalán" por unas declaraciones que se dirigen contra un determinado sector de la sociedad catalana, identificada con las tesis independentistas, por más relevante que pudiera ser en ese momento.

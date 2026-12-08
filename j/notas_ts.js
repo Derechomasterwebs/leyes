@@ -1,7 +1,7 @@
 // Índice de notas de jurisprudencia del Tribunal Supremo vinculadas a leyes y artículos.
 window.BOE_NOTAS_TS = {
-  "actualizado": "2026-12-08T18:39:01.047478+00:00",
-  "totalNotas": 901,
+  "actualizado": "2026-12-08T19:03:11.926371+00:00",
+  "totalNotas": 1616,
   "notas": {
     "ecli-es-ts-2024-6333": {
       "id": "ecli-es-ts-2024-6333",
@@ -973,13 +973,13 @@ window.BOE_NOTAS_TS = {
     },
     "ecli-es-ts-2020-915": {
       "id": "ecli-es-ts-2020-915",
-      "anio": "2024-2025",
+      "anio": "2019-2020",
       "sala": "Sala 4ª",
       "ecli": "ECLI:ES:TS:2020:915",
-      "resolucion": "STS 175/2020",
-      "titulo": "Es doctrina consolidada que el requerimiento de tales exigencias no conlleva",
+      "resolucion": "",
+      "titulo": "Relación precisa y circunstanciada de la contradicción",
       "ideaClave": "",
-      "archivo": "j/2024-2025/sala-4a/ecli-es-ts-2020-915.md",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-915.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2024-3850": {
@@ -9913,6 +9913,7871 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "",
       "archivo": "j/2023-2024/sala-5a/ecli-es-ts-2024-260.md",
       "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3893": {
+      "id": "ecli-es-ts-2017-3893",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:3893",
+      "resolucion": "STS 19-02-2018 (Rc 1388/2015, ECLI:ES:TS:2018:398)",
+      "titulo": "Nulidad parcial de cláusulas de divisa en préstamos hipotecarios por falta de transparencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-3893.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3248": {
+      "id": "ecli-es-ts-2017-3248",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:3248",
+      "resolucion": "",
+      "titulo": "Contrato de seguro",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-3248.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3280": {
+      "id": "ecli-es-ts-2017-3280",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:3280",
+      "resolucion": "",
+      "titulo": "Responsabilidad bancaria bajo Ley 57/1968 y nulidad de permuta sin autorización judicial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-3280.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3246": {
+      "id": "ecli-es-ts-2017-3246",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:3246",
+      "resolucion": "",
+      "titulo": "El Pleno del Tribunal Supremo en STS- 13-09-2018 (Rc 2809/2016,",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-3246.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4318": {
+      "id": "ecli-es-ts-2017-4318",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:4318",
+      "resolucion": "",
+      "titulo": "Derecho de familia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-4318.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4095": {
+      "id": "ecli-es-ts-2017-4095",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:4095",
+      "resolucion": "",
+      "titulo": "Derecho concursal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-4095.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3529": {
+      "id": "ecli-es-ts-2017-3529",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2017:3529",
+      "resolucion": "",
+      "titulo": "Protección del derecho al honor en debate televisivo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2017-3529.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-936": {
+      "id": "ecli-es-ts-2018-936",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:936",
+      "resolucion": "",
+      "titulo": "Sucesiones",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2018-936.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-297": {
+      "id": "ecli-es-ts-2018-297",
+      "anio": "2017-2018",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:297",
+      "resolucion": "",
+      "titulo": "Nulidad de contrato de abanderamiento por pacto de exclusividad excesivo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-1a/ecli-es-ts-2018-297.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4067": {
+      "id": "ecli-es-ts-2017-4067",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4067",
+      "resolucion": "STS 17-11-2017 (Rc 614/2017)",
+      "titulo": "Principio acusatorio y alcance del auto de procesamiento",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4067.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4501": {
+      "id": "ecli-es-ts-2017-4501",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4501",
+      "resolucion": "STS 18-12-2017 (Rc 10457/2017)",
+      "titulo": "Imparcialidad del Tribunal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4501.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-14": {
+      "id": "ecli-es-ts-2018-14",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:14",
+      "resolucion": "STS 09-01-2018 (Rc 221/2017)",
+      "titulo": "Jurisdicción y competencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-14.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4313": {
+      "id": "ecli-es-ts-2017-4313",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4313",
+      "resolucion": "STS 16-11-2017 (Rc 10372/2017)",
+      "titulo": "Diligencias relacionadas con el derecho al secreto de las",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4313.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4084": {
+      "id": "ecli-es-ts-2017-4084",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4084",
+      "resolucion": "STS 16-11-2017 (Rc 685/2017)",
+      "titulo": "Diligencias relacionadas con el derecho a la intimidad",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4084.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2028": {
+      "id": "ecli-es-ts-2018-2028",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2028",
+      "resolucion": "STS 31-05-2018 (Rc 10788/2017)",
+      "titulo": "Responsabilidad civil",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-2028.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1915": {
+      "id": "ecli-es-ts-2018-1915",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:1915",
+      "resolucion": "STS 15-11-2017 (Rc 10199/2017)",
+      "titulo": "Declaraciones en el acto del juicio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-1915.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-869": {
+      "id": "ecli-es-ts-2018-869",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:869",
+      "resolucion": "STS 12-04-2018 (Rc 10603/2017)",
+      "titulo": "Validez de pruebas de ADN y garantías de consentimiento",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-869.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-218": {
+      "id": "ecli-es-ts-2018-218",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:218",
+      "resolucion": "STS 04-10-2017 (Rc 1528/2016)",
+      "titulo": "Prueba testifical",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-218.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2670": {
+      "id": "ecli-es-ts-2017-2670",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:2670",
+      "resolucion": "STS 04-07-2017 (Rc 10576/2016)",
+      "titulo": "Licitud de la prueba",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-2670.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2": {
+      "id": "ecli-es-ts-2018-2",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2",
+      "resolucion": "STS 16-01-2018 (Rc 10299/2017)",
+      "titulo": "Diligencias policiales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-2.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3868": {
+      "id": "ecli-es-ts-2017-3868",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3868",
+      "resolucion": "STS 31-10-2017 (Rc 10237/2017)",
+      "titulo": "Prohibición de lectura de declaraciones de instrucción en juicio oral según LOTJ",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3868.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-856": {
+      "id": "ecli-es-ts-2018-856",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:856",
+      "resolucion": "STS 12-03-2018 (Rc 551/2017)",
+      "titulo": "Aportación de prueba",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-856.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4793": {
+      "id": "ecli-es-ts-2017-4793",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4793",
+      "resolucion": "STS 11-12-2017 (Rc 10473/2017)",
+      "titulo": "Desarrollo del juicio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4793.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4581": {
+      "id": "ecli-es-ts-2017-4581",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4581",
+      "resolucion": "STS 30-10-2017 (Rc 77/2017)",
+      "titulo": "Sentencia de conformidad",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4581.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-497": {
+      "id": "ecli-es-ts-2018-497",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:497",
+      "resolucion": "STS 23-02-2018 (Rc 1304/2017)",
+      "titulo": "Motivación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-497.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-876": {
+      "id": "ecli-es-ts-2018-876",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:876",
+      "resolucion": "STS 13-03-2018 (Rc 10351/2017)",
+      "titulo": "Límites del recurso de apelación en el procedimiento por jurado",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-876.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3744": {
+      "id": "ecli-es-ts-2017-3744",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3744",
+      "resolucion": "STS 25-10-2017 (Rc 601/2017)",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3744.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-782": {
+      "id": "ecli-es-ts-2018-782",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:782",
+      "resolucion": "STS 05-03-2018 (Rc 10379/2017)",
+      "titulo": "Resoluciones recurribles",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-782.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1889": {
+      "id": "ecli-es-ts-2018-1889",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:1889",
+      "resolucion": "STS 24-05-2018 (Rc 1756/2017)",
+      "titulo": "Motivos de casación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-1889.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4145": {
+      "id": "ecli-es-ts-2017-4145",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4145",
+      "resolucion": "STS 27-11-2017 (Rc 862/2017)",
+      "titulo": "Aplicación de la ley penal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4145.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3190": {
+      "id": "ecli-es-ts-2017-3190",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3190",
+      "resolucion": "STS 24-07-2017 (Rc 2134/2016)",
+      "titulo": "Coautoría y actos neutrales en la doctrina del TS",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3190.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4187": {
+      "id": "ecli-es-ts-2017-4187",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4187",
+      "resolucion": "STS 27-11-2017 (Rc 866/2017)",
+      "titulo": "Atenuantes: cuasiprescripción y dilaciones indebidas",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4187.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4483": {
+      "id": "ecli-es-ts-2017-4483",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4483",
+      "resolucion": "STS 15-12-2017 (Rc 10382/2017)",
+      "titulo": "Agravantes",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4483.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4380": {
+      "id": "ecli-es-ts-2017-4380",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4380",
+      "resolucion": "STS 30-11-2017 (Rc 10394/2017)",
+      "titulo": "Concurso de delitos",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4380.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3625": {
+      "id": "ecli-es-ts-2017-3625",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3625",
+      "resolucion": "STS 19-10-2017 (Rc 10172/2017)",
+      "titulo": "Delito continuado y reglas penológicas según el TS",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3625.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3789": {
+      "id": "ecli-es-ts-2017-3789",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3789",
+      "resolucion": "STS 24-10-2017 (Rc 10308/2017)",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3789.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3563": {
+      "id": "ecli-es-ts-2017-3563",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3563",
+      "resolucion": "STS 11-10-2017 (Rc 10769/2016)",
+      "titulo": "Ejecución",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3563.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3867": {
+      "id": "ecli-es-ts-2017-3867",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3867",
+      "resolucion": "STS 25-10-2017 (Rc 10181/2017)",
+      "titulo": "Límite máximo de medida de seguridad en sentencia absolutoria",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3867.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-58": {
+      "id": "ecli-es-ts-2018-58",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:58",
+      "resolucion": "STS 17-01-2018 (Rc 876/2017)",
+      "titulo": "Delitos contra la vida",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-58.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-612": {
+      "id": "ecli-es-ts-2018-612",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:612",
+      "resolucion": "STS 04-07-2017 (Rc 159/2017)",
+      "titulo": "Delitos contra la integridad física",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-612.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4790": {
+      "id": "ecli-es-ts-2017-4790",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4790",
+      "resolucion": "STS 11-12-2017 (Rc 1674/2016)",
+      "titulo": "Delito de aborto",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4790.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4142": {
+      "id": "ecli-es-ts-2017-4142",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4142",
+      "resolucion": "STS 21-11-2017 (Rc 1093/2017)",
+      "titulo": "Delitos contra la libertad e indemnidad sexual",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4142.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4727": {
+      "id": "ecli-es-ts-2017-4727",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4727",
+      "resolucion": "STS 11-12-2017 (Rc 521/2017)",
+      "titulo": "Delitos contra la intimidad, el derecho a la propia imagen y la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4727.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1630": {
+      "id": "ecli-es-ts-2018-1630",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:1630",
+      "resolucion": "STS 25-04-2018 (Rc 1524/2017)",
+      "titulo": "Requisitos de la calumnia en la STS 25-04-2018",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-1630.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4068": {
+      "id": "ecli-es-ts-2017-4068",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4068",
+      "resolucion": "STS 16-11-2017 (Rc 2416/2016)",
+      "titulo": "Apropiación indebida y requisitos de tipicidad según el art. 252 CP",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4068.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1929": {
+      "id": "ecli-es-ts-2018-1929",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:1929",
+      "resolucion": "STS 29-05-2018 (Rc 2342/2017)",
+      "titulo": "Origen delictivo como prueba en blanqueo de capitales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-1929.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4214": {
+      "id": "ecli-es-ts-2017-4214",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4214",
+      "resolucion": "STS 11-12-2017 (Rc 253/2017)",
+      "titulo": "Delitos contra la Hacienda Pública y la Seguridad Social",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4214.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-13": {
+      "id": "ecli-es-ts-2018-13",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:13",
+      "resolucion": "STS 15-01-2018 (Rc 471/2017)",
+      "titulo": "Delitos contra los derechos de los ciudadanos extranjeros",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-13.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4594": {
+      "id": "ecli-es-ts-2017-4594",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4594",
+      "resolucion": "STS 18-12-2017 (Rc 628/2017)",
+      "titulo": "Delitos contra la ordenación del territorio y el urbanismo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4594.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3959": {
+      "id": "ecli-es-ts-2017-3959",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3959",
+      "resolucion": "STS 08-11-2017 (Rc 10448/2017)",
+      "titulo": "Delitos contra la salud pública",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3959.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-317": {
+      "id": "ecli-es-ts-2018-317",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:317",
+      "resolucion": "STS 06-02-2018 (Rc 20481/2017)",
+      "titulo": "Delitos contra la seguridad vial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-317.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4381": {
+      "id": "ecli-es-ts-2017-4381",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4381",
+      "resolucion": "STS 07-12-2017 (Rc 14/2017)",
+      "titulo": "Falsedades en documentos y prescripción del delito",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4381.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3805": {
+      "id": "ecli-es-ts-2017-3805",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:3805",
+      "resolucion": "STS 27-10-2017 (Rc 549/2017)",
+      "titulo": "Delitos contra la Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-3805.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4665": {
+      "id": "ecli-es-ts-2017-4665",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2017:4665",
+      "resolucion": "STS 21-12-2017 (Rc 10306/2017)",
+      "titulo": "Delitos contra la Administración de Justicia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2017-4665.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-858": {
+      "id": "ecli-es-ts-2018-858",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:858",
+      "resolucion": "STS 19-09-2017 (Rc 1623/2016)",
+      "titulo": "Delitos contra el orden público",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-858.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-230": {
+      "id": "ecli-es-ts-2018-230",
+      "anio": "2017-2018",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:230",
+      "resolucion": "STS 02-02-2018 (Rc 20708/2017)",
+      "titulo": "Unificación de doctrina en materia de vigilancia penitenciaria",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-2a/ecli-es-ts-2018-230.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-292": {
+      "id": "ecli-es-ts-2018-292",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:292",
+      "resolucion": "STS 18-1-2018",
+      "titulo": "Fijos-discontinuos. AEAT",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-292.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4406": {
+      "id": "ecli-es-ts-2017-4406",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4406",
+      "resolucion": "STS 22-11-2017 (Rc 19/17)",
+      "titulo": "Demanda de oficio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4406.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1454": {
+      "id": "ecli-es-ts-2018-1454",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1454",
+      "resolucion": "STS 3-4-2018 (Rc 106-17)",
+      "titulo": "Modificación sustancial de condiciones de trabajo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1454.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4782": {
+      "id": "ecli-es-ts-2017-4782",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4782",
+      "resolucion": "STS 14-12-2017 (Rec 312/2016 ECLI:ES:TS:2017:4782)",
+      "titulo": "Determinación del momento del ejercicio de la acción: es la fecha de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4782.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-588": {
+      "id": "ecli-es-ts-2018-588",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:588",
+      "resolucion": "STS 24-1-2018 (Rc 3595/15)",
+      "titulo": "Contrato de trabajo y figuras afines",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-588.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3313": {
+      "id": "ecli-es-ts-2017-3313",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3313",
+      "resolucion": "STS 12-9-2017 (Rc 2520/15)",
+      "titulo": "Contratación temporal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3313.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1788": {
+      "id": "ecli-es-ts-2018-1788",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1788",
+      "resolucion": "STS 20-4-2018 (Rc 1236/16)",
+      "titulo": "3 Contrato de relevo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1788.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4089": {
+      "id": "ecli-es-ts-2017-4089",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4089",
+      "resolucion": "",
+      "titulo": "Convenio colectivo y negociación colectiva",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4089.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3592": {
+      "id": "ecli-es-ts-2017-3592",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3592",
+      "resolucion": "STS 06/10/2016 (R. 5/2015)",
+      "titulo": "Dificultad de la contradicción en el despido disciplinario y sus",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3592.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3123": {
+      "id": "ecli-es-ts-2017-3123",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3123",
+      "resolucion": "STS 12-7-2017 (Rc 32/17)",
+      "titulo": "Despido colectivo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3123.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4811": {
+      "id": "ecli-es-ts-2017-4811",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4811",
+      "resolucion": "",
+      "titulo": "Elecciones sindicales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4811.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3115": {
+      "id": "ecli-es-ts-2017-3115",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3115",
+      "resolucion": "STS 13-7-2017 (Rc 2788/15)",
+      "titulo": "Extinción del contrato por voluntad del trabajador",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3115.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3119": {
+      "id": "ecli-es-ts-2017-3119",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3119",
+      "resolucion": "STS 13-7-2017 (Rc 2779/15)",
+      "titulo": "Excedencias voluntarias",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3119.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4769": {
+      "id": "ecli-es-ts-2017-4769",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4769",
+      "resolucion": "STS 12-12-2017 (Rc 3394/16)",
+      "titulo": "Declaración de insolvencia previa",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4769.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3584": {
+      "id": "ecli-es-ts-2017-3584",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3584",
+      "resolucion": "STS 28-9-2017 (Rc 1258/15)",
+      "titulo": "Legitimación empresarial: empresas de menos de 25 trabajadores",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3584.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2684": {
+      "id": "ecli-es-ts-2017-2684",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2684",
+      "resolucion": "STS 20-6-2017 (Rc 2667/15)",
+      "titulo": "Límite de la responsabilidad: Contratos a tiempo parcial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2684.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-394": {
+      "id": "ecli-es-ts-2018-394",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:394",
+      "resolucion": "STS 25-1-2018 (Rc 2622/16)",
+      "titulo": "Obtención de cantidades a cargo FOGASA: deudas empresariales en bruto",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-394.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3516": {
+      "id": "ecli-es-ts-2017-3516",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3516",
+      "resolucion": "STS 18-9-2017 (Rc 3554/15)",
+      "titulo": "Responsabilidad en caso de indemnización pactada superior a la legal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3516.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3694": {
+      "id": "ecli-es-ts-2017-3694",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3694",
+      "resolucion": "STS 10-10-2017 (Rc 434/16)",
+      "titulo": "Silencio positivo y requerimiento o subsanación de defectos: Efectos",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3694.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-540": {
+      "id": "ecli-es-ts-2018-540",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:540",
+      "resolucion": "STS 30-1-2017",
+      "titulo": "Fusión por absorción: efectos",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-540.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3687": {
+      "id": "ecli-es-ts-2017-3687",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3687",
+      "resolucion": "STS 4-10-2017 (Rc 176/16)",
+      "titulo": "Igualdad de trato",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3687.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4806": {
+      "id": "ecli-es-ts-2017-4806",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4806",
+      "resolucion": "STS 6-6-2018 (Rc 149/17)",
+      "titulo": "Indemnización por vulneración de derechos fundamentales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4806.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3702": {
+      "id": "ecli-es-ts-2017-3702",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3702",
+      "resolucion": "STS 3-10-2017 (Rec 184/2016 ECLI:ES:TS:2017:3702 )",
+      "titulo": "Modificación sustancial de la demanda",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3702.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3727": {
+      "id": "ecli-es-ts-2017-3727",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3727",
+      "resolucion": "STS 19-9-2017",
+      "titulo": "Convenio colectivo extraestatutario",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3727.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1703": {
+      "id": "ecli-es-ts-2018-1703",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1703",
+      "resolucion": "STS 21-3-2018 (Rc 27/17)",
+      "titulo": "Participación indefinidos no fijos en convocatoria de promoción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1703.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3517": {
+      "id": "ecli-es-ts-2017-3517",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3517",
+      "resolucion": "",
+      "titulo": "Día final del plazo de prescripción: día inhábil",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3517.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1784": {
+      "id": "ecli-es-ts-2018-1784",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1784",
+      "resolucion": "STS 17-4-2018 (Rc 919/16)",
+      "titulo": "Indemnización",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1784.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-376": {
+      "id": "ecli-es-ts-2018-376",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:376",
+      "resolucion": "STS 12-1-2018 (Rc 4242/15)",
+      "titulo": "Reclamación del empresario al trabajador correspondiente a la prestación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-376.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1702": {
+      "id": "ecli-es-ts-2018-1702",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1702",
+      "resolucion": "STS 17-4-2018 (Rc 78/16)",
+      "titulo": "Responsabilidad solidaria: sucesión de empresa: Art 44.3 ET",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1702.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4741": {
+      "id": "ecli-es-ts-2017-4741",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4741",
+      "resolucion": "",
+      "titulo": "Responsabilidad solidaria de la empresa principal, sobre pago de salarios",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4741.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-481": {
+      "id": "ecli-es-ts-2018-481",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:481",
+      "resolucion": "STS 25-1-2018 (Rc 249/16)",
+      "titulo": "Reconocimientos médicos",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-481.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1199": {
+      "id": "ecli-es-ts-2018-1199",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1199",
+      "resolucion": "STS 7-3-2018 (Rc 42/17)",
+      "titulo": "Obligatoriedad de los reconocimientos para vigilantes de seguridad y",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1199.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3663": {
+      "id": "ecli-es-ts-2017-3663",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3663",
+      "resolucion": "STS 29-9-2017 (Rc 2567/15)",
+      "titulo": "Responsabilidad del Estado por salarios de tramitación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3663.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3124": {
+      "id": "ecli-es-ts-2017-3124",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3124",
+      "resolucion": "STS 13-7-2017 (Rc 2976/15)",
+      "titulo": "Condición más beneficiosa: Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3124.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-761": {
+      "id": "ecli-es-ts-2018-761",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:761",
+      "resolucion": "STS 21-2-2201",
+      "titulo": "Responsabilidad solidaria de la empresa principal respecto de las",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-761.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4817": {
+      "id": "ecli-es-ts-2017-4817",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4817",
+      "resolucion": "STS 29-5-2018 (Rc 2481/16)",
+      "titulo": "Responsabilidad en el abono de cantidades salariales anteriores al cambio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4817.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-752": {
+      "id": "ecli-es-ts-2018-752",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:752",
+      "resolucion": "STS 27-2-2018 (Rc 112/16)",
+      "titulo": "Sucesión de empresa en el seno del concurso",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-752.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4773": {
+      "id": "ecli-es-ts-2017-4773",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4773",
+      "resolucion": "",
+      "titulo": "Sucesión de contratas en la Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4773.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1613": {
+      "id": "ecli-es-ts-2018-1613",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1613",
+      "resolucion": "STS 19-4-2018",
+      "titulo": "Permiso por lactancia. Acumulación en jornadas completas",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1613.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3521": {
+      "id": "ecli-es-ts-2017-3521",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3521",
+      "resolucion": "STS 22-9-2017 (Rec 3177/15)",
+      "titulo": "Trabajos de superior categoría. Consolidación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3521.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4043": {
+      "id": "ecli-es-ts-2017-4043",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4043",
+      "resolucion": "STS 20-03-2018 (Rec. 2942/2016)",
+      "titulo": "Las SSTS 15-02-2018 (Rec. 3960/2015) [ECLI:ES:TS:2018:672], 03-102017 (Rec. 3871/2015) [ECLI:ES.TS:2017.1267] ",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4043.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3151": {
+      "id": "ecli-es-ts-2017-3151",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3151",
+      "resolucion": "STS 21-6-2017 (Rec 3883/2015 ECLI:ES:TS:2017:2690)",
+      "titulo": "El orden social es competente:",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3151.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2700": {
+      "id": "ecli-es-ts-2017-2700",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2700",
+      "resolucion": "STS 17-5-2018 (Rec 3598/2016 ECLI:ES:TS:2018:2132)",
+      "titulo": "No es competente la jurisdicción social:",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2700.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1446": {
+      "id": "ecli-es-ts-2018-1446",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1446",
+      "resolucion": "",
+      "titulo": "Competencia objetiva",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1446.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-367": {
+      "id": "ecli-es-ts-2018-367",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:367",
+      "resolucion": "",
+      "titulo": "Irrecurribilidad del auto dictado en ejecución de sentencia en",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-367.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-375": {
+      "id": "ecli-es-ts-2018-375",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:375",
+      "resolucion": "",
+      "titulo": "Ejecución de sentencias de conflicto colectivo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-375.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3436": {
+      "id": "ecli-es-ts-2017-3436",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3436",
+      "resolucion": "STS 19-9-2017 (Rec 1223/2015 ECLI:ES:TS:2017:3436)",
+      "titulo": "De la evitación del proceso. Conciliación previa",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3436.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-449": {
+      "id": "ecli-es-ts-2018-449",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:449",
+      "resolucion": "STS 24-1-2018 (Rec 593/2016 ECLI:ES:TS:2018:449)",
+      "titulo": "Acumulación de acciones",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-449.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-750": {
+      "id": "ecli-es-ts-2018-750",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:750",
+      "resolucion": "STS 21-2-2018 (Rec 1371/2016 ECLI:ES:TS:2018:750)",
+      "titulo": "Derecho a un juez imparcial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-750.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-758": {
+      "id": "ecli-es-ts-2018-758",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:758",
+      "resolucion": "",
+      "titulo": "Derecho a un juez imparcial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-758.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-557": {
+      "id": "ecli-es-ts-2018-557",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:557",
+      "resolucion": "STS 8-2-2018",
+      "titulo": "La prueba. Denegación de la práctica de la prueba y tutela judicial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-557.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-384": {
+      "id": "ecli-es-ts-2018-384",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:384",
+      "resolucion": "STS 19-7-2017 (Rec 167/2016 ECLI:ES:TS:2017:3220 )",
+      "titulo": "Incongruencia omisiva o ex silentio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-384.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4400": {
+      "id": "ecli-es-ts-2017-4400",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4400",
+      "resolucion": "STS 15-11-2017 (Rec 247/2016 ECLI:ES:TS:2017:4400)",
+      "titulo": "Incongruencia extrapetita",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4400.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3679": {
+      "id": "ecli-es-ts-2017-3679",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3679",
+      "resolucion": "",
+      "titulo": "Incongruencia interna por la falta de respeto en suplicación de los",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3679.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3683": {
+      "id": "ecli-es-ts-2017-3683",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3683",
+      "resolucion": "",
+      "titulo": "Cosa juzgada negativa o excluyente",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3683.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4785": {
+      "id": "ecli-es-ts-2017-4785",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4785",
+      "resolucion": "",
+      "titulo": "Cosa juzgada positiva",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4785.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4772": {
+      "id": "ecli-es-ts-2017-4772",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4772",
+      "resolucion": "",
+      "titulo": "Cosa juzgada y litispendencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4772.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-929": {
+      "id": "ecli-es-ts-2018-929",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:929",
+      "resolucion": "",
+      "titulo": "Multa por temeridad",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-929.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4127": {
+      "id": "ecli-es-ts-2017-4127",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4127",
+      "resolucion": "",
+      "titulo": "Proceso de despido. Adecuación de procedimiento",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4127.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2628": {
+      "id": "ecli-es-ts-2017-2628",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2628",
+      "resolucion": "",
+      "titulo": "No es el procedimiento adecuado para impugnar la extinción de los",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2628.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-873": {
+      "id": "ecli-es-ts-2018-873",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:873",
+      "resolucion": "STS 28-2-2018 (Rec 1033/2016 ECLI:ES:TS:2018:873)",
+      "titulo": "Impugnación de despido colectivo e impugnación de despido",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-873.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4216": {
+      "id": "ecli-es-ts-2017-4216",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4216",
+      "resolucion": "",
+      "titulo": "Legitimación, caducidad de la acción y exceso de competencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4216.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-1445": {
+      "id": "ecli-es-ts-2017-1445",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:1445",
+      "resolucion": "",
+      "titulo": "Procedimiento de oficio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-1445.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1700": {
+      "id": "ecli-es-ts-2018-1700",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1700",
+      "resolucion": "STS 20-12-2017 (Rec 238/2016 ECLI:ES:TS:2017:4807)",
+      "titulo": "Ámbito de aplicación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1700.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2459": {
+      "id": "ecli-es-ts-2017-2459",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2459",
+      "resolucion": "",
+      "titulo": "Legitimación activa. Implantación suficiente y correspondencia entre",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2459.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-739": {
+      "id": "ecli-es-ts-2018-739",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:739",
+      "resolucion": "",
+      "titulo": "Legitimación activa de las asociaciones empresariales para la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-739.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-573": {
+      "id": "ecli-es-ts-2018-573",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:573",
+      "resolucion": "",
+      "titulo": "Legitimación de los representantes de los trabajadores",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-573.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3147": {
+      "id": "ecli-es-ts-2017-3147",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3147",
+      "resolucion": "",
+      "titulo": "Son recurribles las sentencias en las que se alega la violación de un",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3147.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3227": {
+      "id": "ecli-es-ts-2017-3227",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3227",
+      "resolucion": "",
+      "titulo": "Son recurribles las sentencias en las que se denuncia una infracción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3227.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-905": {
+      "id": "ecli-es-ts-2018-905",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:905",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por razón de la materia. Acceso a suplicación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-905.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1353": {
+      "id": "ecli-es-ts-2018-1353",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1353",
+      "resolucion": "STS 22/03/2018 (Rec 3248/2015 ECLI:ES:TS:2018:1353)",
+      "titulo": "Determinación de la cuantía litigiosa",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1353.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4053": {
+      "id": "ecli-es-ts-2017-4053",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4053",
+      "resolucion": "",
+      "titulo": "Sentencias sujetas al límite de la cuantía litigiosa",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4053.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2196": {
+      "id": "ecli-es-ts-2017-2196",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2196",
+      "resolucion": "",
+      "titulo": "Afectación general notoria por conflicto colectivo previo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2196.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-552": {
+      "id": "ecli-es-ts-2018-552",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:552",
+      "resolucion": "",
+      "titulo": "Se aprecia afectación general para el cálculo de la base reguladora",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-552.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3191": {
+      "id": "ecli-es-ts-2017-3191",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3191",
+      "resolucion": "",
+      "titulo": "Recurribilidad de los autos dictados en ejecución provisional",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3191.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4420": {
+      "id": "ecli-es-ts-2017-4420",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4420",
+      "resolucion": "",
+      "titulo": "Irrecurribilidad del auto dictado en ejecución de sentencia que no",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4420.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2738": {
+      "id": "ecli-es-ts-2017-2738",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2738",
+      "resolucion": "",
+      "titulo": "Resoluciones recurribles: sentencias dictadas en procesos de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2738.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2182": {
+      "id": "ecli-es-ts-2017-2182",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2182",
+      "resolucion": "STS 5-7-2016 (Rec 244/2016 ECLI:ES:TS:2017:4128)",
+      "titulo": "Exigencias formales del recurso: cita y fundamentación de la infracción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2182.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3692": {
+      "id": "ecli-es-ts-2017-3692",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3692",
+      "resolucion": "",
+      "titulo": "Motivos del recurso. Error en la apreciación de la prueba",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3692.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4423": {
+      "id": "ecli-es-ts-2017-4423",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4423",
+      "resolucion": "",
+      "titulo": "Legitimación del Ministerio Fiscal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4423.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4749": {
+      "id": "ecli-es-ts-2017-4749",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4749",
+      "resolucion": "",
+      "titulo": "Exigencias formales del escrito de preparación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4749.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4761": {
+      "id": "ecli-es-ts-2017-4761",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4761",
+      "resolucion": "",
+      "titulo": "Sentencias casadas y anuladas",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4761.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2481": {
+      "id": "ecli-es-ts-2017-2481",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2481",
+      "resolucion": "",
+      "titulo": "Sentencias no firmes",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2481.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-473": {
+      "id": "ecli-es-ts-2018-473",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:473",
+      "resolucion": "",
+      "titulo": "Los obiter dicta no sirven para acreditar la contradicción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-473.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2457": {
+      "id": "ecli-es-ts-2017-2457",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2457",
+      "resolucion": "",
+      "titulo": "Sentencias que no aprecian la contradicción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2457.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3518": {
+      "id": "ecli-es-ts-2017-3518",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3518",
+      "resolucion": "",
+      "titulo": "Sentencias que no fueron citadas en preparación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3518.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-541": {
+      "id": "ecli-es-ts-2018-541",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:541",
+      "resolucion": "",
+      "titulo": "Requisitos formales del escrito de formalización del recurso",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-541.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1052": {
+      "id": "ecli-es-ts-2018-1052",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1052",
+      "resolucion": "",
+      "titulo": "Relación precisa y circunstanciada de la contradicción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1052.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1447": {
+      "id": "ecli-es-ts-2018-1447",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1447",
+      "resolucion": "",
+      "titulo": "Determinación y fundamentación de la infracción legal",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1447.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2009": {
+      "id": "ecli-es-ts-2017-2009",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2009",
+      "resolucion": "",
+      "titulo": "Libertad de criterio de la Sala IV del Tribunal Supremo para resolver",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2009.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-390": {
+      "id": "ecli-es-ts-2018-390",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:390",
+      "resolucion": "STS 21/06/2017 (Rec 401/2016 ECLI:ES:TS:2017:2886)",
+      "titulo": "Aplicación por las sentencias comparadas de regulaciones",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-390.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2210": {
+      "id": "ecli-es-ts-2017-2210",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2210",
+      "resolucion": "",
+      "titulo": "Contradicción y vulneración de derechos fundamentales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2210.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4733": {
+      "id": "ecli-es-ts-2017-4733",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4733",
+      "resolucion": "",
+      "titulo": "Contradicción y Cuestiones procesales",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4733.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4087": {
+      "id": "ecli-es-ts-2017-4087",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4087",
+      "resolucion": "",
+      "titulo": "Determinación de existencia de relación laboral",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4087.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3659": {
+      "id": "ecli-es-ts-2017-3659",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3659",
+      "resolucion": "STS 14-9-2017 (Rec 3386/2015 ECLI:ES:TS:2017:3659)",
+      "titulo": "Resolución del contrato por incumplimiento del empresario",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3659.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2697": {
+      "id": "ecli-es-ts-2017-2697",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2697",
+      "resolucion": "",
+      "titulo": "Examen de la competencia funcional",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2697.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-888": {
+      "id": "ecli-es-ts-2018-888",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:888",
+      "resolucion": "",
+      "titulo": "Cita de contraste de doctrina abandonada",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-888.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3522": {
+      "id": "ecli-es-ts-2017-3522",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3522",
+      "resolucion": "",
+      "titulo": "Adecuación de la sentencia recurrida a la doctrina de la Sala",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3522.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4388": {
+      "id": "ecli-es-ts-2017-4388",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4388",
+      "resolucion": "",
+      "titulo": "Revisión de los hechos probados",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4388.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-564": {
+      "id": "ecli-es-ts-2018-564",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:564",
+      "resolucion": "",
+      "titulo": "Impugnación insuficiente de la sentencia recurrida",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-564.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3312": {
+      "id": "ecli-es-ts-2017-3312",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3312",
+      "resolucion": "",
+      "titulo": "Cambio de jurisprudencia, seguridad jurídica y tutela judicial efectiva",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3312.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4052": {
+      "id": "ecli-es-ts-2017-4052",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4052",
+      "resolucion": "",
+      "titulo": "El vicio de “hacer supuesto de la cuestión”",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4052.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3569": {
+      "id": "ecli-es-ts-2017-3569",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3569",
+      "resolucion": "",
+      "titulo": "Facultad privativa del órgano de instancia en la interpretación de los",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3569.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-594": {
+      "id": "ecli-es-ts-2018-594",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:594",
+      "resolucion": "",
+      "titulo": "Legitimación para recurrir: existencia de interés en el pleito",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-594.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3162": {
+      "id": "ecli-es-ts-2017-3162",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3162",
+      "resolucion": "",
+      "titulo": "Revisión de los hechos probados (solo casación ordinaria y",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3162.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2625": {
+      "id": "ecli-es-ts-2017-2625",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2625",
+      "resolucion": "",
+      "titulo": "Cuestión nueva",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2625.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-272": {
+      "id": "ecli-es-ts-2018-272",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:272",
+      "resolucion": "",
+      "titulo": "Costas: Sujetos excluidos y condena a las entidades gestoras por",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-272.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2689": {
+      "id": "ecli-es-ts-2017-2689",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2689",
+      "resolucion": "",
+      "titulo": "Firmeza de la sentencia impugnada",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2689.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1194": {
+      "id": "ecli-es-ts-2018-1194",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1194",
+      "resolucion": "",
+      "titulo": "Agotamiento de los recursos previstos por la ley (subsidiariedad)",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1194.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3300": {
+      "id": "ecli-es-ts-2017-3300",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3300",
+      "resolucion": "STS 6-3-2018 (Rev 4/2016 ECLI:ES:TS:2018:991)",
+      "titulo": "Plazo para el ejercicio de la acción",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3300.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3197": {
+      "id": "ecli-es-ts-2017-3197",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3197",
+      "resolucion": "",
+      "titulo": "Acumulación de acciones",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3197.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2691": {
+      "id": "ecli-es-ts-2017-2691",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2691",
+      "resolucion": "",
+      "titulo": "Documentos recobrados",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2691.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3902": {
+      "id": "ecli-es-ts-2017-3902",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3902",
+      "resolucion": "",
+      "titulo": "Falso testimonio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3902.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-996": {
+      "id": "ecli-es-ts-2018-996",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:996",
+      "resolucion": "",
+      "titulo": "Maquinación fraudulenta",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-996.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1236": {
+      "id": "ecli-es-ts-2018-1236",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1236",
+      "resolucion": "",
+      "titulo": "Sentencia absolutoria",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1236.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3869": {
+      "id": "ecli-es-ts-2017-3869",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3869",
+      "resolucion": "",
+      "titulo": "Doctrina general. Excepcionalidad del error judicial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3869.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1682": {
+      "id": "ecli-es-ts-2018-1682",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1682",
+      "resolucion": "STS 5-7-2017",
+      "titulo": "Requisitos: plazo para la presentación de la demanda y agotamiento",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1682.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2920": {
+      "id": "ecli-es-ts-2017-2920",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:2920",
+      "resolucion": "",
+      "titulo": "Legitimación pasiva: no la tiene la parte contraria en el pleito de origen",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-2920.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1350": {
+      "id": "ecli-es-ts-2018-1350",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1350",
+      "resolucion": "",
+      "titulo": "Condena en costas",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2018-1350.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4017": {
+      "id": "ecli-es-ts-2017-4017",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4017",
+      "resolucion": "",
+      "titulo": "Ejecución de acuerdo de conciliación judicial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4017.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3158": {
+      "id": "ecli-es-ts-2017-3158",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:3158",
+      "resolucion": "",
+      "titulo": "Ejecución de sentencias firmes de despido",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-3158.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4046": {
+      "id": "ecli-es-ts-2017-4046",
+      "anio": "2017-2018",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2017:4046",
+      "resolucion": "",
+      "titulo": "Ejecuciones colectivas. Ejecución de despido colectivo nulo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-4a/ecli-es-ts-2017-4046.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-2737": {
+      "id": "ecli-es-ts-2017-2737",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:2737",
+      "resolucion": "STS 14-7-2017 (Rc 25/17)",
+      "titulo": "Revisión en casación de sentencias absolutorias. Limitación a la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-2737.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2715": {
+      "id": "ecli-es-ts-2017-2715",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:2715",
+      "resolucion": "",
+      "titulo": "Principio acusatorio. Falta de homogeneidad entre el delito objeto de la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-2715.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-4317": {
+      "id": "ecli-es-ts-2017-4317",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:4317",
+      "resolucion": "",
+      "titulo": "Principio de legalidad. Proscripción del bis in idem",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-4317.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-162": {
+      "id": "ecli-es-ts-2018-162",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:162",
+      "resolucion": "",
+      "titulo": "Insulto a superior en su modalidad de maltrato de obra. Presunción de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-162.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1464": {
+      "id": "ecli-es-ts-2018-1464",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:1464",
+      "resolucion": "STS 17-4-2018 (Rc 42/17)",
+      "titulo": "Delito contra el patrimonio en el ámbito militar. Presunción de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-1464.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1811": {
+      "id": "ecli-es-ts-2018-1811",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:1811",
+      "resolucion": "STS 3-5-2018 (Rc 5/18)",
+      "titulo": "Delito de abuso de autoridad en su modalidad de maltrato de obra a un",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-1811.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2336": {
+      "id": "ecli-es-ts-2018-2336",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:2336",
+      "resolucion": "STS 20-6-2018 (Rc 7/18)",
+      "titulo": "Delito de acoso laboral o profesional. Sobreseimiento definitivo",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-2336.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2402": {
+      "id": "ecli-es-ts-2018-2402",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:2402",
+      "resolucion": "STS 20-6-2018 (Rc 6/18)",
+      "titulo": "Extralimitación en el ejercicio del mando en su modalidad de exceso",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-2402.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3104": {
+      "id": "ecli-es-ts-2017-3104",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:3104",
+      "resolucion": "",
+      "titulo": "Derecho a un proceso con todas las garantías. Imparcialidad de la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-3104.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-4302": {
+      "id": "ecli-es-ts-2017-4302",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:4302",
+      "resolucion": "",
+      "titulo": "Derecho a la libertad de expresión. Derecho al juez imparcial",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-4302.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-105": {
+      "id": "ecli-es-ts-2018-105",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:105",
+      "resolucion": "",
+      "titulo": "Falta muy grave consistente en realizar actos que reiteradamente",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-105.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-165": {
+      "id": "ecli-es-ts-2018-165",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:165",
+      "resolucion": "",
+      "titulo": "Falta muy grave consistente en la condena firme por delito. Derecho a",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-165.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-191": {
+      "id": "ecli-es-ts-2018-191",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:191",
+      "resolucion": "",
+      "titulo": "Notificación de la resolución sancionadora. Momento en que debe",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-191.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-300": {
+      "id": "ecli-es-ts-2018-300",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:300",
+      "resolucion": "",
+      "titulo": "Falta grave consistente en cualquier reclamación, petición o",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-300.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-401": {
+      "id": "ecli-es-ts-2018-401",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:401",
+      "resolucion": "",
+      "titulo": "Falta grave consistente en cualquier reclamación, petición o",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-401.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-836": {
+      "id": "ecli-es-ts-2018-836",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:836",
+      "resolucion": "",
+      "titulo": "Falta grave consistente en la emisión de partes del servicio que no se",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-836.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1132": {
+      "id": "ecli-es-ts-2018-1132",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:1132",
+      "resolucion": "",
+      "titulo": "Falta leve de desatención de un servicio. Responsabilidad del auxiliar",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2018-1132.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-2030": {
+      "id": "ecli-es-ts-2017-2030",
+      "anio": "2017-2018",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2017:2030",
+      "resolucion": "STS 4-6-2018 (Rc 121/17)",
+      "titulo": "Obligación de informar verazmente sobre asuntos del servicio",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-5a/ecli-es-ts-2017-2030.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-3170": {
+      "id": "ecli-es-ts-2017-3170",
+      "anio": "2017-2018",
+      "sala": "Sala Conflictos (art. 39 LOPJ)",
+      "ecli": "ECLI:ES:TS:2017:3170",
+      "resolucion": "STS 12-7-2017 (Cj 2/17)",
+      "titulo": "Competencia de la jurisdicción militar. Delito de deslealtad. Asuntos del",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-conflictos-art-39-lopj/ecli-es-ts-2017-3170.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-7182a": {
+      "id": "ecli-es-ts-2017-7182a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2017:7182A",
+      "resolucion": "ATS 11-7-2017 (Cc 9/17)",
+      "titulo": "Competencia de la jurisdicción civil. Responsabilidad civil de un",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2017-7182a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-8529a": {
+      "id": "ecli-es-ts-2017-8529a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2017:8529A",
+      "resolucion": "",
+      "titulo": "Competencia del orden social. Ejecución, tras la aprobación del",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2017-8529a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2805a": {
+      "id": "ecli-es-ts-2018-2805a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2018:2805A",
+      "resolucion": "ATS 6-3-2018 (Cc 18/17)",
+      "titulo": "Competencia de la jurisdicción social. Impugnación de resolución de la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2018-2805a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-6785a": {
+      "id": "ecli-es-ts-2018-6785a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2018:6785A",
+      "resolucion": "ATS 29-5-2018 (Cc 4/18)",
+      "titulo": "Competencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2018-6785a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2016-2808a": {
+      "id": "ecli-es-ts-2016-2808a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2016:2808A",
+      "resolucion": "ATS 7-3-2018 (Cc 1/18)",
+      "titulo": "Competencia de la jurisdicción contencioso administrativa. Acción de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2016-2808a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2016-6305a": {
+      "id": "ecli-es-ts-2016-6305a",
+      "anio": "2017-2018",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2016:6305A",
+      "resolucion": "ATS 8-6-2018 (Cc 2/18)",
+      "titulo": "Competencia de la jurisdicción contencioso administrativa. Acción de",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-especial-art-42-lopj/ecli-es-ts-2016-6305a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3871": {
+      "id": "ecli-es-ts-2017-3871",
+      "anio": "2017-2018",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2017:3871",
+      "resolucion": "STS 26-9-2017 (Error judicial 2/17)",
+      "titulo": "Desestimación. Sentencia que no incurre en la doctrina del error",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-3a/ecli-es-ts-2017-3871.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3526": {
+      "id": "ecli-es-ts-2017-3526",
+      "anio": "2017-2018",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2017:3526",
+      "resolucion": "STS 26-9-2017 (Error judicial 4/17)",
+      "titulo": "Desestimación. Sentencia que no incurre en la doctrina del error",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-3a/ecli-es-ts-2017-3526.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2017-9384a": {
+      "id": "ecli-es-ts-2017-9384a",
+      "anio": "2017-2018",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2017:9384A",
+      "resolucion": "ATS 26-9-2017 (Error judicial 6/17)",
+      "titulo": "Inadmisión. Presupuestos de admisibilidad: legitimación, interposición",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-3a/ecli-es-ts-2017-9384a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3162a": {
+      "id": "ecli-es-ts-2018-3162a",
+      "anio": "2017-2018",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2018:3162A",
+      "resolucion": "ATS 14-3-2018 (Causa penal 11/17)",
+      "titulo": "Inadmisión. Conducta no constitutiva de prevaricación",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-3a/ecli-es-ts-2018-3162a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1135": {
+      "id": "ecli-es-ts-2018-1135",
+      "anio": "2017-2018",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2018:1135",
+      "resolucion": "STS 19-3-2018 (Revisión 12/17)",
+      "titulo": "Desestimación. Una STJUE posterior no es motivo de revisión de una",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/sala-3a/ecli-es-ts-2018-1135.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2017-3100": {
+      "id": "ecli-es-ts-2017-3100",
+      "anio": "2017-2018",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2017:3100",
+      "resolucion": "",
+      "titulo": "Competencia",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/tribunal-conflictos-art-38-lopj/ecli-es-ts-2017-3100.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1224": {
+      "id": "ecli-es-ts-2018-1224",
+      "anio": "2017-2018",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2018:1224",
+      "resolucion": "",
+      "titulo": "Competencia de la",
+      "ideaClave": "",
+      "archivo": "j/2017-2018/tribunal-conflictos-art-38-lopj/ecli-es-ts-2018-1224.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3889": {
+      "id": "ecli-es-ts-2018-3889",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:3889",
+      "resolucion": "STS 28-11-2018 (Rc 2825/2014, ECLI:ES:TS:2018:3889)",
+      "titulo": "Contratación de productos financieros y créditos hipotecarios",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2018-3889.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1840": {
+      "id": "ecli-es-ts-2019-1840",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:1840",
+      "resolucion": "",
+      "titulo": "Contrato de seguro",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2019-1840.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-37": {
+      "id": "ecli-es-ts-2019-37",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:37",
+      "resolucion": "STS 19-12-2018 (Rc 3862/15, ECLI:ES:TS:2018:4237)",
+      "titulo": "Otras materias",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2019-37.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3485": {
+      "id": "ecli-es-ts-2018-3485",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:3485",
+      "resolucion": "",
+      "titulo": "Derecho de familia",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2018-3485.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-360": {
+      "id": "ecli-es-ts-2019-360",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:360",
+      "resolucion": "",
+      "titulo": "Derecho concursal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2019-360.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-973": {
+      "id": "ecli-es-ts-2019-973",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:973",
+      "resolucion": "",
+      "titulo": "Derechos fundamentales",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2019-973.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4462": {
+      "id": "ecli-es-ts-2018-4462",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:4462",
+      "resolucion": "",
+      "titulo": "Propiedad horizontal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2018-4462.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3897": {
+      "id": "ecli-es-ts-2018-3897",
+      "anio": "2018-2019",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2018:3897",
+      "resolucion": "",
+      "titulo": "Derecho registral",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-1a/ecli-es-ts-2018-3897.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2665": {
+      "id": "ecli-es-ts-2018-2665",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2665",
+      "resolucion": "STS 342/2018",
+      "titulo": "Sentencias de Pleno Jurisdiccional dictadas en asuntos con",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2665.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-475": {
+      "id": "ecli-es-ts-2018-475",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:475",
+      "resolucion": "",
+      "titulo": "Otras Sentencias de Pleno Jurisdiccional",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-475.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2746": {
+      "id": "ecli-es-ts-2018-2746",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2746",
+      "resolucion": "STS 12-07-2018 (Rc 2262/2017)",
+      "titulo": "Imparcialidad del Tribunal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2746.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3146": {
+      "id": "ecli-es-ts-2018-3146",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3146",
+      "resolucion": "STS 11-09-2018 (Rc 10231/2017)",
+      "titulo": "Derecho a la tutela judicial efectiva",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3146.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4046": {
+      "id": "ecli-es-ts-2018-4046",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4046",
+      "resolucion": "STS 29-11-2018 (Rc 2615/2017)",
+      "titulo": "Prueba pericial",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4046.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3159": {
+      "id": "ecli-es-ts-2018-3159",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3159",
+      "resolucion": "STS 18-09-2018 (Rc 2134/2017)",
+      "titulo": "Secreto de sumario",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3159.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3970": {
+      "id": "ecli-es-ts-2018-3970",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3970",
+      "resolucion": "STS 23-11-2018 (Rc 10379/2018)",
+      "titulo": "Derecho a asistencia de intérprete",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3970.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4219": {
+      "id": "ecli-es-ts-2018-4219",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4219",
+      "resolucion": "STS 05-03-2019 (Rc 2199/2018)",
+      "titulo": "Legitimación activa",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4219.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-766": {
+      "id": "ecli-es-ts-2019-766",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:766",
+      "resolucion": "STS 02-04-2019 (Rc 817/2018)",
+      "titulo": "Jurisdicción y competencia",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-766.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1277": {
+      "id": "ecli-es-ts-2019-1277",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:1277",
+      "resolucion": "STS 21-12-2018 (Rc 10233/2018)",
+      "titulo": "Prescripción y cosa juzgada",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-1277.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4129": {
+      "id": "ecli-es-ts-2018-4129",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4129",
+      "resolucion": "STS 24-09-2018 (Rc 1043/2018)",
+      "titulo": "Diligencias relacionadas con el derecho al secreto de las",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4129.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3108": {
+      "id": "ecli-es-ts-2018-3108",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3108",
+      "resolucion": "STS 12-09-2018 (Rc 454/2017)",
+      "titulo": "Diligencias relacionadas con el derecho a la inviolabilidad del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3108.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3541": {
+      "id": "ecli-es-ts-2018-3541",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3541",
+      "resolucion": "STS 27-09-2018 (Rc 10771/2017)",
+      "titulo": "Diligencias relacionadas con el derecho a la intimidad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3541.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4038": {
+      "id": "ecli-es-ts-2018-4038",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4038",
+      "resolucion": "STS 26-11-2018 (Rc 10195/2018)",
+      "titulo": "Agente encubierto",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4038.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1728": {
+      "id": "ecli-es-ts-2019-1728",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:1728",
+      "resolucion": "STS 12-03-2019 (Rc 87/2018)",
+      "titulo": "Declaraciones en el acto del juicio",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-1728.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-125": {
+      "id": "ecli-es-ts-2019-125",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:125",
+      "resolucion": "STS 24-01-2019 (Rc 10467/2018)",
+      "titulo": "Ley Orgánica del Tribunal del Jurado",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-125.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-36": {
+      "id": "ecli-es-ts-2019-36",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:36",
+      "resolucion": "STS 15-01-2019 (Rc 1385/2016)",
+      "titulo": "Auxilio Judicial",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-36.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4001": {
+      "id": "ecli-es-ts-2018-4001",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4001",
+      "resolucion": "STS 22-11-2018 (Rc 2283/2017)",
+      "titulo": "Aportación de prueba",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4001.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2956": {
+      "id": "ecli-es-ts-2018-2956",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2956",
+      "resolucion": "STS 18-07-2018 (Rc 1325/2017)",
+      "titulo": "Sentencia de conformidad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2956.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4122": {
+      "id": "ecli-es-ts-2018-4122",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4122",
+      "resolucion": "STS 04-12-2018 (Rc 10462/2018)",
+      "titulo": "Motivación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4122.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-237": {
+      "id": "ecli-es-ts-2019-237",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:237",
+      "resolucion": "STS 10-01-2019 (Rc 10388/2018)",
+      "titulo": "Recurso de apelación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-237.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3013": {
+      "id": "ecli-es-ts-2018-3013",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3013",
+      "resolucion": "STS 25-07-2018 (Rc 71/2017)",
+      "titulo": "Falsedades",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3013.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-109": {
+      "id": "ecli-es-ts-2019-109",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:109",
+      "resolucion": "STS 23-01-2019 (Rc 20128/2017)",
+      "titulo": "Resoluciones recurribles",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-109.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3489": {
+      "id": "ecli-es-ts-2018-3489",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3489",
+      "resolucion": "STS 27-09-2018 (Rc 2349/2017)",
+      "titulo": "Motivos de casación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3489.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4094": {
+      "id": "ecli-es-ts-2018-4094",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4094",
+      "resolucion": "STS 04-12-2018 (Rc 2419/2017)",
+      "titulo": "Grado de ejecución del delito",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4094.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3575": {
+      "id": "ecli-es-ts-2018-3575",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3575",
+      "resolucion": "STS 18-10-2018 (Rc 10218/2018)",
+      "titulo": "Autoría y participación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3575.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-22": {
+      "id": "ecli-es-ts-2019-22",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:22",
+      "resolucion": "STS 08-01-2019 (Rc 213/2018)",
+      "titulo": "Concurso de normas y delitos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-22.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2945": {
+      "id": "ecli-es-ts-2018-2945",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2945",
+      "resolucion": "STS 18-07-2018 (Rc 2087/2017)",
+      "titulo": "Atenuantes",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2945.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-279": {
+      "id": "ecli-es-ts-2019-279",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:279",
+      "resolucion": "STS 22-11-2018 (Rc 2283/2017)",
+      "titulo": "Responsabilidad de las personas jurídicas",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-279.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-269": {
+      "id": "ecli-es-ts-2019-269",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:269",
+      "resolucion": "STS 01-02-2019 (RC 1275/2018)",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-269.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3693": {
+      "id": "ecli-es-ts-2018-3693",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3693",
+      "resolucion": "STS 04-10-2018 (Rc 2151/2017)",
+      "titulo": "Ejecución",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3693.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3804": {
+      "id": "ecli-es-ts-2018-3804",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3804",
+      "resolucion": "STS 05-11-2018 (Rc 10282/2018)",
+      "titulo": "Medidas de seguridad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3804.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2658": {
+      "id": "ecli-es-ts-2018-2658",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2658",
+      "resolucion": "STS 05-07-2018 (Rc 2298/2017)",
+      "titulo": "Responsabilidad civil",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2658.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3866": {
+      "id": "ecli-es-ts-2018-3866",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3866",
+      "resolucion": "STS 15-11-2018 (Rc 10406/2018)",
+      "titulo": "Responsabilidad personal subsidiaria",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3866.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-267": {
+      "id": "ecli-es-ts-2019-267",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:267",
+      "resolucion": "STS 30-01-2019 (Rc 1044/2018)",
+      "titulo": "Decomiso",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-267.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3878": {
+      "id": "ecli-es-ts-2018-3878",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3878",
+      "resolucion": "STS 13-11-2018 (Rc 10165/2018)",
+      "titulo": "Delitos contra la vida",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3878.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-591": {
+      "id": "ecli-es-ts-2019-591",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:591",
+      "resolucion": "STS 26-02-2019 (Rc 10497/2018)",
+      "titulo": "Delitos contra la integridad física",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-591.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4360": {
+      "id": "ecli-es-ts-2018-4360",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4360",
+      "resolucion": "STS 21-12-2019 (Rc 2486/2017)",
+      "titulo": "Delitos contra la libertad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4360.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2663": {
+      "id": "ecli-es-ts-2018-2663",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2663",
+      "resolucion": "STS 06-07-2018 (Rc 2563/2017)",
+      "titulo": "Delitos contra la libertad e indemnidad sexual",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2663.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2028": {
+      "id": "ecli-es-ts-2019-2028",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2028",
+      "resolucion": "STS 17-06-2019 (Rc 831/2018)",
+      "titulo": "Delitos contra la intimidad, el derecho a la propia imagen y la",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-2028.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1076": {
+      "id": "ecli-es-ts-2019-1076",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:1076",
+      "resolucion": "STS 02-04-2019 (Rc 456/2018)",
+      "titulo": "Delitos contra el honor",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-1076.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2659": {
+      "id": "ecli-es-ts-2018-2659",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2659",
+      "resolucion": "STS 11-07-2018 (Rc 1381/2017)",
+      "titulo": "Delitos contra los derechos y deberes familiares",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2659.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2649": {
+      "id": "ecli-es-ts-2018-2649",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2649",
+      "resolucion": "STS 04-07-2018 (Rc 10416/2017)",
+      "titulo": "Robo/hurto",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2649.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-974": {
+      "id": "ecli-es-ts-2019-974",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:974",
+      "resolucion": "STS 26-03-2019 (Rc 768/2018)",
+      "titulo": "Extorsión",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-974.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2559": {
+      "id": "ecli-es-ts-2018-2559",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2559",
+      "resolucion": "STS 04-07-2018 (Rc 1761/2018)",
+      "titulo": "Apropiación indebida/administración desleal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2559.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4266": {
+      "id": "ecli-es-ts-2018-4266",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4266",
+      "resolucion": "STS 17-12-2018 (Rc 1681/2017)",
+      "titulo": "Insolvencias punibles",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4266.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4199": {
+      "id": "ecli-es-ts-2018-4199",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4199",
+      "resolucion": "STS 13-12-2018 (Rc 2618/2017)",
+      "titulo": "Blanqueo de capitales",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4199.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3492": {
+      "id": "ecli-es-ts-2018-3492",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:3492",
+      "resolucion": "STS 26-09-2018 (Rc 1995/2017)",
+      "titulo": "Delitos contra la Hacienda Pública y la Seguridad Social",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-3492.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4454": {
+      "id": "ecli-es-ts-2018-4454",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4454",
+      "resolucion": "STS 20-12-2018 (Rc 522/2018)",
+      "titulo": "Delitos contra la salud pública",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4454.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-278": {
+      "id": "ecli-es-ts-2019-278",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:278",
+      "resolucion": "STS 07-02-2019 (RC 2771/2017)",
+      "titulo": "Delitos contra la seguridad vial",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-278.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1744": {
+      "id": "ecli-es-ts-2019-1744",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:1744",
+      "resolucion": "STS 30-05-2018 (Rc 996/2018)",
+      "titulo": "Delitos contra la Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-1744.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4045": {
+      "id": "ecli-es-ts-2018-4045",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:4045",
+      "resolucion": "STS 04-12-2018 (Rc 2299/2017)",
+      "titulo": "Delitos contra la Constitución",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-4045.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2555": {
+      "id": "ecli-es-ts-2018-2555",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:2555",
+      "resolucion": "STS 04-07-2018 (Rc 2193/2017)",
+      "titulo": "Delitos contra el orden público",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-2555.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-558": {
+      "id": "ecli-es-ts-2019-558",
+      "anio": "2018-2019",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2019:558",
+      "resolucion": "STS 28/5/2019",
+      "titulo": "La STS, Sec. 6ª, 7-3-2019, rec. 185/2018 (ECLI:ES:TS:2019:676), constata, en",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-3a/ecli-es-ts-2019-558.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2968": {
+      "id": "ecli-es-ts-2018-2968",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:2968",
+      "resolucion": "STS 30-6-2018 (Rc 14/17)",
+      "titulo": "Delito contra la eficacia del servicio en su modalidad de imprudencia",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-2968.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3462": {
+      "id": "ecli-es-ts-2018-3462",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:3462",
+      "resolucion": "STS 15-10-2018 (Rc 9/18)",
+      "titulo": "Delito de ultraje contra el himno nacional. Legitimación para recurrir del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-3462.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3681": {
+      "id": "ecli-es-ts-2018-3681",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:3681",
+      "resolucion": "STS 31-10-2018 (Rc 26/18)",
+      "titulo": "Delitos de insulto a superior y contra la seguridad vial. Prueba de las",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-3681.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-863": {
+      "id": "ecli-es-ts-2019-863",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:863",
+      "resolucion": "STS 14-3-2019 (Rc 36/18)",
+      "titulo": "Delito continuado contra el patrimonio en el ámbito militar. Tipicidad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-863.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1207": {
+      "id": "ecli-es-ts-2019-1207",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:1207",
+      "resolucion": "STS 10-4-2019 (Rc 46/18)",
+      "titulo": "Delito contra el patrimonio en el ámbito militar. Quebrantamiento de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-1207.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1208": {
+      "id": "ecli-es-ts-2019-1208",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:1208",
+      "resolucion": "STS 10-4-2019 (Rc 45/18)",
+      "titulo": "Presuntos delitos de abuso de autoridad en sus modalidades de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-1208.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1664": {
+      "id": "ecli-es-ts-2019-1664",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:1664",
+      "resolucion": "STS 28-5-2019 (Rc 19/18)",
+      "titulo": "Delito contra el patrimonio en el ámbito militar. Ilicitud de la prueba",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-1664.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2640": {
+      "id": "ecli-es-ts-2018-2640",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:2640",
+      "resolucion": "STS 5-7-2018 (Rc 133/17)",
+      "titulo": "Sanción de separación del servicio. Finalidad correctora en situación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-2640.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2762": {
+      "id": "ecli-es-ts-2018-2762",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:2762",
+      "resolucion": "STS 12-7-2018 (Rc 94/17)",
+      "titulo": "Falta muy grave de condena firme por delito. Incumplimiento de la base",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-2762.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4242": {
+      "id": "ecli-es-ts-2018-4242",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:4242",
+      "resolucion": "STS 13-12-2018 (Rc 43/18)",
+      "titulo": "Expediente disciplinario que pueda llevar aparejada sanción de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-4242.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3391": {
+      "id": "ecli-es-ts-2018-3391",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:3391",
+      "resolucion": "STS 19-9-2018 (Rc 3/18)",
+      "titulo": "Falta grave de desconsideración con los superiores. Grabación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-3391.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3389": {
+      "id": "ecli-es-ts-2018-3389",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:3389",
+      "resolucion": "STS 8-10-2018 (Rc 12/18)",
+      "titulo": "Presunción de inocencia. Doctrina Murray. Valoración del ejercicio del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-3389.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3768": {
+      "id": "ecli-es-ts-2018-3768",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:3768",
+      "resolucion": "STS 31-10-2018 (Rc 11/18)",
+      "titulo": "Cese cautelar de funciones. Carácter preventivo. Imposible quebranto",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-3768.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4079": {
+      "id": "ecli-es-ts-2018-4079",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2018:4079",
+      "resolucion": "STS 29-11-2018 (Rc 21/18)",
+      "titulo": "Presunción de inocencia. Prueba electrónica. Prueba indiciaria",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2018-4079.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-286": {
+      "id": "ecli-es-ts-2019-286",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:286",
+      "resolucion": "STS 12-2-2019 (Rc 18/18)",
+      "titulo": "Régimen de notificaciones. Notificación al defensor o asesor del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-286.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-572": {
+      "id": "ecli-es-ts-2019-572",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:572",
+      "resolucion": "STS 20-2-2019 (Rc 75/18)",
+      "titulo": "Derecho a la asistencia letrada. Condiciones de ejercicio del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-572.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1804": {
+      "id": "ecli-es-ts-2019-1804",
+      "anio": "2018-2019",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:1804",
+      "resolucion": "STS 29-5-2019 (Rc 5/19)",
+      "titulo": "Falta grave consistente en efectuar peticiones contrarias a la",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-5a/ecli-es-ts-2019-1804.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4352": {
+      "id": "ecli-es-ts-2018-4352",
+      "anio": "2018-2019",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2018:4352",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción. Mejor fortuna y revocación del beneficio",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/tribunal-conflictos-art-38-lopj/ecli-es-ts-2018-4352.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2019": {
+      "id": "ecli-es-ts-2019-2019",
+      "anio": "2018-2019",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:2019",
+      "resolucion": "",
+      "titulo": "Competencia de la Administración. Recaudación del recargo sobre las",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/tribunal-conflictos-art-38-lopj/ecli-es-ts-2019-2019.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1962a": {
+      "id": "ecli-es-ts-2019-1962a",
+      "anio": "2018-2019",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:1962A",
+      "resolucion": "ATS 19-2-2019 (Rc 17/18)",
+      "titulo": "Competencia de la jurisdicción civil (mercantil). Medida cautelar de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-especial-art-42-lopj/ecli-es-ts-2019-1962a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1963a": {
+      "id": "ecli-es-ts-2019-1963a",
+      "anio": "2018-2019",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:1963A",
+      "resolucion": "ATS 19-2-2019 (Rc 18/18)",
+      "titulo": "Competencia de la jurisdicción social. Obligación de cotizar por la",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-especial-art-42-lopj/ecli-es-ts-2019-1963a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-5150a": {
+      "id": "ecli-es-ts-2019-5150a",
+      "anio": "2018-2019",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:5150A",
+      "resolucion": "ATS 6-5-2019 (Cc 22/18)",
+      "titulo": "Competencia de la jurisdicción social. Reconocimiento como",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-especial-art-42-lopj/ecli-es-ts-2019-5150a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2293a": {
+      "id": "ecli-es-ts-2019-2293a",
+      "anio": "2018-2019",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:2293A",
+      "resolucion": "ATS 26-2-2019 (Rc 20/18)",
+      "titulo": "Competencia de la jurisdicción civil. Reclamación de daños y perjuicios",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-especial-art-42-lopj/ecli-es-ts-2019-2293a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-9455a": {
+      "id": "ecli-es-ts-2018-9455a",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:9455A",
+      "resolucion": "ATS 13-9-2018 (Rc 5/18)",
+      "titulo": "Desestimación. Recusación planteada por procesados rebeldes",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-9455a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-13804a": {
+      "id": "ecli-es-ts-2018-13804a",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:13804A",
+      "resolucion": "ATS 5-12-2018 (Rc 9/18)",
+      "titulo": "Desestimación. Imparcialidad subjetiva. Opiniones personales de un",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-13804a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-140a": {
+      "id": "ecli-es-ts-2019-140a",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:140A",
+      "resolucion": "ATS 14-01-2019 (Rc 6/18)",
+      "titulo": "Desestimación. Imparcialidad objetiva. Actividad gubernativa previa",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-140a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-11340a": {
+      "id": "ecli-es-ts-2018-11340a",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2018:11340A",
+      "resolucion": "ATS 31-10-2018 (Rc 7/18)",
+      "titulo": "Inadmisión. Conducta no constitutiva de prevaricación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2018-11340a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2141a": {
+      "id": "ecli-es-ts-2019-2141a",
+      "anio": "2018-2019",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2141A",
+      "resolucion": "ATS 21-02-2019 (Rc 6/18)",
+      "titulo": "Inadmisión. Conducta no constitutiva de los delitos imputados",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-2a/ecli-es-ts-2019-2141a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4526": {
+      "id": "ecli-es-ts-2018-4526",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4526",
+      "resolucion": "STS 13-12-2018 (Rc 2262/17 y 1857/17)",
+      "titulo": "Condena en costas en ejecución: Inclusión de los honorarios del letrado",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4526.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3192": {
+      "id": "ecli-es-ts-2018-3192",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3192",
+      "resolucion": "",
+      "titulo": "Contrato para obra o servicio determinado",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3192.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-539": {
+      "id": "ecli-es-ts-2019-539",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:539",
+      "resolucion": "STS 28-1-2019 (Rc 1193/17)",
+      "titulo": "Contratación laboral temporal y profesorado universitario",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-539.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2623": {
+      "id": "ecli-es-ts-2018-2623",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2623",
+      "resolucion": "",
+      "titulo": "Fraude en la contratación temporal y descuento de las indemnizaciones",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2623.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-945": {
+      "id": "ecli-es-ts-2019-945",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:945",
+      "resolucion": "ATS 25-10-2017",
+      "titulo": "Inaplicabilidad de la doctrina Diego Porras a la válida extinción de contrato",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-945.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4502": {
+      "id": "ecli-es-ts-2018-4502",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4502",
+      "resolucion": "",
+      "titulo": "2.- Impugnación de convenio colectivo",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4502.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-693": {
+      "id": "ecli-es-ts-2019-693",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:693",
+      "resolucion": "",
+      "titulo": "Otros supuestos concretos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-693.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3212": {
+      "id": "ecli-es-ts-2018-3212",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3212",
+      "resolucion": "STS 25-7-2018 (Rc 3584/16)",
+      "titulo": "4.- Ultraactividad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3212.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3659": {
+      "id": "ecli-es-ts-2018-3659",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3659",
+      "resolucion": "STS 3-10-2018 (Rc 1147/17)",
+      "titulo": "2.- Derecho de huelga: Neutralización de huelga en empresa contratista del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3659.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-609": {
+      "id": "ecli-es-ts-2019-609",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:609",
+      "resolucion": "STS 7-2-2019 (Rc 35/18)",
+      "titulo": "1.- Doble escala salarial",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-609.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-972": {
+      "id": "ecli-es-ts-2019-972",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:972",
+      "resolucion": "STS 6-3-2019 (Rc 8/18)",
+      "titulo": "2.- Personal fijo y temporal de la administración pública. Carrera profesional",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-972.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3567": {
+      "id": "ecli-es-ts-2018-3567",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3567",
+      "resolucion": "STS 20-9-2018 (Rc 165/17)",
+      "titulo": "3.- Exclusión del complemento de doctorado a los profesores sustitutos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3567.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3205": {
+      "id": "ecli-es-ts-2018-3205",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3205",
+      "resolucion": "STS 19-3-2018",
+      "titulo": "Absentismo",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3205.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3369": {
+      "id": "ecli-es-ts-2018-3369",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3369",
+      "resolucion": "",
+      "titulo": "Consideración de las modificaciones fácticas rechazadas por",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3369.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2591": {
+      "id": "ecli-es-ts-2018-2591",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2591",
+      "resolucion": "STS 13-6-2018 (Rc 2200/16)",
+      "titulo": "También concurren las productivas, pues tras ser aprobado por el SAS el listado",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2591.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-883": {
+      "id": "ecli-es-ts-2019-883",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:883",
+      "resolucion": "",
+      "titulo": "FOGASA.- Opción por indemnización en juicio de despido",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-883.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2357": {
+      "id": "ecli-es-ts-2018-2357",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2357",
+      "resolucion": "STS 5-6-2018 (Rc 108/17)",
+      "titulo": "Extinción del contrato de trabajo por voluntad del trabajador",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2357.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3934": {
+      "id": "ecli-es-ts-2018-3934",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3934",
+      "resolucion": "STS 17-10-2018 (Rc 60/18)",
+      "titulo": "Caducidad de la acción",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3934.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3153": {
+      "id": "ecli-es-ts-2018-3153",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3153",
+      "resolucion": "",
+      "titulo": "Imposibilidad de revisar en los procesos individuales de despido la",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3153.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2601": {
+      "id": "ecli-es-ts-2018-2601",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2601",
+      "resolucion": "STS 20-6-2018 (Rc 168/17)",
+      "titulo": "Grupo de empresas",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2601.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-377": {
+      "id": "ecli-es-ts-2019-377",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:377",
+      "resolucion": "STS 9-1-2019 (Rc 108/18)",
+      "titulo": "Terminación de contrata mercantil y exclusión de los trabajadores",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-377.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3374": {
+      "id": "ecli-es-ts-2018-3374",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3374",
+      "resolucion": "STS 12-9-2018 (Rc 491/17)",
+      "titulo": "Excedencia voluntaria",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3374.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4501": {
+      "id": "ecli-es-ts-2018-4501",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4501",
+      "resolucion": "STS 19-12-2018 (Rc 152/17)",
+      "titulo": "1.- Alegación de prescripción de la acción de ejecución de sentencia por",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4501.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4507": {
+      "id": "ecli-es-ts-2018-4507",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4507",
+      "resolucion": "STS 26-12-2018 (Rc 2115/17)",
+      "titulo": "2.- Intereses moratorios",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4507.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-364": {
+      "id": "ecli-es-ts-2019-364",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:364",
+      "resolucion": "STS 8-1-2019",
+      "titulo": "3.- Responsabilidad del FOGASA en el pago de las indemnizaciones por",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-364.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-788": {
+      "id": "ecli-es-ts-2019-788",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:788",
+      "resolucion": "STS 22-1-2019 (Rc 921/17)",
+      "titulo": "4.- Responsabilidad por salarios de tramitación en empresa concursada",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-788.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3562": {
+      "id": "ecli-es-ts-2018-3562",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3562",
+      "resolucion": "STS 27-9-2018 (Rc 3540/17)",
+      "titulo": "5.- Silencio positivo: momento final para el computo del plazo de que dispone",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3562.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4483": {
+      "id": "ecli-es-ts-2018-4483",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4483",
+      "resolucion": "STS 4-12-2018",
+      "titulo": "1.- Calificación",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4483.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2905": {
+      "id": "ecli-es-ts-2018-2905",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2905",
+      "resolucion": "STS 26-6-2018 (Rc 83/17)",
+      "titulo": "3.- Información documental en el periodo de consultas",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2905.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3190": {
+      "id": "ecli-es-ts-2018-3190",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3190",
+      "resolucion": "STS 10-7-2018 (Rc 3269/16)",
+      "titulo": "2.- Indemnización de daños por vulneración derechos fundamentales",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3190.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1187": {
+      "id": "ecli-es-ts-2019-1187",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1187",
+      "resolucion": "",
+      "titulo": "4.- Reclamación económica que formula la empresa – distribuidora de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1187.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4074": {
+      "id": "ecli-es-ts-2018-4074",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4074",
+      "resolucion": "STS 31-10-2018",
+      "titulo": "5.- Reclamación de cantidades salariales que se devenguen hasta la fecha",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4074.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2173": {
+      "id": "ecli-es-ts-2018-2173",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2173",
+      "resolucion": "STS 16-5-2018 (Rc 2510/16)",
+      "titulo": "Alta dirección",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2173.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1882": {
+      "id": "ecli-es-ts-2019-1882",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1882",
+      "resolucion": "STS 14-5-2019 (Rc 3957/16)",
+      "titulo": "Deportistas profesionales. Indemnización por expiración del tiempo",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1882.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3545": {
+      "id": "ecli-es-ts-2018-3545",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3545",
+      "resolucion": "STS 27-9-2018",
+      "titulo": "3.- Sucesión de empresas y transmisión de entidad económica",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3545.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1772": {
+      "id": "ecli-es-ts-2018-1772",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1772",
+      "resolucion": "STS 17-4-2018",
+      "titulo": "Determinación casuística del ámbito competencial del orden",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1772.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1283": {
+      "id": "ecli-es-ts-2019-1283",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1283",
+      "resolucion": "",
+      "titulo": "Motivación del cambio de magistrado/a ponente",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1283.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-562": {
+      "id": "ecli-es-ts-2019-562",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:562",
+      "resolucion": "",
+      "titulo": "Competencia internacional",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-562.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-442": {
+      "id": "ecli-es-ts-2019-442",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:442",
+      "resolucion": "",
+      "titulo": "Incomparecencia al acto judicial y desistimiento de la demanda",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-442.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1548": {
+      "id": "ecli-es-ts-2019-1548",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1548",
+      "resolucion": "",
+      "titulo": "Variación sustancial de la demanda",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1548.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-615": {
+      "id": "ecli-es-ts-2019-615",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:615",
+      "resolucion": "",
+      "titulo": "Litisconsorcio pasivo necesario",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-615.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1699": {
+      "id": "ecli-es-ts-2018-1699",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1699",
+      "resolucion": "",
+      "titulo": "Exigencia de congruencia",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1699.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3298": {
+      "id": "ecli-es-ts-2018-3298",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3298",
+      "resolucion": "",
+      "titulo": "Nulidad de actuaciones por otras infracciones procesales causantes",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3298.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2262": {
+      "id": "ecli-es-ts-2018-2262",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2262",
+      "resolucion": "",
+      "titulo": "Primacía del derecho de igualdad",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2262.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3214": {
+      "id": "ecli-es-ts-2018-3214",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3214",
+      "resolucion": "",
+      "titulo": "Preferencia de la cosa juzgada colectiva frente a la individual en",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3214.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-984": {
+      "id": "ecli-es-ts-2019-984",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:984",
+      "resolucion": "",
+      "titulo": "Otros supuestos concretos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-984.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3846": {
+      "id": "ecli-es-ts-2018-3846",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3846",
+      "resolucion": "",
+      "titulo": "Cosa juzgada y litispendencia",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3846.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4434": {
+      "id": "ecli-es-ts-2018-4434",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4434",
+      "resolucion": "",
+      "titulo": "Ámbito de aplicación: adecuación/inadecuación de procedimiento",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4434.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-724": {
+      "id": "ecli-es-ts-2019-724",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:724",
+      "resolucion": "",
+      "titulo": "Acumulación indebida de acciones de despido y de sucesión de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-724.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-571": {
+      "id": "ecli-es-ts-2019-571",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:571",
+      "resolucion": "",
+      "titulo": "Legitimación pasiva de la empresa matriz",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-571.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2907": {
+      "id": "ecli-es-ts-2018-2907",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2907",
+      "resolucion": "STS 21-6-2018 (Rec 59/2017 ECLI:ES:TS:2018:2907)",
+      "titulo": "Procesos de Seguridad Social. Revisión de actos declarativos de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2907.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2136": {
+      "id": "ecli-es-ts-2018-2136",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2136",
+      "resolucion": "",
+      "titulo": "Procedimiento de oficio. Legitimación activa: la TGSS constituye",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2136.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1141": {
+      "id": "ecli-es-ts-2019-1141",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1141",
+      "resolucion": "",
+      "titulo": "Procedimiento de impugnación de actos administrativos. Suspensión",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1141.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4547": {
+      "id": "ecli-es-ts-2018-4547",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4547",
+      "resolucion": "",
+      "titulo": "La demanda de conflicto colectivo",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4547.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1051": {
+      "id": "ecli-es-ts-2019-1051",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1051",
+      "resolucion": "",
+      "titulo": "Conflicto jurídico",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1051.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1286": {
+      "id": "ecli-es-ts-2019-1286",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1286",
+      "resolucion": "STS 17/04/2018 (R. 345/2016 ECLI:ES:TS:2018:1700)",
+      "titulo": "Adecuación/inadecuación de procedimiento",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1286.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1547": {
+      "id": "ecli-es-ts-2019-1547",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1547",
+      "resolucion": "",
+      "titulo": "Legitimación del sindicato",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1547.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3844": {
+      "id": "ecli-es-ts-2018-3844",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3844",
+      "resolucion": "",
+      "titulo": "Legitimación de los órganos de representación legal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3844.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4417": {
+      "id": "ecli-es-ts-2018-4417",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4417",
+      "resolucion": "",
+      "titulo": "Legitimación de la empresa",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4417.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2122": {
+      "id": "ecli-es-ts-2018-2122",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2122",
+      "resolucion": "",
+      "titulo": "Efectos retroactivos de la sentencia colectiva",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2122.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3728": {
+      "id": "ecli-es-ts-2018-3728",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3728",
+      "resolucion": "",
+      "titulo": "Cosa juzgada positiva",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3728.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4419": {
+      "id": "ecli-es-ts-2018-4419",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4419",
+      "resolucion": "",
+      "titulo": "Ámbito de aplicación: Adecuación / inadecuación de procedimiento",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4419.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1549": {
+      "id": "ecli-es-ts-2019-1549",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1549",
+      "resolucion": "",
+      "titulo": "Legitimación activa",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1549.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3843": {
+      "id": "ecli-es-ts-2018-3843",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3843",
+      "resolucion": "",
+      "titulo": "Legitimación del sindicato",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3843.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-990": {
+      "id": "ecli-es-ts-2019-990",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:990",
+      "resolucion": "",
+      "titulo": "Legitimación de las asociaciones empresariales",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-990.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1928": {
+      "id": "ecli-es-ts-2019-1928",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1928",
+      "resolucion": "",
+      "titulo": "Adecuación de procedimiento",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1928.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2249": {
+      "id": "ecli-es-ts-2018-2249",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2249",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles en todo caso: Vulneración de derecho",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2249.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3024": {
+      "id": "ecli-es-ts-2018-3024",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3024",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por razón de la materia: Reclamación del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3024.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3452": {
+      "id": "ecli-es-ts-2018-3452",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3452",
+      "resolucion": "",
+      "titulo": "Determinación de la cuantía litigiosa: viene dada por lo que se",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3452.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2582": {
+      "id": "ecli-es-ts-2018-2582",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2582",
+      "resolucion": "",
+      "titulo": "Supuestos concretos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2582.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3727": {
+      "id": "ecli-es-ts-2018-3727",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3727",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por afectación general",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3727.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1761": {
+      "id": "ecli-es-ts-2019-1761",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1761",
+      "resolucion": "",
+      "titulo": "Los laudos arbitrales sustitutivos de convenios colectivos no son",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1761.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4206": {
+      "id": "ecli-es-ts-2018-4206",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4206",
+      "resolucion": "",
+      "titulo": "Expresión de los motivos del recurso",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4206.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2899": {
+      "id": "ecli-es-ts-2018-2899",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2899",
+      "resolucion": "",
+      "titulo": "Quebrantamiento de las formas esenciales del juicio",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2899.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1782": {
+      "id": "ecli-es-ts-2018-1782",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1782",
+      "resolucion": "",
+      "titulo": "No es motivo de casación la descomposición artificial de la",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1782.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1770": {
+      "id": "ecli-es-ts-2018-1770",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1770",
+      "resolucion": "",
+      "titulo": "Legitimación del Ministerio Fiscal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1770.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-1706": {
+      "id": "ecli-es-ts-2018-1706",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1706",
+      "resolucion": "",
+      "titulo": "Determinación del núcleo de la contradicción",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1706.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4443": {
+      "id": "ecli-es-ts-2018-4443",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4443",
+      "resolucion": "",
+      "titulo": "Cita de la sentencia de contraste también en caso de alegación de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4443.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2613": {
+      "id": "ecli-es-ts-2018-2613",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2613",
+      "resolucion": "",
+      "titulo": "Exigencias formales del escrito de interposición",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2613.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2132": {
+      "id": "ecli-es-ts-2018-2132",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2132",
+      "resolucion": "",
+      "titulo": "Idoneidad de la sentencia de contraste",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2132.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3361": {
+      "id": "ecli-es-ts-2018-3361",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3361",
+      "resolucion": "",
+      "titulo": "Relación precisa y circunstanciada",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3361.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4302": {
+      "id": "ecli-es-ts-2018-4302",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4302",
+      "resolucion": "",
+      "titulo": "Cita y fundamentación de la infracción legal",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4302.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4574": {
+      "id": "ecli-es-ts-2018-4574",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4574",
+      "resolucion": "",
+      "titulo": "La contradicción en supuestos especiales",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4574.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4495": {
+      "id": "ecli-es-ts-2018-4495",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4495",
+      "resolucion": "",
+      "titulo": "Supuestos excluidos de la exigencia de contradicción",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4495.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2599": {
+      "id": "ecli-es-ts-2018-2599",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2599",
+      "resolucion": "",
+      "titulo": "Adecuación de la sentencia recurrida a la doctrina de la Sala Cuarta",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2599.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2352": {
+      "id": "ecli-es-ts-2018-2352",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2352",
+      "resolucion": "",
+      "titulo": "Solicitud de revisión de los hechos probados",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2352.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-563": {
+      "id": "ecli-es-ts-2019-563",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:563",
+      "resolucion": "",
+      "titulo": "Admisión de documentos nuevos",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-563.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3064": {
+      "id": "ecli-es-ts-2018-3064",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3064",
+      "resolucion": "",
+      "titulo": "Legitimación para recurrir: No está legitimada la parte no perjudicada",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3064.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2467": {
+      "id": "ecli-es-ts-2018-2467",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2467",
+      "resolucion": "ATS 8-3-2018",
+      "titulo": "Plazo para recurrir: Determinación del dies a quo en caso de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2467.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3580": {
+      "id": "ecli-es-ts-2018-3580",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3580",
+      "resolucion": "",
+      "titulo": "Revisión de los hechos probados (solo casación ordinaria y",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3580.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-1771": {
+      "id": "ecli-es-ts-2018-1771",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:1771",
+      "resolucion": "",
+      "titulo": "Cuestión nueva",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-1771.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3186": {
+      "id": "ecli-es-ts-2018-3186",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3186",
+      "resolucion": "",
+      "titulo": "El vicio de “petición de principio”",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3186.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4112": {
+      "id": "ecli-es-ts-2018-4112",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4112",
+      "resolucion": "",
+      "titulo": "Prevalencia del órgano de instancia en la interpretación de los",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4112.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3285": {
+      "id": "ecli-es-ts-2018-3285",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3285",
+      "resolucion": "",
+      "titulo": "Aplicación a la consignación del “día de gracia”",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3285.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3602": {
+      "id": "ecli-es-ts-2018-3602",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3602",
+      "resolucion": "",
+      "titulo": "Consignación para recurrir sentencias dictadas en proceso de",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3602.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4469": {
+      "id": "ecli-es-ts-2018-4469",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4469",
+      "resolucion": "",
+      "titulo": "Obligación del sindicato empleador de consignar",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4469.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3453": {
+      "id": "ecli-es-ts-2018-3453",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3453",
+      "resolucion": "",
+      "titulo": "Los Servicios de Salud de las de las Comunidades Autónomas sí",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3453.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-2465": {
+      "id": "ecli-es-ts-2018-2465",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2465",
+      "resolucion": "",
+      "titulo": "El Servicio Público de Empleo no paga costas",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2465.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1930": {
+      "id": "ecli-es-ts-2019-1930",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1930",
+      "resolucion": "",
+      "titulo": "Condena en costas por temeridad o mala fe en proceso de conflicto",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1930.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1401": {
+      "id": "ecli-es-ts-2019-1401",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1401",
+      "resolucion": "",
+      "titulo": "La estimación parcial del recurso no da lugar a la condena en costas",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1401.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4449": {
+      "id": "ecli-es-ts-2018-4449",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4449",
+      "resolucion": "",
+      "titulo": "Plazo para el ejercicio de la acción",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4449.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4450": {
+      "id": "ecli-es-ts-2018-4450",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4450",
+      "resolucion": "",
+      "titulo": "Maquinación fraudulenta",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4450.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4536": {
+      "id": "ecli-es-ts-2018-4536",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4536",
+      "resolucion": "",
+      "titulo": "Excepciones",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4536.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4489": {
+      "id": "ecli-es-ts-2018-4489",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4489",
+      "resolucion": "",
+      "titulo": "Exigencias formales de la demanda",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4489.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4546": {
+      "id": "ecli-es-ts-2018-4546",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4546",
+      "resolucion": "",
+      "titulo": "Documentos recobrados",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4546.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-3581": {
+      "id": "ecli-es-ts-2018-3581",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3581",
+      "resolucion": "",
+      "titulo": "Falsedad documental",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3581.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2018-4499": {
+      "id": "ecli-es-ts-2018-4499",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4499",
+      "resolucion": "",
+      "titulo": "Sentencia penal absolutoria",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4499.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-3851": {
+      "id": "ecli-es-ts-2018-3851",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:3851",
+      "resolucion": "",
+      "titulo": "Plazo para el ejercicio de la acción y causas de suspensión",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-3851.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1205": {
+      "id": "ecli-es-ts-2019-1205",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1205",
+      "resolucion": "",
+      "titulo": "Agotamiento de los recursos previstos en el ordenamiento",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2019-1205.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-1554": {
+      "id": "ecli-es-ts-2019-1554",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1554",
+      "resolucion": "",
+      "titulo": "Ejecución de sentencia firme de despido colectivo y readmisión",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1554.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-2167": {
+      "id": "ecli-es-ts-2018-2167",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:2167",
+      "resolucion": "",
+      "titulo": "El FOGASA como acreedor ejecutante",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-2167.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2018-4549": {
+      "id": "ecli-es-ts-2018-4549",
+      "anio": "2018-2019",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2018:4549",
+      "resolucion": "",
+      "titulo": "Condena en costas en ejecución: Inclusión de los honorarios del",
+      "ideaClave": "",
+      "archivo": "j/2018-2019/sala-4a/ecli-es-ts-2018-4549.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2207": {
+      "id": "ecli-es-ts-2019-2207",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:2207",
+      "resolucion": "STS 56/2020",
+      "titulo": "Contratación de productos financieros y créditos hipotecarios",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-2207.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3943": {
+      "id": "ecli-es-ts-2019-3943",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:3943",
+      "resolucion": "",
+      "titulo": "Contrato de seguro",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-3943.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2795": {
+      "id": "ecli-es-ts-2019-2795",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:2795",
+      "resolucion": "STS 17-09-2019 (Rc 3743/2016, ECLI:ES:TS:2019:2795)",
+      "titulo": "Otras materias",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-2795.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2974": {
+      "id": "ecli-es-ts-2019-2974",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:2974",
+      "resolucion": "",
+      "titulo": "Derecho de familia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-2974.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2253": {
+      "id": "ecli-es-ts-2019-2253",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:2253",
+      "resolucion": "",
+      "titulo": "Derecho concursal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-2253.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4076": {
+      "id": "ecli-es-ts-2019-4076",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:4076",
+      "resolucion": "",
+      "titulo": "Derechos fundamentales",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-4076.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4217": {
+      "id": "ecli-es-ts-2019-4217",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:4217",
+      "resolucion": "",
+      "titulo": "Estado civil y nacionalidad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-4217.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2917": {
+      "id": "ecli-es-ts-2019-2917",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:2917",
+      "resolucion": "",
+      "titulo": "Sucesiones",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-2917.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-12483a": {
+      "id": "ecli-es-ts-2019-12483a",
+      "anio": "2019-2020",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2019:12483A",
+      "resolucion": "",
+      "titulo": "Cuestiones prejudiciales planteadas al TJUE",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-1a/ecli-es-ts-2019-12483a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-2": {
+      "id": "ecli-es-ts-2020-2",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2",
+      "resolucion": "STS 641/2019",
+      "titulo": "Otras Sentencias en asuntos con interés casacional",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2020-2.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3928": {
+      "id": "ecli-es-ts-2019-3928",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3928",
+      "resolucion": "STS 28-11-2019 (Rc 2434/2018)",
+      "titulo": "Delitos contra la seguridad colectiva",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3928.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2997": {
+      "id": "ecli-es-ts-2019-2997",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2997",
+      "resolucion": "STS 14-10-2019 (Causa Especial 20907/2017)",
+      "titulo": "Desobediencia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2997.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2200": {
+      "id": "ecli-es-ts-2019-2200",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2200",
+      "resolucion": "STS 14-10-2019 (Rc 10022/2019P)",
+      "titulo": "Presunción de inocencia. Juicios paralelos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2200.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-449": {
+      "id": "ecli-es-ts-2020-449",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:449",
+      "resolucion": "STS 26-11-2019 (Rc 2104/2018)",
+      "titulo": "Denegación de prueba",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2020-449.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3023": {
+      "id": "ecli-es-ts-2019-3023",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3023",
+      "resolucion": "STS 03-10-2019 (Rc 10183/2019P)",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3023.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3725": {
+      "id": "ecli-es-ts-2019-3725",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3725",
+      "resolucion": "STS 06-11-2019 (Rc 1962/2018)",
+      "titulo": "Terceros afectados por una resolución judicial",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3725.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3847": {
+      "id": "ecli-es-ts-2019-3847",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3847",
+      "resolucion": "STS 19-11-2019 (Rc 1828/2018)",
+      "titulo": "Derecho a la inviolabilidad del domicilio",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3847.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3181": {
+      "id": "ecli-es-ts-2019-3181",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3181",
+      "resolucion": "STS 05-10-2019 (Rc 10065/2019P)",
+      "titulo": "Derecho al secreto de las comunicaciones. Nulidad de la prueba",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3181.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3123": {
+      "id": "ecli-es-ts-2019-3123",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3123",
+      "resolucion": "STS 23-01-2019 (Rc 2235/2018)",
+      "titulo": "Diligencias de investigación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3123.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3434": {
+      "id": "ecli-es-ts-2019-3434",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3434",
+      "resolucion": "STS 526/2019 (Rc 1493/2018)",
+      "titulo": "Agente encubierto y delito provocado",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3434.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4221": {
+      "id": "ecli-es-ts-2019-4221",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4221",
+      "resolucion": "STS 17-12-2019 (Rc 2916/2018)",
+      "titulo": "Declaraciones en sede policial",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4221.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2600": {
+      "id": "ecli-es-ts-2019-2600",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2600",
+      "resolucion": "STS 19-11-2019 (Rc 1598/2018)",
+      "titulo": "Declaraciones en sede de instrucción",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2600.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3660": {
+      "id": "ecli-es-ts-2019-3660",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3660",
+      "resolucion": "STS 05-11-2019 (Rc 1575/2018)",
+      "titulo": "Prueba testifical",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3660.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4281": {
+      "id": "ecli-es-ts-2019-4281",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4281",
+      "resolucion": "STS 20-12-2019 (Rc 10435/2019)",
+      "titulo": "Videograbaciones",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4281.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2602": {
+      "id": "ecli-es-ts-2019-2602",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2602",
+      "resolucion": "",
+      "titulo": "Medidas Cautelares",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2602.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2574": {
+      "id": "ecli-es-ts-2019-2574",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2574",
+      "resolucion": "",
+      "titulo": "Prescripción y cosa juzgada",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2574.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4341": {
+      "id": "ecli-es-ts-2019-4341",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4341",
+      "resolucion": "STS 10-12-2019 (Rc 1002/2018)",
+      "titulo": "Sentencia de conformidad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4341.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3694": {
+      "id": "ecli-es-ts-2019-3694",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3694",
+      "resolucion": "STS 19-11-2019 (Rc 10184/2019)",
+      "titulo": "Motivación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3694.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3934": {
+      "id": "ecli-es-ts-2019-3934",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3934",
+      "resolucion": "STS 11-12-2019 (Rc 2382/2018)",
+      "titulo": "Resoluciones recurribles",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3934.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3188": {
+      "id": "ecli-es-ts-2019-3188",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3188",
+      "resolucion": "STS 03-10-2019 (Rc 10004/2019P)",
+      "titulo": "Motivos de casación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3188.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2498": {
+      "id": "ecli-es-ts-2019-2498",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2498",
+      "resolucion": "STS 19-12-2019 (Rc 2222/2018)",
+      "titulo": "Ejecución del delito",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2498.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2572": {
+      "id": "ecli-es-ts-2019-2572",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2572",
+      "resolucion": "STS 06-11-2019 (Rc 10083(2019)",
+      "titulo": "Autoría y participación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2572.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3033": {
+      "id": "ecli-es-ts-2019-3033",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3033",
+      "resolucion": "STS 08-10-2019 (Rc 10086/2019P)",
+      "titulo": "Atenuantes",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3033.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3035": {
+      "id": "ecli-es-ts-2019-3035",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3035",
+      "resolucion": "STS 08-10-2019 (Rc 10309/2019P)",
+      "titulo": "Privación de la patria potestad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3035.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4342": {
+      "id": "ecli-es-ts-2019-4342",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4342",
+      "resolucion": "STS 18-12-2019 (Rc 1613/2018)",
+      "titulo": "Concursos de normas y de delitos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4342.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4138": {
+      "id": "ecli-es-ts-2019-4138",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4138",
+      "resolucion": "STS 12-12-2019 (Rc 1895/2018)",
+      "titulo": "Continuidad delictiva",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4138.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4206": {
+      "id": "ecli-es-ts-2019-4206",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4206",
+      "resolucion": "STS 18-12-2019 (Rc 1785/2018)",
+      "titulo": "Responsabilidad penal de las personas jurídicas",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4206.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3189": {
+      "id": "ecli-es-ts-2019-3189",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3189",
+      "resolucion": "STS 14-10-2019 (Rc 10022/2019P)",
+      "titulo": "Delitos de terrorismo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3189.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4175": {
+      "id": "ecli-es-ts-2019-4175",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4175",
+      "resolucion": "STS 12-12-2019 (Rc 2181/2018)",
+      "titulo": "Multa en el delito de tráfico de drogas",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4175.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-676": {
+      "id": "ecli-es-ts-2020-676",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:676",
+      "resolucion": "STS 79/2020 (Rc 2478/2018)",
+      "titulo": "Prohibición de aproximación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2020-676.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2601": {
+      "id": "ecli-es-ts-2019-2601",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2601",
+      "resolucion": "",
+      "titulo": "Penalidad en los delitos contra la seguridad vial",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2601.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2617": {
+      "id": "ecli-es-ts-2019-2617",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2617",
+      "resolucion": "",
+      "titulo": "Revisión de penas dictadas en el extranjero",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2617.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2438": {
+      "id": "ecli-es-ts-2019-2438",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2438",
+      "resolucion": "STS 53/2020 (Rc 10301/2019)",
+      "titulo": "Responsabilidad civil subsidiaria",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2438.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3910": {
+      "id": "ecli-es-ts-2019-3910",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3910",
+      "resolucion": "STS 5-5-2020 (Rc 10461/2019)",
+      "titulo": "Delitos contra la vida e integridad física",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3910.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3391": {
+      "id": "ecli-es-ts-2019-3391",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3391",
+      "resolucion": "STS 25-10-2019 (Rc 1473/2018)",
+      "titulo": "Delito de aborto",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3391.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4077": {
+      "id": "ecli-es-ts-2019-4077",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4077",
+      "resolucion": "STS 28-11-2019 (Rc 10363/2019)",
+      "titulo": "Delitos contra la libertad e indemnidad sexual",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4077.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4287": {
+      "id": "ecli-es-ts-2019-4287",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4287",
+      "resolucion": "STS 19-12-2019 (Rc 1412/2018)",
+      "titulo": "Delitos contra la intimidad, el derecho a la propia imagen y la",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4287.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3533": {
+      "id": "ecli-es-ts-2019-3533",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3533",
+      "resolucion": "STS 28-5-2020 (Rc 3422/20108)",
+      "titulo": "Delitos contra el honor",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3533.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3798": {
+      "id": "ecli-es-ts-2019-3798",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3798",
+      "resolucion": "STS 25-11-2019 (Rc 1938/2018)",
+      "titulo": "Delitos contra el patrimonio y contra el orden socioeconómico",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3798.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3925": {
+      "id": "ecli-es-ts-2019-3925",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3925",
+      "resolucion": "STS 4-12-2019 (Rc 2145/2018)",
+      "titulo": "Apropiación indebida/administración desleal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3925.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4228": {
+      "id": "ecli-es-ts-2019-4228",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4228",
+      "resolucion": "STS 19-12-2019 (Rc 2295/2018)",
+      "titulo": "Alzamiento de bienes",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4228.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3247": {
+      "id": "ecli-es-ts-2019-3247",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3247",
+      "resolucion": "STS 24-10-2019 (Rc 1568/2018)",
+      "titulo": "Blanqueo de capitales",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3247.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3683": {
+      "id": "ecli-es-ts-2019-3683",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3683",
+      "resolucion": "STS 12-11-2019 (Rc 1673/2018)",
+      "titulo": "Delitos contra la Hacienda Pública y la Seguridad Social",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3683.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2347": {
+      "id": "ecli-es-ts-2019-2347",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2347",
+      "resolucion": "STS 10-07-2019 (Rc 1281/2018)",
+      "titulo": "Delitos contra la salud pública",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2347.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2612": {
+      "id": "ecli-es-ts-2019-2612",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2612",
+      "resolucion": "STS 23-07-2019 (Rc 2804/2017)",
+      "titulo": "Delitos contra la seguridad vial",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2612.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2308": {
+      "id": "ecli-es-ts-2019-2308",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:2308",
+      "resolucion": "STS 03-07-2019 (Rc 803/2018)",
+      "titulo": "Falsedades",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-2308.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3704": {
+      "id": "ecli-es-ts-2019-3704",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3704",
+      "resolucion": "STS 21-11-2019 (Rc 1989/2018)",
+      "titulo": "Delitos contra la Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3704.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4078": {
+      "id": "ecli-es-ts-2019-4078",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:4078",
+      "resolucion": "STS 03-12-2019 (Rc 2266/2018)",
+      "titulo": "Organización criminal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-4078.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3695": {
+      "id": "ecli-es-ts-2019-3695",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:3695",
+      "resolucion": "STS 12-11-2019 (Rc 10403/2019)",
+      "titulo": "Unificación de doctrina en materia de vigilancia penitenciaria",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-3695.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-536": {
+      "id": "ecli-es-ts-2020-536",
+      "anio": "2019-2020",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:536",
+      "resolucion": "",
+      "titulo": "La declaración resumen anual por retenciones IRPF, modelo 190,",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-3a/ecli-es-ts-2020-536.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-490": {
+      "id": "ecli-es-ts-2020-490",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:490",
+      "resolucion": "STS 19-11-2019 (Rc 2309/17)",
+      "titulo": "Antigüedad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-490.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4280": {
+      "id": "ecli-es-ts-2019-4280",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4280",
+      "resolucion": "STS 26-11-2019 (Rc 97/18)",
+      "titulo": "Caducidad de la acción",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4280.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3646": {
+      "id": "ecli-es-ts-2019-3646",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3646",
+      "resolucion": "STS 15-10-2019 (Rc 1620/17)",
+      "titulo": "Cesión ilegal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3646.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3343": {
+      "id": "ecli-es-ts-2019-3343",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3343",
+      "resolucion": "",
+      "titulo": "Revisión de los hechos probados",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3343.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3816": {
+      "id": "ecli-es-ts-2019-3816",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3816",
+      "resolucion": "STS 16-1-2020 (Rc 2122/18)",
+      "titulo": "Contratación temporal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3816.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3511": {
+      "id": "ecli-es-ts-2019-3511",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3511",
+      "resolucion": "STS 20-10-2019 (Rc 1338/17)",
+      "titulo": "Contrato de trabajo y figuras afines",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3511.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1724": {
+      "id": "ecli-es-ts-2020-1724",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1724",
+      "resolucion": "STS 6-5-2020 (Rc 1248/17)",
+      "titulo": "Convenio Colectivo y negociación colectiva",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1724.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-333": {
+      "id": "ecli-es-ts-2020-333",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:333",
+      "resolucion": "",
+      "titulo": "Requisitos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-333.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3805": {
+      "id": "ecli-es-ts-2019-3805",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3805",
+      "resolucion": "STS 5-11-2019 (Rc 1860/17)",
+      "titulo": "Despidos y extinciones del contrato de trabajo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3805.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3179": {
+      "id": "ecli-es-ts-2019-3179",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3179",
+      "resolucion": "STS 21-11-2019 (Rc 103/219)",
+      "titulo": "Despido colectivo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3179.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2778": {
+      "id": "ecli-es-ts-2019-2778",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2778",
+      "resolucion": "STS 16-7-2019 (Rc 69/18)",
+      "titulo": "Discriminación: Derecho a la igualdad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2778.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4328": {
+      "id": "ecli-es-ts-2019-4328",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4328",
+      "resolucion": "STS 20-12-2019 (Rc 4386/18)",
+      "titulo": "Elecciones sindicales. Registro electoral: alcance",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4328.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4238": {
+      "id": "ecli-es-ts-2019-4238",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4238",
+      "resolucion": "STS 14-5-2020 (Rc 178/18)",
+      "titulo": "Modificación sustancial de condiciones de trabajo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4238.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3352": {
+      "id": "ecli-es-ts-2019-3352",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3352",
+      "resolucion": "",
+      "titulo": "Prescripción",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3352.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-591": {
+      "id": "ecli-es-ts-2020-591",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:591",
+      "resolucion": "STS 29-1-2020 (Rc 2401/17)",
+      "titulo": "Relaciones laborales especiales",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-591.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-327": {
+      "id": "ecli-es-ts-2020-327",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:327",
+      "resolucion": "STS 3-12-2019 (Rc 141/18)",
+      "titulo": "Salario y régimen retributivo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-327.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-564": {
+      "id": "ecli-es-ts-2020-564",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:564",
+      "resolucion": "STS 29-1-2020 (Rc 2914/17)",
+      "titulo": "Sucesión de empresa",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-564.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-1887": {
+      "id": "ecli-es-ts-2019-1887",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:1887",
+      "resolucion": "STS 27-5-2019 (Rc 1518/17)",
+      "titulo": "Tiempo de trabajo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-1887.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1197": {
+      "id": "ecli-es-ts-2020-1197",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1197",
+      "resolucion": "STS 14-5-2020 (Rc 151/18)",
+      "titulo": "Tutela de la libertad sindical",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1197.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3643": {
+      "id": "ecli-es-ts-2019-3643",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3643",
+      "resolucion": "STS de 23 de octubre de 2019 (Rc. 2070/2017)",
+      "titulo": "Jubilación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3643.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-606": {
+      "id": "ecli-es-ts-2019-606",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:606",
+      "resolucion": "STS de 13 de febrero de 2019 (Rc. 619/2017)",
+      "titulo": "Cálculo pensión",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-606.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3169": {
+      "id": "ecli-es-ts-2019-3169",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3169",
+      "resolucion": "STS de 13 de noviembre de 2019 (Rc. 2875/2017)",
+      "titulo": "Jubilación parcial",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3169.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3804": {
+      "id": "ecli-es-ts-2019-3804",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3804",
+      "resolucion": "STS de 6 de noviembre de 2019 (Rc. 1363/2017)",
+      "titulo": "Sin haber transcurrido más de 180 días desde proceso anterior",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3804.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-46": {
+      "id": "ecli-es-ts-2020-46",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:46",
+      "resolucion": "STS de 8 de enero de 2020 (Rc. 3179/2017)",
+      "titulo": "Intervención hipermetropía en centro privado",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-46.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-425": {
+      "id": "ecli-es-ts-2020-425",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:425",
+      "resolucion": "STS de 23 de enero de 2020 (Rc. 4322/2017)",
+      "titulo": "Determinación de la contingencia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-425.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2153": {
+      "id": "ecli-es-ts-2019-2153",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2153",
+      "resolucion": "STS 9-4-2019",
+      "titulo": "Competencia material",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2153.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4313": {
+      "id": "ecli-es-ts-2019-4313",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4313",
+      "resolucion": "",
+      "titulo": "Ámbito de aplicación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4313.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4284": {
+      "id": "ecli-es-ts-2019-4284",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4284",
+      "resolucion": "",
+      "titulo": "2.2. Conciliación previa",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4284.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4293": {
+      "id": "ecli-es-ts-2019-4293",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4293",
+      "resolucion": "",
+      "titulo": "La demanda",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4293.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-848": {
+      "id": "ecli-es-ts-2020-848",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:848",
+      "resolucion": "",
+      "titulo": "Las pruebas. No admisión de pruebas ilegales",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-848.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-424": {
+      "id": "ecli-es-ts-2020-424",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:424",
+      "resolucion": "",
+      "titulo": "La sentencia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-424.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2638": {
+      "id": "ecli-es-ts-2019-2638",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2638",
+      "resolucion": "",
+      "titulo": "Exigencia de congruencia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2638.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-4331": {
+      "id": "ecli-es-ts-2019-4331",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4331",
+      "resolucion": "",
+      "titulo": "Cosa Juzgada",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4331.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-190": {
+      "id": "ecli-es-ts-2020-190",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:190",
+      "resolucion": "",
+      "titulo": "Por lo que no cabe estimar la cosa juzgada cuando se subsana el defecto",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-190.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1818": {
+      "id": "ecli-es-ts-2020-1818",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1818",
+      "resolucion": "",
+      "titulo": "Cosa juzgada y litispendencia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1818.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1647": {
+      "id": "ecli-es-ts-2020-1647",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1647",
+      "resolucion": "",
+      "titulo": "Proceso de despido. Ámbito de aplicación: adecuación de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1647.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-296": {
+      "id": "ecli-es-ts-2020-296",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:296",
+      "resolucion": "",
+      "titulo": "Despido colectivo. Ámbito de aplicación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-296.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1444": {
+      "id": "ecli-es-ts-2020-1444",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1444",
+      "resolucion": "",
+      "titulo": "Procedimiento de impugnación de actos administrativos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1444.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4272": {
+      "id": "ecli-es-ts-2019-4272",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4272",
+      "resolucion": "",
+      "titulo": "Ámbito de aplicación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4272.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1458": {
+      "id": "ecli-es-ts-2020-1458",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1458",
+      "resolucion": "STS 3-4-2019",
+      "titulo": "Legitimación activa del sindicato",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1458.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4299": {
+      "id": "ecli-es-ts-2019-4299",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4299",
+      "resolucion": "",
+      "titulo": "Legitimación pasiva",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4299.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3815": {
+      "id": "ecli-es-ts-2019-3815",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3815",
+      "resolucion": "",
+      "titulo": "Cosa juzgada positiva de las sentencias colectivas",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3815.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-301": {
+      "id": "ecli-es-ts-2020-301",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:301",
+      "resolucion": "",
+      "titulo": "Impugnación por lesividad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-301.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-70": {
+      "id": "ecli-es-ts-2020-70",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:70",
+      "resolucion": "",
+      "titulo": "Legitimación activa",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-70.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1896": {
+      "id": "ecli-es-ts-2020-1896",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1896",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por razón de la materia",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1896.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1202": {
+      "id": "ecli-es-ts-2020-1202",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1202",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por razón de la cuantía. Determinación de la",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1202.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3738": {
+      "id": "ecli-es-ts-2019-3738",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3738",
+      "resolucion": "",
+      "titulo": "2 g), referida al contenido económico del acto sancionador que se pretende",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3738.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2053": {
+      "id": "ecli-es-ts-2019-2053",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2053",
+      "resolucion": "",
+      "titulo": "Sentencias recurribles por afectación general",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2053.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1174": {
+      "id": "ecli-es-ts-2020-1174",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1174",
+      "resolucion": "",
+      "titulo": "Motivos. Infracción legal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1174.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-620": {
+      "id": "ecli-es-ts-2020-620",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:620",
+      "resolucion": "",
+      "titulo": "Legitimación del Ministerio Fiscal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-620.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2539": {
+      "id": "ecli-es-ts-2019-2539",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2539",
+      "resolucion": "",
+      "titulo": "Idoneidad de la sentencia de contraste",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2539.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4231": {
+      "id": "ecli-es-ts-2019-4231",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4231",
+      "resolucion": "",
+      "titulo": "Invocación de una sentencia de contraste por cada punto de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4231.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-815": {
+      "id": "ecli-es-ts-2020-815",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:815",
+      "resolucion": "",
+      "titulo": "Cita y fundamentación de la infracción legal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-815.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-444": {
+      "id": "ecli-es-ts-2020-444",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:444",
+      "resolucion": "",
+      "titulo": "Aplicación por las sentencias comparadas de normas distintas",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-444.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4167": {
+      "id": "ecli-es-ts-2019-4167",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4167",
+      "resolucion": "",
+      "titulo": "Sentencia de contraste que no resuelve sobre el fondo",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4167.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2996": {
+      "id": "ecli-es-ts-2019-2996",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2996",
+      "resolucion": "",
+      "titulo": "Contenido del escrito de impugnación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2996.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1512": {
+      "id": "ecli-es-ts-2020-1512",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1512",
+      "resolucion": "",
+      "titulo": "Examen de la competencia funcional",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1512.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-936": {
+      "id": "ecli-es-ts-2020-936",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:936",
+      "resolucion": "",
+      "titulo": "Competencia internacional de la jurisdicción española",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-936.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1877": {
+      "id": "ecli-es-ts-2020-1877",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1877",
+      "resolucion": "",
+      "titulo": "Ejecución de sentencia colectiva",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1877.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3344": {
+      "id": "ecli-es-ts-2019-3344",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3344",
+      "resolucion": "",
+      "titulo": "Contenido casacional de la pretensión",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3344.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1194": {
+      "id": "ecli-es-ts-2020-1194",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1194",
+      "resolucion": "",
+      "titulo": "Legitimación para recurrir",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1194.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1530": {
+      "id": "ecli-es-ts-2020-1530",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1530",
+      "resolucion": "",
+      "titulo": "Admisión de documentos nuevos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1530.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3604": {
+      "id": "ecli-es-ts-2019-3604",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3604",
+      "resolucion": "",
+      "titulo": "Fundamento de la infracción legal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3604.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2300": {
+      "id": "ecli-es-ts-2019-2300",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2300",
+      "resolucion": "",
+      "titulo": "Acumulación de recursos",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2300.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2525": {
+      "id": "ecli-es-ts-2019-2525",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2525",
+      "resolucion": "",
+      "titulo": "Petición de principio",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2525.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4339": {
+      "id": "ecli-es-ts-2019-4339",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4339",
+      "resolucion": "",
+      "titulo": "Condena en costas por falta de comparecencia al acto de conciliación",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4339.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-645": {
+      "id": "ecli-es-ts-2020-645",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:645",
+      "resolucion": "",
+      "titulo": "Condena en costas a los Servicios de Salud de las CCAA",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-645.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3229": {
+      "id": "ecli-es-ts-2019-3229",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3229",
+      "resolucion": "",
+      "titulo": "Resoluciones susceptibles de revisión",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3229.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-185": {
+      "id": "ecli-es-ts-2020-185",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:185",
+      "resolucion": "",
+      "titulo": "Plazo para la presentación de la demanda y agotamiento de los",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-185.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1845": {
+      "id": "ecli-es-ts-2020-1845",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1845",
+      "resolucion": "",
+      "titulo": "Agotamiento de los recursos previstos por la ley (subsidiariedad)",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1845.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2152": {
+      "id": "ecli-es-ts-2019-2152",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2152",
+      "resolucion": "",
+      "titulo": "Documentos recobrados",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2152.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4152": {
+      "id": "ecli-es-ts-2019-4152",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:4152",
+      "resolucion": "",
+      "titulo": "Maquinación fraudulenta",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-4152.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2624": {
+      "id": "ecli-es-ts-2019-2624",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2624",
+      "resolucion": "",
+      "titulo": "Sentencia penal absolutoria",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2624.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1478": {
+      "id": "ecli-es-ts-2020-1478",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:1478",
+      "resolucion": "",
+      "titulo": "Excepcionalidad del error judicial: Error arbitrario o irrazonable",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2020-1478.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2154": {
+      "id": "ecli-es-ts-2019-2154",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:2154",
+      "resolucion": "",
+      "titulo": "Plazo para la presentación la demanda",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-2154.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-3649": {
+      "id": "ecli-es-ts-2019-3649",
+      "anio": "2019-2020",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2019:3649",
+      "resolucion": "",
+      "titulo": "Agotamiento de los recursos previstos por la ley (subsidiariedad)",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-4a/ecli-es-ts-2019-3649.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2271": {
+      "id": "ecli-es-ts-2019-2271",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:2271",
+      "resolucion": "STS 9-7-2019 (Rc 2/19)",
+      "titulo": "Delito contra el patrimonio en el ámbito militar. Principios de igualdad y",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-2271.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2303": {
+      "id": "ecli-es-ts-2019-2303",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:2303",
+      "resolucion": "STS 10-7-2019 (Rc 49/18)",
+      "titulo": "Delitos contra el patrimonio en el ámbito militar y de cohecho",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-2303.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-2660": {
+      "id": "ecli-es-ts-2019-2660",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:2660",
+      "resolucion": "STS 29-7-2019 (Rc 7/19)",
+      "titulo": "Delitos de abandono de destino y abandono de residencia. Error de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-2660.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-4169": {
+      "id": "ecli-es-ts-2019-4169",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:4169",
+      "resolucion": "STS 4-12-2019 (Rc 28/19)",
+      "titulo": "Delito de abuso de autoridad en su modalidad de maltrato de obra",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-4169.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1015": {
+      "id": "ecli-es-ts-2020-1015",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:1015",
+      "resolucion": "STS 21-5-2020 (Rc 46/19)",
+      "titulo": "Delito de deslealtad. Tipicidad de la conducta mendaz en prueba de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2020-1015.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2685": {
+      "id": "ecli-es-ts-2019-2685",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:2685",
+      "resolucion": "STS 29-7-2019 (Rc 73/18)",
+      "titulo": "Arresto en establecimiento disciplinario militar. Facultad revisora de la",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-2685.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-2883": {
+      "id": "ecli-es-ts-2019-2883",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:2883",
+      "resolucion": "STS 24-9-2019 (Rc 102/18)",
+      "titulo": "Habilidad de los sábados en el cómputo de plazos. Regla específica que",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-2883.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-3316": {
+      "id": "ecli-es-ts-2019-3316",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2019:3316",
+      "resolucion": "STS 16-10-2019 (Rc 17/19)",
+      "titulo": "Suspensión del plazo de caducidad del expediente disciplinario. Nulidad",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2019-3316.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-360": {
+      "id": "ecli-es-ts-2020-360",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:360",
+      "resolucion": "STS 11-2-2020 (Rc 55/19)",
+      "titulo": "Suspensión de empleo por tiempo superior a seis meses. Cese en el",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2020-360.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1025": {
+      "id": "ecli-es-ts-2020-1025",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:1025",
+      "resolucion": "STS 21-5-2020 (Rc 69/19)",
+      "titulo": "Incompetencia del mando sancionador. Anulabilidad y prescripción de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2020-1025.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1295": {
+      "id": "ecli-es-ts-2020-1295",
+      "anio": "2019-2020",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:1295",
+      "resolucion": "STS 2-6-2020 (Rc 75/19)",
+      "titulo": "Faltas graves consistentes en emitir manifestaciones basadas en",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-5a/ecli-es-ts-2020-1295.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-802": {
+      "id": "ecli-es-ts-2020-802",
+      "anio": "2019-2020",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:802",
+      "resolucion": "",
+      "titulo": "Competencia de la Administración. Control judicial de la decisión",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/tribunal-conflictos-art-38-lopj/ecli-es-ts-2020-802.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-7962a": {
+      "id": "ecli-es-ts-2019-7962a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:7962A",
+      "resolucion": "ATS 8-7-2019 (Rc 2/19)",
+      "titulo": "Competencia de la jurisdicción social. Impugnación de sanción por",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2019-7962a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1355a": {
+      "id": "ecli-es-ts-2020-1355a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:1355A",
+      "resolucion": "ATS 12-2-2020 (Rc 13/19)",
+      "titulo": "Competencia de la jurisdicción social. Proceso selectivo de personal",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2020-1355a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3906a": {
+      "id": "ecli-es-ts-2020-3906a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:3906A",
+      "resolucion": "ATS 15-6-2020 (Rc 23/19)",
+      "titulo": "Competencia de la jurisdicción social. Despido de secretaria de Juzgado",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2020-3906a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-10567a": {
+      "id": "ecli-es-ts-2019-10567a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:10567A",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción social. Ejecución de sentencia de un",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2019-10567a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-1353a": {
+      "id": "ecli-es-ts-2020-1353a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:1353A",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción social. Rescisión de contrato y despido",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2020-1353a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-13899a": {
+      "id": "ecli-es-ts-2019-13899a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2019:13899A",
+      "resolucion": "ATS 13-12-2019 (Rc 11/19)",
+      "titulo": "Competencia de la jurisdicción civil. Reclamación de cuotas colegiales",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2019-13899a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1358a": {
+      "id": "ecli-es-ts-2020-1358a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:1358A",
+      "resolucion": "ATS 13-2-2020 (Rc 12/19)",
+      "titulo": "Competencia de la jurisdicción civil. Impugnación del pliego de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2020-1358a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-1354a": {
+      "id": "ecli-es-ts-2020-1354a",
+      "anio": "2019-2020",
+      "sala": "Sala Especial (art. 42 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:1354A",
+      "resolucion": "ATS 18-2-2020 (Rc 14/19)",
+      "titulo": "Competencia de la jurisdicción civil. Ejecución de resolución de una",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-especial-art-42-lopj/ecli-es-ts-2020-1354a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2019-8057a": {
+      "id": "ecli-es-ts-2019-8057a",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:8057A",
+      "resolucion": "ATS 9-7-2019 (Rc 1/19)",
+      "titulo": "Inadmisión. Extemporaneidad: no interrupción del plazo trimestral de",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-8057a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-14231a": {
+      "id": "ecli-es-ts-2019-14231a",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:14231A",
+      "resolucion": "ATS 13-12-2019 (Rc 3/19)",
+      "titulo": "Inadmisión. Supuesta infracción del derecho de la Unión Europea por",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-14231a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2019-14230a": {
+      "id": "ecli-es-ts-2019-14230a",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2019:14230A",
+      "resolucion": "ATS 13-12-2019 (Rc 4/19)",
+      "titulo": "Admisión y suspensión del procedimiento. Supuesta infracción del",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2019-14230a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-401": {
+      "id": "ecli-es-ts-2020-401",
+      "anio": "2019-2020",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:401",
+      "resolucion": "STS 12-2-2020 (Rc 11/19)",
+      "titulo": "Desestimación. Aparición de documentos decisivos de imposible",
+      "ideaClave": "",
+      "archivo": "j/2019-2020/sala-2a/ecli-es-ts-2020-401.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2990": {
+      "id": "ecli-es-ts-2020-2990",
+      "anio": "2020-2021",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2020:2990",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción civil. Propiedad y posesión sobre bienes",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-conflictos-art-38-lopj/ecli-es-ts-2020-2990.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1515": {
+      "id": "ecli-es-ts-2021-1515",
+      "anio": "2020-2021",
+      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
+      "ecli": "ECLI:ES:TS:2021:1515",
+      "resolucion": "",
+      "titulo": "Competencia de la Administración. Concesión administrativa de dominio",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-conflictos-art-38-lopj/ecli-es-ts-2021-1515.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-668": {
+      "id": "ecli-es-ts-2021-668",
+      "anio": "2020-2021",
+      "sala": "Sala Conflictos (art. 39 LOPJ)",
+      "ecli": "ECLI:ES:TS:2021:668",
+      "resolucion": "STS 16-2-2021 (Cj 2/20)",
+      "titulo": "Competencia de la jurisdicción militar. Allanamiento de instalaciones",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-conflictos-art-39-lopj/ecli-es-ts-2021-668.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2113a": {
+      "id": "ecli-es-ts-2021-2113a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2021:2113A",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción social. Extinción de relación laboral tras",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2021-2113a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-6850a": {
+      "id": "ecli-es-ts-2021-6850a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2021:6850A",
+      "resolucion": "ATS 24-5-2021 (Rc 5/20)",
+      "titulo": "Competencia de la jurisdicción civil. Declaración de necesidad de bienes",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2021-6850a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-6851a": {
+      "id": "ecli-es-ts-2021-6851a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2021:6851A",
+      "resolucion": "ATS 25-5-2021 (Rc 38/20)",
+      "titulo": "Competencia de la jurisdicción social. Extensión de responsabilidad en",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2021-6851a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-9283a": {
+      "id": "ecli-es-ts-2020-9283a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2020:9283A",
+      "resolucion": "ATS 8-10-2020 (Rc 2/20)",
+      "titulo": "Competencia de la jurisdicción civil. Reconocimiento de la nacionalidad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2020-9283a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-6360a": {
+      "id": "ecli-es-ts-2021-6360a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2021:6360A",
+      "resolucion": "ATS 15-4-2021 (Cc 34/20)",
+      "titulo": "Competencia de la jurisdicción civil. Diligencias preliminares de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2021-6360a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-5033a": {
+      "id": "ecli-es-ts-2021-5033a",
+      "anio": "2020-2021",
+      "sala": "Tribunal Supremo",
+      "ecli": "ECLI:ES:TS:2021:5033A",
+      "resolucion": "",
+      "titulo": "Competencia de la jurisdicción penal. Ejecución de pronunciamientos",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/tribunal-supremo/ecli-es-ts-2021-5033a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-8934a": {
+      "id": "ecli-es-ts-2020-8934a",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:8934A",
+      "resolucion": "ATS 30-9-2020 (Rc 17/19)",
+      "titulo": "Inadmisión. Falta de presupuesto de admisibilidad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-8934a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1854a": {
+      "id": "ecli-es-ts-2021-1854a",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1854A",
+      "resolucion": "ATS 8-2-2021 (Rc 5/20)",
+      "titulo": "Inadmisión. Incumplimiento del presupuesto de previo agotamiento de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1854a.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-8171a": {
+      "id": "ecli-es-ts-2021-8171a",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:8171A",
+      "resolucion": "ATS 25-5-2021 (Rc 7/21)",
+      "titulo": "Inadmisión. Extemporaneidad. Incidencia de la suspensión de los plazos",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-8171a.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2422": {
+      "id": "ecli-es-ts-2020-2422",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2020:2422",
+      "resolucion": "",
+      "titulo": "Contratación de productos financieros, créditos hipotecarios y",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2020-2422.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2501": {
+      "id": "ecli-es-ts-2020-2501",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2020:2501",
+      "resolucion": "STS 15-7-2020 (Rc 3462/2017, ECLI:ES:TS:2020:2501)",
+      "titulo": "Contrato de seguro",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2020-2501.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2499": {
+      "id": "ecli-es-ts-2020-2499",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2020:2499",
+      "resolucion": "",
+      "titulo": "Responsabilidad extracontractual",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2020-2499.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3233": {
+      "id": "ecli-es-ts-2020-3233",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2020:3233",
+      "resolucion": "",
+      "titulo": "Ley de Ordenación de la Edificación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2020-3233.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1": {
+      "id": "ecli-es-ts-2021-1",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2021:1",
+      "resolucion": "ATS 26-11-2020 (Rc 1799/2020, ECLI:ES:TS:2020:11007A)",
+      "titulo": "En la STS- 20-7-2020 (Rc 3099/2017, ECLI:ES:TS:2020:2492) se",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2021-1.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2502": {
+      "id": "ecli-es-ts-2020-2502",
+      "anio": "2020-2021",
+      "sala": "Sala 1ª",
+      "ecli": "ECLI:ES:TS:2020:2502",
+      "resolucion": "",
+      "titulo": "Derecho de familia y filiación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-1a/ecli-es-ts-2020-2502.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3774": {
+      "id": "ecli-es-ts-2020-3774",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3774",
+      "resolucion": "STS 333/2021",
+      "titulo": "Sentencias del Pleno de la Sala en asuntos con interés",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3774.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2967": {
+      "id": "ecli-es-ts-2020-2967",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2967",
+      "resolucion": "STS 17-9-2020 (Rc 214/2019)",
+      "titulo": "Otras Sentencias en asuntos con interés casacional",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2967.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3649": {
+      "id": "ecli-es-ts-2020-3649",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3649",
+      "resolucion": "STS 692/2020",
+      "titulo": "Otras Sentencias de Pleno de la Sala",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3649.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3095": {
+      "id": "ecli-es-ts-2020-3095",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3095",
+      "resolucion": "STS 01-10-2020 (Rc 10203/2020 P)",
+      "titulo": "Principio acusatorio",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3095.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2926": {
+      "id": "ecli-es-ts-2020-2926",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2926",
+      "resolucion": "STS 9-9-2020 (Rc 10639/2019)",
+      "titulo": "Imparcialidad del Tribunal",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2926.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3191": {
+      "id": "ecli-es-ts-2020-3191",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3191",
+      "resolucion": "STS 14-10-2020 (Rc 10575/2018 P)",
+      "titulo": "Delitos contra la Administración Pública",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3191.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1712": {
+      "id": "ecli-es-ts-2021-1712",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:1712",
+      "resolucion": "STS 5-5-2021 (Rc 10019/2021)",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-1712.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-557": {
+      "id": "ecli-es-ts-2021-557",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:557",
+      "resolucion": "STS 15-02-2021 (Rc 1291/2019)",
+      "titulo": "Desarrollo del Juicio",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-557.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-926": {
+      "id": "ecli-es-ts-2021-926",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:926",
+      "resolucion": "STS 17-03-2021 (Rc 2574/2019)",
+      "titulo": "Jurisdicción y competencia",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-926.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-4003": {
+      "id": "ecli-es-ts-2020-4003",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4003",
+      "resolucion": "STS 20-11-2020 (Rc 457/2019)",
+      "titulo": "Prescripción",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4003.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-2430": {
+      "id": "ecli-es-ts-2020-2430",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2430",
+      "resolucion": "STS 17-7-2020 (Rc 10019/2020)",
+      "titulo": "Diligencias relacionadas con el derecho a la inviolabilidad del",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2430.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1309": {
+      "id": "ecli-es-ts-2021-1309",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:1309",
+      "resolucion": "STS 23-3-2021 (Rc 4218/2018)",
+      "titulo": "Diligencias relacionadas con el derecho a la intimidad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-1309.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2267": {
+      "id": "ecli-es-ts-2021-2267",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:2267",
+      "resolucion": "STS 27-5-2021 (Rc 3034/2019)",
+      "titulo": "Duración de la instrucción",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-2267.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3432": {
+      "id": "ecli-es-ts-2020-3432",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3432",
+      "resolucion": "STS 8-10-2020 (Rc 3895/2018)",
+      "titulo": "Declaraciones en el acto del juicio",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3432.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2932": {
+      "id": "ecli-es-ts-2020-2932",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2932",
+      "resolucion": "STS 17-9-2020 (Rc 206/2019)",
+      "titulo": "Licitud de la prueba",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2932.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-327": {
+      "id": "ecli-es-ts-2021-327",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:327",
+      "resolucion": "STS 13-1-2021 (Rc 10497/2020)",
+      "titulo": "Ley Orgánica del Tribunal del Jurado",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-327.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3201": {
+      "id": "ecli-es-ts-2020-3201",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3201",
+      "resolucion": "STS 08-10-2020 (Rc 4141/2018)",
+      "titulo": "Aportación de prueba",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3201.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3263": {
+      "id": "ecli-es-ts-2020-3263",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3263",
+      "resolucion": "STS 09-10-2020 (Rc 3581/2018)",
+      "titulo": "Sentencia de conformidad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3263.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-444": {
+      "id": "ecli-es-ts-2021-444",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:444",
+      "resolucion": "STS 03-02-2021 (Rc 1289/2019)",
+      "titulo": "Motivos de casación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-444.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1228": {
+      "id": "ecli-es-ts-2021-1228",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:1228",
+      "resolucion": "STS 17-3-2021 (Rc 2439/2019)",
+      "titulo": "Derecho a interponer recursos",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-1228.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2054": {
+      "id": "ecli-es-ts-2020-2054",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2054",
+      "resolucion": "STS 2-7-2020 (Rc 3494/2018)",
+      "titulo": "Resoluciones recurribles",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2054.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2564": {
+      "id": "ecli-es-ts-2020-2564",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2564",
+      "resolucion": "STS 27-7-2020 (Rc 20335/2019)",
+      "titulo": "Recurso de revisión",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2564.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4491": {
+      "id": "ecli-es-ts-2020-4491",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4491",
+      "resolucion": "STS 30-12-2020 (Rc 631/2019)",
+      "titulo": "PARTE GENERAL",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4491.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-156": {
+      "id": "ecli-es-ts-2021-156",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:156",
+      "resolucion": "STS 30-6-2021 (Rc 3479/2019)",
+      "titulo": "Atenuantes",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-156.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2492": {
+      "id": "ecli-es-ts-2021-2492",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:2492",
+      "resolucion": "STS 23-6-2021 (Rc 10204/2020)",
+      "titulo": "Agravantes",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-2492.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2053": {
+      "id": "ecli-es-ts-2020-2053",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2053",
+      "resolucion": "STS 2-7-2020 (Rc 3325/2019)",
+      "titulo": "Concurso de delitos",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2053.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1478": {
+      "id": "ecli-es-ts-2021-1478",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:1478",
+      "resolucion": "",
+      "titulo": "En general",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-1478.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3159": {
+      "id": "ecli-es-ts-2020-3159",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3159",
+      "resolucion": "STS 1-10-2020 (Rc 10482/2019 P)",
+      "titulo": "Ejecución",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3159.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3726": {
+      "id": "ecli-es-ts-2020-3726",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3726",
+      "resolucion": "STS 05-11-2020 (Rc 10073/2020 P)",
+      "titulo": "Responsabilidad civil",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3726.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3777": {
+      "id": "ecli-es-ts-2020-3777",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3777",
+      "resolucion": "STS 12-11-2020 (Rc 10248/2020 P)",
+      "titulo": "Decomiso",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3777.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2172": {
+      "id": "ecli-es-ts-2021-2172",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:2172",
+      "resolucion": "STS 27-5-2021 (Rc 10056/2021)",
+      "titulo": "Delitos contra la vida",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-2172.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-438": {
+      "id": "ecli-es-ts-2021-438",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:438",
+      "resolucion": "STS 05-02-2021 (Rc 1225/2019)",
+      "titulo": "Delitos contra la integridad física",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-438.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2496": {
+      "id": "ecli-es-ts-2020-2496",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2496",
+      "resolucion": "STS 20-7-2020 (Rc 4187/2018)",
+      "titulo": "Delitos contra la integridad moral",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2496.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-908": {
+      "id": "ecli-es-ts-2021-908",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:908",
+      "resolucion": "STS 12-11-2020 (Rc 326/2019)",
+      "titulo": "Delitos contra la libertad e indemnidad sexual",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-908.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1159": {
+      "id": "ecli-es-ts-2021-1159",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:1159",
+      "resolucion": "STS 30-3-2021 (Rc 2693/2019)",
+      "titulo": "De la omisión del deber de socorro",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-1159.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3118": {
+      "id": "ecli-es-ts-2020-3118",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:3118",
+      "resolucion": "STS 25-9-2020 (Rc 366/2019)",
+      "titulo": "Delitos contra la intimidad, el derecho a la propia imagen y la",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-3118.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-745": {
+      "id": "ecli-es-ts-2021-745",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:745",
+      "resolucion": "STS 1-3-2021 (Rc 1687/2019)",
+      "titulo": "Delitos contra el honor",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-745.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4205": {
+      "id": "ecli-es-ts-2020-4205",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4205",
+      "resolucion": "STS 29-4-2021 (Rc 2581/2019)",
+      "titulo": "Apropiación indebida/administración desleal",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4205.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2184": {
+      "id": "ecli-es-ts-2021-2184",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:2184",
+      "resolucion": "STS 27-5-2021 (Rc 3144/2019)",
+      "titulo": "Delitos societarios",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-2184.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-556": {
+      "id": "ecli-es-ts-2021-556",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:556",
+      "resolucion": "STS 11-02-2021 (Rc 1406/2019)",
+      "titulo": "Delitos contra la Hacienda Pública y la Seguridad Social",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-556.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-554": {
+      "id": "ecli-es-ts-2021-554",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:554",
+      "resolucion": "STS 11-02-2021 (Rc 1446/2019)",
+      "titulo": "Delitos contra la ordenación del territorio y el urbanismo",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-554.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-4476": {
+      "id": "ecli-es-ts-2020-4476",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4476",
+      "resolucion": "STS 23-11-2020 (Rc 132/2019)",
+      "titulo": "Delitos contra la salud pública",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4476.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4222": {
+      "id": "ecli-es-ts-2020-4222",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4222",
+      "resolucion": "",
+      "titulo": "Falsedades",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4222.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-69": {
+      "id": "ecli-es-ts-2021-69",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2021:69",
+      "resolucion": "STS 2-7-2020 (Rc 3325/2019)",
+      "titulo": "Delitos contra la Administración de Justicia",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2021-69.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-4283": {
+      "id": "ecli-es-ts-2020-4283",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:4283",
+      "resolucion": "STS 11-12-2020 (Rc 462/2019)",
+      "titulo": "Delitos contra la Constitución",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-4283.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2260": {
+      "id": "ecli-es-ts-2020-2260",
+      "anio": "2020-2021",
+      "sala": "Sala 2ª",
+      "ecli": "ECLI:ES:TS:2020:2260",
+      "resolucion": "STS 8-7-2020 (Rc 4179/2018)",
+      "titulo": "Delitos contra el orden público",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-2a/ecli-es-ts-2020-2260.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2132": {
+      "id": "ecli-es-ts-2021-2132",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2132",
+      "resolucion": "",
+      "titulo": "Omisión de firma electrónica y registro en solicitud presentada por vía",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2132.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-890": {
+      "id": "ecli-es-ts-2021-890",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:890",
+      "resolucion": "",
+      "titulo": "Transparencia. Acceso a la información pública. Audiencia a terceros",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-890.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-696": {
+      "id": "ecli-es-ts-2021-696",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:696",
+      "resolucion": "",
+      "titulo": "Procedimiento administrativo sancionador. Pago voluntario de sanción",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-696.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-894": {
+      "id": "ecli-es-ts-2021-894",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:894",
+      "resolucion": "",
+      "titulo": "Procedimiento administrativo sancionador. No es posible obtener",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-894.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1805": {
+      "id": "ecli-es-ts-2021-1805",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1805",
+      "resolucion": "",
+      "titulo": "Procedimiento administrativo sancionador. Caducidad. Computo del",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1805.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-4117": {
+      "id": "ecli-es-ts-2020-4117",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4117",
+      "resolucion": "",
+      "titulo": "Resolución del recurso de alzada por la misma persona que dictó la",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4117.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-694": {
+      "id": "ecli-es-ts-2021-694",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:694",
+      "resolucion": "",
+      "titulo": "Revisión de oficio. Inadmisión de la solicitud con pretendido amparo",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-694.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-687": {
+      "id": "ecli-es-ts-2021-687",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:687",
+      "resolucion": "",
+      "titulo": "Competencias del Estado y de las comunidades Autónomas",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-687.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-54": {
+      "id": "ecli-es-ts-2021-54",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:54",
+      "resolucion": "",
+      "titulo": "Administración local. Municipios de gran población. Regulación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-54.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3320": {
+      "id": "ecli-es-ts-2020-3320",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3320",
+      "resolucion": "",
+      "titulo": "Interpretación del artículo 73.3. 3º de la LRBRL. Limitaciones que",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3320.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2335": {
+      "id": "ecli-es-ts-2021-2335",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2335",
+      "resolucion": "",
+      "titulo": "El artículo 85.2 del Reglamento de Organización y Funcionamiento de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2335.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1249": {
+      "id": "ecli-es-ts-2021-1249",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1249",
+      "resolucion": "",
+      "titulo": "Compensación de los gastos de financiación, en concepto de costes",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1249.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2970": {
+      "id": "ecli-es-ts-2020-2970",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:2970",
+      "resolucion": "",
+      "titulo": "Prohibición de contratar: no estar al día en las obligaciones de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-2970.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-602": {
+      "id": "ecli-es-ts-2021-602",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:602",
+      "resolucion": "",
+      "titulo": "En los litigios sobre cumplimiento de contratos del sector público, el",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-602.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1195": {
+      "id": "ecli-es-ts-2021-1195",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1195",
+      "resolucion": "",
+      "titulo": "Arrendamiento de locales de negocio en aeropuerto. Caracterización",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1195.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1190": {
+      "id": "ecli-es-ts-2021-1190",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1190",
+      "resolucion": "",
+      "titulo": "Correlación entre la oferta técnica y la oferta económica en las",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1190.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-897": {
+      "id": "ecli-es-ts-2021-897",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:897",
+      "resolucion": "",
+      "titulo": "Determinación del orden jurisdiccional competente (civil o contencioso",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-897.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1902": {
+      "id": "ecli-es-ts-2021-1902",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1902",
+      "resolucion": "",
+      "titulo": "Impugnación de la Resolución 19/2017, de 14 de diciembre, del Consejo",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1902.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1719": {
+      "id": "ecli-es-ts-2021-1719",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1719",
+      "resolucion": "",
+      "titulo": "Sanción de las infracciones por inadecuada calificación por edades",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1719.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2338": {
+      "id": "ecli-es-ts-2021-2338",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2338",
+      "resolucion": "",
+      "titulo": "Debe entregarse copia escrita al usuario telefónico que contrate a",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2338.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-698": {
+      "id": "ecli-es-ts-2021-698",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:698",
+      "resolucion": "",
+      "titulo": "Protección de datos y libertad religiosa: cancelación de datos por",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-698.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-4300": {
+      "id": "ecli-es-ts-2020-4300",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4300",
+      "resolucion": "",
+      "titulo": "Infracción continuada. Sucesión de normas en el tiempo. Plazo de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4300.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4503": {
+      "id": "ecli-es-ts-2020-4503",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4503",
+      "resolucion": "",
+      "titulo": "Alcance de la imposibilidad de cuantificar directamente el volumen",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4503.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3268": {
+      "id": "ecli-es-ts-2020-3268",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3268",
+      "resolucion": "",
+      "titulo": "Falta de notificación de la denuncia por el órgano autonómico al SDC",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3268.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2176": {
+      "id": "ecli-es-ts-2021-2176",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2176",
+      "resolucion": "",
+      "titulo": "Solicitud de ratificación judicial de medidas sanitarias con arreglo al",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2176.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3137": {
+      "id": "ecli-es-ts-2020-3137",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3137",
+      "resolucion": "",
+      "titulo": "Educación. El régimen de conciertos generales resulta de aplicación a",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3137.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1283": {
+      "id": "ecli-es-ts-2021-1283",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1283",
+      "resolucion": "",
+      "titulo": "Reconocimiento de derecho a la percepción de pensión de viudedad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1283.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1396": {
+      "id": "ecli-es-ts-2021-1396",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1396",
+      "resolucion": "",
+      "titulo": "Deber de motivación exigible en las resoluciones administrativas que",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1396.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4429": {
+      "id": "ecli-es-ts-2020-4429",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4429",
+      "resolucion": "",
+      "titulo": "Jubilación forzosa por cumplimiento de edad. Prolongación de la",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4429.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2228": {
+      "id": "ecli-es-ts-2021-2228",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2228",
+      "resolucion": "",
+      "titulo": "Valoración de titulaciones y certificados expedidos por instituciones",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2228.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-103": {
+      "id": "ecli-es-ts-2021-103",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:103",
+      "resolucion": "",
+      "titulo": "Puntuación, a efectos de concurso de traslado, por servicios",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-103.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2426": {
+      "id": "ecli-es-ts-2021-2426",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2426",
+      "resolucion": "",
+      "titulo": "A un concurso para la provisión de plazas de personal de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2426.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2233": {
+      "id": "ecli-es-ts-2021-2233",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2233",
+      "resolucion": "",
+      "titulo": "Un Tribunal de oposición no puede declarar tener por cancelados los",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2233.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1394": {
+      "id": "ecli-es-ts-2021-1394",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1394",
+      "resolucion": "",
+      "titulo": "Procedimiento de movilidad interna voluntaria para la provisión de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1394.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4180": {
+      "id": "ecli-es-ts-2020-4180",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4180",
+      "resolucion": "",
+      "titulo": "Valoración de la situación administrativa de excedencia voluntaria",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4180.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-349": {
+      "id": "ecli-es-ts-2021-349",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:349",
+      "resolucion": "",
+      "titulo": "No es posible otorgar la licencia por enfermedad al funcionario que",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-349.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2452": {
+      "id": "ecli-es-ts-2021-2452",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2452",
+      "resolucion": "",
+      "titulo": "Incapacidad permanente para el servicio de guardia civil por",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2452.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2529": {
+      "id": "ecli-es-ts-2021-2529",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2529",
+      "resolucion": "",
+      "titulo": "Determinación de si resulta posible la promoción interna del grupo",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2529.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1048": {
+      "id": "ecli-es-ts-2021-1048",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1048",
+      "resolucion": "",
+      "titulo": "Acuerdo de la Comisión Permanente del Consejo General del Poder",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1048.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-541": {
+      "id": "ecli-es-ts-2021-541",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:541",
+      "resolucion": "",
+      "titulo": "Por la vía de la responsabilidad patrimonial de la administración no",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-541.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4495": {
+      "id": "ecli-es-ts-2020-4495",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4495",
+      "resolucion": "",
+      "titulo": "Responsabilidad sanitaria. Desprendimiento de retina. Pérdida de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4495.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3024": {
+      "id": "ecli-es-ts-2020-3024",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3024",
+      "resolucion": "",
+      "titulo": "Recurso contencioso-administrativo interpuesto por la Confederación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3024.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-604": {
+      "id": "ecli-es-ts-2021-604",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:604",
+      "resolucion": "",
+      "titulo": "Clasificación Nacional de Actividades Económicas (CNAE): utilización",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-604.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1816": {
+      "id": "ecli-es-ts-2021-1816",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1816",
+      "resolucion": "",
+      "titulo": "La tramitación de un procedimiento judicial penal sobre hechos",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1816.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-537": {
+      "id": "ecli-es-ts-2021-537",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:537",
+      "resolucion": "",
+      "titulo": "Cambio de planeamiento. Indemnización. Artículo 35.c) del TRLS",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-537.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3276": {
+      "id": "ecli-es-ts-2020-3276",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3276",
+      "resolucion": "",
+      "titulo": "Prescripción del derecho de la Administración a determinar la deuda",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3276.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3321": {
+      "id": "ecli-es-ts-2020-3321",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3321",
+      "resolucion": "",
+      "titulo": "Procedimiento sancionador. No es aplicable a una sanción en caso de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3321.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3742": {
+      "id": "ecli-es-ts-2020-3742",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:3742",
+      "resolucion": "",
+      "titulo": "Procedimiento sancionador. “Non bis in ídem”",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-3742.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1251": {
+      "id": "ecli-es-ts-2021-1251",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1251",
+      "resolucion": "",
+      "titulo": "Derivación de responsabilidad solidaria. Artículo 42.a de la LGT",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1251.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-11439": {
+      "id": "ecli-es-ts-2021-11439",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:11439",
+      "resolucion": "",
+      "titulo": "Actividad recaudatoria. Legitimación activa del socio para impugnar",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-11439.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-1893": {
+      "id": "ecli-es-ts-2021-1893",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1893",
+      "resolucion": "",
+      "titulo": "El plazo para ejecutar una resolución del TEAC, relativa a una sanción,",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1893.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-11459": {
+      "id": "ecli-es-ts-2021-11459",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:11459",
+      "resolucion": "",
+      "titulo": "Ejecución de sentencia firme. Plazo para llevar a debido efecto la",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-11459.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1901": {
+      "id": "ecli-es-ts-2021-1901",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1901",
+      "resolucion": "",
+      "titulo": "Porcentajes de reducción aplicables a determinados rendimientos del",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1901.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1136": {
+      "id": "ecli-es-ts-2021-1136",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1136",
+      "resolucion": "",
+      "titulo": "Imputación de rentas, art. 14 de la Ley 35/2006",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1136.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1139": {
+      "id": "ecli-es-ts-2021-1139",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1139",
+      "resolucion": "",
+      "titulo": "Rendimientos por arrendamiento de inmuebles. Impago de la renta por",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1139.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1016": {
+      "id": "ecli-es-ts-2021-1016",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:1016",
+      "resolucion": "",
+      "titulo": "Aportación a título gratuito de bien privativo a favor de la sociedad de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-1016.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-2153": {
+      "id": "ecli-es-ts-2021-2153",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2153",
+      "resolucion": "",
+      "titulo": "Con motivo de la ejecución de una sentencia meramente declarativa ¿es",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2153.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-332": {
+      "id": "ecli-es-ts-2021-332",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:332",
+      "resolucion": "",
+      "titulo": "Responsabilidad patrimonial sanitaria. No existe desviación procesal",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-332.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2241": {
+      "id": "ecli-es-ts-2021-2241",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:2241",
+      "resolucion": "",
+      "titulo": "Determinación de la cuantía del proceso a efectos del recurso de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-2241.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4052": {
+      "id": "ecli-es-ts-2020-4052",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2020:4052",
+      "resolucion": "",
+      "titulo": "Cuantía del recurso de apelación en relación con acciones ejercitadas",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2020-4052.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-720": {
+      "id": "ecli-es-ts-2021-720",
+      "anio": "2020-2021",
+      "sala": "Sala 3ª",
+      "ecli": "ECLI:ES:TS:2021:720",
+      "resolucion": "",
+      "titulo": "Adhesión a la apelación. Summa gravaminis independiente para apelante",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-3a/ecli-es-ts-2021-720.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-2739": {
+      "id": "ecli-es-ts-2020-2739",
+      "anio": "2020-2021",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:2739",
+      "resolucion": "STS 30-6-2020 (Rc 676/18)",
+      "titulo": "4.3.- Contratación laboral temporal y profesorado universitario",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-4a/ecli-es-ts-2020-2739.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2556": {
+      "id": "ecli-es-ts-2020-2556",
+      "anio": "2020-2021",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:2556",
+      "resolucion": "STS 2-7-2020 (Rc 728/18)",
+      "titulo": "3ª LOLS para el supuesto de despido de un afiliado",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-4a/ecli-es-ts-2020-2556.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3690": {
+      "id": "ecli-es-ts-2020-3690",
+      "anio": "2020-2021",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:3690",
+      "resolucion": "STS 9-9-2020 (Rc 3122/17)",
+      "titulo": "La finalidad de la LGPE 2011 era controlar los incrementos salariales, no",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-4a/ecli-es-ts-2020-3690.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-326": {
+      "id": "ecli-es-ts-2021-326",
+      "anio": "2020-2021",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2021:326",
+      "resolucion": "STS 27-1-2021 (Rc 188/19)",
+      "titulo": "La STS 18-5-21 (Rc 134/19), ECLI:ES:TS:2021:2060, confirma la estimación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-4a/ecli-es-ts-2021-326.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3495": {
+      "id": "ecli-es-ts-2020-3495",
+      "anio": "2020-2021",
+      "sala": "Sala 4ª",
+      "ecli": "ECLI:ES:TS:2020:3495",
+      "resolucion": "STS 752/2020",
+      "titulo": "Tampoco procede la aplicación por analogía de las garantías de los",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-4a/ecli-es-ts-2020-3495.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2845": {
+      "id": "ecli-es-ts-2020-2845",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:2845",
+      "resolucion": "STS 6-7-2020 (Rc 4/20)",
+      "titulo": "Delito de abandono de destino. Falta de razonabilidad de la valoración",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-2845.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2846": {
+      "id": "ecli-es-ts-2020-2846",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:2846",
+      "resolucion": "STS 22-7-2020 (Rc 7/20)",
+      "titulo": "Delito contra el patrimonio en el ámbito militar. Ley penal más favorable",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-2846.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-2989": {
+      "id": "ecli-es-ts-2020-2989",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:2989",
+      "resolucion": "STS 29-9-2020 (Rc 3/20)",
+      "titulo": "Delitos de abuso de autoridad, en su modalidad de abuso sexual, y",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-2989.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3978": {
+      "id": "ecli-es-ts-2020-3978",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:3978",
+      "resolucion": "STS 26-11-2020 (Rc 18/20)",
+      "titulo": "Delitos de abuso de autoridad y de lesiones. Falta de previsión de la",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-3978.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4480": {
+      "id": "ecli-es-ts-2020-4480",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:4480",
+      "resolucion": "STS 15-12-2020 (Rc 15/20)",
+      "titulo": "Delitos de abuso de autoridad, en sus modalidades de trato degradante,",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-4480.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1511": {
+      "id": "ecli-es-ts-2021-1511",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2021:1511",
+      "resolucion": "STS 4-5-2021 (Rc 3/21)",
+      "titulo": "Delito de insulto a superior en su modalidad de amenazas. Tipicidad",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2021-1511.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2021-2174": {
+      "id": "ecli-es-ts-2021-2174",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2021:2174",
+      "resolucion": "STS 1-6-2021 (Rc 9/21)",
+      "titulo": "Delito de abuso de autoridad, en su modalidad de acoso sexual y",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2021-2174.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2020-3113": {
+      "id": "ecli-es-ts-2020-3113",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:3113",
+      "resolucion": "STS 1-10-2020 (Rc 3/20)",
+      "titulo": "Falta grave de negligencia grave en el cumplimiento de las obligaciones",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-3113.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3393": {
+      "id": "ecli-es-ts-2020-3393",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:3393",
+      "resolucion": "STS 27-10-2020 (Rc 11/20)",
+      "titulo": "Falta muy grave de abuso de atribuciones que cause grave daño a los",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-3393.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-3760": {
+      "id": "ecli-es-ts-2020-3760",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:3760",
+      "resolucion": "STS 10-11-2020 (Rc 2/20)",
+      "titulo": "Falta grave de desatención del servicio. Tutela judicial efectiva",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-3760.md",
+      "iaPendiente": true
+    },
+    "ecli-es-ts-2020-4314": {
+      "id": "ecli-es-ts-2020-4314",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2020:4314",
+      "resolucion": "STS 16-12-2020 (Rc 84/19)",
+      "titulo": "Falta grave de falta de subordinación. Tutela judicial efectiva. Motivación",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2020-4314.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-410": {
+      "id": "ecli-es-ts-2021-410",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2021:410",
+      "resolucion": "STS 10-02-2021 (Rc 57/20)",
+      "titulo": "Falta muy grave de negativa injustificada a someterse a prueba de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2021-410.md",
+      "iaPendiente": false
+    },
+    "ecli-es-ts-2021-1000": {
+      "id": "ecli-es-ts-2021-1000",
+      "anio": "2020-2021",
+      "sala": "Sala 5ª",
+      "ecli": "ECLI:ES:TS:2021:1000",
+      "resolucion": "STS 17-03-2021 (Rc 72/19)",
+      "titulo": "Falta grave de infracción del deber de neutralidad política. Libertad de",
+      "ideaClave": "",
+      "archivo": "j/2020-2021/sala-5a/ecli-es-ts-2021-1000.md",
+      "iaPendiente": true
     }
   },
   "normas": {
@@ -9925,13 +17790,21 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-2931",
           "ecli-es-ts-2022-4359",
           "ecli-es-ts-2023-2242",
-          "ecli-es-ts-2023-4132"
+          "ecli-es-ts-2023-4132",
+          "ecli-es-ts-2017-3170",
+          "ecli-es-ts-2021-668"
         ],
         "art-42": [
           "ecli-es-ts-2025-2931a",
           "ecli-es-ts-2025-10381a",
           "ecli-es-ts-2021-13848a",
-          "ecli-es-ts-2022-10695a"
+          "ecli-es-ts-2022-10695a",
+          "ecli-es-ts-2018-752",
+          "ecli-es-ts-2017-7182a",
+          "ecli-es-ts-2019-1962a",
+          "ecli-es-ts-2019-7962a",
+          "ecli-es-ts-2020-1355a",
+          "ecli-es-ts-2021-2113a"
         ],
         "art-87": [
           "ecli-es-ts-2025-2934a"
@@ -9940,11 +17813,20 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-6352",
           "ecli-es-ts-2025-11665a",
           "ecli-es-ts-2021-10766a",
-          "ecli-es-ts-2022-11303a"
+          "ecli-es-ts-2022-11303a",
+          "ecli-es-ts-2017-3869",
+          "ecli-es-ts-2017-3871",
+          "ecli-es-ts-2018-9455a",
+          "ecli-es-ts-2019-140a",
+          "ecli-es-ts-2020-185",
+          "ecli-es-ts-2019-8057a",
+          "ecli-es-ts-2020-8934a"
         ],
         "art-23": [
           "ecli-es-ts-2024-4618",
-          "ecli-es-ts-2021-2931"
+          "ecli-es-ts-2021-2931",
+          "ecli-es-ts-2018-3162a",
+          "ecli-es-ts-2019-766"
         ],
         "art-389": [
           "ecli-es-ts-2024-365"
@@ -9952,13 +17834,18 @@ window.BOE_NOTAS_TS = {
         "art-38": [
           "ecli-es-ts-2025-5319",
           "ecli-es-ts-2021-4940",
-          "ecli-es-ts-2022-4286"
+          "ecli-es-ts-2022-4286",
+          "ecli-es-ts-2017-3100",
+          "ecli-es-ts-2019-2019",
+          "ecli-es-ts-2020-802",
+          "ecli-es-ts-2020-2990"
         ],
         "art-9": [
           "ecli-es-ts-2025-10381a",
           "ecli-es-ts-2021-3581a",
           "ecli-es-ts-2021-10766a",
-          "ecli-es-ts-2021-4175"
+          "ecli-es-ts-2021-4175",
+          "ecli-es-ts-2016-2808a"
         ],
         "art-343": [
           "ecli-es-ts-2026-1049"
@@ -9985,16 +17872,20 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-5671a"
         ],
         "art-267": [
-          "ecli-es-ts-2025-4499"
+          "ecli-es-ts-2025-4499",
+          "ecli-es-ts-2017-3162"
         ],
         "art-45": [
           "ecli-es-ts-2021-16541a"
         ],
         "art-11": [
-          "ecli-es-ts-2021-10766a"
+          "ecli-es-ts-2021-10766a",
+          "ecli-es-ts-2018-4046",
+          "ecli-es-ts-2019-14231a"
         ],
         "art-219": [
-          "ecli-es-ts-2021-17244a"
+          "ecli-es-ts-2021-17244a",
+          "ecli-es-ts-2018-13804a"
         ],
         "art-25": [
           "ecli-es-ts-2021-4203",
@@ -10017,6 +17908,37 @@ window.BOE_NOTAS_TS = {
         ],
         "art-86": [
           "ecli-es-ts-2023-581"
+        ],
+        "art-22": [
+          "ecli-es-ts-2017-3246"
+        ],
+        "art-293": [
+          "ecli-es-ts-2018-1682",
+          "ecli-es-ts-2018-3851"
+        ],
+        "art-101": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-216": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-367": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-44": [
+          "ecli-es-ts-2019-1962a"
+        ],
+        "art-203": [
+          "ecli-es-ts-2019-1283"
+        ],
+        "art-230": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-231": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-342": [
+          "ecli-es-ts-2021-1048"
         ]
       }
     },
@@ -10035,7 +17957,8 @@ window.BOE_NOTAS_TS = {
         "art-77": [
           "ecli-es-ts-2024-4977",
           "ecli-es-ts-2024-5404",
-          "ecli-es-ts-2023-5752"
+          "ecli-es-ts-2023-5752",
+          "ecli-es-ts-2018-2968"
         ],
         "art-15": [
           "ecli-es-ts-2024-5146"
@@ -10049,7 +17972,10 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-509",
           "ecli-es-ts-2022-2052",
           "ecli-es-ts-2022-4511",
-          "ecli-es-ts-2023-3798"
+          "ecli-es-ts-2023-3798",
+          "ecli-es-ts-2018-2336",
+          "ecli-es-ts-2020-4480",
+          "ecli-es-ts-2021-2174"
         ],
         "art-70": [
           "ecli-es-ts-2025-150"
@@ -10060,7 +17986,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4786",
           "ecli-es-ts-2026-1739",
           "ecli-es-ts-2023-2769",
-          "ecli-es-ts-2024-2102"
+          "ecli-es-ts-2024-2102",
+          "ecli-es-ts-2020-2989"
         ],
         "art-46": [
           "ecli-es-ts-2025-1362",
@@ -10091,16 +18018,20 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3843",
           "ecli-es-ts-2022-509",
           "ecli-es-ts-2023-2048",
-          "ecli-es-ts-2024-598"
+          "ecli-es-ts-2024-598",
+          "ecli-es-ts-2020-2989",
+          "ecli-es-ts-2020-4480"
         ],
         "art-29": [
-          "ecli-es-ts-2023-2244"
+          "ecli-es-ts-2023-2244",
+          "ecli-es-ts-2021-668"
         ],
         "art-34": [
           "ecli-es-ts-2023-2244"
         ],
         "art-82": [
-          "ecli-es-ts-2023-2244"
+          "ecli-es-ts-2023-2244",
+          "ecli-es-ts-2017-2715"
         ],
         "art-44": [
           "ecli-es-ts-2022-2895"
@@ -10109,10 +18040,44 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-925"
         ],
         "art-19": [
-          "ecli-es-ts-2023-5752"
+          "ecli-es-ts-2023-5752",
+          "ecli-es-ts-2019-2303"
         ],
         "art-64": [
           "ecli-es-ts-2023-5752"
+        ],
+        "art-6": [
+          "ecli-es-ts-2017-3170"
+        ],
+        "art-159": [
+          "ecli-es-ts-2018-2968"
+        ],
+        "art-160": [
+          "ecli-es-ts-2018-2968"
+        ],
+        "art-101": [
+          "ecli-es-ts-2018-3681"
+        ],
+        "art-189": [
+          "ecli-es-ts-2019-863"
+        ],
+        "art-81": [
+          "ecli-es-ts-2019-863",
+          "ecli-es-ts-2019-1207",
+          "ecli-es-ts-2019-2271"
+        ],
+        "art-83": [
+          "ecli-es-ts-2019-1664",
+          "ecli-es-ts-2019-2303"
+        ],
+        "art-104": [
+          "ecli-es-ts-2019-4169"
+        ],
+        "art-106": [
+          "ecli-es-ts-2019-4169"
+        ],
+        "art-119": [
+          "ecli-es-ts-2020-2845"
         ]
       }
     },
@@ -10120,7 +18085,9 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-70": [
-          "ecli-es-ts-2025-2931a"
+          "ecli-es-ts-2025-2931a",
+          "ecli-es-ts-2019-3816",
+          "ecli-es-ts-2020-2739"
         ],
         "art-13": [
           "ecli-es-ts-2024-5247"
@@ -10145,6 +18112,12 @@ window.BOE_NOTAS_TS = {
         ],
         "art-11": [
           "ecli-es-ts-2023-3584"
+        ],
+        "art-2": [
+          "ecli-es-ts-2019-3816"
+        ],
+        "art-67": [
+          "ecli-es-ts-2020-4429"
         ]
       }
     },
@@ -10154,7 +18127,8 @@ window.BOE_NOTAS_TS = {
         "art-3": [
           "ecli-es-ts-2025-2931a",
           "ecli-es-ts-2022-18388a",
-          "ecli-es-ts-2023-16765a"
+          "ecli-es-ts-2023-16765a",
+          "ecli-es-ts-2019-7962a"
         ],
         "art-146": [
           "ecli-es-ts-2024-5247",
@@ -10162,7 +18136,13 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3654",
           "ecli-es-ts-2022-3548",
           "ecli-es-ts-2022-3381",
-          "ecli-es-ts-2024-580"
+          "ecli-es-ts-2024-580",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2018-2907",
+          "ecli-es-ts-2019-1761",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-124": [
           "ecli-es-ts-2025-390",
@@ -10173,19 +18153,34 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4015",
           "ecli-es-ts-2022-1985",
           "ecli-es-ts-2022-3193",
-          "ecli-es-ts-2022-4465"
+          "ecli-es-ts-2022-4465",
+          "ecli-es-ts-2017-4406",
+          "ecli-es-ts-2017-3123",
+          "ecli-es-ts-2017-4216",
+          "ecli-es-ts-2018-3153",
+          "ecli-es-ts-2019-1283",
+          "ecli-es-ts-2019-724",
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2020-3495"
         ],
         "art-233": [
           "ecli-es-ts-2025-390",
           "ecli-es-ts-2024-4750",
           "ecli-es-ts-2022-1269",
-          "ecli-es-ts-2023-2435"
+          "ecli-es-ts-2023-2435",
+          "ecli-es-ts-2017-4785",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2019-984",
+          "ecli-es-ts-2019-563",
+          "ecli-es-ts-2020-3495"
         ],
         "art-151": [
           "ecli-es-ts-2024-3977",
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2022-2024",
-          "ecli-es-ts-2022-4128"
+          "ecli-es-ts-2022-4128",
+          "ecli-es-ts-2018-1700",
+          "ecli-es-ts-2017-4053"
         ],
         "art-71": [
           "ecli-es-ts-2025-1511",
@@ -10202,7 +18197,8 @@ window.BOE_NOTAS_TS = {
         ],
         "art-11": [
           "ecli-es-ts-2025-2065",
-          "ecli-es-ts-2021-4203"
+          "ecli-es-ts-2021-4203",
+          "ecli-es-ts-2020-848"
         ],
         "art-219": [
           "ecli-es-ts-2025-2065",
@@ -10215,7 +18211,17 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2865",
           "ecli-es-ts-2022-3195",
           "ecli-es-ts-2023-987",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2018-473",
+          "ecli-es-ts-2017-2009",
+          "ecli-es-ts-2017-2210",
+          "ecli-es-ts-2017-4733",
+          "ecli-es-ts-2017-4087",
+          "ecli-es-ts-2017-2625",
+          "ecli-es-ts-2018-1770",
+          "ecli-es-ts-2018-4574",
+          "ecli-es-ts-2018-1771",
+          "ecli-es-ts-2020-1512"
         ],
         "art-6": [
           "ecli-es-ts-2025-2065"
@@ -10229,10 +18235,18 @@ window.BOE_NOTAS_TS = {
         "art-138": [
           "ecli-es-ts-2024-4750",
           "ecli-es-ts-2025-4499",
-          "ecli-es-ts-2022-2024"
+          "ecli-es-ts-2022-2024",
+          "ecli-es-ts-2018-1454",
+          "ecli-es-ts-2018-1700",
+          "ecli-es-ts-2018-905",
+          "ecli-es-ts-2018-3934",
+          "ecli-es-ts-2019-1286",
+          "ecli-es-ts-2019-4280",
+          "ecli-es-ts-2020-2556"
         ],
         "art-148": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2017-4406"
         ],
         "art-149": [
           "ecli-es-ts-2024-4750"
@@ -10241,20 +18255,26 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-4750"
         ],
         "art-153": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2018-4417"
         ],
         "art-160": [
           "ecli-es-ts-2024-4750",
           "ecli-es-ts-2025-4499",
-          "ecli-es-ts-2021-4407"
+          "ecli-es-ts-2021-4407",
+          "ecli-es-ts-2018-3728"
         ],
         "art-163": [
           "ecli-es-ts-2024-4750",
-          "ecli-es-ts-2022-3863"
+          "ecli-es-ts-2022-3863",
+          "ecli-es-ts-2017-3313",
+          "ecli-es-ts-2018-2905"
         ],
         "art-17": [
           "ecli-es-ts-2024-4750",
-          "ecli-es-ts-2021-4015"
+          "ecli-es-ts-2021-4015",
+          "ecli-es-ts-2018-3064",
+          "ecli-es-ts-2019-2996"
         ],
         "art-182": [
           "ecli-es-ts-2024-4750"
@@ -10285,7 +18305,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2548"
         ],
         "art-8": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2019-1283"
         ],
         "art-85": [
           "ecli-es-ts-2024-4750",
@@ -10302,7 +18323,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-230": [
           "ecli-es-ts-2025-5639se",
-          "ecli-es-ts-2022-181"
+          "ecli-es-ts-2022-181",
+          "ecli-es-ts-2018-3602",
+          "ecli-es-ts-2020-3495"
         ],
         "art-24": [
           "ecli-es-ts-2025-5639se"
@@ -10316,21 +18339,28 @@ window.BOE_NOTAS_TS = {
         "art-191": [
           "ecli-es-ts-2025-4499",
           "ecli-es-ts-2021-4701",
-          "ecli-es-ts-2022-3383"
+          "ecli-es-ts-2022-3383",
+          "ecli-es-ts-2018-3545"
         ],
         "art-210": [
           "ecli-es-ts-2025-4499",
-          "ecli-es-ts-2023-529"
+          "ecli-es-ts-2023-529",
+          "ecli-es-ts-2017-2182",
+          "ecli-es-ts-2020-3495"
         ],
         "art-221": [
-          "ecli-es-ts-2025-4499"
+          "ecli-es-ts-2025-4499",
+          "ecli-es-ts-2017-4749"
         ],
         "art-224": [
           "ecli-es-ts-2025-4499",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2017-4388",
+          "ecli-es-ts-2018-2352"
         ],
         "art-80": [
-          "ecli-es-ts-2025-4499"
+          "ecli-es-ts-2025-4499",
+          "ecli-es-ts-2018-4547"
         ],
         "art-187": [
           "ecli-es-ts-2025-4143"
@@ -10344,15 +18374,19 @@ window.BOE_NOTAS_TS = {
         ],
         "art-86": [
           "ecli-es-ts-2025-4143",
-          "ecli-es-ts-2021-4718"
+          "ecli-es-ts-2021-4718",
+          "ecli-es-ts-2018-4536",
+          "ecli-es-ts-2018-4499"
         ],
         "art-103": [
-          "ecli-es-ts-2022-612"
+          "ecli-es-ts-2022-612",
+          "ecli-es-ts-2020-2739"
         ],
         "art-119": [
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2022-1362",
-          "ecli-es-ts-2023-972"
+          "ecli-es-ts-2023-972",
+          "ecli-es-ts-2018-3567"
         ],
         "art-81": [
           "ecli-es-ts-2022-612"
@@ -10366,7 +18400,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-110": [
           "ecli-es-ts-2022-2245",
-          "ecli-es-ts-2022-4356"
+          "ecli-es-ts-2022-4356",
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2020-3495"
         ],
         "art-16": [
           "ecli-es-ts-2021-4015"
@@ -10385,36 +18421,55 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4701"
         ],
         "art-192": [
-          "ecli-es-ts-2021-3554"
+          "ecli-es-ts-2021-3554",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-1353",
+          "ecli-es-ts-2017-4053",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2018-3452",
+          "ecli-es-ts-2018-2582",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-213": [
           "ecli-es-ts-2021-3404"
         ],
         "art-45": [
-          "ecli-es-ts-2022-1727"
+          "ecli-es-ts-2022-1727",
+          "ecli-es-ts-2018-2467",
+          "ecli-es-ts-2018-3285"
         ],
         "art-235": [
           "ecli-es-ts-2022-181",
           "ecli-es-ts-2022-3354",
-          "ecli-es-ts-2022-2647"
+          "ecli-es-ts-2022-2647",
+          "ecli-es-ts-2018-272",
+          "ecli-es-ts-2018-1350",
+          "ecli-es-ts-2019-1930",
+          "ecli-es-ts-2019-1401"
         ],
         "art-251": [
           "ecli-es-ts-2022-202"
         ],
         "art-304": [
-          "ecli-es-ts-2022-202"
+          "ecli-es-ts-2022-202",
+          "ecli-es-ts-2019-1761",
+          "ecli-es-ts-2020-425"
         ],
         "art-139": [
           "ecli-es-ts-2023-2433"
         ],
         "art-83": [
-          "ecli-es-ts-2023-972"
+          "ecli-es-ts-2023-972",
+          "ecli-es-ts-2019-442"
         ],
         "art-156": [
           "ecli-es-ts-2023-1673"
         ],
         "art-165": [
-          "ecli-es-ts-2023-2035"
+          "ecli-es-ts-2023-2035",
+          "ecli-es-ts-2018-739",
+          "ecli-es-ts-2019-990"
         ],
         "art-167": [
           "ecli-es-ts-2022-4883"
@@ -10441,13 +18496,132 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-581"
         ],
         "art-2": [
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2020-3495"
         ],
         "art-202": [
           "ecli-es-ts-2023-581"
         ],
         "art-7": [
           "ecli-es-ts-2023-581"
+        ],
+        "art-63": [
+          "ecli-es-ts-2017-4782"
+        ],
+        "art-278": [
+          "ecli-es-ts-2017-3592"
+        ],
+        "art-286": [
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2017-3151"
+        ],
+        "art-179": [
+          "ecli-es-ts-2017-4806",
+          "ecli-es-ts-2018-3190"
+        ],
+        "art-116": [
+          "ecli-es-ts-2017-3663",
+          "ecli-es-ts-2018-3567",
+          "ecli-es-ts-2019-4328",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-241": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-280": [
+          "ecli-es-ts-2017-3151",
+          "ecli-es-ts-2017-3158"
+        ],
+        "art-281": [
+          "ecli-es-ts-2017-3151"
+        ],
+        "art-69": [
+          "ecli-es-ts-2017-4782",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-26": [
+          "ecli-es-ts-2018-449",
+          "ecli-es-ts-2019-724"
+        ],
+        "art-56": [
+          "ecli-es-ts-2018-758",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-222": [
+          "ecli-es-ts-2017-4749",
+          "ecli-es-ts-2018-1706"
+        ],
+        "art-225": [
+          "ecli-es-ts-2018-1052",
+          "ecli-es-ts-2017-3522"
+        ],
+        "art-218": [
+          "ecli-es-ts-2017-2625"
+        ],
+        "art-236": [
+          "ecli-es-ts-2018-1194",
+          "ecli-es-ts-2018-1236"
+        ],
+        "art-247": [
+          "ecli-es-ts-2017-4046",
+          "ecli-es-ts-2018-3602",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-117": [
+          "ecli-es-ts-2018-3567"
+        ],
+        "art-23": [
+          "ecli-es-ts-2019-883",
+          "ecli-es-ts-2019-4328"
+        ],
+        "art-276": [
+          "ecli-es-ts-2018-4501"
+        ],
+        "art-178": [
+          "ecli-es-ts-2019-1928"
+        ],
+        "art-195": [
+          "ecli-es-ts-2018-4574",
+          "ecli-es-ts-2018-2467"
+        ],
+        "art-60": [
+          "ecli-es-ts-2018-2467"
+        ],
+        "art-274": [
+          "ecli-es-ts-2018-2167"
+        ],
+        "art-237": [
+          "ecli-es-ts-2018-4549"
+        ],
+        "art-269": [
+          "ecli-es-ts-2018-4549"
+        ],
+        "art-41": [
+          "ecli-es-ts-2019-4284",
+          "ecli-es-ts-2019-4272"
+        ],
+        "art-106": [
+          "ecli-es-ts-2019-4293"
+        ],
+        "art-197": [
+          "ecli-es-ts-2019-2996",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-1": [
+          "ecli-es-ts-2021-2113a"
+        ],
+        "art-108": [
+          "ecli-es-ts-2020-2556"
+        ],
+        "art-294": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-303": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-43": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -10455,29 +18629,38 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-24": [
-          "ecli-es-ts-2025-2934a"
+          "ecli-es-ts-2025-2934a",
+          "ecli-es-ts-2020-3191"
         ],
         "art-248": [
           "ecli-es-ts-2024-5615",
           "ecli-es-ts-2025-398",
           "ecli-es-ts-2025-3272",
-          "ecli-es-ts-2023-55"
+          "ecli-es-ts-2023-55",
+          "ecli-es-ts-2018-2559",
+          "ecli-es-ts-2020-3649"
         ],
         "art-192": [
           "ecli-es-ts-2024-4618",
-          "ecli-es-ts-2023-3356"
+          "ecli-es-ts-2023-3356",
+          "ecli-es-ts-2017-4142"
         ],
         "art-132": [
           "ecli-es-ts-2024-4270",
-          "ecli-es-ts-2023-5446"
+          "ecli-es-ts-2023-5446",
+          "ecli-es-ts-2018-14",
+          "ecli-es-ts-2019-3533"
         ],
         "art-120": [
           "ecli-es-ts-2025-48",
-          "ecli-es-ts-2025-3040"
+          "ecli-es-ts-2025-3040",
+          "ecli-es-ts-2018-2658",
+          "ecli-es-ts-2019-2438"
         ],
         "art-20": [
           "ecli-es-ts-2024-3862",
-          "ecli-es-ts-2025-4180"
+          "ecli-es-ts-2025-4180",
+          "ecli-es-ts-2019-3033"
         ],
         "art-25": [
           "ecli-es-ts-2024-3862"
@@ -10486,17 +18669,22 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-4606",
           "ecli-es-ts-2024-4621",
           "ecli-es-ts-2025-4967",
-          "ecli-es-ts-2023-3356"
+          "ecli-es-ts-2023-3356",
+          "ecli-es-ts-2019-591",
+          "ecli-es-ts-2019-3035",
+          "ecli-es-ts-2021-438"
         ],
         "art-31-bis": [
           "ecli-es-ts-2025-1922",
           "ecli-es-ts-2025-4223",
           "ecli-es-ts-2022-4116",
-          "ecli-es-ts-2024-1158"
+          "ecli-es-ts-2024-1158",
+          "ecli-es-ts-2019-279"
         ],
         "art-76": [
           "ecli-es-ts-2024-4319",
-          "ecli-es-ts-2023-3356"
+          "ecli-es-ts-2023-3356",
+          "ecli-es-ts-2017-3563"
         ],
         "art-128": [
           "ecli-es-ts-2025-50"
@@ -10506,7 +18694,8 @@ window.BOE_NOTAS_TS = {
         ],
         "art-136": [
           "ecli-es-ts-2025-1491",
-          "ecli-es-ts-2024-472"
+          "ecli-es-ts-2024-472",
+          "ecli-es-ts-2019-3035"
         ],
         "art-138": [
           "ecli-es-ts-2024-3772"
@@ -10514,7 +18703,9 @@ window.BOE_NOTAS_TS = {
         "art-140": [
           "ecli-es-ts-2024-3772",
           "ecli-es-ts-2025-3535",
-          "ecli-es-ts-2022-965"
+          "ecli-es-ts-2022-965",
+          "ecli-es-ts-2018-3878",
+          "ecli-es-ts-2019-3910"
         ],
         "art-142": [
           "ecli-es-ts-2024-3772"
@@ -10525,27 +18716,40 @@ window.BOE_NOTAS_TS = {
         "art-148": [
           "ecli-es-ts-2024-3772",
           "ecli-es-ts-2025-3188",
-          "ecli-es-ts-2023-1282"
+          "ecli-es-ts-2023-1282",
+          "ecli-es-ts-2018-612",
+          "ecli-es-ts-2019-3910",
+          "ecli-es-ts-2021-438",
+          "ecli-es-ts-2020-2260"
         ],
         "art-173": [
           "ecli-es-ts-2024-5980",
           "ecli-es-ts-2026-626",
           "ecli-es-ts-2025-3616",
           "ecli-es-ts-2022-1644",
-          "ecli-es-ts-2024-1343"
+          "ecli-es-ts-2024-1343",
+          "ecli-es-ts-2018-4360",
+          "ecli-es-ts-2020-2967"
         ],
         "art-180": [
-          "ecli-es-ts-2024-4621"
+          "ecli-es-ts-2024-4621",
+          "ecli-es-ts-2018-2663"
         ],
         "art-181": [
           "ecli-es-ts-2024-4621",
           "ecli-es-ts-2021-3843",
           "ecli-es-ts-2023-2769",
           "ecli-es-ts-2023-3356",
-          "ecli-es-ts-2024-2102"
+          "ecli-es-ts-2024-2102",
+          "ecli-es-ts-2018-2663",
+          "ecli-es-ts-2020-2989",
+          "ecli-es-ts-2020-4480"
         ],
         "art-183": [
-          "ecli-es-ts-2024-4621"
+          "ecli-es-ts-2024-4621",
+          "ecli-es-ts-2017-4142",
+          "ecli-es-ts-2018-2663",
+          "ecli-es-ts-2019-4077"
         ],
         "art-186": [
           "ecli-es-ts-2024-4621",
@@ -10560,7 +18764,13 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-3272",
           "ecli-es-ts-2021-3316",
           "ecli-es-ts-2023-377",
-          "ecli-es-ts-2023-1214"
+          "ecli-es-ts-2023-1214",
+          "ecli-es-ts-2018-14",
+          "ecli-es-ts-2018-2028",
+          "ecli-es-ts-2018-2665",
+          "ecli-es-ts-2018-2559",
+          "ecli-es-ts-2019-3925",
+          "ecli-es-ts-2020-4480"
         ],
         "art-202": [
           "ecli-es-ts-2024-5200"
@@ -10571,20 +18781,25 @@ window.BOE_NOTAS_TS = {
         "art-234": [
           "ecli-es-ts-2024-6213",
           "ecli-es-ts-2025-4397",
-          "ecli-es-ts-2021-3316"
+          "ecli-es-ts-2021-3316",
+          "ecli-es-ts-2018-2649"
         ],
         "art-235": [
-          "ecli-es-ts-2024-6213"
+          "ecli-es-ts-2024-6213",
+          "ecli-es-ts-2018-2649"
         ],
         "art-244": [
-          "ecli-es-ts-2025-698"
+          "ecli-es-ts-2025-698",
+          "ecli-es-ts-2020-2967"
         ],
         "art-249": [
           "ecli-es-ts-2024-5615",
           "ecli-es-ts-2025-3272"
         ],
         "art-252": [
-          "ecli-es-ts-2024-4777"
+          "ecli-es-ts-2024-4777",
+          "ecli-es-ts-2017-4068",
+          "ecli-es-ts-2019-3925"
         ],
         "art-270": [
           "ecli-es-ts-2025-932",
@@ -10601,47 +18816,59 @@ window.BOE_NOTAS_TS = {
         "art-305": [
           "ecli-es-ts-2024-4776",
           "ecli-es-ts-2023-718",
-          "ecli-es-ts-2023-4320"
+          "ecli-es-ts-2023-4320",
+          "ecli-es-ts-2017-4214",
+          "ecli-es-ts-2018-3492",
+          "ecli-es-ts-2021-556"
         ],
         "art-307": [
           "ecli-es-ts-2024-4776",
-          "ecli-es-ts-2022-441"
+          "ecli-es-ts-2022-441",
+          "ecli-es-ts-2019-3683"
         ],
         "art-316": [
           "ecli-es-ts-2025-609"
         ],
         "art-319": [
-          "ecli-es-ts-2024-5201"
+          "ecli-es-ts-2024-5201",
+          "ecli-es-ts-2017-4594"
         ],
         "art-334": [
           "ecli-es-ts-2024-5201"
         ],
         "art-335": [
           "ecli-es-ts-2024-5201",
-          "ecli-es-ts-2026-919"
+          "ecli-es-ts-2026-919",
+          "ecli-es-ts-2020-3774"
         ],
         "art-337": [
           "ecli-es-ts-2024-5201",
-          "ecli-es-ts-2022-1086"
+          "ecli-es-ts-2022-1086",
+          "ecli-es-ts-2020-2"
         ],
         "art-338": [
-          "ecli-es-ts-2024-5201"
+          "ecli-es-ts-2024-5201",
+          "ecli-es-ts-2021-554"
         ],
         "art-779": [
           "ecli-es-ts-2024-5201"
         ],
         "art-368": [
           "ecli-es-ts-2024-5355",
-          "ecli-es-ts-2021-3760"
+          "ecli-es-ts-2021-3760",
+          "ecli-es-ts-2017-3959"
         ],
         "art-384": [
           "ecli-es-ts-2025-186",
-          "ecli-es-ts-2025-4387"
+          "ecli-es-ts-2025-4387",
+          "ecli-es-ts-2019-2601",
+          "ecli-es-ts-2019-2612"
         ],
         "art-390": [
           "ecli-es-ts-2024-4936",
           "ecli-es-ts-2022-3262",
-          "ecli-es-ts-2023-3253"
+          "ecli-es-ts-2023-3253",
+          "ecli-es-ts-2018-3013"
         ],
         "art-392": [
           "ecli-es-ts-2024-4936",
@@ -10656,7 +18883,11 @@ window.BOE_NOTAS_TS = {
         "art-197": [
           "ecli-es-ts-2025-398",
           "ecli-es-ts-2022-88",
-          "ecli-es-ts-2022-2999"
+          "ecli-es-ts-2022-2999",
+          "ecli-es-ts-2020-2",
+          "ecli-es-ts-2019-4287",
+          "ecli-es-ts-2020-3774",
+          "ecli-es-ts-2020-3118"
         ],
         "art-413": [
           "ecli-es-ts-2025-398"
@@ -10674,10 +18905,14 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-5223"
         ],
         "art-542": [
-          "ecli-es-ts-2025-481"
+          "ecli-es-ts-2025-481",
+          "ecli-es-ts-2019-140a",
+          "ecli-es-ts-2019-2141a",
+          "ecli-es-ts-2020-4283"
         ],
         "art-557": [
-          "ecli-es-ts-2024-4871"
+          "ecli-es-ts-2024-4871",
+          "ecli-es-ts-2020-2053"
         ],
         "art-557-bis": [
           "ecli-es-ts-2024-4871"
@@ -10698,10 +18933,12 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-1998",
           "ecli-es-ts-2026-1739",
           "ecli-es-ts-2023-1282",
-          "ecli-es-ts-2023-2048"
+          "ecli-es-ts-2023-2048",
+          "ecli-es-ts-2018-612"
         ],
         "art-229": [
-          "ecli-es-ts-2025-4393"
+          "ecli-es-ts-2025-4393",
+          "ecli-es-ts-2018-2659"
         ],
         "art-470": [
           "ecli-es-ts-2026-819"
@@ -10718,7 +18955,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4786",
           "ecli-es-ts-2021-10660a",
           "ecli-es-ts-2022-4312",
-          "ecli-es-ts-2024-598"
+          "ecli-es-ts-2024-598",
+          "ecli-es-ts-2019-4077"
         ],
         "art-179": [
           "ecli-es-ts-2025-3535",
@@ -10730,11 +18968,13 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4387"
         ],
         "art-48": [
-          "ecli-es-ts-2025-4223"
+          "ecli-es-ts-2025-4223",
+          "ecli-es-ts-2017-3563"
         ],
         "art-89": [
           "ecli-es-ts-2025-4223",
-          "ecli-es-ts-2024-757"
+          "ecli-es-ts-2024-757",
+          "ecli-es-ts-2020-536"
         ],
         "art-171": [
           "ecli-es-ts-2025-3188"
@@ -10756,10 +18996,12 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3449",
           "ecli-es-ts-2021-4217",
           "ecli-es-ts-2022-3258",
-          "ecli-es-ts-2023-3076"
+          "ecli-es-ts-2023-3076",
+          "ecli-es-ts-2020-3191"
         ],
         "art-369-bis": [
-          "ecli-es-ts-2025-4151"
+          "ecli-es-ts-2025-4151",
+          "ecli-es-ts-2019-2347"
         ],
         "art-399-bis": [
           "ecli-es-ts-2025-3748"
@@ -10769,19 +19011,26 @@ window.BOE_NOTAS_TS = {
         ],
         "art-468": [
           "ecli-es-ts-2025-3616",
-          "ecli-es-ts-2024-1111"
+          "ecli-es-ts-2024-1111",
+          "ecli-es-ts-2017-4380",
+          "ecli-es-ts-2017-4665",
+          "ecli-es-ts-2018-2665"
         ],
         "art-510": [
           "ecli-es-ts-2025-4967",
-          "ecli-es-ts-2023-1404"
+          "ecli-es-ts-2023-1404",
+          "ecli-es-ts-2020-4283"
         ],
         "art-556": [
           "ecli-es-ts-2025-4180",
-          "ecli-es-ts-2023-5752"
+          "ecli-es-ts-2023-5752",
+          "ecli-es-ts-2021-668"
         ],
         "art-31": [
           "ecli-es-ts-2021-2931",
-          "ecli-es-ts-2022-4116"
+          "ecli-es-ts-2022-4116",
+          "ecli-es-ts-2019-279",
+          "ecli-es-ts-2019-4206"
         ],
         "art-127": [
           "ecli-es-ts-2022-7072a"
@@ -10793,7 +19042,11 @@ window.BOE_NOTAS_TS = {
         "art-153": [
           "ecli-es-ts-2022-441",
           "ecli-es-ts-2022-51",
-          "ecli-es-ts-2022-3310"
+          "ecli-es-ts-2022-3310",
+          "ecli-es-ts-2018-2665",
+          "ecli-es-ts-2019-591",
+          "ecli-es-ts-2020-2",
+          "ecli-es-ts-2020-676"
         ],
         "art-263": [
           "ecli-es-ts-2022-441"
@@ -10801,13 +19054,18 @@ window.BOE_NOTAS_TS = {
         "art-8": [
           "ecli-es-ts-2021-4313",
           "ecli-es-ts-2021-3316",
-          "ecli-es-ts-2022-1644"
+          "ecli-es-ts-2022-1644",
+          "ecli-es-ts-2018-58",
+          "ecli-es-ts-2019-22",
+          "ecli-es-ts-2019-2347",
+          "ecli-es-ts-2020-2053"
         ],
         "art-150": [
           "ecli-es-ts-2022-51"
         ],
         "art-183-quater": [
-          "ecli-es-ts-2022-246"
+          "ecli-es-ts-2022-246",
+          "ecli-es-ts-2021-908"
         ],
         "art-203": [
           "ecli-es-ts-2022-88"
@@ -10816,7 +19074,10 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3316"
         ],
         "art-242": [
-          "ecli-es-ts-2021-3316"
+          "ecli-es-ts-2021-3316",
+          "ecli-es-ts-2018-2665",
+          "ecli-es-ts-2018-2649",
+          "ecli-es-ts-2019-3798"
         ],
         "art-70": [
           "ecli-es-ts-2021-3316"
@@ -10831,7 +19092,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-1086"
         ],
         "art-419": [
-          "ecli-es-ts-2021-4217"
+          "ecli-es-ts-2021-4217",
+          "ecli-es-ts-2017-3805"
         ],
         "art-461": [
           "ecli-es-ts-2021-4217"
@@ -10851,7 +19113,8 @@ window.BOE_NOTAS_TS = {
         "art-77": [
           "ecli-es-ts-2021-3843",
           "ecli-es-ts-2024-1111",
-          "ecli-es-ts-2024-2102"
+          "ecli-es-ts-2024-2102",
+          "ecli-es-ts-2017-4380"
         ],
         "art-363": [
           "ecli-es-ts-2022-3373"
@@ -10860,13 +19123,16 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-128"
         ],
         "art-149": [
-          "ecli-es-ts-2023-1282"
+          "ecli-es-ts-2023-1282",
+          "ecli-es-ts-2018-612",
+          "ecli-es-ts-2021-438"
         ],
         "art-174": [
           "ecli-es-ts-2023-1255"
         ],
         "art-195": [
-          "ecli-es-ts-2022-3249"
+          "ecli-es-ts-2022-3249",
+          "ecli-es-ts-2021-1159"
         ],
         "art-245": [
           "ecli-es-ts-2023-2136"
@@ -10893,7 +19159,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-472"
         ],
         "art-78": [
-          "ecli-es-ts-2024-472"
+          "ecli-es-ts-2024-472",
+          "ecli-es-ts-2020-2054"
         ],
         "art-391": [
           "ecli-es-ts-2023-3253"
@@ -10902,7 +19169,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-3253"
         ],
         "art-577": [
-          "ecli-es-ts-2023-3253"
+          "ecli-es-ts-2023-3253",
+          "ecli-es-ts-2018-2555"
         ],
         "art-578": [
           "ecli-es-ts-2023-3253"
@@ -10932,7 +19200,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-1190"
         ],
         "art-253": [
-          "ecli-es-ts-2023-3099"
+          "ecli-es-ts-2023-3099",
+          "ecli-es-ts-2017-4068",
+          "ecli-es-ts-2017-2715"
         ],
         "art-254": [
           "ecli-es-ts-2023-3099"
@@ -10950,7 +19220,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-3076"
         ],
         "art-432": [
-          "ecli-es-ts-2023-3076"
+          "ecli-es-ts-2023-3076",
+          "ecli-es-ts-2019-1744",
+          "ecli-es-ts-2019-2141a"
         ],
         "art-433": [
           "ecli-es-ts-2023-3076"
@@ -10962,18 +19234,253 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-116"
         ],
         "art-139": [
-          "ecli-es-ts-2023-5752"
+          "ecli-es-ts-2023-5752",
+          "ecli-es-ts-2018-58",
+          "ecli-es-ts-2018-3878"
+        ],
+        "art-172": [
+          "ecli-es-ts-2017-4145",
+          "ecli-es-ts-2017-4142"
+        ],
+        "art-620": [
+          "ecli-es-ts-2017-4145"
+        ],
+        "art-66": [
+          "ecli-es-ts-2017-4483",
+          "ecli-es-ts-2019-269",
+          "ecli-es-ts-2019-2303"
+        ],
+        "art-58": [
+          "ecli-es-ts-2017-3563",
+          "ecli-es-ts-2019-2997",
+          "ecli-es-ts-2020-3159"
+        ],
+        "art-351": [
+          "ecli-es-ts-2018-58"
+        ],
+        "art-145-bis": [
+          "ecli-es-ts-2017-4790"
+        ],
+        "art-193": [
+          "ecli-es-ts-2017-4142"
+        ],
+        "art-199": [
+          "ecli-es-ts-2017-4727"
+        ],
+        "art-305-bis": [
+          "ecli-es-ts-2017-4214"
+        ],
+        "art-3": [
+          "ecli-es-ts-2018-13"
+        ],
+        "art-318-bis": [
+          "ecli-es-ts-2018-13"
+        ],
+        "art-377": [
+          "ecli-es-ts-2017-3959",
+          "ecli-es-ts-2019-4175"
+        ],
+        "art-382": [
+          "ecli-es-ts-2018-317"
+        ],
+        "art-408": [
+          "ecli-es-ts-2017-3805"
+        ],
+        "art-579": [
+          "ecli-es-ts-2018-858"
+        ],
+        "art-90": [
+          "ecli-es-ts-2018-230"
+        ],
+        "art-7-bis": [
+          "ecli-es-ts-2018-3162a"
+        ],
+        "art-57": [
+          "ecli-es-ts-2018-2665",
+          "ecli-es-ts-2020-676"
+        ],
+        "art-84": [
+          "ecli-es-ts-2018-2665"
+        ],
+        "art-75": [
+          "ecli-es-ts-2019-1277"
+        ],
+        "art-16": [
+          "ecli-es-ts-2018-4094"
+        ],
+        "art-65": [
+          "ecli-es-ts-2018-3575"
+        ],
+        "art-21": [
+          "ecli-es-ts-2019-22",
+          "ecli-es-ts-2019-3033",
+          "ecli-es-ts-2019-3704"
+        ],
+        "art-31-ter": [
+          "ecli-es-ts-2019-279",
+          "ecli-es-ts-2020-2"
+        ],
+        "art-82": [
+          "ecli-es-ts-2018-3693"
+        ],
+        "art-183-ter": [
+          "ecli-es-ts-2018-2663"
+        ],
+        "art-237": [
+          "ecli-es-ts-2018-2649",
+          "ecli-es-ts-2019-3798"
+        ],
+        "art-250": [
+          "ecli-es-ts-2018-2559",
+          "ecli-es-ts-2019-3925",
+          "ecli-es-ts-2020-3649"
+        ],
+        "art-251": [
+          "ecli-es-ts-2018-2559",
+          "ecli-es-ts-2019-3925"
+        ],
+        "art-296": [
+          "ecli-es-ts-2018-2559"
+        ],
+        "art-308": [
+          "ecli-es-ts-2018-2559"
+        ],
+        "art-380": [
+          "ecli-es-ts-2019-278",
+          "ecli-es-ts-2021-2492"
+        ],
+        "art-290": [
+          "ecli-es-ts-2018-3013"
+        ],
+        "art-439": [
+          "ecli-es-ts-2019-1744"
+        ],
+        "art-379": [
+          "ecli-es-ts-2018-3681"
+        ],
+        "art-441": [
+          "ecli-es-ts-2019-1664"
+        ],
+        "art-446": [
+          "ecli-es-ts-2019-140a",
+          "ecli-es-ts-2018-11340a",
+          "ecli-es-ts-2019-2141a",
+          "ecli-es-ts-2020-2053"
+        ],
+        "art-448": [
+          "ecli-es-ts-2019-140a",
+          "ecli-es-ts-2019-2141a"
+        ],
+        "art-435": [
+          "ecli-es-ts-2019-2141a"
+        ],
+        "art-473": [
+          "ecli-es-ts-2019-2141a"
+        ],
+        "art-621": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-385-ter": [
+          "ecli-es-ts-2020-2"
+        ],
+        "art-11": [
+          "ecli-es-ts-2019-2572"
+        ],
+        "art-62": [
+          "ecli-es-ts-2019-4206"
+        ],
+        "art-36": [
+          "ecli-es-ts-2019-2997"
+        ],
+        "art-215": [
+          "ecli-es-ts-2019-3533"
+        ],
+        "art-359": [
+          "ecli-es-ts-2019-2347"
+        ],
+        "art-346": [
+          "ecli-es-ts-2019-3928"
+        ],
+        "art-184": [
+          "ecli-es-ts-2019-3704"
+        ],
+        "art-434": [
+          "ecli-es-ts-2019-3704"
+        ],
+        "art-443": [
+          "ecli-es-ts-2019-3704"
+        ],
+        "art-444": [
+          "ecli-es-ts-2019-3704"
+        ],
+        "art-424": [
+          "ecli-es-ts-2019-2303"
+        ],
+        "art-426": [
+          "ecli-es-ts-2019-2303"
+        ],
+        "art-227-bis": [
+          "ecli-es-ts-2020-3774"
+        ],
+        "art-352": [
+          "ecli-es-ts-2020-3774"
+        ],
+        "art-239": [
+          "ecli-es-ts-2020-2967"
+        ],
+        "art-201": [
+          "ecli-es-ts-2020-3095",
+          "ecli-es-ts-2020-3118"
+        ],
+        "art-514": [
+          "ecli-es-ts-2020-2053"
+        ],
+        "art-59": [
+          "ecli-es-ts-2020-3159"
+        ],
+        "art-127-bis": [
+          "ecli-es-ts-2020-3777"
+        ],
+        "art-67": [
+          "ecli-es-ts-2021-438"
+        ],
+        "art-197-bis": [
+          "ecli-es-ts-2020-3118"
+        ],
+        "art-198": [
+          "ecli-es-ts-2020-3118"
+        ],
+        "art-422": [
+          "ecli-es-ts-2020-3191"
+        ],
+        "art-456": [
+          "ecli-es-ts-2021-69"
+        ],
+        "art-406": [
+          "ecli-es-ts-2020-2260"
+        ],
+        "art-573-bis": [
+          "ecli-es-ts-2020-2260"
         ]
       }
     },
     "BOE-A-2007-12869": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2019-2883"
+      ],
       "articulos": {
         "art-26": [
           "ecli-es-ts-2024-6352"
         ],
         "art-7": [
-          "ecli-es-ts-2024-6352"
+          "ecli-es-ts-2024-6352",
+          "ecli-es-ts-2021-410"
+        ],
+        "art-8": [
+          "ecli-es-ts-2017-4317"
+        ],
+        "art-44": [
+          "ecli-es-ts-2018-191"
         ]
       }
     },
@@ -11017,7 +19524,8 @@ window.BOE_NOTAS_TS = {
         "art-954": [
           "ecli-es-ts-2024-6352",
           "ecli-es-ts-2025-2896",
-          "ecli-es-ts-2023-5065"
+          "ecli-es-ts-2023-5065",
+          "ecli-es-ts-2019-1277"
         ],
         "art-652": [
           "ecli-es-ts-2025-275"
@@ -11029,7 +19537,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-1482"
         ],
         "art-588": [
-          "ecli-es-ts-2025-1487"
+          "ecli-es-ts-2025-1487",
+          "ecli-es-ts-2020-3191"
         ],
         "art-14": [
           "ecli-es-ts-2024-4618"
@@ -11046,16 +19555,22 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4932",
           "ecli-es-ts-2021-4053",
           "ecli-es-ts-2022-3048",
-          "ecli-es-ts-2023-4425"
+          "ecli-es-ts-2023-4425",
+          "ecli-es-ts-2018-2945",
+          "ecli-es-ts-2021-2267"
         ],
         "art-384": [
           "ecli-es-ts-2024-4286"
         ],
         "art-714": [
-          "ecli-es-ts-2024-3767"
+          "ecli-es-ts-2024-3767",
+          "ecli-es-ts-2018-2028",
+          "ecli-es-ts-2018-218",
+          "ecli-es-ts-2019-4221"
         ],
         "art-383": [
-          "ecli-es-ts-2024-3903"
+          "ecli-es-ts-2024-3903",
+          "ecli-es-ts-2017-4793"
         ],
         "art-847": [
           "ecli-es-ts-2024-3903"
@@ -11066,24 +19581,37 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-5783",
           "ecli-es-ts-2022-12",
           "ecli-es-ts-2023-5579",
-          "ecli-es-ts-2024-1614"
+          "ecli-es-ts-2024-1614",
+          "ecli-es-ts-2017-3744",
+          "ecli-es-ts-2018-1889",
+          "ecli-es-ts-2018-3013",
+          "ecli-es-ts-2019-109",
+          "ecli-es-ts-2018-3489",
+          "ecli-es-ts-2019-3023",
+          "ecli-es-ts-2019-3934",
+          "ecli-es-ts-2019-3188",
+          "ecli-es-ts-2020-2989"
         ],
         "art-792": [
           "ecli-es-ts-2024-3867"
         ],
         "art-850": [
           "ecli-es-ts-2025-1362",
-          "ecli-es-ts-2023-660"
+          "ecli-es-ts-2023-660",
+          "ecli-es-ts-2021-444"
         ],
         "art-282-bis": [
           "ecli-es-ts-2025-4652"
         ],
         "art-240": [
-          "ecli-es-ts-2025-3833"
+          "ecli-es-ts-2025-3833",
+          "ecli-es-ts-2018-4122"
         ],
         "art-852": [
           "ecli-es-ts-2025-3833",
-          "ecli-es-ts-2023-3879"
+          "ecli-es-ts-2023-3879",
+          "ecli-es-ts-2018-3013",
+          "ecli-es-ts-2019-109"
         ],
         "art-375": [
           "ecli-es-ts-2025-3537"
@@ -11095,7 +19623,11 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3944"
         ],
         "art-416": [
-          "ecli-es-ts-2023-1403"
+          "ecli-es-ts-2023-1403",
+          "ecli-es-ts-2018-1915",
+          "ecli-es-ts-2018-218",
+          "ecli-es-ts-2020-3649",
+          "ecli-es-ts-2020-3432"
         ],
         "art-459": [
           "ecli-es-ts-2021-4382"
@@ -11111,7 +19643,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3778"
         ],
         "art-848": [
-          "ecli-es-ts-2021-3778"
+          "ecli-es-ts-2021-3778",
+          "ecli-es-ts-2018-782",
+          "ecli-es-ts-2020-2054"
         ],
         "art-899": [
           "ecli-es-ts-2021-4152"
@@ -11120,7 +19654,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-15561a"
         ],
         "art-851": [
-          "ecli-es-ts-2023-660"
+          "ecli-es-ts-2023-660",
+          "ecli-es-ts-2018-3489"
         ],
         "art-737": [
           "ecli-es-ts-2022-2818"
@@ -11132,14 +19667,123 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-2090"
         ],
         "art-726": [
-          "ecli-es-ts-2023-2959"
+          "ecli-es-ts-2023-2959",
+          "ecli-es-ts-2018-4001"
+        ],
+        "art-730": [
+          "ecli-es-ts-2018-1915",
+          "ecli-es-ts-2018-218",
+          "ecli-es-ts-2018-4046",
+          "ecli-es-ts-2019-4221",
+          "ecli-es-ts-2019-2600"
+        ],
+        "art-707": [
+          "ecli-es-ts-2018-218"
+        ],
+        "art-2": [
+          "ecli-es-ts-2018-2"
+        ],
+        "art-786": [
+          "ecli-es-ts-2018-856",
+          "ecli-es-ts-2020-3191",
+          "ecli-es-ts-2021-926"
+        ],
+        "art-544-quinquies": [
+          "ecli-es-ts-2018-782"
+        ],
+        "art-988": [
+          "ecli-es-ts-2018-782",
+          "ecli-es-ts-2019-766",
+          "ecli-es-ts-2018-3693"
+        ],
+        "art-733": [
+          "ecli-es-ts-2017-2715",
+          "ecli-es-ts-2019-863"
+        ],
+        "art-103": [
+          "ecli-es-ts-2018-4219"
+        ],
+        "art-109-bis": [
+          "ecli-es-ts-2018-4219"
+        ],
+        "art-262": [
+          "ecli-es-ts-2018-4219"
+        ],
+        "art-308": [
+          "ecli-es-ts-2018-4219"
+        ],
+        "art-17": [
+          "ecli-es-ts-2019-766"
+        ],
+        "art-588-bis": [
+          "ecli-es-ts-2018-4129"
+        ],
+        "art-282": [
+          "ecli-es-ts-2018-3541"
+        ],
+        "art-729": [
+          "ecli-es-ts-2018-4046",
+          "ecli-es-ts-2020-3201"
+        ],
+        "art-239": [
+          "ecli-es-ts-2018-4122"
+        ],
+        "art-697": [
+          "ecli-es-ts-2019-109",
+          "ecli-es-ts-2020-3263"
+        ],
+        "art-111": [
+          "ecli-es-ts-2019-1962a"
+        ],
+        "art-840": [
+          "ecli-es-ts-2018-9455a"
+        ],
+        "art-841": [
+          "ecli-es-ts-2018-9455a"
+        ],
+        "art-384-bis": [
+          "ecli-es-ts-2019-2141a"
+        ],
+        "art-656": [
+          "ecli-es-ts-2019-2997"
+        ],
+        "art-772": [
+          "ecli-es-ts-2019-2600"
+        ],
+        "art-115": [
+          "ecli-es-ts-2021-5033a"
+        ],
+        "art-9": [
+          "ecli-es-ts-2021-5033a"
+        ],
+        "art-985": [
+          "ecli-es-ts-2021-5033a"
+        ],
+        "art-567": [
+          "ecli-es-ts-2020-2430"
+        ],
+        "art-588-quinquies": [
+          "ecli-es-ts-2021-1309"
+        ],
+        "art-448": [
+          "ecli-es-ts-2020-3432"
+        ],
+        "art-777": [
+          "ecli-es-ts-2020-3432"
+        ],
+        "art-787": [
+          "ecli-es-ts-2020-3263"
+        ],
+        "art-790": [
+          "ecli-es-ts-2021-444"
         ]
       }
     },
     "BOE-A-1999-2938": {
       "generales": [
         "ecli-es-ts-2022-4843",
-        "ecli-es-ts-2023-13842"
+        "ecli-es-ts-2023-13842",
+        "ecli-es-ts-2021-1"
       ],
       "articulos": {}
     },
@@ -11147,22 +19791,32 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-1964": [
-          "ecli-es-ts-2023-5200"
+          "ecli-es-ts-2023-5200",
+          "ecli-es-ts-2019-37",
+          "ecli-es-ts-2019-558",
+          "ecli-es-ts-2019-2917",
+          "ecli-es-ts-2020-536"
         ],
         "art-1969": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2018-376",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-3024"
         ],
         "art-1101": [
           "ecli-es-ts-2024-365",
-          "ecli-es-ts-2022-2242"
+          "ecli-es-ts-2022-2242",
+          "ecli-es-ts-2018-3889"
         ],
         "art-1108": [
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2020-915",
-          "ecli-es-ts-2022-2242"
+          "ecli-es-ts-2022-2242",
+          "ecli-es-ts-2018-3889"
         ],
         "art-1971": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2020-3649"
         ],
         "art-1100": [
           "ecli-es-ts-2020-915"
@@ -11170,16 +19824,20 @@ window.BOE_NOTAS_TS = {
         "art-5": [
           "ecli-es-ts-2020-915",
           "ecli-es-ts-2025-4143",
-          "ecli-es-ts-2022-4184"
+          "ecli-es-ts-2022-4184",
+          "ecli-es-ts-2018-1682"
         ],
         "art-1124": [
           "ecli-es-ts-2026-98",
           "ecli-es-ts-2026-2377",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2019-2207"
         ],
         "art-1903": [
           "ecli-es-ts-2026-1958",
-          "ecli-es-ts-2026-1534"
+          "ecli-es-ts-2026-1534",
+          "ecli-es-ts-2017-3248",
+          "ecli-es-ts-2017-7182a"
         ],
         "art-1006": [
           "ecli-es-ts-2026-2455"
@@ -11212,7 +19870,9 @@ window.BOE_NOTAS_TS = {
         "art-3": [
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2026-1228",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2019-2778"
         ],
         "art-4": [
           "ecli-es-ts-2025-4499"
@@ -11221,7 +19881,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-1452"
         ],
         "art-1301": [
-          "ecli-es-ts-2023-1287"
+          "ecli-es-ts-2023-1287",
+          "ecli-es-ts-2019-2207",
+          "ecli-es-ts-2019-2917"
         ],
         "art-1126": [
           "ecli-es-ts-2022-612"
@@ -11230,16 +19892,126 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-612"
         ],
         "art-7": [
-          "ecli-es-ts-2022-612"
+          "ecli-es-ts-2022-612",
+          "ecli-es-ts-2019-2253"
         ],
         "art-1129": [
-          "ecli-es-ts-2023-1287"
+          "ecli-es-ts-2023-1287",
+          "ecli-es-ts-2020-2422"
         ],
         "art-6": [
-          "ecli-es-ts-2023-5200"
+          "ecli-es-ts-2023-5200",
+          "ecli-es-ts-2019-558"
         ],
         "art-1935": [
           "ecli-es-ts-2023-3972"
+        ],
+        "art-9": [
+          "ecli-es-ts-2017-3246",
+          "ecli-es-ts-2017-4318"
+        ],
+        "art-665": [
+          "ecli-es-ts-2018-936"
+        ],
+        "art-667": [
+          "ecli-es-ts-2018-936"
+        ],
+        "art-675": [
+          "ecli-es-ts-2018-936"
+        ],
+        "art-1968": [
+          "ecli-es-ts-2018-1784",
+          "ecli-es-ts-2019-3352"
+        ],
+        "art-1974": [
+          "ecli-es-ts-2017-4741",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-84": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-97": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-99": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-1544": [
+          "ecli-es-ts-2017-7182a"
+        ],
+        "art-1303": [
+          "ecli-es-ts-2018-3889"
+        ],
+        "art-1896": [
+          "ecli-es-ts-2018-3889"
+        ],
+        "art-1158": [
+          "ecli-es-ts-2019-37"
+        ],
+        "art-1814": [
+          "ecli-es-ts-2018-3485"
+        ],
+        "art-116": [
+          "ecli-es-ts-2018-2658"
+        ],
+        "art-1255": [
+          "ecli-es-ts-2018-2658"
+        ],
+        "art-1973": [
+          "ecli-es-ts-2018-3567"
+        ],
+        "art-1261": [
+          "ecli-es-ts-2018-2591"
+        ],
+        "art-558": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-659": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-660": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-661": [
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-17": [
+          "ecli-es-ts-2019-4217"
+        ],
+        "art-24": [
+          "ecli-es-ts-2019-4217"
+        ],
+        "art-853": [
+          "ecli-es-ts-2019-2917"
+        ],
+        "art-1911": [
+          "ecli-es-ts-2019-4228"
+        ],
+        "art-1112": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-1321": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-22": [
+          "ecli-es-ts-2020-9283a"
+        ],
+        "art-1907": [
+          "ecli-es-ts-2020-2499"
+        ],
+        "art-1910": [
+          "ecli-es-ts-2020-2499"
+        ],
+        "art-1137": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-559": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -11250,7 +20022,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4764"
         ],
         "art-607": [
-          "ecli-es-ts-2024-5247"
+          "ecli-es-ts-2024-5247",
+          "ecli-es-ts-2018-230"
         ],
         "art-217": [
           "ecli-es-ts-2025-2065",
@@ -11259,7 +20032,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-3193",
           "ecli-es-ts-2022-2646",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2018-739",
+          "ecli-es-ts-2020-2556"
         ],
         "art-275": [
           "ecli-es-ts-2025-2065"
@@ -11268,7 +20043,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-4750"
         ],
         "art-218": [
-          "ecli-es-ts-2024-4750"
+          "ecli-es-ts-2024-4750",
+          "ecli-es-ts-2018-384"
         ],
         "art-22": [
           "ecli-es-ts-2024-4750"
@@ -11276,7 +20052,13 @@ window.BOE_NOTAS_TS = {
         "art-222": [
           "ecli-es-ts-2024-4750",
           "ecli-es-ts-2021-4371",
-          "ecli-es-ts-2022-833"
+          "ecli-es-ts-2022-833",
+          "ecli-es-ts-2017-3683",
+          "ecli-es-ts-2017-4785",
+          "ecli-es-ts-2019-693",
+          "ecli-es-ts-2019-984",
+          "ecli-es-ts-2018-3728",
+          "ecli-es-ts-2020-3495"
         ],
         "art-359": [
           "ecli-es-ts-2024-4750"
@@ -11286,7 +20068,10 @@ window.BOE_NOTAS_TS = {
         ],
         "art-510": [
           "ecli-es-ts-2020-915",
-          "ecli-es-ts-2021-4718"
+          "ecli-es-ts-2021-4718",
+          "ecli-es-ts-2017-2691",
+          "ecli-es-ts-2018-4489",
+          "ecli-es-ts-2020-3495"
         ],
         "art-576": [
           "ecli-es-ts-2020-915",
@@ -11296,7 +20081,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2242"
         ],
         "art-394": [
-          "ecli-es-ts-2025-5479"
+          "ecli-es-ts-2025-5479",
+          "ecli-es-ts-2020-2422"
         ],
         "art-398": [
           "ecli-es-ts-2025-5479"
@@ -11314,7 +20100,10 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4499",
           "ecli-es-ts-2021-3692",
           "ecli-es-ts-2022-2548",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2017-3683",
+          "ecli-es-ts-2019-37",
+          "ecli-es-ts-2018-3728"
         ],
         "art-42": [
           "ecli-es-ts-2021-3581a"
@@ -11339,21 +20128,28 @@ window.BOE_NOTAS_TS = {
         ],
         "art-570": [
           "ecli-es-ts-2022-10695a",
-          "ecli-es-ts-2022-2938"
+          "ecli-es-ts-2022-2938",
+          "ecli-es-ts-2020-3649"
         ],
         "art-7-bis": [
           "ecli-es-ts-2023-2090"
         ],
         "art-133": [
-          "ecli-es-ts-2022-3354"
+          "ecli-es-ts-2022-3354",
+          "ecli-es-ts-2020-3495"
         ],
         "art-512": [
           "ecli-es-ts-2022-2645",
           "ecli-es-ts-2023-581",
-          "ecli-es-ts-2024-312"
+          "ecli-es-ts-2024-312",
+          "ecli-es-ts-2017-3300",
+          "ecli-es-ts-2018-1135",
+          "ecli-es-ts-2018-4449",
+          "ecli-es-ts-2020-3495"
         ],
         "art-518": [
-          "ecli-es-ts-2023-5200"
+          "ecli-es-ts-2023-5200",
+          "ecli-es-ts-2020-3649"
         ],
         "art-50": [
           "ecli-es-ts-2023-13842"
@@ -11362,7 +20158,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-13842"
         ],
         "art-271": [
-          "ecli-es-ts-2023-5579"
+          "ecli-es-ts-2023-5579",
+          "ecli-es-ts-2017-3158"
         ],
         "art-541": [
           "ecli-es-ts-2023-4613"
@@ -11372,13 +20169,75 @@ window.BOE_NOTAS_TS = {
         ],
         "art-135": [
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2020-3495"
         ],
         "art-224": [
           "ecli-es-ts-2023-581"
         ],
         "art-265": [
           "ecli-es-ts-2023-581"
+        ],
+        "art-477": [
+          "ecli-es-ts-2017-3246"
+        ],
+        "art-4": [
+          "ecli-es-ts-2018-497"
+        ],
+        "art-1355": [
+          "ecli-es-ts-2017-3517"
+        ],
+        "art-777": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-17": [
+          "ecli-es-ts-2018-594"
+        ],
+        "art-207": [
+          "ecli-es-ts-2018-1194"
+        ],
+        "art-509": [
+          "ecli-es-ts-2018-1194"
+        ],
+        "art-552": [
+          "ecli-es-ts-2019-37"
+        ],
+        "art-6": [
+          "ecli-es-ts-2019-973",
+          "ecli-es-ts-2021-1"
+        ],
+        "art-319": [
+          "ecli-es-ts-2018-4001"
+        ],
+        "art-162": [
+          "ecli-es-ts-2018-2467"
+        ],
+        "art-693": [
+          "ecli-es-ts-2019-2207"
+        ],
+        "art-142": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-144": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-236": [
+          "ecli-es-ts-2019-3229"
+        ],
+        "art-263": [
+          "ecli-es-ts-2019-3649"
+        ],
+        "art-257": [
+          "ecli-es-ts-2021-6360a"
+        ],
+        "art-14": [
+          "ecli-es-ts-2020-3233"
+        ],
+        "art-306": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-416": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -11389,15 +20248,24 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4111"
         ],
         "art-6": [
-          "ecli-es-ts-2025-3801"
+          "ecli-es-ts-2025-3801",
+          "ecli-es-ts-2020-2556"
         ],
         "art-4": [
           "ecli-es-ts-2023-5913"
+        ],
+        "art-2": [
+          "ecli-es-ts-2018-3212"
+        ],
+        "art-8": [
+          "ecli-es-ts-2018-3212"
         ]
       }
     },
     "BOE-A-1978-31229": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2018-297"
+      ],
       "articulos": {
         "art-18": [
           "ecli-es-ts-2024-5247",
@@ -11408,33 +20276,51 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-2676",
           "ecli-es-ts-2022-3405",
           "ecli-es-ts-2022-2882",
-          "ecli-es-ts-2024-342"
+          "ecli-es-ts-2024-342",
+          "ecli-es-ts-2017-4313",
+          "ecli-es-ts-2018-594",
+          "ecli-es-ts-2020-2430",
+          "ecli-es-ts-2021-2338"
         ],
         "art-9": [
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2026-2692",
-          "ecli-es-ts-2023-3750"
+          "ecli-es-ts-2023-3750",
+          "ecli-es-ts-2018-552",
+          "ecli-es-ts-2019-1744",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2020-3777",
+          "ecli-es-ts-2021-698",
+          "ecli-es-ts-2020-3495"
         ],
         "art-25": [
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2026-1875",
-          "ecli-es-ts-2021-3993"
+          "ecli-es-ts-2021-3993",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2020-2260",
+          "ecli-es-ts-2020-3268",
+          "ecli-es-ts-2020-3495"
         ],
         "art-38": [
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2026-745",
           "ecli-es-ts-2022-3405",
-          "ecli-es-ts-2023-3426"
+          "ecli-es-ts-2023-3426",
+          "ecli-es-ts-2020-536"
         ],
         "art-10": [
-          "ecli-es-ts-2024-365"
+          "ecli-es-ts-2024-365",
+          "ecli-es-ts-2020-848",
+          "ecli-es-ts-2020-2556"
         ],
         "art-15": [
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2026-1356",
-          "ecli-es-ts-2026-2692"
+          "ecli-es-ts-2026-2692",
+          "ecli-es-ts-2020-2739"
         ],
         "art-24": [
           "ecli-es-ts-2024-365",
@@ -11450,14 +20336,33 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-1727",
           "ecli-es-ts-2023-661",
           "ecli-es-ts-2023-1452",
-          "ecli-es-ts-2023-529"
+          "ecli-es-ts-2023-529",
+          "ecli-es-ts-2018-750",
+          "ecli-es-ts-2018-557",
+          "ecli-es-ts-2017-3683",
+          "ecli-es-ts-2018-873",
+          "ecli-es-ts-2018-552",
+          "ecli-es-ts-2017-2210",
+          "ecli-es-ts-2017-2625",
+          "ecli-es-ts-2017-2715",
+          "ecli-es-ts-2018-2336",
+          "ecli-es-ts-2019-37",
+          "ecli-es-ts-2019-442",
+          "ecli-es-ts-2018-3728",
+          "ecli-es-ts-2019-1283",
+          "ecli-es-ts-2018-2467",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2019-3815",
+          "ecli-es-ts-2021-11459",
+          "ecli-es-ts-2020-3495"
         ],
         "art-47": [
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2025-390"
         ],
         "art-103": [
-          "ecli-es-ts-2024-5806"
+          "ecli-es-ts-2024-5806",
+          "ecli-es-ts-2020-536"
         ],
         "art-14": [
           "ecli-es-ts-2025-390",
@@ -11476,7 +20381,19 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-5913",
           "ecli-es-ts-2023-505",
           "ecli-es-ts-2023-987",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2018-292",
+          "ecli-es-ts-2017-3569",
+          "ecli-es-ts-2017-2625",
+          "ecli-es-ts-2019-609",
+          "ecli-es-ts-2018-2262",
+          "ecli-es-ts-2018-3214",
+          "ecli-es-ts-2018-3728",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2019-2778",
+          "ecli-es-ts-2019-3169",
+          "ecli-es-ts-2020-425"
         ],
         "art-37": [
           "ecli-es-ts-2025-390",
@@ -11486,7 +20403,8 @@ window.BOE_NOTAS_TS = {
         ],
         "art-41": [
           "ecli-es-ts-2024-3977",
-          "ecli-es-ts-2026-441"
+          "ecli-es-ts-2026-441",
+          "ecli-es-ts-2020-3495"
         ],
         "art-120": [
           "ecli-es-ts-2024-4750"
@@ -11494,23 +20412,32 @@ window.BOE_NOTAS_TS = {
         "art-31": [
           "ecli-es-ts-2026-441",
           "ecli-es-ts-2025-2870",
-          "ecli-es-ts-2023-3972"
+          "ecli-es-ts-2023-3972",
+          "ecli-es-ts-2020-536"
         ],
         "art-49": [
           "ecli-es-ts-2025-4471",
-          "ecli-es-ts-2022-1648"
+          "ecli-es-ts-2022-1648",
+          "ecli-es-ts-2020-2501"
         ],
         "art-36": [
-          "ecli-es-ts-2025-3458"
+          "ecli-es-ts-2025-3458",
+          "ecli-es-ts-2020-536"
         ],
         "art-149": [
-          "ecli-es-ts-2026-2148"
+          "ecli-es-ts-2026-2148",
+          "ecli-es-ts-2019-945",
+          "ecli-es-ts-2020-425"
         ],
         "art-28": [
           "ecli-es-ts-2025-4528",
           "ecli-es-ts-2025-4443",
           "ecli-es-ts-2021-4175",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-4089",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-333",
+          "ecli-es-ts-2021-2338"
         ],
         "art-23": [
           "ecli-es-ts-2026-1049",
@@ -11522,13 +20449,15 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-3261"
         ],
         "art-29": [
-          "ecli-es-ts-2022-1643"
+          "ecli-es-ts-2022-1643",
+          "ecli-es-ts-2019-558"
         ],
         "art-8": [
           "ecli-es-ts-2022-1643"
         ],
         "art-13": [
-          "ecli-es-ts-2021-4371"
+          "ecli-es-ts-2021-4371",
+          "ecli-es-ts-2021-1016"
         ],
         "art-96": [
           "ecli-es-ts-2021-3842"
@@ -11544,16 +20473,72 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-2643"
         ],
         "art-5": [
-          "ecli-es-ts-2023-2643"
+          "ecli-es-ts-2023-2643",
+          "ecli-es-ts-2017-3123"
         ],
         "art-7": [
-          "ecli-es-ts-2022-2647"
+          "ecli-es-ts-2022-2647",
+          "ecli-es-ts-2018-4469"
         ],
         "art-164": [
           "ecli-es-ts-2023-3972"
         ],
         "art-35": [
           "ecli-es-ts-2023-5913"
+        ],
+        "art-19": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-4": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-121": [
+          "ecli-es-ts-2017-3869"
+        ],
+        "art-106": [
+          "ecli-es-ts-2019-1744"
+        ],
+        "art-117": [
+          "ecli-es-ts-2019-1744",
+          "ecli-es-ts-2021-11459"
+        ],
+        "art-126": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-2": [
+          "ecli-es-ts-2019-140a"
+        ],
+        "art-43": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-123": [
+          "ecli-es-ts-2019-2997",
+          "ecli-es-ts-2021-1"
+        ],
+        "art-116": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-12": [
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2021-1016"
+        ],
+        "art-40": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-53": [
+          "ecli-es-ts-2019-14231a"
+        ],
+        "art-137": [
+          "ecli-es-ts-2021-2335"
+        ],
+        "art-140": [
+          "ecli-es-ts-2021-2335"
+        ],
+        "art-118": [
+          "ecli-es-ts-2021-11459"
+        ],
+        "art-39": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -11595,7 +20580,9 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2004-21688": {
       "generales": [
-        "ecli-es-ts-2021-4371"
+        "ecli-es-ts-2021-4371",
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -11612,14 +20599,27 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3581a",
           "ecli-es-ts-2021-10766a",
           "ecli-es-ts-2022-3548",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3248",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-2501"
         ],
         "art-76": [
           "ecli-es-ts-2021-3581a",
-          "ecli-es-ts-2021-10766a"
+          "ecli-es-ts-2021-10766a",
+          "ecli-es-ts-2019-1840",
+          "ecli-es-ts-2019-2997"
         ],
         "art-43": [
-          "ecli-es-ts-2023-13842"
+          "ecli-es-ts-2023-13842",
+          "ecli-es-ts-2017-3248"
+        ],
+        "art-73": [
+          "ecli-es-ts-2017-3248"
+        ],
+        "art-23": [
+          "ecli-es-ts-2019-37",
+          "ecli-es-ts-2020-2501"
         ]
       }
     },
@@ -11628,6 +20628,12 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-10": [
           "ecli-es-ts-2025-4240"
+        ],
+        "art-58": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-21": [
+          "ecli-es-ts-2020-2499"
         ]
       }
     },
@@ -11650,7 +20656,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2007-18243": {
       "generales": [
-        "ecli-es-ts-2025-1487"
+        "ecli-es-ts-2025-1487",
+        "ecli-es-ts-2021-1309"
       ],
       "articulos": {}
     },
@@ -11668,7 +20675,9 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2022-680",
         "ecli-es-ts-2022-3373",
         "ecli-es-ts-2023-1218",
-        "ecli-es-ts-2024-472"
+        "ecli-es-ts-2024-472",
+        "ecli-es-ts-2018-2665",
+        "ecli-es-ts-2019-237"
       ],
       "articulos": {}
     },
@@ -11692,11 +20701,26 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2022-1677",
         "ecli-es-ts-2022-1643",
         "ecli-es-ts-2023-1223",
-        "ecli-es-ts-2023-3356"
+        "ecli-es-ts-2023-3356",
+        "ecli-es-ts-2017-3789",
+        "ecli-es-ts-2018-58",
+        "ecli-es-ts-2017-4142",
+        "ecli-es-ts-2018-858",
+        "ecli-es-ts-2018-2663",
+        "ecli-es-ts-2019-3533",
+        "ecli-es-ts-2019-3928",
+        "ecli-es-ts-2019-3704",
+        "ecli-es-ts-2021-1478",
+        "ecli-es-ts-2020-3118",
+        "ecli-es-ts-2020-4283",
+        "ecli-es-ts-2020-2846"
       ],
       "articulos": {
         "art-295": [
           "ecli-es-ts-2021-3370"
+        ],
+        "art-270": [
+          "ecli-es-ts-2020-3774"
         ]
       }
     },
@@ -11712,12 +20736,16 @@ window.BOE_NOTAS_TS = {
         ],
         "art-37": [
           "ecli-es-ts-2026-98"
+        ],
+        "art-328": [
+          "ecli-es-ts-2018-3897"
         ]
       }
     },
     "BOE-A-2003-10524": {
       "generales": [
-        "ecli-es-ts-2024-4621"
+        "ecli-es-ts-2024-4621",
+        "ecli-es-ts-2020-2054"
       ],
       "articulos": {}
     },
@@ -11775,7 +20803,9 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2003-23186": {
       "generales": [
-        "ecli-es-ts-2022-4286"
+        "ecli-es-ts-2022-4286",
+        "ecli-es-ts-2018-1224",
+        "ecli-es-ts-2021-1251"
       ],
       "articulos": {
         "art-13": [
@@ -11795,7 +20825,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-365"
         ],
         "art-16": [
-          "ecli-es-ts-2024-365"
+          "ecli-es-ts-2024-365",
+          "ecli-es-ts-2020-3321"
         ],
         "art-17": [
           "ecli-es-ts-2024-365"
@@ -11815,7 +20846,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4371"
         ],
         "art-58": [
-          "ecli-es-ts-2025-3040"
+          "ecli-es-ts-2025-3040",
+          "ecli-es-ts-2019-558"
         ],
         "art-67": [
           "ecli-es-ts-2025-3723",
@@ -11828,7 +20860,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-1172"
         ],
         "art-34": [
-          "ecli-es-ts-2026-1172"
+          "ecli-es-ts-2026-1172",
+          "ecli-es-ts-2021-537"
         ],
         "art-120": [
           "ecli-es-ts-2026-1425",
@@ -11837,11 +20870,14 @@ window.BOE_NOTAS_TS = {
         "art-217": [
           "ecli-es-ts-2026-1425",
           "ecli-es-ts-2023-1671",
-          "ecli-es-ts-2023-3972"
+          "ecli-es-ts-2023-3972",
+          "ecli-es-ts-2019-558"
         ],
         "art-221": [
           "ecli-es-ts-2026-1425",
-          "ecli-es-ts-2026-354"
+          "ecli-es-ts-2026-354",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2021-537"
         ],
         "art-176": [
           "ecli-es-ts-2026-2027"
@@ -11856,16 +20892,19 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-2817"
         ],
         "art-7": [
-          "ecli-es-ts-2026-370"
+          "ecli-es-ts-2026-370",
+          "ecli-es-ts-2020-536"
         ],
         "art-71": [
           "ecli-es-ts-2021-4940"
         ],
         "art-136": [
-          "ecli-es-ts-2021-4371"
+          "ecli-es-ts-2021-4371",
+          "ecli-es-ts-2019-558"
         ],
         "art-140": [
-          "ecli-es-ts-2021-4371"
+          "ecli-es-ts-2021-4371",
+          "ecli-es-ts-2019-558"
         ],
         "art-191": [
           "ecli-es-ts-2021-4371"
@@ -11897,22 +20936,74 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-1671"
         ],
         "art-150": [
-          "ecli-es-ts-2023-215"
+          "ecli-es-ts-2023-215",
+          "ecli-es-ts-2019-558"
         ],
         "art-134": [
           "ecli-es-ts-2023-1671",
-          "ecli-es-ts-2022-4184"
+          "ecli-es-ts-2022-4184",
+          "ecli-es-ts-2019-558"
         ],
         "art-203": [
           "ecli-es-ts-2023-3972"
         ],
         "art-96": [
           "ecli-es-ts-2023-3972"
+        ],
+        "art-103": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-104": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-123": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-135": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-211": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-26": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-93": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-164": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-25": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-95": [
+          "ecli-es-ts-2021-894"
+        ],
+        "art-101": [
+          "ecli-es-ts-2021-537"
+        ],
+        "art-32": [
+          "ecli-es-ts-2021-537"
+        ],
+        "art-179": [
+          "ecli-es-ts-2020-3321"
+        ],
+        "art-180": [
+          "ecli-es-ts-2020-3742"
+        ],
+        "art-201": [
+          "ecli-es-ts-2020-3742"
+        ],
+        "art-35": [
+          "ecli-es-ts-2021-1139"
         ]
       }
     },
     "BOE-A-1987-28141": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2019-558"
+      ],
       "articulos": {
         "art-20": [
           "ecli-es-ts-2024-5247",
@@ -11921,6 +21012,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-24": [
           "ecli-es-ts-2026-370"
+        ],
+        "art-15": [
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -11931,11 +21025,13 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2025-1373",
           "ecli-es-ts-2023-3750",
-          "ecli-es-ts-2023-4713"
+          "ecli-es-ts-2023-4713",
+          "ecli-es-ts-2019-558"
         ],
         "art-29": [
           "ecli-es-ts-2024-5247",
-          "ecli-es-ts-2024-6187"
+          "ecli-es-ts-2024-6187",
+          "ecli-es-ts-2020-536"
         ],
         "art-72": [
           "ecli-es-ts-2024-4750",
@@ -11951,13 +21047,18 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-5017"
         ],
         "art-25": [
-          "ecli-es-ts-2025-5979"
+          "ecli-es-ts-2025-5979",
+          "ecli-es-ts-2021-694"
         ],
         "art-1": [
-          "ecli-es-ts-2021-16817a"
+          "ecli-es-ts-2021-16817a",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2021-694"
         ],
         "art-102": [
-          "ecli-es-ts-2021-16817a"
+          "ecli-es-ts-2021-16817a",
+          "ecli-es-ts-2018-1135",
+          "ecli-es-ts-2020-401"
         ],
         "art-55": [
           "ecli-es-ts-2021-16817a"
@@ -11973,7 +21074,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4371"
         ],
         "art-42": [
-          "ecli-es-ts-2021-4371"
+          "ecli-es-ts-2021-4371",
+          "ecli-es-ts-2019-558"
         ],
         "art-89": [
           "ecli-es-ts-2021-4371",
@@ -12010,6 +21112,42 @@ window.BOE_NOTAS_TS = {
         ],
         "art-56": [
           "ecli-es-ts-2023-3372"
+        ],
+        "art-103": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-104": [
+          "ecli-es-ts-2019-558",
+          "ecli-es-ts-2021-11459"
+        ],
+        "art-106": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-40": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-41": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-2": [
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2019-13899a"
+        ],
+        "art-44": [
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2021-6360a"
+        ],
+        "art-65": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-8": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-43": [
+          "ecli-es-ts-2021-6360a"
+        ],
+        "art-10": [
+          "ecli-es-ts-2021-2176"
         ]
       }
     },
@@ -12035,7 +21173,20 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-2140",
           "ecli-es-ts-2022-711",
           "ecli-es-ts-2022-3352",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-540",
+          "ecli-es-ts-2018-1702",
+          "ecli-es-ts-2017-4817",
+          "ecli-es-ts-2018-752",
+          "ecli-es-ts-2017-4052",
+          "ecli-es-ts-2018-4526",
+          "ecli-es-ts-2018-3190",
+          "ecli-es-ts-2019-1882",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-564",
+          "ecli-es-ts-2019-4331",
+          "ecli-es-ts-2021-6851a",
+          "ecli-es-ts-2020-3690"
         ],
         "art-16": [
           "ecli-es-ts-2025-390"
@@ -12067,7 +21218,23 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-861",
           "ecli-es-ts-2022-2371",
           "ecli-es-ts-2022-3231",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-1454",
+          "ecli-es-ts-2017-4806",
+          "ecli-es-ts-2017-3702",
+          "ecli-es-ts-2017-3727",
+          "ecli-es-ts-2018-384",
+          "ecli-es-ts-2018-1700",
+          "ecli-es-ts-2019-364",
+          "ecli-es-ts-2018-4483",
+          "ecli-es-ts-2018-2905",
+          "ecli-es-ts-2019-1286",
+          "ecli-es-ts-2019-4280",
+          "ecli-es-ts-2019-3343",
+          "ecli-es-ts-2020-564",
+          "ecli-es-ts-2019-4293",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-2556"
         ],
         "art-42": [
           "ecli-es-ts-2025-390",
@@ -12077,7 +21244,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2023-1613",
           "ecli-es-ts-2022-2370",
-          "ecli-es-ts-2023-3584"
+          "ecli-es-ts-2023-3584",
+          "ecli-es-ts-2017-4741",
+          "ecli-es-ts-2018-761"
         ],
         "art-51": [
           "ecli-es-ts-2025-390",
@@ -12088,7 +21257,15 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2022-4808",
           "ecli-es-ts-2022-1672",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2017-3123",
+          "ecli-es-ts-2018-873",
+          "ecli-es-ts-2019-377",
+          "ecli-es-ts-2019-3179",
+          "ecli-es-ts-2020-296",
+          "ecli-es-ts-2020-2556",
+          "ecli-es-ts-2020-3495"
         ],
         "art-56": [
           "ecli-es-ts-2025-390",
@@ -12098,7 +21275,14 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-4898",
           "ecli-es-ts-2023-67",
           "ecli-es-ts-2023-972",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2017-3663",
+          "ecli-es-ts-2018-3567",
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-2556",
+          "ecli-es-ts-2020-3495"
         ],
         "art-68": [
           "ecli-es-ts-2025-390",
@@ -12114,7 +21298,9 @@ window.BOE_NOTAS_TS = {
         "art-86": [
           "ecli-es-ts-2025-390",
           "ecli-es-ts-2024-4750",
-          "ecli-es-ts-2025-3661"
+          "ecli-es-ts-2025-3661",
+          "ecli-es-ts-2018-3212",
+          "ecli-es-ts-2018-3567"
         ],
         "art-47": [
           "ecli-es-ts-2024-5493",
@@ -12132,10 +21318,13 @@ window.BOE_NOTAS_TS = {
         "art-82": [
           "ecli-es-ts-2025-766",
           "ecli-es-ts-2025-4153",
-          "ecli-es-ts-2025-5133"
+          "ecli-es-ts-2025-5133",
+          "ecli-es-ts-2018-384",
+          "ecli-es-ts-2020-2556"
         ],
         "art-2": [
-          "ecli-es-ts-2024-3977"
+          "ecli-es-ts-2024-3977",
+          "ecli-es-ts-2017-4741"
         ],
         "art-28": [
           "ecli-es-ts-2024-3977"
@@ -12153,7 +21342,12 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2806",
           "ecli-es-ts-2022-3548",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2018-1613",
+          "ecli-es-ts-2019-2778",
+          "ecli-es-ts-2020-327",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3690"
         ],
         "art-63": [
           "ecli-es-ts-2024-3977",
@@ -12162,10 +21356,12 @@ window.BOE_NOTAS_TS = {
         "art-64": [
           "ecli-es-ts-2024-3977",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2020-2556"
         ],
         "art-75": [
-          "ecli-es-ts-2024-3977"
+          "ecli-es-ts-2024-3977",
+          "ecli-es-ts-2019-4328"
         ],
         "art-85": [
           "ecli-es-ts-2024-3977"
@@ -12176,13 +21372,16 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-265",
           "ecli-es-ts-2022-2248",
           "ecli-es-ts-2023-3584",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-2556"
         ],
         "art-88": [
           "ecli-es-ts-2024-3977",
           "ecli-es-ts-2025-4449",
           "ecli-es-ts-2023-3584",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2020-2739"
         ],
         "art-89": [
           "ecli-es-ts-2024-3977",
@@ -12203,18 +21402,34 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2242",
           "ecli-es-ts-2022-3454",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2018-1702",
+          "ecli-es-ts-2017-4741",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2017-3436",
+          "ecli-es-ts-2018-1700",
+          "ecli-es-ts-2018-3934",
+          "ecli-es-ts-2018-2905",
+          "ecli-es-ts-2018-3190",
+          "ecli-es-ts-2019-1187",
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-2556",
+          "ecli-es-ts-2020-3495"
         ],
         "art-29": [
           "ecli-es-ts-2020-915",
           "ecli-es-ts-2026-1464",
           "ecli-es-ts-2023-132",
           "ecli-es-ts-2022-2242",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-4074"
         ],
         "art-43": [
           "ecli-es-ts-2020-915",
-          "ecli-es-ts-2021-3842"
+          "ecli-es-ts-2021-3842",
+          "ecli-es-ts-2019-3646",
+          "ecli-es-ts-2020-2739"
         ],
         "art-48-bis": [
           "ecli-es-ts-2026-1216",
@@ -12232,30 +21447,47 @@ window.BOE_NOTAS_TS = {
         "art-15": [
           "ecli-es-ts-2026-193",
           "ecli-es-ts-2023-713",
-          "ecli-es-ts-2022-2251"
+          "ecli-es-ts-2022-2251",
+          "ecli-es-ts-2019-539",
+          "ecli-es-ts-2020-490",
+          "ecli-es-ts-2019-3816",
+          "ecli-es-ts-2020-591",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-2556"
         ],
         "art-36": [
           "ecli-es-ts-2025-5705"
         ],
         "art-67": [
-          "ecli-es-ts-2025-3280"
+          "ecli-es-ts-2025-3280",
+          "ecli-es-ts-2020-1724",
+          "ecli-es-ts-2019-4328",
+          "ecli-es-ts-2021-326"
         ],
         "art-81": [
           "ecli-es-ts-2026-66"
         ],
         "art-3": [
           "ecli-es-ts-2025-4443",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3516",
+          "ecli-es-ts-2021-326"
         ],
         "art-48": [
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2024-404",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-2556",
+          "ecli-es-ts-2021-326"
         ],
         "art-20": [
           "ecli-es-ts-2022-2248",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-481"
         ],
         "art-14": [
           "ecli-es-ts-2022-612"
@@ -12267,21 +21499,30 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2023-579",
           "ecli-es-ts-2023-3584",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-394",
+          "ecli-es-ts-2017-4741",
+          "ecli-es-ts-2017-3151"
         ],
         "art-31": [
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2023-1584"
         ],
         "art-49": [
-          "ecli-es-ts-2022-612"
+          "ecli-es-ts-2022-612",
+          "ecli-es-ts-2017-3313",
+          "ecli-es-ts-2020-2556"
         ],
         "art-52": [
           "ecli-es-ts-2022-612",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-3205"
         ],
         "art-60": [
-          "ecli-es-ts-2022-612"
+          "ecli-es-ts-2022-612",
+          "ecli-es-ts-2018-3567",
+          "ecli-es-ts-2018-2173",
+          "ecli-es-ts-2019-3805"
         ],
         "art-17": [
           "ecli-es-ts-2023-713"
@@ -12289,33 +21530,80 @@ window.BOE_NOTAS_TS = {
         "art-39": [
           "ecli-es-ts-2023-2433",
           "ecli-es-ts-2023-1826",
-          "ecli-es-ts-2023-3584"
+          "ecli-es-ts-2023-3584",
+          "ecli-es-ts-2017-3521"
         ],
         "art-50": [
-          "ecli-es-ts-2023-132"
+          "ecli-es-ts-2023-132",
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2017-4782",
+          "ecli-es-ts-2017-3659",
+          "ecli-es-ts-2018-2357",
+          "ecli-es-ts-2018-4434",
+          "ecli-es-ts-2018-4536",
+          "ecli-es-ts-2020-1353a"
         ],
         "art-72": [
           "ecli-es-ts-2022-412"
         ],
         "art-46": [
           "ecli-es-ts-2022-2242",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3119",
+          "ecli-es-ts-2020-2556"
         ],
         "art-54": [
           "ecli-es-ts-2022-2793",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2018-4574"
         ],
         "art-8": [
-          "ecli-es-ts-2023-3584"
+          "ecli-es-ts-2023-3584",
+          "ecli-es-ts-2019-2153",
+          "ecli-es-ts-2020-2739"
         ],
         "art-33": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-4769",
+          "ecli-es-ts-2017-3584",
+          "ecli-es-ts-2017-2684",
+          "ecli-es-ts-2018-394",
+          "ecli-es-ts-2017-3516",
+          "ecli-es-ts-2019-788",
+          "ecli-es-ts-2018-3727",
+          "ecli-es-ts-2019-4328"
         ],
         "art-12": [
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2020-3495"
         ],
         "art-1": [
-          "ecli-es-ts-2023-581"
+          "ecli-es-ts-2023-581",
+          "ecli-es-ts-2017-4087",
+          "ecli-es-ts-2020-2739",
+          "ecli-es-ts-2020-2556"
+        ],
+        "art-55": [
+          "ecli-es-ts-2017-3592",
+          "ecli-es-ts-2020-2556"
+        ],
+        "art-74": [
+          "ecli-es-ts-2017-4811"
+        ],
+        "art-57": [
+          "ecli-es-ts-2017-3663",
+          "ecli-es-ts-2019-4328"
+        ],
+        "art-53": [
+          "ecli-es-ts-2017-4400"
+        ],
+        "art-38": [
+          "ecli-es-ts-2018-1700",
+          "ecli-es-ts-2019-1887"
+        ],
+        "art-551": [
+          "ecli-es-ts-2018-3567"
         ]
       }
     },
@@ -12323,7 +21611,8 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2025-4471",
         "ecli-es-ts-2025-5997",
-        "ecli-es-ts-2025-3261"
+        "ecli-es-ts-2025-3261",
+        "ecli-es-ts-2017-4773"
       ],
       "articulos": {
         "art-153": [
@@ -12343,6 +21632,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-214": [
           "ecli-es-ts-2025-5561"
+        ],
+        "art-27": [
+          "ecli-es-ts-2020-1358a"
         ]
       }
     },
@@ -12374,17 +21666,22 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2025-4499",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-197": [
-          "ecli-es-ts-2024-3977"
+          "ecli-es-ts-2024-3977",
+          "ecli-es-ts-2018-3545"
         ],
         "art-274": [
           "ecli-es-ts-2024-3977",
           "ecli-es-ts-2022-2248",
           "ecli-es-ts-2021-3654",
           "ecli-es-ts-2022-3548",
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2019-3169"
         ],
         "art-53": [
           "ecli-es-ts-2024-3977",
@@ -12395,19 +21692,22 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-5913",
           "ecli-es-ts-2023-505",
           "ecli-es-ts-2024-404",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2020-3495"
         ],
         "art-164": [
           "ecli-es-ts-2025-2065",
           "ecli-es-ts-2023-505"
         ],
         "art-220": [
-          "ecli-es-ts-2025-2065"
+          "ecli-es-ts-2025-2065",
+          "ecli-es-ts-2017-4043"
         ],
         "art-221": [
           "ecli-es-ts-2025-2065",
           "ecli-es-ts-2022-3548",
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2017-4043"
         ],
         "art-247": [
           "ecli-es-ts-2025-2065",
@@ -12450,17 +21750,25 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-180"
         ],
         "art-275": [
-          "ecli-es-ts-2026-180"
+          "ecli-es-ts-2026-180",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2019-3169",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-122": [
-          "ecli-es-ts-2025-5639se"
+          "ecli-es-ts-2025-5639se",
+          "ecli-es-ts-2017-3521",
+          "ecli-es-ts-2020-3495"
         ],
         "art-207": [
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2021-3692",
           "ecli-es-ts-2023-5913",
           "ecli-es-ts-2023-505",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2019-3169",
+          "ecli-es-ts-2020-3495"
         ],
         "art-225": [
           "ecli-es-ts-2025-5639se",
@@ -12469,13 +21777,22 @@ window.BOE_NOTAS_TS = {
         "art-174": [
           "ecli-es-ts-2022-612",
           "ecli-es-ts-2022-3548",
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2017-3679",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-127": [
-          "ecli-es-ts-2022-2248"
+          "ecli-es-ts-2022-2248",
+          "ecli-es-ts-2017-3248",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2019-3169"
         ],
         "art-193": [
-          "ecli-es-ts-2022-2248"
+          "ecli-es-ts-2022-2248",
+          "ecli-es-ts-2018-3545"
         ],
         "art-203": [
           "ecli-es-ts-2022-2248"
@@ -12489,7 +21806,8 @@ window.BOE_NOTAS_TS = {
         "art-161": [
           "ecli-es-ts-2021-3692",
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2018-3545"
         ],
         "art-214": [
           "ecli-es-ts-2021-3692",
@@ -12506,7 +21824,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-5913"
         ],
         "art-219": [
-          "ecli-es-ts-2022-3548"
+          "ecli-es-ts-2022-3548",
+          "ecli-es-ts-2018-3545"
         ],
         "art-16": [
           "ecli-es-ts-2023-5030a",
@@ -12517,41 +21836,55 @@ window.BOE_NOTAS_TS = {
         ],
         "art-196": [
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2018-3545"
         ],
         "art-198": [
           "ecli-es-ts-2023-5913"
         ],
         "art-200": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2020-3495"
         ],
         "art-210": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2018-552",
+          "ecli-es-ts-2020-425"
         ],
         "art-211": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-425"
         ],
         "art-215": [
           "ecli-es-ts-2023-5913",
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
         ],
         "art-217": [
           "ecli-es-ts-2023-5913"
         ],
         "art-269": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2020-3495"
         ],
         "art-270": [
           "ecli-es-ts-2023-5913"
         ],
         "art-283": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2020-425"
         ],
         "art-363": [
           "ecli-es-ts-2023-5913"
         ],
         "art-43": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-3521",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-3545"
         ],
         "art-51": [
           "ecli-es-ts-2023-5913"
@@ -12564,13 +21897,17 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-5913"
         ],
         "art-87": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2019-4272"
         ],
         "art-123": [
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2018-3545"
         ],
         "art-166": [
-          "ecli-es-ts-2023-505"
+          "ecli-es-ts-2023-505",
+          "ecli-es-ts-2017-3521",
+          "ecli-es-ts-2018-3545"
         ],
         "art-319": [
           "ecli-es-ts-2023-505"
@@ -12586,7 +21923,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-987"
         ],
         "art-179": [
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2017-3521",
+          "ecli-es-ts-2020-3495"
         ],
         "art-180": [
           "ecli-es-ts-2023-987"
@@ -12595,24 +21934,138 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-987"
         ],
         "art-208": [
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2019-3169"
         ],
         "art-226": [
           "ecli-es-ts-2023-987"
         ],
         "art-294": [
-          "ecli-es-ts-2023-987"
+          "ecli-es-ts-2023-987",
+          "ecli-es-ts-2018-2465"
+        ],
+        "art-45": [
+          "ecli-es-ts-2018-376",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2019-1187",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-44": [
+          "ecli-es-ts-2017-3521"
+        ],
+        "art-50": [
+          "ecli-es-ts-2017-3521",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-115": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-176": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-271": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-272": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-145": [
+          "ecli-es-ts-2018-390"
+        ],
+        "art-66": [
+          "ecli-es-ts-2018-272",
+          "ecli-es-ts-2020-425"
+        ],
+        "art-125": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-133-ter": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-135-quater": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-139": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-167": [
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2018-2582"
+        ],
+        "art-201": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-168": [
+          "ecli-es-ts-2019-3169"
+        ],
+        "art-205": [
+          "ecli-es-ts-2019-3169"
+        ],
+        "art-59": [
+          "ecli-es-ts-2019-3169",
+          "ecli-es-ts-2020-425"
+        ],
+        "art-12": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-131": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-163": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-171": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-182": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-49": [
+          "ecli-es-ts-2020-425"
+        ],
+        "art-88": [
+          "ecli-es-ts-2019-4272"
+        ],
+        "art-117": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-165": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-181": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-184": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-206": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-222": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-282": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-29": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
     "BOE-A-2015-5633": {
       "generales": [
         "ecli-es-ts-2021-3993",
-        "ecli-es-ts-2023-987"
+        "ecli-es-ts-2023-987",
+        "ecli-es-ts-2019-558"
       ],
       "articulos": {
         "art-20": [
           "ecli-es-ts-2024-5247"
+        ],
+        "art-280": [
+          "ecli-es-ts-2019-3169"
         ]
       }
     },
@@ -12624,6 +22077,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-217": [
           "ecli-es-ts-2024-5247"
+        ],
+        "art-242": [
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -12654,7 +22110,15 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-1190"
         ],
         "art-130": [
-          "ecli-es-ts-2022-711"
+          "ecli-es-ts-2022-711",
+          "ecli-es-ts-2020-2556",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-139": [
+          "ecli-es-ts-2021-1249"
+        ],
+        "art-145": [
+          "ecli-es-ts-2021-1249"
         ]
       }
     },
@@ -12668,7 +22132,9 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-1999-19686": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
       "articulos": {
         "art-6": [
           "ecli-es-ts-2024-5247"
@@ -12677,7 +22143,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2011-3254": {
       "generales": [
-        "ecli-es-ts-2022-1686"
+        "ecli-es-ts-2022-1686",
+        "ecli-es-ts-2016-6305a"
       ],
       "articulos": {
         "art-95": [
@@ -12691,7 +22158,8 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2007-12946": {
       "generales": [
         "ecli-es-ts-2026-1337",
-        "ecli-es-ts-2026-1875"
+        "ecli-es-ts-2026-1875",
+        "ecli-es-ts-2020-4503"
       ],
       "articulos": {
         "art-63": [
@@ -12703,10 +22171,27 @@ window.BOE_NOTAS_TS = {
         ],
         "art-1": [
           "ecli-es-ts-2024-420",
-          "ecli-es-ts-2024-342"
+          "ecli-es-ts-2024-342",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2020-3268"
         ],
         "art-13": [
           "ecli-es-ts-2024-342"
+        ],
+        "art-41": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-53": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-61": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-2": [
+          "ecli-es-ts-2020-3268"
+        ],
+        "art-3": [
+          "ecli-es-ts-2020-3268"
         ]
       }
     },
@@ -12742,7 +22227,9 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2003-21614": {
       "generales": [
-        "ecli-es-ts-2025-4388"
+        "ecli-es-ts-2025-4388",
+        "ecli-es-ts-2017-4043",
+        "ecli-es-ts-2018-3545"
       ],
       "articulos": {
         "art-23": [
@@ -12751,6 +22238,13 @@ window.BOE_NOTAS_TS = {
         ],
         "art-15": [
           "ecli-es-ts-2023-4482"
+        ],
+        "art-24": [
+          "ecli-es-ts-2018-4507",
+          "ecli-es-ts-2019-3805"
+        ],
+        "art-25": [
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -12766,11 +22260,16 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2024-5247"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-26": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
     },
     "BOE-A-1990-24442": {
       "generales": [
-        "ecli-es-ts-2024-5247"
+        "ecli-es-ts-2024-5247",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -12780,17 +22279,26 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2024-3977",
         "ecli-es-ts-2025-6027",
         "ecli-es-ts-2022-2806",
-        "ecli-es-ts-2024-404"
+        "ecli-es-ts-2024-404",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-4314"
       ],
       "articulos": {
         "art-4": [
           "ecli-es-ts-2023-505"
+        ],
+        "art-1": [
+          "ecli-es-ts-2019-4217"
+        ],
+        "art-57": [
+          "ecli-es-ts-2020-4180"
         ]
       }
     },
     "BOE-A-2010-9542": {
       "generales": [
-        "ecli-es-ts-2024-5247"
+        "ecli-es-ts-2024-5247",
+        "ecli-es-ts-2020-2739"
       ],
       "articulos": {
         "art-57": [
@@ -12839,7 +22347,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-1251"
         ],
         "art-21": [
-          "ecli-es-ts-2022-1251"
+          "ecli-es-ts-2022-1251",
+          "ecli-es-ts-2020-536",
+          "ecli-es-ts-2021-1283"
         ],
         "art-109": [
           "ecli-es-ts-2022-3360"
@@ -12863,13 +22373,42 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-3750"
         ],
         "art-95": [
-          "ecli-es-ts-2023-3750"
+          "ecli-es-ts-2023-3750",
+          "ecli-es-ts-2020-536"
         ],
         "art-24": [
           "ecli-es-ts-2023-5042"
         ],
         "art-133": [
           "ecli-es-ts-2023-3972"
+        ],
+        "art-41": [
+          "ecli-es-ts-2019-286"
+        ],
+        "art-112": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-25": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-30": [
+          "ecli-es-ts-2019-2883"
+        ],
+        "art-73": [
+          "ecli-es-ts-2019-2883"
+        ],
+        "art-68": [
+          "ecli-es-ts-2021-2132"
+        ],
+        "art-85": [
+          "ecli-es-ts-2021-696"
+        ],
+        "art-47": [
+          "ecli-es-ts-2020-3268",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-39": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -12898,7 +22437,8 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-3": [
           "ecli-es-ts-2024-365",
-          "ecli-es-ts-2023-3972"
+          "ecli-es-ts-2023-3972",
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -12906,23 +22446,35 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-3": [
-          "ecli-es-ts-2024-365"
+          "ecli-es-ts-2024-365",
+          "ecli-es-ts-2020-536"
         ]
       }
     },
     "BOE-A-2013-8187": {
       "generales": [
-        "ecli-es-ts-2023-3750"
+        "ecli-es-ts-2023-3750",
+        "ecli-es-ts-2017-4046",
+        "ecli-es-ts-2020-425",
+        "ecli-es-ts-2020-3495"
       ],
       "articulos": {
         "art-40": [
           "ecli-es-ts-2024-365"
+        ],
+        "art-212": [
+          "ecli-es-ts-2017-4043"
+        ],
+        "art-213": [
+          "ecli-es-ts-2017-4043"
         ]
       }
     },
     "BOE-A-2015-8167": {
       "generales": [
-        "ecli-es-ts-2021-4371"
+        "ecli-es-ts-2021-4371",
+        "ecli-es-ts-2017-3246",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {
         "art-3": [
@@ -12935,7 +22487,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-12913": {
       "generales": [
-        "ecli-es-ts-2023-3370"
+        "ecli-es-ts-2023-3370",
+        "ecli-es-ts-2019-558"
       ],
       "articulos": {
         "art-18": [
@@ -12966,7 +22519,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2001-14276": {
       "generales": [
-        "ecli-es-ts-2026-1597"
+        "ecli-es-ts-2026-1597",
+        "ecli-es-ts-2020-425"
       ],
       "articulos": {
         "art-95": [
@@ -12974,6 +22528,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-94": [
           "ecli-es-ts-2023-1613"
+        ],
+        "art-118": [
+          "ecli-es-ts-2021-2335"
         ]
       }
     },
@@ -12985,6 +22542,9 @@ window.BOE_NOTAS_TS = {
         ],
         "art-4": [
           "ecli-es-ts-2024-365"
+        ],
+        "art-17": [
+          "ecli-es-ts-2018-4462"
         ]
       }
     },
@@ -13023,6 +22583,18 @@ window.BOE_NOTAS_TS = {
         "art-9": [
           "ecli-es-ts-2022-3360",
           "ecli-es-ts-2023-1671"
+        ],
+        "art-17": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-85": [
+          "ecli-es-ts-2019-3169"
+        ],
+        "art-18": [
+          "ecli-es-ts-2021-1901"
+        ],
+        "art-14": [
+          "ecli-es-ts-2021-1136"
         ]
       }
     },
@@ -13047,7 +22619,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1992-28740": {
       "generales": [
-        "ecli-es-ts-2021-4371"
+        "ecli-es-ts-2021-4371",
+        "ecli-es-ts-2021-1139"
       ],
       "articulos": {
         "art-7": [
@@ -13058,20 +22631,31 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-855"
         ],
         "art-4": [
-          "ecli-es-ts-2026-2206"
+          "ecli-es-ts-2026-2206",
+          "ecli-es-ts-2019-558"
         ],
         "art-5": [
           "ecli-es-ts-2026-2206"
+        ],
+        "art-11": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-104": [
+          "ecli-es-ts-2020-536"
         ]
       }
     },
     "BOE-A-1993-25359": {
       "generales": [
-        "ecli-es-ts-2021-4371"
+        "ecli-es-ts-2021-4371",
+        "ecli-es-ts-2021-1139"
       ],
       "articulos": {
         "art-10": [
           "ecli-es-ts-2024-365"
+        ],
+        "art-29": [
+          "ecli-es-ts-2019-558"
         ]
       }
     },
@@ -13097,6 +22681,15 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-77": [
           "ecli-es-ts-2022-1643"
+        ],
+        "art-16": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-18": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-92-bis": [
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -13143,13 +22736,15 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2009-20725": {
       "generales": [
         "ecli-es-ts-2024-365",
-        "ecli-es-ts-2022-4946"
+        "ecli-es-ts-2022-4946",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
     "BOE-A-2011-17629": {
       "generales": [
-        "ecli-es-ts-2024-365"
+        "ecli-es-ts-2024-365",
+        "ecli-es-ts-2021-1283"
       ],
       "articulos": {
         "art-22": [
@@ -13170,7 +22765,8 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-5": [
-          "ecli-es-ts-2023-3972"
+          "ecli-es-ts-2023-3972",
+          "ecli-es-ts-2020-536"
         ]
       }
     },
@@ -13196,7 +22792,9 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2015-10566": {
       "generales": [
         "ecli-es-ts-2022-1251",
-        "ecli-es-ts-2024-342"
+        "ecli-es-ts-2024-342",
+        "ecli-es-ts-2021-1805",
+        "ecli-es-ts-2021-694"
       ],
       "articulos": {
         "art-6": [
@@ -13222,6 +22820,15 @@ window.BOE_NOTAS_TS = {
         ],
         "art-25": [
           "ecli-es-ts-2023-5913"
+        ],
+        "art-118": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-127": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-26": [
+          "ecli-es-ts-2021-698"
         ]
       }
     },
@@ -13230,7 +22837,8 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2021-3220",
         "ecli-es-ts-2022-612",
         "ecli-es-ts-2022-1014",
-        "ecli-es-ts-2022-2541"
+        "ecli-es-ts-2022-2541",
+        "ecli-es-ts-2020-2739"
       ],
       "articulos": {
         "art-5": [
@@ -13252,7 +22860,8 @@ window.BOE_NOTAS_TS = {
         ],
         "art-34": [
           "ecli-es-ts-2021-3842",
-          "ecli-es-ts-2022-2248"
+          "ecli-es-ts-2022-2248",
+          "ecli-es-ts-2020-3495"
         ],
         "art-25": [
           "ecli-es-ts-2023-5913"
@@ -13260,7 +22869,9 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-1995-24292": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2018-6785a"
+      ],
       "articulos": {
         "art-30": [
           "ecli-es-ts-2025-390"
@@ -13273,10 +22884,23 @@ window.BOE_NOTAS_TS = {
         ],
         "art-14": [
           "ecli-es-ts-2021-3220",
-          "ecli-es-ts-2022-3169"
+          "ecli-es-ts-2022-3169",
+          "ecli-es-ts-2018-3545"
         ],
         "art-37": [
           "ecli-es-ts-2023-5913"
+        ],
+        "art-22": [
+          "ecli-es-ts-2018-1199"
+        ],
+        "art-15": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-26": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-4": [
+          "ecli-es-ts-2020-2739"
         ]
       }
     },
@@ -13308,7 +22932,8 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-155": [
-          "ecli-es-ts-2025-766"
+          "ecli-es-ts-2025-766",
+          "ecli-es-ts-2017-4095"
         ],
         "art-487": [
           "ecli-es-ts-2026-441"
@@ -13318,10 +22943,14 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4143"
         ],
         "art-55": [
-          "ecli-es-ts-2021-4940"
+          "ecli-es-ts-2021-4940",
+          "ecli-es-ts-2017-8529a",
+          "ecli-es-ts-2019-1962a",
+          "ecli-es-ts-2020-536"
         ],
         "art-84": [
-          "ecli-es-ts-2021-10660a"
+          "ecli-es-ts-2021-10660a",
+          "ecli-es-ts-2020-536"
         ],
         "art-261": [
           "ecli-es-ts-2022-7072a"
@@ -13349,6 +22978,51 @@ window.BOE_NOTAS_TS = {
         ],
         "art-170": [
           "ecli-es-ts-2023-581"
+        ],
+        "art-64": [
+          "ecli-es-ts-2017-2628",
+          "ecli-es-ts-2018-2357",
+          "ecli-es-ts-2019-1882",
+          "ecli-es-ts-2020-1353a"
+        ],
+        "art-133": [
+          "ecli-es-ts-2017-8529a"
+        ],
+        "art-67": [
+          "ecli-es-ts-2017-3100"
+        ],
+        "art-36": [
+          "ecli-es-ts-2018-1224"
+        ],
+        "art-47": [
+          "ecli-es-ts-2019-360"
+        ],
+        "art-189": [
+          "ecli-es-ts-2019-1962a"
+        ],
+        "art-40": [
+          "ecli-es-ts-2019-1962a"
+        ],
+        "art-148": [
+          "ecli-es-ts-2019-1882"
+        ],
+        "art-176-bis": [
+          "ecli-es-ts-2019-2253"
+        ],
+        "art-178": [
+          "ecli-es-ts-2019-2253"
+        ],
+        "art-178-bis": [
+          "ecli-es-ts-2019-2253"
+        ],
+        "art-18": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-146": [
+          "ecli-es-ts-2021-1515"
+        ],
+        "art-146-bis": [
+          "ecli-es-ts-2021-1515"
         ]
       }
     },
@@ -13381,7 +23055,9 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2024-3977",
         "ecli-es-ts-2021-4360",
-        "ecli-es-ts-2023-1584"
+        "ecli-es-ts-2023-1584",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-425"
       ],
       "articulos": {
         "art-7": [
@@ -13393,14 +23069,23 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2024-3977",
         "ecli-es-ts-2023-5913",
-        "ecli-es-ts-2024-404"
+        "ecli-es-ts-2024-404",
+        "ecli-es-ts-2018-1788",
+        "ecli-es-ts-2017-3521",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-3495"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-174": [
+          "ecli-es-ts-2017-4043"
+        ]
+      }
     },
     "BOE-A-2011-17975": {
       "generales": [
         "ecli-es-ts-2024-3977",
-        "ecli-es-ts-2022-612"
+        "ecli-es-ts-2022-612",
+        "ecli-es-ts-2020-591"
       ],
       "articulos": {}
     },
@@ -13434,7 +23119,8 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2006-22169": {
       "generales": [
         "ecli-es-ts-2025-1511",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2020-425"
       ],
       "articulos": {}
     },
@@ -13473,7 +23159,33 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3692"
         ],
         "art-25": [
-          "ecli-es-ts-2023-5913"
+          "ecli-es-ts-2023-5913",
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-26": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2017-4053"
+        ],
+        "art-42": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-47": [
+          "ecli-es-ts-2017-4043",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-3": [
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-45": [
+          "ecli-es-ts-2020-3495"
+        ],
+        "art-50": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -13488,6 +23200,30 @@ window.BOE_NOTAS_TS = {
         ],
         "art-516": [
           "ecli-es-ts-2024-312"
+        ],
+        "art-120": [
+          "ecli-es-ts-2017-4773"
+        ],
+        "art-168": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-33": [
+          "ecli-es-ts-2020-1724"
+        ],
+        "art-10": [
+          "ecli-es-ts-2020-1197"
+        ],
+        "art-64": [
+          "ecli-es-ts-2020-1353a"
+        ],
+        "art-2": [
+          "ecli-es-ts-2021-326"
+        ],
+        "art-8": [
+          "ecli-es-ts-2021-326"
+        ],
+        "art-175": [
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -13495,13 +23231,16 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2025-2065",
         "ecli-es-ts-2021-4318",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2018-3541"
       ],
       "articulos": {}
     },
     "BOE-A-2009-4724": {
       "generales": [
-        "ecli-es-ts-2025-2065"
+        "ecli-es-ts-2025-2065",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-3495"
       ],
       "articulos": {
         "art-22": [
@@ -13516,7 +23255,13 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2025-2065",
         "ecli-es-ts-2026-1216",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2017-4769",
+        "ecli-es-ts-2017-3663",
+        "ecli-es-ts-2019-788",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2018-3727",
+        "ecli-es-ts-2020-425"
       ],
       "articulos": {}
     },
@@ -13572,9 +23317,26 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2021-4371",
         "ecli-es-ts-2021-4175",
         "ecli-es-ts-2022-1672",
-        "ecli-es-ts-2022-2873"
+        "ecli-es-ts-2022-2873",
+        "ecli-es-ts-2017-3592",
+        "ecli-es-ts-2017-3584",
+        "ecli-es-ts-2018-1700",
+        "ecli-es-ts-2017-3312",
+        "ecli-es-ts-2018-3369",
+        "ecli-es-ts-2019-1286",
+        "ecli-es-ts-2019-1554",
+        "ecli-es-ts-2019-3169",
+        "ecli-es-ts-2020-2556",
+        "ecli-es-ts-2020-3495"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-57": [
+          "ecli-es-ts-2017-3663"
+        ],
+        "art-16": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
     },
     "BOE-A-2010-10544": {
       "generales": [],
@@ -13596,6 +23358,12 @@ window.BOE_NOTAS_TS = {
         ],
         "art-205": [
           "ecli-es-ts-2022-4721"
+        ],
+        "art-365": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-367": [
+          "ecli-es-ts-2019-558"
         ]
       }
     },
@@ -13615,9 +23383,14 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2008-979": {
       "generales": [
-        "ecli-es-ts-2026-2703"
+        "ecli-es-ts-2026-2703",
+        "ecli-es-ts-2018-3212"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-48": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
     },
     "BOE-A-2003-21339": {
       "generales": [],
@@ -13667,7 +23440,11 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2026-2604",
         "ecli-es-ts-2023-3750"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-8": [
+          "ecli-es-ts-2021-1249"
+        ]
+      }
     },
     "BOE-A-1974-289": {
       "generales": [
@@ -13712,7 +23489,8 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2021-4175",
         "ecli-es-ts-2023-1452",
         "ecli-es-ts-2023-3372",
-        "ecli-es-ts-2024-342"
+        "ecli-es-ts-2024-342",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {
         "art-15": [
@@ -13729,13 +23507,15 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1984-17387": {
       "generales": [
-        "ecli-es-ts-2026-2820"
+        "ecli-es-ts-2026-2820",
+        "ecli-es-ts-2021-2529"
       ],
       "articulos": {}
     },
     "BOE-A-2015-4780": {
       "generales": [
-        "ecli-es-ts-2026-2820"
+        "ecli-es-ts-2026-2820",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -13750,7 +23530,9 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-1986-10499": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2018-3545"
+      ],
       "articulos": {
         "art-38": [
           "ecli-es-ts-2025-4388"
@@ -13760,6 +23542,24 @@ window.BOE_NOTAS_TS = {
         ],
         "art-37": [
           "ecli-es-ts-2024-1913"
+        ],
+        "art-32": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-49": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-51": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-26": [
+          "ecli-es-ts-2020-3268"
+        ],
+        "art-44": [
+          "ecli-es-ts-2020-3024"
+        ],
+        "art-83": [
+          "ecli-es-ts-2021-1016"
         ]
       }
     },
@@ -13767,7 +23567,8 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2025-4388",
         "ecli-es-ts-2026-2052",
-        "ecli-es-ts-2023-5724"
+        "ecli-es-ts-2023-5724",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {
         "art-35": [
@@ -13784,12 +23585,20 @@ window.BOE_NOTAS_TS = {
         ],
         "art-9": [
           "ecli-es-ts-2024-1990"
+        ],
+        "art-11": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-40": [
+          "ecli-es-ts-2019-558"
         ]
       }
     },
     "BOE-A-2015-10727": {
       "generales": [
-        "ecli-es-ts-2025-4452"
+        "ecli-es-ts-2025-4452",
+        "ecli-es-ts-2018-4352",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -13823,7 +23632,8 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-42": [
           "ecli-es-ts-2026-1047",
-          "ecli-es-ts-2021-4371"
+          "ecli-es-ts-2021-4371",
+          "ecli-es-ts-2020-536"
         ],
         "art-46": [
           "ecli-es-ts-2021-4371"
@@ -13832,13 +23642,15 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-2030": {
       "generales": [
-        "ecli-es-ts-2026-1047"
+        "ecli-es-ts-2026-1047",
+        "ecli-es-ts-2019-2153"
       ],
       "articulos": {}
     },
     "BOE-A-2014-12328": {
       "generales": [
-        "ecli-es-ts-2026-1047"
+        "ecli-es-ts-2026-1047",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -13849,6 +23661,12 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-98": [
           "ecli-es-ts-2022-2477"
+        ],
+        "art-62": [
+          "ecli-es-ts-2019-2795"
+        ],
+        "art-94": [
+          "ecli-es-ts-2019-2795"
         ]
       }
     },
@@ -13878,7 +23696,10 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-2003-10715": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-645"
+      ],
       "articulos": {
         "art-3-ter": [
           "ecli-es-ts-2026-2692"
@@ -13901,7 +23722,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2006-624": {
       "generales": [
-        "ecli-es-ts-2025-3948"
+        "ecli-es-ts-2025-3948",
+        "ecli-es-ts-2019-4293"
       ],
       "articulos": {}
     },
@@ -13921,7 +23743,9 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-9768": {
       "generales": [
-        "ecli-es-ts-2026-1216"
+        "ecli-es-ts-2026-1216",
+        "ecli-es-ts-2019-1286",
+        "ecli-es-ts-2018-3727"
       ],
       "articulos": {}
     },
@@ -13998,7 +23822,9 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-2000-955": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
       "articulos": {
         "art-607": [
           "ecli-es-ts-2023-5724"
@@ -14015,7 +23841,11 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2010-5294": {
       "generales": [
-        "ecli-es-ts-2021-4217"
+        "ecli-es-ts-2021-4217",
+        "ecli-es-ts-2018-14",
+        "ecli-es-ts-2017-3563",
+        "ecli-es-ts-2018-4360",
+        "ecli-es-ts-2019-2997"
       ],
       "articulos": {}
     },
@@ -14028,7 +23858,8 @@ window.BOE_NOTAS_TS = {
     "BOE-A-1986-33252": {
       "generales": [
         "ecli-es-ts-2021-3718",
-        "ecli-es-ts-2024-342"
+        "ecli-es-ts-2024-342",
+        "ecli-es-ts-2021-2335"
       ],
       "articulos": {}
     },
@@ -14052,7 +23883,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2014-9133": {
       "generales": [
-        "ecli-es-ts-2021-3993"
+        "ecli-es-ts-2021-3993",
+        "ecli-es-ts-2019-558"
       ],
       "articulos": {}
     },
@@ -14095,7 +23927,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2014-4950": {
       "generales": [
-        "ecli-es-ts-2022-3405"
+        "ecli-es-ts-2022-3405",
+        "ecli-es-ts-2019-558"
       ],
       "articulos": {
         "art-12": [
@@ -14125,6 +23958,15 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-19": [
           "ecli-es-ts-2023-3372"
+        ],
+        "art-30": [
+          "ecli-es-ts-2017-3100"
+        ],
+        "art-5": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-7": [
+          "ecli-es-ts-2021-1719"
         ]
       }
     },
@@ -14149,7 +23991,13 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2022-1251",
         "ecli-es-ts-2022-2248"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-7": [
+          "ecli-es-ts-2018-3545",
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
+        ]
+      }
     },
     "BOE-A-2008-12528": {
       "generales": [
@@ -14178,7 +24026,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2007-6820": {
       "generales": [
-        "ecli-es-ts-2021-4371"
+        "ecli-es-ts-2021-4371",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -14192,16 +24041,26 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2021-3692",
         "ecli-es-ts-2022-3548",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2017-3521",
+        "ecli-es-ts-2020-425",
+        "ecli-es-ts-2020-3495"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-175": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
     },
     "BOE-A-2019-3244": {
       "generales": [
         "ecli-es-ts-2021-3842",
         "ecli-es-ts-2022-612",
         "ecli-es-ts-2022-2248",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2019-2778",
+        "ecli-es-ts-2020-2556",
+        "ecli-es-ts-2021-326"
       ],
       "articulos": {
         "art-2": [
@@ -14232,7 +24091,9 @@ window.BOE_NOTAS_TS = {
     "BOE-A-1995-19848": {
       "generales": [
         "ecli-es-ts-2022-612",
-        "ecli-es-ts-2022-2248"
+        "ecli-es-ts-2022-2248",
+        "ecli-es-ts-2017-4043",
+        "ecli-es-ts-2020-425"
       ],
       "articulos": {}
     },
@@ -14246,7 +24107,8 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2012-13419": {
       "generales": [
         "ecli-es-ts-2022-612",
-        "ecli-es-ts-2022-2657"
+        "ecli-es-ts-2022-2657",
+        "ecli-es-ts-2017-3123"
       ],
       "articulos": {
         "art-20": [
@@ -14275,7 +24137,8 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-1": [
-          "ecli-es-ts-2022-2248"
+          "ecli-es-ts-2022-2248",
+          "ecli-es-ts-2018-3545"
         ]
       }
     },
@@ -14285,15 +24148,28 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2022-181",
         "ecli-es-ts-2022-3548",
         "ecli-es-ts-2022-2647",
-        "ecli-es-ts-2023-987"
+        "ecli-es-ts-2023-987",
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2018-2465",
+        "ecli-es-ts-2020-645"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-36": [
+          "ecli-es-ts-2018-4352"
+        ]
+      }
     },
     "BOE-A-2007-13409": {
       "generales": [
-        "ecli-es-ts-2022-2248"
+        "ecli-es-ts-2022-2248",
+        "ecli-es-ts-2020-425",
+        "ecli-es-ts-2020-3495"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-31": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
     },
     "BOE-A-2008-15278": {
       "generales": [
@@ -14303,11 +24179,14 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-2874": {
       "generales": [
-        "ecli-es-ts-2023-3584"
+        "ecli-es-ts-2023-3584",
+        "ecli-es-ts-2017-3521",
+        "ecli-es-ts-2020-3495"
       ],
       "articulos": {
         "art-8": [
-          "ecli-es-ts-2021-3692"
+          "ecli-es-ts-2021-3692",
+          "ecli-es-ts-2018-3545"
         ]
       }
     },
@@ -14327,14 +24206,16 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-11545": {
       "generales": [
-        "ecli-es-ts-2021-3412"
+        "ecli-es-ts-2021-3412",
+        "ecli-es-ts-2019-2153"
       ],
       "articulos": {
         "art-21": [
           "ecli-es-ts-2022-4317"
         ],
         "art-25": [
-          "ecli-es-ts-2022-4317"
+          "ecli-es-ts-2022-4317",
+          "ecli-es-ts-2020-3495"
         ]
       }
     },
@@ -14355,7 +24236,8 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2009-5391": {
       "generales": [
         "ecli-es-ts-2023-462",
-        "ecli-es-ts-2023-2643"
+        "ecli-es-ts-2023-2643",
+        "ecli-es-ts-2019-2638"
       ],
       "articulos": {}
     },
@@ -14369,9 +24251,16 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2023-1008",
         "ecli-es-ts-2023-5200",
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2019-2207",
+        "ecli-es-ts-2020-425"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-4": [
+          "ecli-es-ts-2018-4526"
+        ]
+      }
     },
     "BOE-A-2021-6872": {
       "generales": [
@@ -14429,9 +24318,20 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2000-11834": {
       "generales": [
         "ecli-es-ts-2023-2643",
-        "ecli-es-ts-2024-342"
+        "ecli-es-ts-2024-342",
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2018-2582",
+        "ecli-es-ts-2019-7962a",
+        "ecli-es-ts-2021-1283"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-12": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-14": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
     },
     "BOE-A-2003-19714": {
       "generales": [
@@ -14447,7 +24347,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-3443": {
       "generales": [
-        "ecli-es-ts-2023-1452"
+        "ecli-es-ts-2023-1452",
+        "ecli-es-ts-2018-858"
       ],
       "articulos": {}
     },
@@ -14459,7 +24360,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2006-22949": {
       "generales": [
-        "ecli-es-ts-2023-713"
+        "ecli-es-ts-2023-713",
+        "ecli-es-ts-2019-3816"
       ],
       "articulos": {}
     },
@@ -14493,7 +24395,11 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2022-3548",
         "ecli-es-ts-2023-5913"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-18": [
+          "ecli-es-ts-2020-3495"
+        ]
+      }
     },
     "BOE-A-2012-412": {
       "generales": [
@@ -14528,7 +24434,9 @@ window.BOE_NOTAS_TS = {
       "articulos": {}
     },
     "BOE-A-2003-23101": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
       "articulos": {
         "art-40": [
           "ecli-es-ts-2023-3750"
@@ -14556,7 +24464,9 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-2013-13724": {
-      "generales": [],
+      "generales": [
+        "ecli-es-ts-2017-4043"
+      ],
       "articulos": {
         "art-2": [
           "ecli-es-ts-2023-3510"
@@ -14568,11 +24478,16 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2023-3510",
         "ecli-es-ts-2024-342"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-2": [
+          "ecli-es-ts-2020-3268"
+        ]
+      }
     },
     "BOE-A-2018-12131": {
       "generales": [
-        "ecli-es-ts-2023-3426"
+        "ecli-es-ts-2023-3426",
+        "ecli-es-ts-2021-698"
       ],
       "articulos": {}
     },
@@ -14606,7 +24521,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1995-26716": {
       "generales": [
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2019-4272"
       ],
       "articulos": {}
     },
@@ -14625,7 +24541,8 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2003-22716": {
       "generales": [
-        "ecli-es-ts-2023-5913"
+        "ecli-es-ts-2023-5913",
+        "ecli-es-ts-2020-3495"
       ],
       "articulos": {}
     },
@@ -14673,7 +24590,17 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2023-505"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-4": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-7": [
+          "ecli-es-ts-2019-558"
+        ],
+        "art-20": [
+          "ecli-es-ts-2021-1228"
+        ]
+      }
     },
     "BOE-A-2011-15038": {
       "generales": [],
@@ -14685,13 +24612,19 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1987-12636": {
       "generales": [
-        "ecli-es-ts-2023-987"
+        "ecli-es-ts-2023-987",
+        "ecli-es-ts-2021-1283"
       ],
-      "articulos": {}
+      "articulos": {
+        "art-38": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
     },
     "BOE-A-2010-3366": {
       "generales": [
-        "ecli-es-ts-2023-987"
+        "ecli-es-ts-2023-987",
+        "ecli-es-ts-2020-536"
       ],
       "articulos": {}
     },
@@ -14704,6 +24637,716 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2022-4973": {
       "generales": [
         "ecli-es-ts-2023-581"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-16173": {
+      "generales": [
+        "ecli-es-ts-2017-3893"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2007-4461": {
+      "generales": [
+        "ecli-es-ts-2017-3893",
+        "ecli-es-ts-2021-2338"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2008-3178": {
+      "generales": [
+        "ecli-es-ts-2017-3248"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2015-8470": {
+      "generales": [
+        "ecli-es-ts-2017-3246",
+        "ecli-es-ts-2017-4318"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2015-7046": {
+      "generales": [
+        "ecli-es-ts-2017-4313",
+        "ecli-es-ts-2017-4084",
+        "ecli-es-ts-2018-3541",
+        "ecli-es-ts-2018-4038"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-3395": {
+      "generales": [
+        "ecli-es-ts-2017-4214"
+      ],
+      "articulos": {
+        "art-305": [
+          "ecli-es-ts-2020-3774"
+        ]
+      }
+    },
+    "BOE-A-2017-15836": {
+      "generales": [],
+      "articulos": {
+        "art-11": [
+          "ecli-es-ts-2018-588"
+        ]
+      }
+    },
+    "BOE-A-2011-16287": {
+      "generales": [
+        "ecli-es-ts-2017-3592",
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-15938": {
+      "generales": [
+        "ecli-es-ts-2017-3516",
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2009-20652": {
+      "generales": [],
+      "articulos": {
+        "art-1": [
+          "ecli-es-ts-2017-3521"
+        ],
+        "art-2": [
+          "ecli-es-ts-2017-3521"
+        ],
+        "art-5": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
+    },
+    "BOE-A-2002-13972": {
+      "generales": [
+        "ecli-es-ts-2017-3521"
+      ],
+      "articulos": {
+        "art-165": [
+          "ecli-es-ts-2020-3495"
+        ]
+      }
+    },
+    "BOE-A-2010-5293": {
+      "generales": [
+        "ecli-es-ts-2017-3521",
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-15764": {
+      "generales": [
+        "ecli-es-ts-2017-3521"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-15765": {
+      "generales": [
+        "ecli-es-ts-2017-3521"
+      ],
+      "articulos": {
+        "art-2": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
+    },
+    "BOE-A-1978-28739": {
+      "generales": [],
+      "articulos": {
+        "art-11": [
+          "ecli-es-ts-2017-4043"
+        ]
+      }
+    },
+    "BOE-A-2010-12616": {
+      "generales": [],
+      "articulos": {
+        "art-4": [
+          "ecli-es-ts-2017-4043"
+        ]
+      }
+    },
+    "BOE-A-1985-8124": {
+      "generales": [
+        "ecli-es-ts-2017-4043",
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-425",
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1999-6224": {
+      "generales": [
+        "ecli-es-ts-2017-4043"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2002-24244": {
+      "generales": [
+        "ecli-es-ts-2017-4043"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-14301": {
+      "generales": [
+        "ecli-es-ts-2017-4043",
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2014-747": {
+      "generales": [
+        "ecli-es-ts-2017-4046",
+        "ecli-es-ts-2019-766"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-2161": {
+      "generales": [
+        "ecli-es-ts-2018-6785a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1997-19084": {
+      "generales": [
+        "ecli-es-ts-2016-2808a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2015-10440": {
+      "generales": [
+        "ecli-es-ts-2016-2808a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2003-13615": {
+      "generales": [],
+      "articulos": {
+        "art-149": [
+          "ecli-es-ts-2019-558"
+        ]
+      }
+    },
+    "BOE-A-2004-21831": {
+      "generales": [
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {
+        "art-139": [
+          "ecli-es-ts-2021-1139"
+        ]
+      }
+    },
+    "BOE-A-2007-15984": {
+      "generales": [
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2009-21160": {
+      "generales": [
+        "ecli-es-ts-2019-558",
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2014-7064": {
+      "generales": [],
+      "articulos": {
+        "art-53": [
+          "ecli-es-ts-2019-286"
+        ]
+      }
+    },
+    "BOE-A-1985-11672": {
+      "generales": [
+        "ecli-es-ts-2019-2293a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-8400": {
+      "generales": [
+        "ecli-es-ts-2019-2293a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2001-942": {
+      "generales": [],
+      "articulos": {
+        "art-53": [
+          "ecli-es-ts-2019-539"
+        ],
+        "art-80": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
+    },
+    "BOE-A-2014-9626": {
+      "generales": [
+        "ecli-es-ts-2019-945"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-4768": {
+      "generales": [
+        "ecli-es-ts-2018-3212"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2013-13616": {
+      "generales": [
+        "ecli-es-ts-2019-609"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-10477": {
+      "generales": [
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {
+        "art-2": [
+          "ecli-es-ts-2018-3545"
+        ],
+        "art-8": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
+    },
+    "BOE-A-2001-24965": {
+      "generales": [],
+      "articulos": {
+        "art-34": [
+          "ecli-es-ts-2018-3545"
+        ]
+      }
+    },
+    "BOE-A-1991-7270": {
+      "generales": [
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1996-4447": {
+      "generales": [
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1999-24919": {
+      "generales": [
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {
+        "art-42": [
+          "ecli-es-ts-2019-3805",
+          "ecli-es-ts-2020-3495"
+        ]
+      }
+    },
+    "BOE-A-2004-11836": {
+      "generales": [
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-425",
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-13119": {
+      "generales": [
+        "ecli-es-ts-2018-3545",
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-5403": {
+      "generales": [
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2018-985": {
+      "generales": [
+        "ecli-es-ts-2018-3545"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-19703": {
+      "generales": [
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {
+        "art-19": [
+          "ecli-es-ts-2019-1051"
+        ]
+      }
+    },
+    "BOE-A-2019-3814": {
+      "generales": [
+        "ecli-es-ts-2019-2207",
+        "ecli-es-ts-2020-2422"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2006-8720": {
+      "generales": [
+        "ecli-es-ts-2019-2997"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1977-27160": {
+      "generales": [
+        "ecli-es-ts-2019-2347"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2006-12057": {
+      "generales": [],
+      "articulos": {
+        "art-55": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
+    },
+    "BOE-A-2014-834": {
+      "generales": [],
+      "articulos": {
+        "art-57": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-58": [
+          "ecli-es-ts-2020-536"
+        ]
+      }
+    },
+    "BOE-A-2009-17242": {
+      "generales": [],
+      "articulos": {
+        "art-21": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-25": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-37": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-46": [
+          "ecli-es-ts-2020-536"
+        ],
+        "art-38": [
+          "ecli-es-ts-2021-1283"
+        ]
+      }
+    },
+    "BOE-A-1992-18325": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1997-25336": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1998-10407": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1998-23284": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1999-15353": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2000-1484": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2003-7873": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2007-18475": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2008-3646": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2009-19438": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2013-13756": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2013-7320": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2014-13248": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2015-14264": {
+      "generales": [
+        "ecli-es-ts-2020-536"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2014-9896": {
+      "generales": [
+        "ecli-es-ts-2019-3816",
+        "ecli-es-ts-2020-620",
+        "ecli-es-ts-2020-2739"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1985-17303": {
+      "generales": [
+        "ecli-es-ts-2020-2556"
+      ],
+      "articulos": {
+        "art-5": [
+          "ecli-es-ts-2020-591"
+        ]
+      }
+    },
+    "BOE-A-2018-431": {
+      "generales": [
+        "ecli-es-ts-2020-591"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-5983": {
+      "generales": [
+        "ecli-es-ts-2019-3169",
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2005-19151": {
+      "generales": [],
+      "articulos": {
+        "art-17": [
+          "ecli-es-ts-2020-425",
+          "ecli-es-ts-2020-3495"
+        ]
+      }
+    },
+    "BOE-A-2003-18920": {
+      "generales": [
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-2701": {
+      "generales": [
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2012-1674": {
+      "generales": [
+        "ecli-es-ts-2020-425"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1995-608": {
+      "generales": [
+        "ecli-es-ts-2019-2153"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2011-12628": {
+      "generales": [
+        "ecli-es-ts-2020-9283a"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2021-463": {
+      "generales": [
+        "ecli-es-ts-2021-8171a"
+      ],
+      "articulos": {
+        "art-1": [
+          "ecli-es-ts-2020-3495"
+        ]
+      }
+    },
+    "BOE-A-2017-4258": {
+      "generales": [
+        "ecli-es-ts-2020-2422"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1985-12978": {
+      "generales": [],
+      "articulos": {
+        "art-17": [
+          "ecli-es-ts-2020-3233"
+        ],
+        "art-8": [
+          "ecli-es-ts-2020-3233"
+        ]
+      }
+    },
+    "BOE-A-2019-4565": {
+      "generales": [
+        "ecli-es-ts-2020-3774"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2014-12029": {
+      "generales": [
+        "ecli-es-ts-2020-3432"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2001-19995": {
+      "generales": [
+        "ecli-es-ts-2021-1249"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2001-20850": {
+      "generales": [
+        "ecli-es-ts-2021-1902"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2019-9513": {
+      "generales": [
+        "ecli-es-ts-2021-1902"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2009-8961": {
+      "generales": [
+        "ecli-es-ts-2021-2338"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1997-25340": {
+      "generales": [],
+      "articulos": {
+        "art-65": [
+          "ecli-es-ts-2020-3268"
+        ]
+      }
+    },
+    "BOE-A-2011-15623": {
+      "generales": [
+        "ecli-es-ts-2020-3268"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1985-26788": {
+      "generales": [
+        "ecli-es-ts-2020-3137"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-16551": {
+      "generales": [
+        "ecli-es-ts-2021-103"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1988-29622": {
+      "generales": [
+        "ecli-es-ts-2021-1048"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2003-21052": {
+      "generales": [
+        "ecli-es-ts-2020-3024"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2010-3157": {
+      "generales": [
+        "ecli-es-ts-2021-1136"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-1992-28925": {
+      "generales": [],
+      "articulos": {
+        "art-31": [
+          "ecli-es-ts-2021-1139"
+        ]
+      }
+    },
+    "BOE-A-2006-16212": {
+      "generales": [
+        "ecli-es-ts-2021-1016"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2007-3825": {
+      "generales": [
+        "ecli-es-ts-2021-1016"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2007-744": {
+      "generales": [
+        "ecli-es-ts-2020-2739"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2002-4378": {
+      "generales": [
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2003-23401": {
+      "generales": [
+        "ecli-es-ts-2020-3495"
+      ],
+      "articulos": {}
+    },
+    "BOE-A-2006-21990": {
+      "generales": [
+        "ecli-es-ts-2020-3495"
       ],
       "articulos": {}
     }
