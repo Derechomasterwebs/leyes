@@ -1,19 +1,8 @@
 // Índice de notas de jurisprudencia del Tribunal Supremo vinculadas a leyes y artículos.
 window.BOE_NOTAS_TS = {
-  "actualizado": "2026-12-08T18:23:51.258887+00:00",
-  "totalNotas": 1156,
+  "actualizado": "2026-12-08T18:39:01.047478+00:00",
+  "totalNotas": 901,
   "notas": {
-    "2024-2025-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin": {
-      "id": "2024-2025-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin",
-      "anio": "2024-2025",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción ordinaria",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/tribunal-conflictos-art-38-lopj/2024-2025-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2024-6333": {
       "id": "ecli-es-ts-2024-6333",
       "anio": "2024-2025",
@@ -23,17 +12,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Jurisdicción ordinaria competente por delitos comunes conexos a militares",
       "ideaClave": "El Tribunal Supremo confirma que, según el art. 14 de la LOCOJM, la jurisdicción ordinaria es competente para conocer de los delitos comunes cometidos por civiles, aun cuando estén conexos con delitos militares cuya pena sea más grave; la jurisdicción militar solo sigue competente para los delitos tipificados en el CPM.",
       "archivo": "j/2024-2025/tribunal-conflictos-art-38-lopj/ecli-es-ts-2024-6333.md",
-      "iaPendiente": false
-    },
-    "2024-2025-tribunal-supremo-1-competencia-de-la-jurisdiccion-penal": {
-      "id": "2024-2025-tribunal-supremo-1-competencia-de-la-jurisdiccion-penal",
-      "anio": "2024-2025",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción penal",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/tribunal-supremo/2024-2025-tribunal-supremo-1-competencia-de-la-jurisdiccion-penal.md",
       "iaPendiente": false
     },
     "ecli-es-ts-2025-2931a": {
@@ -69,17 +47,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2024-2025/tribunal-supremo/ecli-es-ts-2025-2934a.md",
       "iaPendiente": false
     },
-    "2024-2025-sala-5a-1-diferencia-con-la-revision-civil": {
-      "id": "2024-2025-sala-5a-1-diferencia-con-la-revision-civil",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Diferencia con la revisión civil",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-1-diferencia-con-la-revision-civil.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2024-6352": {
       "id": "ecli-es-ts-2024-6352",
       "anio": "2024-2025",
@@ -90,534 +57,6 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "El Tribunal Supremo estima la demanda de revisión al considerar que la anulación firme de una sanción previa, que constituía presupuesto normativo de la falta muy grave, constituye hecho nuevo que justifica la revisión extraordinaria del recurso contencioso‑disciplinario militar.",
       "archivo": "j/2024-2025/sala-5a/ecli-es-ts-2024-6352.md",
       "iaPendiente": false
-    },
-    "2024-2025-sala-5a-1-la-primera-y-que-sirve-de-marco-general": {
-      "id": "2024-2025-sala-5a-1-la-primera-y-que-sirve-de-marco-general",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "No se presume voluntad legislativa de no reparación ante injusticia material",
-      "ideaClave": "El Tribunal Supremo establece que, aun en casos excepcionales, la existencia de una injusticia material significativa impide presumir que el legislador haya querido excluir la reparación, ya que la revisión tiene como objetivo específico la reparación.",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-1-la-primera-y-que-sirve-de-marco-general.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-5a-2-la-segunda-consiste-en-que-aunque-las": {
-      "id": "2024-2025-sala-5a-2-la-segunda-consiste-en-que-aunque-las",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Transferencia de garantías penales a sanciones administrativas",
-      "ideaClave": "En sanciones administrativas de alta intensidad, como la suspensión de empleo, deben aplicarse plenamente las garantías del proceso penal, según la doctrina de transferencia de garantías del TEDH y el Tribunal Constitucional.",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-2-la-segunda-consiste-en-que-aunque-las.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-5a-3-la-tercera-parte-de-entender-que-acudir": {
-      "id": "2024-2025-sala-5a-3-la-tercera-parte-de-entender-que-acudir",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Mecanismo autointegrativo para subsanar lagunas legislativas",
-      "ideaClave": "El Tribunal Supremo considera razonable y compatible con el principio de excepcionalidad el uso de la revisión prevista en la propia ley, aunque sea para procesos diferentes, como mecanismo autointegrativo que cubre lagunas legislativas y axiológicas.",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-3-la-tercera-parte-de-entender-que-acudir.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala": {
-      "id": "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Sentencia de la Sala Quinta como hecho nuevo",
-      "ideaClave": "El Tribunal Supremo considera que la sentencia de la Sala Quinta, que confirmó la anulación de la sanción por falta muy grave, constituye un hecho nuevo a los efectos del art. 954.1.d) de la LECRIM, integrándose como causa 6ª del art. 328 LPM por la cláusula de subsidiariedad de la disposición adicional 4ª de la LPM.",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-5a-1-diferencia-con-la-revision-civil-inadmi": {
-      "id": "2024-2025-sala-5a-1-diferencia-con-la-revision-civil-inadmi",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "ATS 6-5-2025",
-      "titulo": "Inadmisión por extemporaneidad de la demanda de reconocimiento de error judicial",
-      "ideaClave": "El Tribunal Supremo admite la inadmisión de la demanda de reconocimiento de error judicial cuando se presenta fuera del plazo legal, sin que la posterior jurisprudencia o resoluciones administrativas justifiquen su presentación tardía.",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-1-diferencia-con-la-revision-civil-inadmi.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-1-sentencia-que-condena-a-la-entidad-finan": {
-      "id": "2024-2025-sala-1a-1-1-1-sentencia-que-condena-a-la-entidad-finan",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Indemnización por daños de producto financiero",
-      "ideaClave": "El Tribunal Supremo establece que la entidad financiera debe indemnizar al cliente devolviendo el importe pagado, más los intereses y demás cantidades percibidas, fijando la cuantía en ejecución de sentencia y devengando intereses legales desde la interposición de la demanda, al no existir indeterminación absoluta de la indemnización reclamada.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-1-sentencia-que-condena-a-la-entidad-finan.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida": {
-      "id": "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Abusividad de la cláusula de interés en tarjetas revolving",
-      "ideaClave": "El Tribunal Supremo considera abusiva la cláusula que fija el tipo de interés remuneratorio en los contratos de tarjeta revolving cuando, combinada con el sistema de amortización, genera un desequilibrio significativo en contra del consumidor, y exige que la información sobre el interés y el método de amortización se facilite con la claridad y transparencia ",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion": {
-      "id": "2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Prescripción de la acción de restitución por intereses usurarios",
-      "ideaClave": "El Tribunal Supremo establece que la acción para reclamar la devolución de cantidades pagadas por intereses usurarios prescribe a los diez años desde que el deudor conoce o pudo conocer el carácter usurario del préstamo, siempre que el interés sea notablemente superior al normal y desproporcionado.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-4-eficacia": {
-      "id": "2024-2025-sala-1a-1-1-4-eficacia",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Falta de acción por adquisición de acciones del Banco Popular",
-      "ideaClave": "El Tribunal Supremo establece que la acción judicial no procede cuando la adquisición de acciones se realiza sin que exista un perjuicio concreto y demostrable para el accionante, limitándose a los casos en que la responsabilidad sea directa y evidente.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-4-eficacia.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-5-accion-colectiva-de-cesacion-y-accion-ac": {
-      "id": "2024-2025-sala-1a-1-1-5-accion-colectiva-de-cesacion-y-accion-ac",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Cláusula suelo: falta de transparencia equiparada a abusividad",
-      "ideaClave": "El Tribunal Supremo equipara la falta de transparencia de la cláusula suelo a una práctica abusiva, sin distinguir entre categorías de consumidores, y considera improcedente la distinción basada en el conocimiento generalizado de la cláusula.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-5-accion-colectiva-de-cesacion-y-accion-ac.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-4-1-responsabilidad-civil-extracontractual": {
-      "id": "2024-2025-sala-1a-1-4-1-responsabilidad-civil-extracontractual",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Valoración de daños por asbesto bajo Ley 35/2015",
-      "ideaClave": "El Tribunal Supremo aplica el sistema de valoración de la Ley 35/2015 a hechos anteriores a su entrada en vigor, incluso fuera de la circulación, usando el baremo de tráfico de forma orientativa, y reconoce la indemnización a los sucesores procesales cuando la víctima fallece antes de fijar la indemnización.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-4-1-responsabilidad-civil-extracontractual.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-2-1-falta-de-idoneidad-del-declarativo-para": {
-      "id": "2024-2025-sala-1a-2-1-falta-de-idoneidad-del-declarativo-para",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Falta de idoneidad del declarativo para impugnar las condiciones",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-2-1-falta-de-idoneidad-del-declarativo-para.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-2-2-procedimiento-de-ejecucion-hipotecaria": {
-      "id": "2024-2025-sala-1a-2-2-procedimiento-de-ejecucion-hipotecaria",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Subasta desierta: adjudicación inferior al 50% prohibida",
-      "ideaClave": "El Tribunal Supremo establece que, cuando la subasta hipotecaria resulta desierta, la adjudicación de los bienes a favor del acreedor no puede realizarse por un importe inferior al cincuenta por ciento del valor de tasación; en tal caso, el procedimiento debe resolverse mediante juicio declarativo y no por vía ejecutiva.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-2-2-procedimiento-de-ejecucion-hipotecaria.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-3-1-derecho-al-honor-caducidad-de-la-accion": {
-      "id": "2024-2025-sala-1a-3-1-derecho-al-honor-caducidad-de-la-accion",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Honor vs. libertad de expresión: caducidad y continuidad de la acción",
-      "ideaClave": "El Tribunal Supremo establece que la acción para la protección del honor caduca cuando la conducta ofensiva se mantiene de forma continuada y progresiva en la misma página web, y que la restricción de la libertad de expresión solo procede si existe una necesidad social imperiosa y se respeta la proporcionalidad.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-1-derecho-al-honor-caducidad-de-la-accion.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-3-2-demanda-de-reclamacion-de-indemnizacion": {
-      "id": "2024-2025-sala-1a-3-2-demanda-de-reclamacion-de-indemnizacion",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Preclusión de la acción indemnizatoria por intromisión en el honor",
-      "ideaClave": "El Tribunal Supremo establece que, una vez obtenida una sentencia declaratoria de intromisión ilegítima en el derecho al honor, la posterior demanda de indemnización por daños morales se considera precluida y constituye abuso del proceso, prohibiéndose la división de la cuestión litigiosa en procesos distintos.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-2-demanda-de-reclamacion-de-indemnizacion.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-3-3-derecho-a-la-intimidad-personal-protecc": {
-      "id": "2024-2025-sala-1a-3-3-derecho-a-la-intimidad-personal-protecc",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Obligación de confidencialidad y medidas de seguridad en datos sensibles",
-      "ideaClave": "El Tribunal Supremo establece que el responsable del tratamiento de datos personales sensibles debe adoptar medidas técnicas y organizativas adecuadas para garantizar la confidencialidad; la falta de dichas medidas constituye vulneración del derecho a la intimidad, aun sin intención de divulgación.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-3-derecho-a-la-intimidad-personal-protecc.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-4-1-necesidad-de-establecer-medidas-judicial": {
-      "id": "2024-2025-sala-1a-4-1-necesidad-de-establecer-medidas-judicial",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Necesidad de establecer medidas judiciales de apoyo (curatela)",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-4-1-necesidad-de-establecer-medidas-judicial.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-5-1-defensa-de-la-competencia-fijacion-de-p": {
-      "id": "2024-2025-sala-1a-5-1-defensa-de-la-competencia-fijacion-de-p",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Cambio de jurisprudencia sobre indemnización por falta de correlación",
-      "ideaClave": "El Tribunal Supremo establece que la indemnización por daños y perjuicios solo procede cuando exista una correlación directa entre la conducta infractora y el daño alegado, rechazando la responsabilidad en ausencia de dicha relación.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-5-1-defensa-de-la-competencia-fijacion-de-p.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-5-2-accion-de-nulidad-de-contrato-de-abander": {
-      "id": "2024-2025-sala-1a-5-2-accion-de-nulidad-de-contrato-de-abander",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nulidad de contrato de abanderamiento por descuentos",
-      "ideaClave": "El Tribunal Supremo desestima la nulidad del contrato de abanderamiento al considerar que los descuentos aplicados sobre el precio máximo fijado por la distribuidora no comprometen la viabilidad económica de la estación de servicio.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-5-2-accion-de-nulidad-de-contrato-de-abander.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-6-1-desahucio-por-falta-de-pago-de-la-renta": {
-      "id": "2024-2025-sala-1a-6-1-desahucio-por-falta-de-pago-de-la-renta",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Desahucio por falta de pago y acción acumulada de reclamación",
-      "ideaClave": "El Tribunal Supremo confirma que el procedimiento de desahucio por falta de pago es plenario y permite la alegación de oposición parcial de la cantidad reclamada, así como la aplicación de la normativa emergente por la pandemia de COVID‑19 y sus excepciones en el cálculo de la renta.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-6-1-desahucio-por-falta-de-pago-de-la-renta.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur": {
-      "id": "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Error notorio en la valoración de la prueba sobre nacionalidad sefardí",
-      "ideaClave": "El Tribunal Supremo establece que, para impugnar en casación la valoración conjunta de los medios probatorios, debe demostrarse un error notorio en la apreciación de la prueba, conforme a los artículos 477.2 y 5 de la Ley de Enjuiciamiento Civil.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-9-2-recurso-contra-la-resolucion-de-la-dgsjy": {
-      "id": "2024-2025-sala-1a-9-2-recurso-contra-la-resolucion-de-la-dgsjy",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la DGSJyFP en nacionalidad sefardí",
-      "ideaClave": "El Tribunal Supremo confirma que la decisión de conceder la nacionalidad española a sefardíes corresponde exclusivamente a la Dirección General de los Servicios Jurídicos y de la Fiscalía, sin que esté vinculada a la valoración del notario sobre el cumplimiento del artículo 1 de la Ley 12/2015. No existe un derecho a la igualdad que obligue a la administraci",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-9-2-recurso-contra-la-resolucion-de-la-dgsjy.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-11-1-cuestion-prejudicial-sobre-el-sentido-de": {
-      "id": "2024-2025-sala-1a-11-1-cuestion-prejudicial-sobre-el-sentido-de",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del art. 7.5 del Reglamento UE 1215/2012",
-      "ideaClave": "El Tribunal Supremo sigue la interpretación de la STJUE (C‑913/19) y considera que el art. 7.5 del Reglamento (UE) 1215/2012 debe entenderse como una excepción limitada al principio de reconocimiento de sentencias, aplicable únicamente cuando exista riesgo de ejecución contraria al orden público del Estado de ejecución.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-11-1-cuestion-prejudicial-sobre-el-sentido-de.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-1-en-la-sts-23-07-2024-rc-5419-2019-ecl": {
-      "id": "2024-2025-sala-1a-1-1-1-en-la-sts-23-07-2024-rc-5419-2019-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Intereses de demora devengados desde la interposición de la demanda",
-      "ideaClave": "El Tribunal Supremo establece que, cuando la cuantía de la indemnización puede determinarse con los datos del proceso y no existe una absoluta indeterminación, los intereses legales de mora comienzan a devengarse desde la interposición de la demanda, y a partir de la resolución que fije la cuantía exacta se añaden los intereses legales incrementados en dos p",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-1-en-la-sts-23-07-2024-rc-5419-2019-ecl.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-2-por-su-parte-en-la-sts-30-01-2025-rc": {
-      "id": "2024-2025-sala-1a-1-1-2-por-su-parte-en-la-sts-30-01-2025-rc",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Abusividad de cláusulas de interés en tarjetas revolving",
-      "ideaClave": "El Tribunal Supremo declara nula por falta de transparencia y abusiva la cláusula que fija la TAE en contratos de tarjeta revolving cuando no se informa al consumidor con antelación suficiente sobre el sistema de amortización y los riesgos del crédito.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-2-por-su-parte-en-la-sts-30-01-2025-rc.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-3-en-la-sts-05-03-2025-rc-6868-2022-ecl": {
-      "id": "2024-2025-sala-1a-1-1-3-en-la-sts-05-03-2025-rc-6868-2022-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Prescripción de la acción de restitución en préstamos usurarios",
-      "ideaClave": "La acción de restitución de cantidades pagadas en exceso por un préstamo usurario está sujeta a la regla general de prescripción (art. 1969 del Código Civil), mientras que la acción de nulidad del contrato no lo está. El plazo de cinco años puede ampliarse por suspensión legal, como en el RD 463/2020.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-3-en-la-sts-05-03-2025-rc-6868-2022-ecl.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-4-sobre-la-cuestion-de-la-adquisicion-de-a": {
-      "id": "2024-2025-sala-1a-1-1-4-sobre-la-cuestion-de-la-adquisicion-de-a",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Acciones de responsabilidad tras la amortización de acciones del Banco Popular",
-      "ideaClave": "El Tribunal Supremo confirma que, tras la amortización total de acciones de una entidad de crédito en proceso de resolución, los adquirentes de esas acciones en una OPS previa no pueden ejercer acciones de responsabilidad ni de nulidad del contrato de suscripción, al no existir mala fe ni abuso procesal. La Directiva 2014/59/UE impide la retroactividad de di",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-4-sobre-la-cuestion-de-la-adquisicion-de-a.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-1-5-la-sts-16-06-2025-rc-2251-2019-ecli-e": {
-      "id": "2024-2025-sala-1a-1-1-5-la-sts-16-06-2025-rc-2251-2019-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Admisibilidad de acción colectiva contra cláusula suelo",
-      "ideaClave": "El Tribunal Supremo admite la acción colectiva de cesación contra múltiples entidades financieras cuando las cláusulas suelo son similares, y permite valorar la percepción del consumidor medio frente a un público amplio y heterogéneo.",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-1-5-la-sts-16-06-2025-rc-2251-2019-ecli-e.md",
-      "iaPendiente": false
-    },
-    "2024-2025-sala-1a-1-2-1-la-sts-21-04-2025-rc-7831-2022-ecli-e": {
-      "id": "2024-2025-sala-1a-1-2-1-la-sts-21-04-2025-rc-7831-2022-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 21-04-2025 (Rc 7831/2022, ECLI:ES: TS:2025:1751)",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-2-1-la-sts-21-04-2025-rc-7831-2022-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-1-3-1-el-recurso-por-infraccion-procesal-resue": {
-      "id": "2024-2025-sala-1a-1-3-1-el-recurso-por-infraccion-procesal-resue",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El recurso por infracción procesal resuelto por la STS- 30-10-2024",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-3-1-el-recurso-por-infraccion-procesal-resue.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-1-4-1-la-sts-17-06-2025-rc-612-2020-ecli-es": {
-      "id": "2024-2025-sala-1a-1-4-1-la-sts-17-06-2025-rc-612-2020-ecli-es",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 17-06-2025 (Rc 612/2020, ECLI:ES: TS:2025:2866) trae",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-1-4-1-la-sts-17-06-2025-rc-612-2020-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-2-1-la-sts-12-02-2025-rc-7399-2021-ecli-e": {
-      "id": "2024-2025-sala-1a-2-1-la-sts-12-02-2025-rc-7399-2021-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 12-02-2025 (Rc 7399/2021, ECLI:ES: TS:2025: 586) trae",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-2-1-la-sts-12-02-2025-rc-7399-2021-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-2-2-la-sts-12-02-2025-rc-5095-2020-ecli-e": {
-      "id": "2024-2025-sala-1a-2-2-la-sts-12-02-2025-rc-5095-2020-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 12-02-2025 (Rc 5095/2020, ECLI:ES: TS:2025: 583) examina",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-2-2-la-sts-12-02-2025-rc-5095-2020-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-2-3-la-sts-12-02-2025-rc-314-2023-ecli-es": {
-      "id": "2024-2025-sala-1a-2-3-la-sts-12-02-2025-rc-314-2023-ecli-es",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 12-02-2025 (Rc 314/2023, ECLI:ES: TS:2025: 582) trae causa",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-2-3-la-sts-12-02-2025-rc-314-2023-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-3-1-la-sts-09-07-2024-rc-3172-2023-ecli-e": {
-      "id": "2024-2025-sala-1a-3-1-la-sts-09-07-2024-rc-3172-2023-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 09-07-2024 (Rc 3172/2023, ECLI:ES: TS:2024:4150)",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-1-la-sts-09-07-2024-rc-3172-2023-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-3-2-en-la-sts-06-02-2025-rc-2020-2024-ecl": {
-      "id": "2024-2025-sala-1a-3-2-en-la-sts-06-02-2025-rc-2020-2024-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 06-02-2025 (Rc 2020/2024, ECLI:ES: TS: 2025:548) se",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-2-en-la-sts-06-02-2025-rc-2020-2024-ecl.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-3-3-la-sts-13-03-2025-rc-4109-2024-ecli-e": {
-      "id": "2024-2025-sala-1a-3-3-la-sts-13-03-2025-rc-4109-2024-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 13-03-2025 (Rc 4109/2024, ECLI:ES: TS: 2025:1054) trae",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-3-3-la-sts-13-03-2025-rc-4109-2024-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-4-1-en-la-sts-04-11-2024-rc-9015-2023-ecl": {
-      "id": "2024-2025-sala-1a-4-1-en-la-sts-04-11-2024-rc-9015-2023-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 04-11-2024 (Rc 9015/2023, ECLI:ES: TS: 2024:5267) se",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-4-1-en-la-sts-04-11-2024-rc-9015-2023-ecl.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-5-1-en-la-sts-06-11-2024-rc-1049-2024-ecl": {
-      "id": "2024-2025-sala-1a-5-1-en-la-sts-06-11-2024-rc-1049-2024-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 06-11-2024 (Rc 1049/2024, ECLI:ES: TS: 2024: 5266), que",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-5-1-en-la-sts-06-11-2024-rc-1049-2024-ecl.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-5-2-en-la-sts-07-11-2024-rc-5116-2023-ecl": {
-      "id": "2024-2025-sala-1a-5-2-en-la-sts-07-11-2024-rc-5116-2023-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 07-11-2024 (Rc 5116/2023, ECLI:ES: TS: 2024: 5558) se",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-5-2-en-la-sts-07-11-2024-rc-5116-2023-ecl.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-6-1-en-la-sts-24-07-2024-rc-2913-2023-ecl": {
-      "id": "2024-2025-sala-1a-6-1-en-la-sts-24-07-2024-rc-2913-2023-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 24-07-2024 (Rc 2913/2023, ECLI:ES: TS: 2024:4151) se",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-6-1-en-la-sts-24-07-2024-rc-2913-2023-ecl.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-6-2-asimismo-en-la-sts-24-07-2024-rc-6363": {
-      "id": "2024-2025-sala-1a-6-2-asimismo-en-la-sts-24-07-2024-rc-6363",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Asimismo, en la STS- 24-07-2024 (Rc 6363/2023, ECLI:ES: TS:",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-6-2-asimismo-en-la-sts-24-07-2024-rc-6363.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-6-3-la-sts-21-04-2025-rc-456-2022-ecli-es": {
-      "id": "2024-2025-sala-1a-6-3-la-sts-21-04-2025-rc-456-2022-ecli-es",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 21-04-2025 (Rc 456/2022, ECLI:ES: TS: 2025:1711) examina",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-6-3-la-sts-21-04-2025-rc-456-2022-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-7-1-la-sts-03-10-2024-rc-8972-2022-ecli-e": {
-      "id": "2024-2025-sala-1a-7-1-la-sts-03-10-2024-rc-8972-2022-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 03-10-2024 (Rc 8972/2022, ECLI:ES: TS: 2024:4790) trae",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-7-1-la-sts-03-10-2024-rc-8972-2022-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-8-1-la-sts-04-12-2024-rc-7904-2025-ecli-e": {
-      "id": "2024-2025-sala-1a-8-1-la-sts-04-12-2024-rc-7904-2025-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 04-12-2024 (Rc 7904/2025, ECLI:ES: TS: 2024: 5879)",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-8-1-la-sts-04-12-2024-rc-7904-2025-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-9-1-la-sts-15-01-2025-rc-5862-2024-ecli-e": {
-      "id": "2024-2025-sala-1a-9-1-la-sts-15-01-2025-rc-5862-2024-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 15-01-2025 (Rc 5862/2024, ECLI:ES: TS: 2025:46) examina",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-9-1-la-sts-15-01-2025-rc-5862-2024-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-10-1-la-sts-20-03-2025-rc-9481-2021-ecli-e": {
-      "id": "2024-2025-sala-1a-10-1-la-sts-20-03-2025-rc-9481-2021-ecli-e",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 20-03-2025 (Rc 9481/2021, ECLI:ES: TS: 2025: 1055)",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-10-1-la-sts-20-03-2025-rc-9481-2021-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2024-2025-sala-1a-11-1-en-el-ats-20-11-2024-rc-5761-2022-ecl": {
-      "id": "2024-2025-sala-1a-11-1-en-el-ats-20-11-2024-rc-5761-2022-ecl",
-      "anio": "2024-2025",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS- 20-11-2024 (Rc 5761/2022, ECLI:ES:TS2024:6785A) la",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-1a/2024-2025-sala-1a-11-1-en-el-ats-20-11-2024-rc-5761-2022-ecl.md",
-      "iaPendiente": true
     },
     "ecli-es-ts-2024-6300": {
       "id": "ecli-es-ts-2024-6300",
@@ -1356,17 +795,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2024-2025/sala-2a/ecli-es-ts-2024-4620.md",
       "iaPendiente": true
     },
-    "2024-2025-sala-3a-4-corporaciones": {
-      "id": "2024-2025-sala-3a-4-corporaciones",
-      "anio": "2024-2025",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "CORPORACIONES",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-3a/2024-2025-sala-3a-4-corporaciones.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2024-5247": {
       "id": "ecli-es-ts-2024-5247",
       "anio": "2024-2025",
@@ -1554,17 +982,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2024-2025/sala-4a/ecli-es-ts-2020-915.md",
       "iaPendiente": true
     },
-    "2024-2025-sala-5a-12-delito-de-deslealtad": {
-      "id": "2024-2025-sala-5a-12-delito-de-deslealtad",
-      "anio": "2024-2025",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Delito de deslealtad",
-      "ideaClave": "",
-      "archivo": "j/2024-2025/sala-5a/2024-2025-sala-5a-12-delito-de-deslealtad.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2024-3850": {
       "id": "ecli-es-ts-2024-3850",
       "anio": "2024-2025",
@@ -1697,17 +1114,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2024-2025/sala-5a/ecli-es-ts-2025-2280.md",
       "iaPendiente": true
     },
-    "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion": {
-      "id": "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion",
-      "anio": "2025-2026",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la Administración",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/tribunal-conflictos-art-38-lopj/2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2025-5319": {
       "id": "ecli-es-ts-2025-5319",
       "anio": "2025-2026",
@@ -1719,17 +1125,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/tribunal-conflictos-art-38-lopj/ecli-es-ts-2025-5319.md",
       "iaPendiente": true
     },
-    "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin": {
-      "id": "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin",
-      "anio": "2025-2026",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción ordinaria",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/tribunal-conflictos-art-38-lopj/2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2025-5477": {
       "id": "ecli-es-ts-2025-5477",
       "anio": "2025-2026",
@@ -1740,17 +1135,6 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "",
       "archivo": "j/2025-2026/tribunal-conflictos-art-38-lopj/ecli-es-ts-2025-5477.md",
       "iaPendiente": true
-    },
-    "2025-2026-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil": {
-      "id": "2025-2026-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil",
-      "anio": "2025-2026",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción civil",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/tribunal-supremo/2025-2026-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil.md",
-      "iaPendiente": false
     },
     "ecli-es-ts-2025-10381a": {
       "id": "ecli-es-ts-2025-10381a",
@@ -1774,17 +1158,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/tribunal-supremo/ecli-es-ts-2025-10797a.md",
       "iaPendiente": true
     },
-    "2025-2026-sala-2a-1-inadmision-del-recurso-promovido-frente": {
-      "id": "2025-2026-sala-2a-1-inadmision-del-recurso-promovido-frente",
-      "anio": "2025-2026",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Inadmisión del recurso promovido frente al nombramiento de magistrados del",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-2a/2025-2026-sala-2a-1-inadmision-del-recurso-promovido-frente.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2025-11665a": {
       "id": "ecli-es-ts-2025-11665a",
       "anio": "2025-2026",
@@ -1805,193 +1178,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Inadmisión del recurso promovido frente al nombramiento de",
       "ideaClave": "",
       "archivo": "j/2025-2026/sala-2a/ecli-es-ts-2026-5022a.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-1-1-1-prestamo": {
-      "id": "2025-2026-sala-1a-1-1-1-prestamo",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Préstamo",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-1-1-1-prestamo.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-2024-1-1-2-legitimacion-activa-de-una-cooper": {
-      "id": "2025-2026-sala-1a-2024-1-1-2-legitimacion-activa-de-una-cooper",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "1.1.2. Legitimación activa de una cooperativa legalmente constituida",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-2024-1-1-2-legitimacion-activa-de-una-cooper.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-1a-1-4-2-seguro-de-responsabilidad-civil-profesio": {
-      "id": "2025-2026-sala-1a-1-4-2-seguro-de-responsabilidad-civil-profesio",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Seguro de responsabilidad civil profesional de abogados: póliza",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-1-4-2-seguro-de-responsabilidad-civil-profesio.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d": {
-      "id": "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Resolución del contrato de compraventa de una finca urbana al",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-1-6-1-responsabilidad-medica-falta-de-legitim": {
-      "id": "2025-2026-sala-1a-1-6-1-responsabilidad-medica-falta-de-legitim",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Responsabilidad médica. Falta de legitimación pasiva",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-1-6-1-responsabilidad-medica-falta-de-legitim.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-2-1-incongruencia-extra-petita-asociacion-q": {
-      "id": "2025-2026-sala-1a-2-1-incongruencia-extra-petita-asociacion-q",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Incongruencia extra petita. Asociación que no presenta a la",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-2-1-incongruencia-extra-petita-asociacion-q.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-2-3-recurso-por-interes-casacional-procesal": {
-      "id": "2025-2026-sala-1a-2-3-recurso-por-interes-casacional-procesal",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Recurso por interés casacional procesal. Requisitos de admisión",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-2-3-recurso-por-interes-casacional-procesal.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-3-2-derecho-de-acceso-a-los-datos-personales": {
-      "id": "2025-2026-sala-1a-3-2-derecho-de-acceso-a-los-datos-personales",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho de acceso a los datos personales. Carácter recepticio de",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-3-2-derecho-de-acceso-a-los-datos-personales.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-4-1-responsabilidad-del-tutor-conforme-al-ar": {
-      "id": "2025-2026-sala-1a-4-1-responsabilidad-del-tutor-conforme-al-ar",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Responsabilidad del tutor conforme al art. 1903 CC en la redacción",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-4-1-responsabilidad-del-tutor-conforme-al-ar.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad": {
-      "id": "2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Régimen económico matrimonial. Sociedad de gananciales",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-1a-7-1-interpretacion-y-aplicacion-del-art-100": {
-      "id": "2025-2026-sala-1a-7-1-interpretacion-y-aplicacion-del-art-100",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación y aplicación del art. 1006 CC. Cuestión de si en el",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-7-1-interpretacion-y-aplicacion-del-art-100.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-1a-8-2-pignoracion-de-prenda-sobre-unas-accione": {
-      "id": "2025-2026-sala-1a-8-2-pignoracion-de-prenda-sobre-unas-accione",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Pignoración de prenda sobre unas acciones nominativas no",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-8-2-pignoracion-de-prenda-sobre-unas-accione.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-9-transporte-maritimo": {
-      "id": "2025-2026-sala-1a-9-transporte-maritimo",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Transporte marítimo",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-9-transporte-maritimo.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-10-propiedad-industrial": {
-      "id": "2025-2026-sala-1a-10-propiedad-industrial",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Propiedad industrial",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-10-propiedad-industrial.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-12-derecho-concursal": {
-      "id": "2025-2026-sala-1a-12-derecho-concursal",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho concursal",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-12-derecho-concursal.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-13-derecho-de-la-competencia": {
-      "id": "2025-2026-sala-1a-13-derecho-de-la-competencia",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho de la Competencia",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-13-derecho-de-la-competencia.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-1a-14-derecho-de-sociedades": {
-      "id": "2025-2026-sala-1a-14-derecho-de-sociedades",
-      "anio": "2025-2026",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho de Sociedades",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-1a/2025-2026-sala-1a-14-derecho-de-sociedades.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2025-4876": {
@@ -2841,171 +2027,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/sala-2a/ecli-es-ts-2025-3537.md",
       "iaPendiente": true
     },
-    "2025-2026-sala-2a-2-unificacion-de-doctrina-en-materia-de-vi": {
-      "id": "2025-2026-sala-2a-2-unificacion-de-doctrina-en-materia-de-vi",
-      "anio": "2025-2026",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "UNIFICACIÓN DE DOCTRINA EN MATERIA DE VIGILANCIA",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-2a/2025-2026-sala-2a-2-unificacion-de-doctrina-en-materia-de-vi.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-5-1-conformidad-a-derecho-del-real-decreto-4": {
-      "id": "2025-2026-sala-3a-5-1-conformidad-a-derecho-del-real-decreto-4",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Conformidad a Derecho del Real Decreto 435/2024, de 30 de abril, por el",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-5-1-conformidad-a-derecho-del-real-decreto-4.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-5-2-los-consejos-generales-pueden-ejercer-la": {
-      "id": "2025-2026-sala-3a-5-2-los-consejos-generales-pueden-ejercer-la",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Los consejos generales pueden ejercer la potestad disciplinaria con respecto",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-5-2-los-consejos-generales-pueden-ejercer-la.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-1-1-en-el-marco-de-la-justicia-cautelar-la": {
-      "id": "2025-2026-sala-3a-6-1-1-en-el-marco-de-la-justicia-cautelar-la",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el marco de la justicia cautelar, la publicación de las sanciones y",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-1-1-en-el-marco-de-la-justicia-cautelar-la.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-1-2-la-sucesion-de-personas-juridicas-produc": {
-      "id": "2025-2026-sala-3a-6-1-2-la-sucesion-de-personas-juridicas-produc",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La sucesión de personas jurídicas producida durante la tramitación de un",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-1-2-la-sucesion-de-personas-juridicas-produc.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-2-1-la-exigencia-establecida-en-las-bases-de": {
-      "id": "2025-2026-sala-3a-6-2-1-la-exigencia-establecida-en-las-bases-de",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La exigencia establecida en las bases del concurso de que la adjudicataria",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-2-1-la-exigencia-establecida-en-las-bases-de.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-3-1-caso-bosco-el-acceso-a-la-informacion-p": {
-      "id": "2025-2026-sala-3a-6-3-1-caso-bosco-el-acceso-a-la-informacion-p",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Caso BOSCO: El acceso a la información pública relativa al uso de nuevas",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-3-1-caso-bosco-el-acceso-a-la-informacion-p.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-3-4-el-acceso-a-los-documentos-que-obren-en": {
-      "id": "2025-2026-sala-3a-6-3-4-el-acceso-a-los-documentos-que-obren-en",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El acceso a los documentos que obren en poder de la Administración de",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-3-4-el-acceso-a-los-documentos-que-obren-en.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-6-4-1-la-obligacion-de-remitir-a-las-administr": {
-      "id": "2025-2026-sala-3a-6-4-1-la-obligacion-de-remitir-a-las-administr",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La obligación de remitir a las Administraciones Públicas el listado de los",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-4-1-la-obligacion-de-remitir-a-las-administr.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-3a-6-5-1-la-referencia-del-articulo-63-1-c-de-la": {
-      "id": "2025-2026-sala-3a-6-5-1-la-referencia-del-articulo-63-1-c-de-la",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La referencia del artículo 63.1.c) de la Ley 15/2007, de 3 de julio, de",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-5-1-la-referencia-del-articulo-63-1-c-de-la.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-3a-6-7-1-nulidad-parcial-del-real-decreto-1312-20": {
-      "id": "2025-2026-sala-3a-6-7-1-nulidad-parcial-del-real-decreto-1312-20",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nulidad parcial del Real Decreto 1312/2024, de 23 de diciembre, por el",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-6-7-1-nulidad-parcial-del-real-decreto-1312-20.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-3a-12-1-nulidad-de-la-instruccion-1-2024-de-6-d": {
-      "id": "2025-2026-sala-3a-12-1-nulidad-de-la-instruccion-1-2024-de-6-d",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nulidad de la Instrucción 1/2024, de 6 de noviembre, del Pleno del Consejo",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-12-1-nulidad-de-la-instruccion-1-2024-de-6-d.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-12-3-provision-de-plazas-de-magistrado-de-la": {
-      "id": "2025-2026-sala-3a-12-3-provision-de-plazas-de-magistrado-de-la",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Provisión de plazas de magistrado de la Sala Tercera del Tribunal",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-12-3-provision-de-plazas-de-magistrado-de-la.md",
-      "iaPendiente": false
-    },
-    "2025-2026-sala-3a-12-5-nombramiento-de-una-magistrada-de-la-sal": {
-      "id": "2025-2026-sala-3a-12-5-nombramiento-de-una-magistrada-de-la-sal",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nombramiento de una magistrada de la Sala de lo Civil y Penal del Tribunal",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-12-5-nombramiento-de-una-magistrada-de-la-sal.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-2-nulidad-de-una-sentencia-por-vulneracio": {
-      "id": "2025-2026-sala-3a-2-nulidad-de-una-sentencia-por-vulneracio",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nulidad de una sentencia, por vulneración del derecho fundamental a un",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-2-nulidad-de-una-sentencia-por-vulneracio.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2025-3783": {
       "id": "ecli-es-ts-2025-3783",
       "anio": "2025-2026",
@@ -3358,17 +2379,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/sala-3a/ecli-es-ts-2026-745.md",
       "iaPendiente": true
     },
-    "2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de": {
-      "id": "2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Queda expresamente prohibido el cobro de suplementos que no estén",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2026-1337": {
       "id": "ecli-es-ts-2026-1337",
       "anio": "2025-2026",
@@ -3521,28 +2531,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Dominio público marítimo-terrestre. Posibilidades edificatorias en la",
       "ideaClave": "",
       "archivo": "j/2025-2026/sala-3a/ecli-es-ts-2025-2377.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-10-3-dominio-publico-portuario-y-urbanismo-d": {
-      "id": "2025-2026-sala-3a-10-3-dominio-publico-portuario-y-urbanismo-d",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "STS de 5 de noviembre de 2025 (RC 1970/2023)",
-      "titulo": "Dominio público portuario y urbanismo. Delimitación de espacios y",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-10-3-dominio-publico-portuario-y-urbanismo-d.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-3a-10-4-planeamiento-urbanistico-informes-secto": {
-      "id": "2025-2026-sala-3a-10-4-planeamiento-urbanistico-informes-secto",
-      "anio": "2025-2026",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "STS de 17 de noviembre de 2025 (RC 3501/2023)",
-      "titulo": "Planeamiento urbanístico. Informes sectoriales vinculantes y nulidad",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-3a/2025-2026-sala-3a-10-4-planeamiento-urbanistico-informes-secto.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2025-3934": {
@@ -4049,39 +3037,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Nulidad de una sentencia, por vulneración del derecho fundamental a un",
       "ideaClave": "",
       "archivo": "j/2025-2026/sala-3a/ecli-es-ts-2025-5952.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-4a-3-8-contrato-de-relevo": {
-      "id": "2025-2026-sala-4a-3-8-contrato-de-relevo",
-      "anio": "2025-2026",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Contrato de relevo",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-4a/2025-2026-sala-4a-3-8-contrato-de-relevo.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-4a-20-3-concrecion-horaria-denegada-denegaci": {
-      "id": "2025-2026-sala-4a-20-3-concrecion-horaria-denegada-denegaci",
-      "anio": "2025-2026",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "3. Concreción horaria denegada. Denegación neutra",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-4a/2025-2026-sala-4a-20-3-concrecion-horaria-denegada-denegaci.md",
-      "iaPendiente": true
-    },
-    "2025-2026-sala-4a-2-2-contenido-de-la-demanda": {
-      "id": "2025-2026-sala-4a-2-2-contenido-de-la-demanda",
-      "anio": "2025-2026",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Contenido de la demanda",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-4a/2025-2026-sala-4a-2-2-contenido-de-la-demanda.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2026-976": {
@@ -5448,17 +4403,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/sala-4a/ecli-es-ts-2025-4143.md",
       "iaPendiente": true
     },
-    "2025-2026-sala-5a-5-prescripcion": {
-      "id": "2025-2026-sala-5a-5-prescripcion",
-      "anio": "2025-2026",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Prescripción",
-      "ideaClave": "",
-      "archivo": "j/2025-2026/sala-5a/2025-2026-sala-5a-5-prescripcion.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2025-4034": {
       "id": "ecli-es-ts-2025-4034",
       "anio": "2025-2026",
@@ -5569,17 +4513,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2025-2026/sala-5a/ecli-es-ts-2026-1740.md",
       "iaPendiente": true
     },
-    "2021-2022-tribunal-conflictos-art-38-lopj-2-competencia-de-la-administracion": {
-      "id": "2021-2022-tribunal-conflictos-art-38-lopj-2-competencia-de-la-administracion",
-      "anio": "2021-2022",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la Administración",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/tribunal-conflictos-art-38-lopj/2021-2022-tribunal-conflictos-art-38-lopj-2-competencia-de-la-administracion.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2021-4940": {
       "id": "ecli-es-ts-2021-4940",
       "anio": "2021-2022",
@@ -5602,17 +4535,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/tribunal-conflictos-art-38-lopj/ecli-es-ts-2022-967.md",
       "iaPendiente": false
     },
-    "2021-2022-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit": {
-      "id": "2021-2022-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit",
-      "anio": "2021-2022",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción militar",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/tribunal-conflictos-art-38-lopj/2021-2022-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2021-2931": {
       "id": "ecli-es-ts-2021-2931",
       "anio": "2021-2022",
@@ -5622,17 +4544,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Jurisdicción militar competente por conexidad medial de delitos",
       "ideaClave": "El Tribunal Supremo confirma que la jurisdicción militar es competente para conocer de delitos comunes cometidos por civiles cuando exista una conexidad medial con delitos militares cometidos por militares, siempre que la relación entre ambos hechos sea estrecha y necesaria para la instrucción del caso.",
       "archivo": "j/2021-2022/tribunal-conflictos-art-38-lopj/ecli-es-ts-2021-2931.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-2-competencia-de-la-jurisdiccion-civil": {
-      "id": "2021-2022-tribunal-supremo-2-competencia-de-la-jurisdiccion-civil",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Adopción de medidas cautelares patrimoniales en proceso penal",
-      "ideaClave": "El Tribunal Supremo establece que la jurisdicción civil puede adoptar, en el marco de un proceso penal, medidas cautelares de contenido patrimonial sobre bienes de una sociedad en concurso, siempre que se respeten los principios de competencia y se garantice la tutela efectiva de los derechos de los acreedores.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-2-competencia-de-la-jurisdiccion-civil.md",
       "iaPendiente": false
     },
     "ecli-es-ts-2021-13848a": {
@@ -5655,50 +4566,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Competencia contencioso‑administrativa en reintegro de costes de agua",
       "ideaClave": "El Tribunal Supremo confirma que la jurisdicción contencioso‑administrativa es competente para conocer de las reclamaciones de reintegro de costes de obras de infraestructura pública, como la extensión de la red de abastecimiento de agua, frente a la jurisdicción civil.",
       "archivo": "j/2021-2022/tribunal-supremo/ecli-es-ts-2021-16541a.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-1-la-demanda-se-funda-en-normas-administra": {
-      "id": "2021-2022-tribunal-supremo-1-la-demanda-se-funda-en-normas-administra",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación administrativa de los costes de urbanización",
-      "ideaClave": "El Tribunal Supremo determina que el litigio se circunscribe exclusivamente a la interpretación y aplicación de normas administrativas urbanísticas, excluyendo cualquier fundamento de derecho civil o contractual.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-1-la-demanda-se-funda-en-normas-administra.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es": {
-      "id": "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia contencioso‑administrativa en materias urbanísticas",
-      "ideaClave": "El Tribunal Supremo confirma que las controversias surgidas por actos y convenios regulados por la legislación urbanística son competencia del orden contencioso‑administrativo, salvo las acciones que sólo pueden ejercer los titulares de derechos reales, que sí corresponden al orden civil.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-3-de-la-doctrina-jurisprudencial-aplicable": {
-      "id": "2021-2022-tribunal-supremo-3-de-la-doctrina-jurisprudencial-aplicable",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Agente urbanizador actúa por delegación pública en gestión indirecta",
-      "ideaClave": "En la gestión indirecta, el agente urbanizador actúa como delegado de la Administración y lleva a cabo actuaciones urbanísticas de carácter público, según la doctrina del Tribunal Supremo y la normativa autonómica de urbanismo.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-3-de-la-doctrina-jurisprudencial-aplicable.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-4-la-atribucion-del-conocimiento-del-asunt": {
-      "id": "2021-2022-tribunal-supremo-4-la-atribucion-del-conocimiento-del-asunt",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Rechazo del conocimiento civil por vía administrativa obligatoria",
-      "ideaClave": "El Tribunal Supremo establece que, aunque la parte demandada no sea una Administración pública, el conocimiento del asunto por el orden civil debe ser rechazado porque la reclamación debe ejercitarse previamente en vía administrativa, sin que el defectuoso ejercicio de la acción pueda condicionar la decisión.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-4-la-atribucion-del-conocimiento-del-asunt.md",
       "iaPendiente": false
     },
     "ecli-es-ts-2021-3581a": {
@@ -5734,61 +4601,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/tribunal-supremo/ecli-es-ts-2021-10660a.md",
       "iaPendiente": false
     },
-    "2021-2022-tribunal-supremo-1-comienza-la-sala-por-estimar-que-para-re": {
-      "id": "2021-2022-tribunal-supremo-1-comienza-la-sala-por-estimar-que-para-re",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Comienza la sala por estimar que para resolver el conflicto es",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-1-comienza-la-sala-por-estimar-que-para-re.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-2-recuerda-la-sala-que-el-cp-considera-al": {
-      "id": "2021-2022-tribunal-supremo-2-recuerda-la-sala-que-el-cp-considera-al",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El decomiso es consecuencia accesoria del delito",
-      "ideaClave": "El Código Penal considera el decomiso como una consecuencia accesoria del delito, distinta de la responsabilidad civil ex delicto, vinculada directamente a las penas y al derecho sancionador.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-2-recuerda-la-sala-que-el-cp-considera-al.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-3-no-obstante-y-a-pesar-de-las-referidas": {
-      "id": "2021-2022-tribunal-supremo-3-no-obstante-y-a-pesar-de-las-referidas",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "No obstante, y a pesar de las referidas consideraciones sobre la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-3-no-obstante-y-a-pesar-de-las-referidas.md",
-      "iaPendiente": true
-    },
-    "2021-2022-tribunal-supremo-4-entiende-la-sala-que-a-partir-de-esta-u": {
-      "id": "2021-2022-tribunal-supremo-4-entiende-la-sala-que-a-partir-de-esta-u",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Responsabilidad civil del partido político por comiso",
-      "ideaClave": "El Tribunal Supremo reconoce que el crédito de las entidades perjudicadas frente al partido político es una responsabilidad civil derivada del delito, y por tanto no se aplica la prohibición de conflicto de competencia del art. 44 de la LOPJ.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-4-entiende-la-sala-que-a-partir-de-esta-u.md",
-      "iaPendiente": false
-    },
-    "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la": {
-      "id": "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la",
-      "anio": "2021-2022",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Integración de bienes embargados en la masa activa del concurso",
-      "ideaClave": "Los bienes embargados al partido político antes de la declaración de concurso siguen formando parte de su patrimonio y deben integrarse en la masa activa, pues el pronunciamiento penal solo determina la forma de cobro dentro del procedimiento concursal, respetando el principio de universalidad.",
-      "archivo": "j/2021-2022/tribunal-supremo/2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2022-7072a": {
       "id": "ecli-es-ts-2022-7072a",
       "anio": "2021-2022",
@@ -5798,17 +4610,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Competencia del Juzgado Mercantil en medidas cautelares patrimoniales",
       "ideaClave": "El Tribunal Supremo confirma que, frente a un conflicto positivo de competencia entre Juzgado de Instrucción y Juzgado Mercantil, corresponde al Juzgado Mercantil conocer de las medidas cautelares de contenido patrimonial adoptadas en un proceso penal cuando afectan a bienes de una sociedad en concurso, por ser competencia de la jurisdicción mercantil.",
       "archivo": "j/2021-2022/tribunal-supremo/ecli-es-ts-2022-7072a.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-1-desestimacion": {
-      "id": "2021-2022-sala-1a-1-desestimacion",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Desestimación por extemporaneidad y mala fe procesal",
-      "ideaClave": "El Tribunal Supremo establece que la desestimación de la demanda procede cuando se alega extemporaneidad, posición ideológica del juez, mala fe procesal o falta de pago de la multa, conforme al artículo 61 de la LOPJ.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-desestimacion.md",
       "iaPendiente": false
     },
     "ecli-es-ts-2021-10766a": {
@@ -5855,138 +4656,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/sala-1a/ecli-es-ts-2021-17244a.md",
       "iaPendiente": false
     },
-    "2021-2022-sala-1a-1-2-2-reclamacion-de-indemnizacion-por-lesione": {
-      "id": "2021-2022-sala-1a-1-2-2-reclamacion-de-indemnizacion-por-lesione",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Reclamaciones extrajudiciales a la aseguradora no interrumpen la prescripción",
-      "ideaClave": "Las reclamaciones extrajudiciales dirigidas únicamente a la aseguradora no producen efectos interruptivos de la prescripción frente al asegurado en casos de indemnización por lesiones de tráfico.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-2-2-reclamacion-de-indemnizacion-por-lesione.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi": {
-      "id": "2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Responsabilidad del fabricante y distribuidor por dispositivo fraudulento",
-      "ideaClave": "El Tribunal Supremo confirma que la responsabilidad contractual del fabricante se extiende a la sociedad distribuidora que presta el servicio postventa, y que la indemnización por daños morales solo procede cuando el incumplimiento es doloso.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-2-2-ley-57-1968-inexistencia-de-cosa-juzgad": {
-      "id": "2021-2022-sala-1a-2-2-ley-57-1968-inexistencia-de-cosa-juzgad",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Inexistencia de cosa juzgada negativa y preclusión en la Ley 57/1968",
-      "ideaClave": "El Tribunal Supremo establece que, bajo la Ley 57/1968, no se genera cosa juzgada negativa ni preclusión por una sentencia que declara la responsabilidad del banco en un litigio, permitiendo que otro cooperativista pueda iniciar un proceso posterior contra el mismo banco.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-2-2-ley-57-1968-inexistencia-de-cosa-juzgad.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima": {
-      "id": "2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Honor, intimidad e imagen vs. libertad de información en TV",
-      "ideaClave": "El Tribunal Supremo establece que, cuando se trata de información sobre la vida privada de personas públicas, la libertad de información debe ponderarse con el derecho al honor, a la intimidad y a la propia imagen; la difusión sólo es legítima si la información es de interés público y se ha respetado la dignidad de la persona afectada.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-5-1-regimen-de-provision-de-apoyos-judiciale": {
-      "id": "2021-2022-sala-1a-5-1-regimen-de-provision-de-apoyos-judiciale",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Régimen de provisión de apoyos judiciales introducido por la Ley",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-5-1-regimen-de-provision-de-apoyos-judiciale.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-6-1-gastos-de-la-comunidad-prescripcion-de": {
-      "id": "2021-2022-sala-1a-6-1-gastos-de-la-comunidad-prescripcion-de",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Gastos de la comunidad. Prescripción de la reclamación de las",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-6-1-gastos-de-la-comunidad-prescripcion-de.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-7-2-alcance-de-la-funcion-calificadora-del-r": {
-      "id": "2021-2022-sala-1a-7-2-alcance-de-la-funcion-calificadora-del-r",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Alcance de la función calificadora del registrador de la propiedad",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-7-2-alcance-de-la-funcion-calificadora-del-r.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent": {
-      "id": "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Buena fe y prohibición de re-litigio en procesos de filiación y herencia",
-      "ideaClave": "El Tribunal Supremo establece que la buena fe impide al heredero iniciar un nuevo proceso de filiación cuando ya existe una sentencia firme que ha desestimado la paternidad, prohibiendo la reanudación del litigio y garantizando la seguridad jurídica.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-9-2-nulidad-la-clausula-de-comision-de-apert": {
-      "id": "2021-2022-sala-1a-9-2-nulidad-la-clausula-de-comision-de-apert",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Nulidad de cláusula de comisión de apertura en crédito hipotecario",
-      "ideaClave": "El Tribunal Supremo declara nula la cláusula de comisión de apertura en contratos de crédito con garantía hipotecaria suscritos por consumidores, al considerar que vulnera los artículos 3.1, 4 y 5 de la Directiva 93/13/CEE, que prohíben cláusulas abusivas y garantizan la restitución de las cantidades cobradas indebidamente.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-9-2-nulidad-la-clausula-de-comision-de-apert.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-1-1-1-en-la-sts-23-07-2021-rc-2917-2016-ecl": {
-      "id": "2021-2022-sala-1a-1-1-1-en-la-sts-23-07-2021-rc-2917-2016-ecl",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 23-07-2021 (Rc 2917/2016, ECLI: ES:TS:2021:3100) la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-1-1-en-la-sts-23-07-2021-rc-2917-2016-ecl.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-1-1-2-la-sala-primera-del-tribunal-supremo-vie": {
-      "id": "2021-2022-sala-1a-1-1-2-la-sala-primera-del-tribunal-supremo-vie",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Responsabilidad por folleto: inversores cualificados también protegidos",
-      "ideaClave": "La acción de responsabilidad por información contenida en el folleto de una oferta pública de suscripción protege tanto a inversores minoristas como a inversores cualificados; sin embargo, el juez podrá valorar si el inversor cualificado disponía de información distinta y más completa para decidir su inversión.",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-1-2-la-sala-primera-del-tribunal-supremo-vie.md",
-      "iaPendiente": false
-    },
-    "2021-2022-sala-1a-1-2-1-en-la-sts-07-10-2021-rc-638-2017-ecli": {
-      "id": "2021-2022-sala-1a-1-2-1-en-la-sts-07-10-2021-rc-638-2017-ecli",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 07-10-2021 (Rc 638/2017, ECLI:ES:TS:2021:3662) la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-1-2-1-en-la-sts-07-10-2021-rc-638-2017-ecli.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-1626": {
       "id": "ecli-es-ts-2022-1626",
       "anio": "2021-2022",
@@ -6020,50 +4689,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/sala-1a/ecli-es-ts-2022-1764.md",
       "iaPendiente": true
     },
-    "2021-2022-sala-1a-2-2-en-la-sts-27-04-2022-rc-116-2019-ecli": {
-      "id": "2021-2022-sala-1a-2-2-en-la-sts-27-04-2022-rc-116-2019-ecli",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 27-04-2022 (Rc 116/2019, ECLI:ES:TS:2022:1715) la Sala",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-2-2-en-la-sts-27-04-2022-rc-116-2019-ecli.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-2-3-en-el-ats-06-04-2022-rc-372-2021-ecli": {
-      "id": "2021-2022-sala-1a-2-3-en-el-ats-06-04-2022-rc-372-2021-ecli",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS- 06-04-2022 (Rc 372/2021, ECLI:ES:TS:2022:5605A) la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-2-3-en-el-ats-06-04-2022-rc-372-2021-ecli.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-2-3-en-el-ats-07-10-2021-rc-209-2021-ecli": {
-      "id": "2021-2022-sala-1a-2-3-en-el-ats-07-10-2021-rc-209-2021-ecli",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS- 07-10-2021 (Rc 209/2021, ECLI:ES:TS:2021:13327A) la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-2-3-en-el-ats-07-10-2021-rc-209-2021-ecli.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-3-1-la-sts-31-03-2022-rc-907-2021-ecli-es": {
-      "id": "2021-2022-sala-1a-3-1-la-sts-31-03-2022-rc-907-2021-ecli-es",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 31-03-2022 (Rc 907/2021, ECLI:ES:TS:2022:1153) trae",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-3-1-la-sts-31-03-2022-rc-907-2021-ecli-es.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-1707": {
       "id": "ecli-es-ts-2022-1707",
       "anio": "2021-2022",
@@ -6075,39 +4700,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/sala-1a/ecli-es-ts-2022-1707.md",
       "iaPendiente": true
     },
-    "2021-2022-sala-1a-5-1-en-la-sts-08-09-2021-rc-4187-2019-ecl": {
-      "id": "2021-2022-sala-1a-5-1-en-la-sts-08-09-2021-rc-4187-2019-ecl",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 08-09-2021 (Rc 4187/2019, ECLI:ES:TS:2021:3276) la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-5-1-en-la-sts-08-09-2021-rc-4187-2019-ecl.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-6-1-la-sts-04-10-2021-rc-4821-2018-ecli-e": {
-      "id": "2021-2022-sala-1a-6-1-la-sts-04-10-2021-rc-4821-2018-ecli-e",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 04-10-2021 (Rc 4821/2018, ECLI:ES:TS:2021:4186) reitera",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-6-1-la-sts-04-10-2021-rc-4821-2018-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-7-1-en-la-sts-09-09-2021-rc-2833-2018-ecl": {
-      "id": "2021-2022-sala-1a-7-1-en-la-sts-09-09-2021-rc-2833-2018-ecl",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 09-09-2021 (Rc 2833/2018, ECLI: TS:2021:3277) se",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-7-1-en-la-sts-09-09-2021-rc-2833-2018-ecl.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2021-4764": {
       "id": "ecli-es-ts-2021-4764",
       "anio": "2021-2022",
@@ -6117,50 +4709,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "En las SSTS- 15-12-2021 (Rc 5543/2018, ECLI:ES:TS:2021:4602) y",
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-1a/ecli-es-ts-2021-4764.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-8-1-por-su-parte-en-la-sts-14-07-2021-r": {
-      "id": "2021-2022-sala-1a-8-1-por-su-parte-en-la-sts-14-07-2021-r",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Por su parte, en la STS- 14 -07 -2021 (Rc 3682/2018. ECLI: ES:TS:",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-8-1-por-su-parte-en-la-sts-14-07-2021-r.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-9-1-en-el-auto-de-pleno-ats-22-07-2021-rc": {
-      "id": "2021-2022-sala-1a-9-1-en-el-auto-de-pleno-ats-22-07-2021-rc",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el auto de Pleno ATS- 22-07-2021 (Rc 1799/2020, ECLI:ES:",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-9-1-en-el-auto-de-pleno-ats-22-07-2021-rc.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-9-2-por-su-parte-el-auto-ats-10-09-2021-r": {
-      "id": "2021-2022-sala-1a-9-2-por-su-parte-el-auto-ats-10-09-2021-r",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Por su parte, el auto ATS- 10-09-2021 (Rc 919/2019, ECLI:ES:",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-9-2-por-su-parte-el-auto-ats-10-09-2021-r.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-1a-9-3-en-el-ats-12-05-2022-rc-4370-2018-ecl": {
-      "id": "2021-2022-sala-1a-9-3-en-el-ats-12-05-2022-rc-4370-2018-ecl",
-      "anio": "2021-2022",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS- 12-05-2022 (Rc 4370/2018, ECLI:ES:TS:2022:7295A) se",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-1a/2021-2022-sala-1a-9-3-en-el-ats-12-05-2022-rc-4370-2018-ecl.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-441": {
@@ -6283,17 +4831,6 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-2a/ecli-es-ts-2021-3448.md",
       "iaPendiente": true
-    },
-    "2021-2022-sala-2a-1-6-3-prueba-testifical": {
-      "id": "2021-2022-sala-2a-1-6-3-prueba-testifical",
-      "anio": "2021-2022",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 6-10-2021 (Rc. 4356/2019)",
-      "titulo": "Prueba testifical",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-2a/2021-2022-sala-2a-1-6-3-prueba-testifical.md",
-      "iaPendiente": false
     },
     "ecli-es-ts-2021-4217": {
       "id": "ecli-es-ts-2021-4217",
@@ -6779,83 +5316,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/sala-2a/ecli-es-ts-2022-1020.md",
       "iaPendiente": false
     },
-    "2021-2022-sala-3a-1-1-acreditacion-ante-la-administracion-de": {
-      "id": "2021-2022-sala-3a-1-1-acreditacion-ante-la-administracion-de",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Acreditación, ante la Administración, de la representación de la persona",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-1-1-acreditacion-ante-la-administracion-de.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-3-3-aguas-sancion-y-reposicion-del-dominio": {
-      "id": "2021-2022-sala-3a-3-3-aguas-sancion-y-reposicion-del-dominio",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Aguas. Sanción y reposición del dominio público. Prescripción de la sanción:",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-3-3-aguas-sancion-y-reposicion-del-dominio.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-2021-6-derecho-de-los-sectores-regulados-y": {
-      "id": "2021-2022-sala-3a-2021-6-derecho-de-los-sectores-regulados-y",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "6.- DERECHO DE LOS SECTORES REGULADOS Y DERECHO DE LA",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-2021-6-derecho-de-los-sectores-regulados-y.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que": {
-      "id": "2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho de acceso a los recintos en que se celebren acontecimientos de",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman": {
-      "id": "2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Delimitación de conceptos que conforman el coeficiente k y el valor de",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-13-1-los-centros-en-los-que-se-aplican-tratam": {
-      "id": "2021-2022-sala-3a-13-1-los-centros-en-los-que-se-aplican-tratam",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Los centros en los que se aplican tratamientos de terapia natural tienen la",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-13-1-los-centros-en-los-que-se-aplican-tratam.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad": {
-      "id": "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
-      "anio": "2021-2022",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En los casos en los que, de conformidad con la normativa tributaria, la vía",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-3a/2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2021-3718": {
       "id": "ecli-es-ts-2021-3718",
       "anio": "2021-2022",
@@ -6931,17 +5391,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "En los casos en los que, de conformidad con la normativa tributaria, la",
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-3a/ecli-es-ts-2021-4371.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-5a-9-falta-muy-grave-consistente-en-el-abuso": {
-      "id": "2021-2022-sala-5a-9-falta-muy-grave-consistente-en-el-abuso",
-      "anio": "2021-2022",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "STS 20-6-2022 (Rc 8/22)",
-      "titulo": "Falta muy grave consistente en el abuso de atribuciones que cause grave",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-5a/2021-2022-sala-5a-9-falta-muy-grave-consistente-en-el-abuso.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2021-2594": {
@@ -7118,28 +5567,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Falta grave de grave desconsideración con los superiores, compañeros,",
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-5a/ecli-es-ts-2022-2390.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-4a-20-5-plus-de-transporte-teletrabajadores": {
-      "id": "2021-2022-sala-4a-20-5-plus-de-transporte-teletrabajadores",
-      "anio": "2021-2022",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "5.- Plus de transporte. Teletrabajadores de contact center",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-4a/2021-2022-sala-4a-20-5-plus-de-transporte-teletrabajadores.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador": {
-      "id": "2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador",
-      "anio": "2021-2022",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "6.- Retirada por la empresa de ordenadores de los despachos de",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-4a/2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2021-3842": {
@@ -7349,17 +5776,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Insuficiencia de hechos probados",
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-4a/ecli-es-ts-2021-4863.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-4a-2-4-3-incongruencia": {
-      "id": "2021-2022-sala-4a-2-4-3-incongruencia",
-      "anio": "2021-2022",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Incongruencia",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-4a/2021-2022-sala-4a-2-4-3-incongruencia.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-363": {
@@ -7580,17 +5996,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Impugnación de convenio colectivo",
       "ideaClave": "",
       "archivo": "j/2021-2022/sala-4a/ecli-es-ts-2022-1430.md",
-      "iaPendiente": true
-    },
-    "2021-2022-sala-4a-3-9-1-ambito-del-proceso": {
-      "id": "2021-2022-sala-4a-3-9-1-ambito-del-proceso",
-      "anio": "2021-2022",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Ámbito del proceso",
-      "ideaClave": "",
-      "archivo": "j/2021-2022/sala-4a/2021-2022-sala-4a-3-9-1-ambito-del-proceso.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2021-4956": {
@@ -7846,17 +6251,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2021-2022/sala-4a/ecli-es-ts-2022-202.md",
       "iaPendiente": true
     },
-    "2022-2023-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion": {
-      "id": "2022-2023-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion",
-      "anio": "2022-2023",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la Administración",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-conflictos-art-38-lopj/2022-2023-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2022-4286": {
       "id": "ecli-es-ts-2022-4286",
       "anio": "2022-2023",
@@ -7867,17 +6261,6 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "",
       "archivo": "j/2022-2023/tribunal-conflictos-art-38-lopj/ecli-es-ts-2022-4286.md",
       "iaPendiente": true
-    },
-    "2022-2023-tribunal-conflictos-art-38-lopj-2-competencia-de-la-jurisdiccion-ordin": {
-      "id": "2022-2023-tribunal-conflictos-art-38-lopj-2-competencia-de-la-jurisdiccion-ordin",
-      "anio": "2022-2023",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción ordinaria",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-conflictos-art-38-lopj/2022-2023-tribunal-conflictos-art-38-lopj-2-competencia-de-la-jurisdiccion-ordin.md",
-      "iaPendiente": false
     },
     "ecli-es-ts-2022-4359": {
       "id": "ecli-es-ts-2022-4359",
@@ -7899,17 +6282,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Competencia",
       "ideaClave": "",
       "archivo": "j/2022-2023/tribunal-conflictos-art-38-lopj/ecli-es-ts-2023-2244.md",
-      "iaPendiente": true
-    },
-    "2022-2023-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil": {
-      "id": "2022-2023-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción civil",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-10695a": {
@@ -7956,61 +6328,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-3a/ecli-es-ts-2023-5030a.md",
       "iaPendiente": true
     },
-    "2022-2023-tribunal-supremo-1-la-tgss-no-es-una-de-las-entidades-gesto": {
-      "id": "2022-2023-tribunal-supremo-1-la-tgss-no-es-una-de-las-entidades-gesto",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La TGSS no es una de las entidades gestoras encargadas de la acción",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-1-la-tgss-no-es-una-de-las-entidades-gesto.md",
-      "iaPendiente": true
-    },
-    "2022-2023-tribunal-supremo-2-de-la-ausencia-de-actividad-prestacional": {
-      "id": "2022-2023-tribunal-supremo-2-de-la-ausencia-de-actividad-prestacional",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "De la ausencia de actividad prestacional de la TGSS se desprende",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-2-de-la-ausencia-de-actividad-prestacional.md",
-      "iaPendiente": true
-    },
-    "2022-2023-tribunal-supremo-3-por-el-contrario-la-normativa-aplicable": {
-      "id": "2022-2023-tribunal-supremo-3-por-el-contrario-la-normativa-aplicable",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Por el contrario, la normativa aplicable al respecto a la TGSS es la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-3-por-el-contrario-la-normativa-aplicable.md",
-      "iaPendiente": true
-    },
-    "2022-2023-tribunal-supremo-4-este-razonamiento-se-ve-reforzado-por-la": {
-      "id": "2022-2023-tribunal-supremo-4-este-razonamiento-se-ve-reforzado-por-la",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Este razonamiento se ve reforzado por la reforma legislativa operada",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-4-este-razonamiento-se-ve-reforzado-por-la.md",
-      "iaPendiente": true
-    },
-    "2022-2023-tribunal-supremo-5-en-definitiva-este-criterio-y-la-referi": {
-      "id": "2022-2023-tribunal-supremo-5-en-definitiva-este-criterio-y-la-referi",
-      "anio": "2022-2023",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En definitiva, este criterio y la referida reforma legislativa no hacen",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/tribunal-supremo/2022-2023-tribunal-supremo-5-en-definitiva-este-criterio-y-la-referi.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-18389a": {
       "id": "ecli-es-ts-2022-18389a",
       "anio": "2022-2023",
@@ -8021,17 +6338,6 @@ window.BOE_NOTAS_TS = {
       "ideaClave": "",
       "archivo": "j/2022-2023/tribunal-supremo/ecli-es-ts-2022-18389a.md",
       "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-traslado-previo-al-ministerio-fiscal": {
-      "id": "2022-2023-sala-1a-1-traslado-previo-al-ministerio-fiscal",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Traslado previo al Ministerio Fiscal",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-traslado-previo-al-ministerio-fiscal.md",
-      "iaPendiente": false
     },
     "ecli-es-ts-2022-11303a": {
       "id": "ecli-es-ts-2022-11303a",
@@ -8055,292 +6361,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2022-15561a.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-1a-1-1-5-negocio-de-inversion-que-conlleva-el-des": {
-      "id": "2022-2023-sala-1a-1-1-5-negocio-de-inversion-que-conlleva-el-des",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Negocio de inversión que conlleva el destino del capital a la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-5-negocio-de-inversion-que-conlleva-el-des.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-6-prestamos-usurarios-jurisprudencia-dob": {
-      "id": "2022-2023-sala-1a-1-1-6-prestamos-usurarios-jurisprudencia-dob",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Préstamos usurarios. Jurisprudencia: doble exigencia de la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-6-prestamos-usurarios-jurisprudencia-dob.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-8-contratacion-de-productos-financieros-co": {
-      "id": "2022-2023-sala-1a-1-1-8-contratacion-de-productos-financieros-co",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Contratación de productos financieros complejos: CFAs y",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-8-contratacion-de-productos-financieros-co.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-9-prestamos-hipotecarios-multidivisa-reit": {
-      "id": "2022-2023-sala-1a-1-1-9-prestamos-hipotecarios-multidivisa-reit",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Préstamos hipotecarios multidivisa. Reiteración de la doctrina",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-9-prestamos-hipotecarios-multidivisa-reit.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-10-prestamos-hipotecarios-multidivisa-cons": {
-      "id": "2022-2023-sala-1a-1-1-10-prestamos-hipotecarios-multidivisa-cons",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Préstamos hipotecarios multidivisa. Consecuencias de la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-10-prestamos-hipotecarios-multidivisa-cons.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-11-efecto-de-la-sentencia-del-tjue-c-410-2": {
-      "id": "2022-2023-sala-1a-1-1-11-efecto-de-la-sentencia-del-tjue-c-410-2",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Efecto de la sentencia del TJUE (C-410/20), según la cual la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-11-efecto-de-la-sentencia-del-tjue-c-410-2.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-2-1-seguro-de-invalidez-o-incapacidad-absolu": {
-      "id": "2022-2023-sala-1a-1-2-1-seguro-de-invalidez-o-incapacidad-absolu",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Seguro de invalidez o incapacidad absoluta vinculado a",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-2-1-seguro-de-invalidez-o-incapacidad-absolu.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-2-2-juicio-de-precario-idoneidad-del-juicio": {
-      "id": "2022-2023-sala-1a-2-2-juicio-de-precario-idoneidad-del-juicio",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Juicio de precario. Idoneidad del juicio de precario para obtener el",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-2-2-juicio-de-precario-idoneidad-del-juicio.md",
-      "iaPendiente": false
-    },
-    "2022-2023-sala-1a-3-2-derechos-al-honor-y-a-la-libertad-de-exp": {
-      "id": "2022-2023-sala-1a-3-2-derechos-al-honor-y-a-la-libertad-de-exp",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derechos al honor y a la libertad de expresión. Intromisión",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-2-derechos-al-honor-y-a-la-libertad-de-exp.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-3-3-demanda-de-proteccion-del-honor-por-incl": {
-      "id": "2022-2023-sala-1a-3-3-demanda-de-proteccion-del-honor-por-incl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Demanda de protección del honor por inclusión de los datos",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-3-demanda-de-proteccion-del-honor-por-incl.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-3-4-derecho-al-honor-ficheros-de-morosos-r": {
-      "id": "2022-2023-sala-1a-3-4-derecho-al-honor-ficheros-de-morosos-r",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Derecho al honor. Ficheros de morosos. Reiteración de",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-4-derecho-al-honor-ficheros-de-morosos-r.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-3-5-intromision-ilegitima-en-el-derecho-al-h": {
-      "id": "2022-2023-sala-1a-3-5-intromision-ilegitima-en-el-derecho-al-h",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Intromisión ilegítima en el derecho al honor por inclusión en",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-5-intromision-ilegitima-en-el-derecho-al-h.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-3-6-intromision-ilegitima-en-el-derecho-al-h": {
-      "id": "2022-2023-sala-1a-3-6-intromision-ilegitima-en-el-derecho-al-h",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Intromisión ilegítima en el derecho al honor por inclusión en",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-6-intromision-ilegitima-en-el-derecho-al-h.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-5-1-falta-de-acuerdo-entre-la-sociedad-y-el": {
-      "id": "2022-2023-sala-1a-5-1-falta-de-acuerdo-entre-la-sociedad-y-el",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Falta de acuerdo entre la sociedad y el socio excluido sobre",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-5-1-falta-de-acuerdo-entre-la-sociedad-y-el.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-1-posibilidad-conforme-a-los-articulos-4": {
-      "id": "2022-2023-sala-1a-6-1-posibilidad-conforme-a-los-articulos-4",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Posibilidad, conforme a los artículos 4.1 y 7.3 de la Directiva",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-1-posibilidad-conforme-a-los-articulos-4.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-2-reconocimiento-en-espana-de-las-medidas": {
-      "id": "2022-2023-sala-1a-6-2-reconocimiento-en-espana-de-las-medidas",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Reconocimiento en España de las medidas de resolución de BES",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-2-reconocimiento-en-espana-de-las-medidas.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-3-reconocimiento-de-las-medidas-de-resoluc": {
-      "id": "2022-2023-sala-1a-6-3-reconocimiento-de-las-medidas-de-resoluc",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Reconocimiento de las medidas de resolución de BES, falta de",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-3-reconocimiento-de-las-medidas-de-resoluc.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-4-reconocimiento-de-las-medidas-de-resoluc": {
-      "id": "2022-2023-sala-1a-6-4-reconocimiento-de-las-medidas-de-resoluc",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Reconocimiento de las medidas de resolución de BES, falta de",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-4-reconocimiento-de-las-medidas-de-resoluc.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-5-interpretacion-del-articulo-47-de-la-car": {
-      "id": "2022-2023-sala-1a-6-5-interpretacion-del-articulo-47-de-la-car",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del artículo 47 de la Carta de Derechos",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-5-interpretacion-del-articulo-47-de-la-car.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-6-interpretacion-del-art-34-1-a-y-b-e": {
-      "id": "2022-2023-sala-1a-6-6-interpretacion-del-art-34-1-a-y-b-e",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del art. 34.1. a) y b), en relación con el art. 53. 1 y 3",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-6-interpretacion-del-art-34-1-a-y-b-e.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-7-interpretacion-del-articulo-34-apartado": {
-      "id": "2022-2023-sala-1a-6-7-interpretacion-del-articulo-34-apartado",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del artículo 34, apartado 1, letras a) y b), en",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-7-interpretacion-del-articulo-34-apartado.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-8-interpretacion-del-art-34-1-a-y-b-e": {
-      "id": "2022-2023-sala-1a-6-8-interpretacion-del-art-34-1-a-y-b-e",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del art. 34.1. a) y b), en relación con el art. 53.1 y 3",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-8-interpretacion-del-art-34-1-a-y-b-e.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-9-legitimacion-activa-de-las-asociaciones": {
-      "id": "2022-2023-sala-1a-6-9-legitimacion-activa-de-las-asociaciones",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Legitimación activa de las asociaciones de consumidores para",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-9-legitimacion-activa-de-las-asociaciones.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-1-en-la-sts-26-07-2022-rc-806-2017-ecli": {
-      "id": "2022-2023-sala-1a-1-1-1-en-la-sts-26-07-2022-rc-806-2017-ecli",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 26-07-2022 (Rc 806/2017, ECLI:ES:TS:2022:3211) se",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-1-en-la-sts-26-07-2022-rc-806-2017-ecli.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-2-la-sts-27-07-2022-rc-4179-2018-ecli-e": {
-      "id": "2022-2023-sala-1a-1-1-2-la-sts-27-07-2022-rc-4179-2018-ecli-e",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 27-07-2022 (Rc 4179/2018, ECLI:ES:TS:2022:3224)",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-2-la-sts-27-07-2022-rc-4179-2018-ecli-e.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-3-en-la-sts-27-10-2022-rc-2205-2019-ecl": {
-      "id": "2022-2023-sala-1a-1-1-3-en-la-sts-27-10-2022-rc-2205-2019-ecl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 27-10-2022 (Rc 2205/2019, ECLI:ES:TS:2022:3969) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-3-en-la-sts-27-10-2022-rc-2205-2019-ecl.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-4843": {
       "id": "ecli-es-ts-2022-4843",
       "anio": "2022-2023",
@@ -8350,17 +6370,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "La Sala Primera del Tribunal Supremo en la STS- 21-12-2022 (Rc",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2022-4843.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-5-en-la-sts-22-12-2022-rc-3104-2019-ecl": {
-      "id": "2022-2023-sala-1a-1-1-5-en-la-sts-22-12-2022-rc-3104-2019-ecl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 22-12-2022 (Rc 3104/2019, ECLI:ES:TS:2022:4787) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-5-en-la-sts-22-12-2022-rc-3104-2019-ecl.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2023-462": {
@@ -8374,17 +6383,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2023-462.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-1a-1-1-7-en-la-sts-25-01-2023-rc-5790-2019-ecl": {
-      "id": "2022-2023-sala-1a-1-1-7-en-la-sts-25-01-2023-rc-5790-2019-ecl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 25-01-2023 (Rc 5790/2019, ECLI:ES:TS:2023:442) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-7-en-la-sts-25-01-2023-rc-5790-2019-ecl.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-1097": {
       "id": "ecli-es-ts-2023-1097",
       "anio": "2022-2023",
@@ -8394,17 +6392,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "En el caso examinado en la STS- 08-03-2023 (Rc 3513/2019,",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2023-1097.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-1-9-en-la-sts-28-03-2023-rc-2435-2019-ecl": {
-      "id": "2022-2023-sala-1a-1-1-9-en-la-sts-28-03-2023-rc-2435-2019-ecl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 28-03-2023 (Rc 2435/2019, ECLI:ES:TS:2023:1068) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-1-9-en-la-sts-28-03-2023-rc-2435-2019-ecl.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2023-1287": {
@@ -8418,28 +6405,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2023-1287.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-1a-1-2-1-en-la-sts-25-01-2023-rc-1594-2019-ecl": {
-      "id": "2022-2023-sala-1a-1-2-1-en-la-sts-25-01-2023-rc-1594-2019-ecl",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS- 25-01-2023 (Rc 1594/2019, ECLI:ES:TS:2023:195) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-2-1-en-la-sts-25-01-2023-rc-1594-2019-ecl.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-1-2-2-la-sts-01-03-2023-rc-2392-2019-ecli-e": {
-      "id": "2022-2023-sala-1a-1-2-2-la-sts-01-03-2023-rc-2392-2019-ecli-e",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 01-03-2023 (Rc 2392/2019, ECLI:ES:TS:2023:671)",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-1-2-2-la-sts-01-03-2023-rc-2392-2019-ecli-e.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-1008": {
       "id": "ecli-es-ts-2023-1008",
       "anio": "2022-2023",
@@ -8449,17 +6414,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "En la STS- 10-11-2022 (Rc 7265/2021, ECLI:ES:TS:2022:4238) se",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2023-1008.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-3-1-la-sts-28-07-2022-rc-67-2021-ecli-es": {
-      "id": "2022-2023-sala-1a-3-1-la-sts-28-07-2022-rc-67-2021-ecli-es",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 28-07-2022 (Rc 67/2021, ECLI:ES:TS:2022:3212) estima el",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-3-1-la-sts-28-07-2022-rc-67-2021-ecli-es.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-4607": {
@@ -8506,17 +6460,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2022-4490.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-1a-4-1-la-sts-14-10-2022-rc-7292-2021-ecli-e": {
-      "id": "2022-2023-sala-1a-4-1-la-sts-14-10-2022-rc-7292-2021-ecli-e",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS- 14-10-2022 (Rc 7292/2021, ECLI:ES:TS:2022:3702)",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-4-1-la-sts-14-10-2022-rc-7292-2021-ecli-e.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-4721": {
       "id": "ecli-es-ts-2022-4721",
       "anio": "2022-2023",
@@ -8537,28 +6480,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Cuestiones prejudiciales",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2022-10478a.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-2-el-ats-19-07-2022-rc-4170-2018-ecli": {
-      "id": "2022-2023-sala-1a-6-2-el-ats-19-07-2022-rc-4170-2018-ecli",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El ATS- 19-07-2022 (Rc. 4170/2018, ECLI:ES:TS:2022:11305A)",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-2-el-ats-19-07-2022-rc-4170-2018-ecli.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-3-el-ats-19-07-2022-rc-4422-2018-ecli": {
-      "id": "2022-2023-sala-1a-6-3-el-ats-19-07-2022-rc-4422-2018-ecli",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El ATS- 19-07.2022 (Rc. 4422/2018, ECLI:ES:TS:2022:11304A)",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-3-el-ats-19-07-2022-rc-4422-2018-ecli.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-11973a": {
@@ -8592,17 +6513,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "El ATS- 15-12-2022 (Rc 2929/2021, ECLI:ES:TS:2022:17942A)",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-1a/ecli-es-ts-2022-17423a.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-1a-6-9-en-el-ats-17-05-2023-rc-1215-2019-ec": {
-      "id": "2022-2023-sala-1a-6-9-en-el-ats-17-05-2023-rc-1215-2019-ec",
-      "anio": "2022-2023",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS- 17/05/-2023 (Rc 1215/2019, ECLI:ES:TS:2023:6649A) la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-1a/2022-2023-sala-1a-6-9-en-el-ats-17-05-2023-rc-1215-2019-ec.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-3373": {
@@ -8814,17 +6724,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-2a/ecli-es-ts-2023-1461.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-2a-3-2-motivacion": {
-      "id": "2022-2023-sala-2a-3-2-motivacion",
-      "anio": "2022-2023",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 11-4-2023 (Rc. 4306/2021)",
-      "titulo": "Motivación",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-2a/2022-2023-sala-2a-3-2-motivacion.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-3856": {
       "id": "ecli-es-ts-2022-3856",
       "anio": "2022-2023",
@@ -9034,17 +6933,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-2a/ecli-es-ts-2023-1282.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-2a-2-2-delitos-contra-la-libertad": {
-      "id": "2022-2023-sala-2a-2-2-delitos-contra-la-libertad",
-      "anio": "2022-2023",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 21-7-2022 (Rc 4877/2020)",
-      "titulo": "Delitos contra la libertad",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-2a/2022-2023-sala-2a-2-2-delitos-contra-la-libertad.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-1255": {
       "id": "ecli-es-ts-2023-1255",
       "anio": "2022-2023",
@@ -9076,17 +6964,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Delitos contra la intimidad, el derecho a la propia imagen y la",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-2a/ecli-es-ts-2022-2999.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-2a-2-7-delitos-contra-las-relaciones-familiares": {
-      "id": "2022-2023-sala-2a-2-7-delitos-contra-las-relaciones-familiares",
-      "anio": "2022-2023",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 8-3-2023 (Rc 2088/2021)",
-      "titulo": "Delitos contra las relaciones familiares",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-2a/2022-2023-sala-2a-2-7-delitos-contra-las-relaciones-familiares.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-4115": {
@@ -9276,83 +7153,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-2a/ecli-es-ts-2022-4621.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-2a-2-19-unificacion-de-doctrina-en-materia-de-me": {
-      "id": "2022-2023-sala-2a-2-19-unificacion-de-doctrina-en-materia-de-me",
-      "anio": "2022-2023",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 15-6-2023 (Rc 21024/2022)",
-      "titulo": "Unificación de doctrina en materia de menores",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-2a/2022-2023-sala-2a-2-19-unificacion-de-doctrina-en-materia-de-me.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-1-3-organo-administrativo-que-encarga-a-una": {
-      "id": "2022-2023-sala-3a-1-3-organo-administrativo-que-encarga-a-una",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Órgano administrativo que encarga a una sociedad mercantil estatal la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-1-3-organo-administrativo-que-encarga-a-una.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-5-corporaciones": {
-      "id": "2022-2023-sala-3a-5-corporaciones",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "CORPORACIONES",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-5-corporaciones.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-6-2-1-orden-de-interrupcion-del-acceso-a-sitio": {
-      "id": "2022-2023-sala-3a-6-2-1-orden-de-interrupcion-del-acceso-a-sitio",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Orden de interrupción del acceso a sitio web: alcance de la reserva de",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-6-2-1-orden-de-interrupcion-del-acceso-a-sitio.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-7-2-art-95-bis-lgt-publicacion-de-lista-de": {
-      "id": "2022-2023-sala-3a-7-2-art-95-bis-lgt-publicacion-de-lista-de",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Art. 95 bis LGT. Publicación de lista de morosos. Las liquidaciones",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-7-2-art-95-bis-lgt-publicacion-de-lista-de.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-7-4-actuacion-inspectora-de-la-dependencia-r": {
-      "id": "2022-2023-sala-3a-7-4-actuacion-inspectora-de-la-dependencia-r",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Actuación inspectora de la Dependencia Regional de Inspección de",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-7-4-actuacion-inspectora-de-la-dependencia-r.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley": {
-      "id": "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del artículo 6 de la Ley de Ordenación de las Profesiones",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-3360": {
       "id": "ecli-es-ts-2022-3360",
       "anio": "2022-2023",
@@ -9441,28 +7241,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-3a/ecli-es-ts-2023-1671.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-3a-1-los-organos-administrativos-o-judiciales": {
-      "id": "2022-2023-sala-3a-1-los-organos-administrativos-o-judiciales",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Los órganos administrativos o judiciales nacionales no son competentes para",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-1-los-organos-administrativos-o-judiciales.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-3a-2-a-los-efectos-de-analizar-la-existencia": {
-      "id": "2022-2023-sala-3a-2-a-los-efectos-de-analizar-la-existencia",
-      "anio": "2022-2023",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "A los efectos de analizar la existencia de un conflicto de residencia entre dos",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-3a/2022-2023-sala-3a-2-a-los-efectos-de-analizar-la-existencia.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-4184": {
       "id": "ecli-es-ts-2022-4184",
       "anio": "2022-2023",
@@ -9472,28 +7250,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Un Estado firmante de un Convenio de Doble Imposición no puede, de forma",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-3a/ecli-es-ts-2022-4184.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-4a-7-7-suspension-del-plazo-para-constatar-la-f": {
-      "id": "2022-2023-sala-4a-7-7-suspension-del-plazo-para-constatar-la-f",
-      "anio": "2022-2023",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Suspensión del plazo para constatar la fuerza mayor",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-4a/2022-2023-sala-4a-7-7-suspension-del-plazo-para-constatar-la-f.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-4a-10-ejecucion": {
-      "id": "2022-2023-sala-4a-10-ejecucion",
-      "anio": "2022-2023",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Ejecución",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-4a/2022-2023-sala-4a-10-ejecucion.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-2180": {
@@ -9604,17 +7360,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Legitimación de secciones sindicales para negociar convenios de empresa",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-4a/ecli-es-ts-2023-1631.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-4a-7-covid-2019-expedientes-de-regulacion-de": {
-      "id": "2022-2023-sala-4a-7-covid-2019-expedientes-de-regulacion-de",
-      "anio": "2022-2023",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "COVID-2019. Expedientes de Regulación de Empleo Temporal -ERTE-",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-4a/2022-2023-sala-4a-7-covid-2019-expedientes-de-regulacion-de.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-2752": {
@@ -9747,17 +7492,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Derecho de huelga",
       "ideaClave": "",
       "archivo": "j/2022-2023/sala-4a/ecli-es-ts-2022-4683.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-4a-10-1-caducidad": {
-      "id": "2022-2023-sala-4a-10-1-caducidad",
-      "anio": "2022-2023",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Caducidad",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-4a/2022-2023-sala-4a-10-1-caducidad.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2022-2449": {
@@ -10508,17 +8242,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-4a/ecli-es-ts-2022-3381.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-4a-2020-y-aun-entendiendo-que-la-erronea-presen": {
-      "id": "2022-2023-sala-4a-2020-y-aun-entendiendo-que-la-erronea-presen",
-      "anio": "2022-2023",
-      "sala": "Sala 4ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Y, aun entendiendo que la errónea presentación de la demanda ante",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-4a/2022-2023-sala-4a-2020-y-aun-entendiendo-que-la-erronea-presen.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2022-3621": {
       "id": "ecli-es-ts-2022-3621",
       "anio": "2022-2023",
@@ -10827,28 +8550,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-4a/ecli-es-ts-2022-2538.md",
       "iaPendiente": true
     },
-    "2022-2023-sala-5a-7-faltas-muy-graves-consistentes-en-la-rea": {
-      "id": "2022-2023-sala-5a-7-faltas-muy-graves-consistentes-en-la-rea",
-      "anio": "2022-2023",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Faltas muy graves consistentes en la realización de actos irrespetuosos o la",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-5a/2022-2023-sala-5a-7-faltas-muy-graves-consistentes-en-la-rea.md",
-      "iaPendiente": true
-    },
-    "2022-2023-sala-5a-9-falta-leve-consistente-en-emitir-expresi": {
-      "id": "2022-2023-sala-5a-9-falta-leve-consistente-en-emitir-expresi",
-      "anio": "2022-2023",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Falta leve consistente en emitir expresiones irrespetuosas contra las Fuerzas",
-      "ideaClave": "",
-      "archivo": "j/2022-2023/sala-5a/2022-2023-sala-5a-9-falta-leve-consistente-en-emitir-expresi.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2022-2711": {
       "id": "ecli-es-ts-2022-2711",
       "anio": "2022-2023",
@@ -11025,28 +8726,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2022-2023/sala-5a/ecli-es-ts-2023-2731.md",
       "iaPendiente": true
     },
-    "2023-2024-tribunal-conflictos-art-38-lopj-1-tribunal-de-conflictos-de-jurisdicci": {
-      "id": "2023-2024-tribunal-conflictos-art-38-lopj-1-tribunal-de-conflictos-de-jurisdicci",
-      "anio": "2023-2024",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "TRIBUNAL DE CONFLICTOS DE JURISDICCIÓN",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/tribunal-conflictos-art-38-lopj/2023-2024-tribunal-conflictos-art-38-lopj-1-tribunal-de-conflictos-de-jurisdicci.md",
-      "iaPendiente": true
-    },
-    "2023-2024-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit": {
-      "id": "2023-2024-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit",
-      "anio": "2023-2024",
-      "sala": "Tribunal Conflictos (art. 38 LOPJ)",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción militar",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/tribunal-conflictos-art-38-lopj/2023-2024-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2023-4132": {
       "id": "ecli-es-ts-2023-4132",
       "anio": "2023-2024",
@@ -11058,17 +8737,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/tribunal-conflictos-art-38-lopj/ecli-es-ts-2023-4132.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-3a-1-competencia-de-la-jurisdiccion-contencio": {
-      "id": "2023-2024-sala-3a-1-competencia-de-la-jurisdiccion-contencio",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Competencia de la jurisdicción contencioso-administrativa",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-1-competencia-de-la-jurisdiccion-contencio.md",
-      "iaPendiente": false
-    },
     "ecli-es-ts-2023-13547a": {
       "id": "ecli-es-ts-2023-13547a",
       "anio": "2023-2024",
@@ -11078,50 +8746,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "Competencia de la jurisdicción contencioso-administrativa. Revisión de",
       "ideaClave": "",
       "archivo": "j/2023-2024/sala-3a/ecli-es-ts-2023-13547a.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-1-la-tgss-no-es-una-de-las-entidades-gesto": {
-      "id": "2023-2024-sala-3a-1-la-tgss-no-es-una-de-las-entidades-gesto",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La TGSS no es una de las entidades gestoras encargadas de la acción",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-1-la-tgss-no-es-una-de-las-entidades-gesto.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional": {
-      "id": "2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "De la ausencia de actividad prestacional de la TGSS se desprende",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-3-por-el-contrario-la-normativa-aplicable": {
-      "id": "2023-2024-sala-3a-3-por-el-contrario-la-normativa-aplicable",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Por el contrario, la normativa aplicable al respecto a la TGSS es la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-3-por-el-contrario-la-normativa-aplicable.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-4-este-razonamiento-se-ve-reforzado-por-la": {
-      "id": "2023-2024-sala-3a-4-este-razonamiento-se-ve-reforzado-por-la",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Este razonamiento se ve reforzado por la reforma legislativa operada",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-4-este-razonamiento-se-ve-reforzado-por-la.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2023-16768a": {
@@ -11157,204 +8781,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-3a/ecli-es-ts-2024-2126a.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-3a-1-competencia": {
-      "id": "2023-2024-sala-3a-1-competencia",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "ATS 27-6-2024 (Rc 4/24)",
-      "titulo": "Competencia",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-1-competencia.md",
-      "iaPendiente": true
-    },
-    "2023-2024-tribunal-supremo-1-sala-del-articulo-61-de-la-lopj": {
-      "id": "2023-2024-tribunal-supremo-1-sala-del-articulo-61-de-la-lopj",
-      "anio": "2023-2024",
-      "sala": "Tribunal Supremo",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "SALA DEL ARTÍCULO 61 DE LA LOPJ",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/tribunal-supremo/2023-2024-tribunal-supremo-1-sala-del-articulo-61-de-la-lopj.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-2-contrato-de-prestamo-y-cesion-del-credit": {
-      "id": "2023-2024-sala-1a-1-1-2-contrato-de-prestamo-y-cesion-del-credit",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Contrato de préstamo y cesión del crédito del prestamista a un",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-2-contrato-de-prestamo-y-cesion-del-credit.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-3-procedimiento-de-consumo-reclamacion-de": {
-      "id": "2023-2024-sala-1a-1-1-3-procedimiento-de-consumo-reclamacion-de",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Procedimiento de consumo: reclamación de la restitución de",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-3-procedimiento-de-consumo-reclamacion-de.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-1-proceso-declarativo-en-que-se-solicita-l": {
-      "id": "2023-2024-sala-1a-2-1-proceso-declarativo-en-que-se-solicita-l",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Proceso declarativo en que se solicita la nulidad, por abusiva, de",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-1-proceso-declarativo-en-que-se-solicita-l.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-2-el-allanamiento-en-la-medida-en-que-com": {
-      "id": "2023-2024-sala-1a-2-2-el-allanamiento-en-la-medida-en-que-com",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El allanamiento, en la medida en que comporta una renuncia de",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-2-el-allanamiento-en-la-medida-en-que-com.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-3-el-juicio-de-precario-no-es-idoneo-para": {
-      "id": "2023-2024-sala-1a-2-3-el-juicio-de-precario-no-es-idoneo-para",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "El juicio de precario no es idóneo para obtener el lanzamiento del",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-3-el-juicio-de-precario-no-es-idoneo-para.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-4-fraude-de-ley-fijado-en-tasacion-de-cos": {
-      "id": "2023-2024-sala-1a-2-4-fraude-de-ley-fijado-en-tasacion-de-cos",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Fraude de ley. Fijado en tasación de costas el importe del crédito",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-4-fraude-de-ley-fijado-en-tasacion-de-cos.md",
-      "iaPendiente": false
-    },
-    "2023-2024-sala-1a-4-2-guarda-de-hecho-interpretacion-de-los-a": {
-      "id": "2023-2024-sala-1a-4-2-guarda-de-hecho-interpretacion-de-los-a",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Guarda de hecho. Interpretación de los arts. 250 y 255 CC",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-4-2-guarda-de-hecho-interpretacion-de-los-a.md",
-      "iaPendiente": false
-    },
-    "2023-2024-sala-1a-4-3-divorcio-instando-por-una-persona-a-la-q": {
-      "id": "2023-2024-sala-1a-4-3-divorcio-instando-por-una-persona-a-la-q",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Divorcio instando por una persona a la que previamente se le",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-4-3-divorcio-instando-por-una-persona-a-la-q.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-7-1-interpretacion-del-art-34-1-a-y-b-e": {
-      "id": "2023-2024-sala-1a-7-1-interpretacion-del-art-34-1-a-y-b-e",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Interpretación del art. 34.1. a) y b), en relación con el art. 53. 1 y 3",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-7-1-interpretacion-del-art-34-1-a-y-b-e.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-1-en-la-sts-07-09-2023-rc-5930-2019-ecli": {
-      "id": "2023-2024-sala-1a-1-1-1-en-la-sts-07-09-2023-rc-5930-2019-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS 07-09-2023 (Rc 5930/2019, ECLI:ES:TS:2023:3598) la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-1-en-la-sts-07-09-2023-rc-5930-2019-ecli.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-2-la-sts-24-01-2024-rc-5688-2021-ecli-es": {
-      "id": "2023-2024-sala-1a-1-1-2-la-sts-24-01-2024-rc-5688-2021-ecli-es",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 24-01-2024 (Rc 5688/2021, ECLI:ES:TS:2024:226) trae",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-2-la-sts-24-01-2024-rc-5688-2021-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-3-la-sts-25-04-2024-rc-7481-2021-ecli-es": {
-      "id": "2023-2024-sala-1a-1-1-3-la-sts-25-04-2024-rc-7481-2021-ecli-es",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 25-04-2024 (Rc 7481/2021, ECLI:ES:TS:2024:2040)",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-3-la-sts-25-04-2024-rc-7481-2021-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-1-4-la-sts-14-6-2024-rc-1799-2020-ecli": {
-      "id": "2023-2024-sala-1a-1-1-4-la-sts-14-6-2024-rc-1799-2020-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 14-6-2024 (Rc 1799/2020, ECLI-----PENDIENTE-----)",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-1-4-la-sts-14-6-2024-rc-1799-2020-ecli.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-1-2-1-en-la-sts-04-06-2024-rc-3645-2019-ecli": {
-      "id": "2023-2024-sala-1a-1-2-1-en-la-sts-04-06-2024-rc-3645-2019-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS 04-06-2024 (Rc 3645/2019, ECLI:ES:TS:2024:2873) la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-1-2-1-en-la-sts-04-06-2024-rc-3645-2019-ecli.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-1-la-sts-04-09-2023-rc-5733-2019-ecli-es": {
-      "id": "2023-2024-sala-1a-2-1-la-sts-04-09-2023-rc-5733-2019-ecli-es",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 04-09-2023 (Rc 5733/2019, ECLI:ES:TS:2023:3597) trae",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-1-la-sts-04-09-2023-rc-5733-2019-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-2-2-en-la-sts-07-09-2023-rc-5930-2019-ecli": {
-      "id": "2023-2024-sala-1a-2-2-en-la-sts-07-09-2023-rc-5930-2019-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS 07-09-2023 (Rc 5930/2019, ECLI:ES:TS:2023:3598) la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-2-2-en-la-sts-07-09-2023-rc-5930-2019-ecli.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-5200": {
       "id": "ecli-es-ts-2023-5200",
       "anio": "2023-2024",
@@ -11377,28 +8803,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-1a/ecli-es-ts-2023-13842.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-1a-3-1-en-la-sts-11-01-2024-rc-1671-2022-ecli": {
-      "id": "2023-2024-sala-1a-3-1-en-la-sts-11-01-2024-rc-1671-2022-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS 11-01-2024 (Rc 1671/2022, ECLI:ES:TS:2024:65) se",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-3-1-en-la-sts-11-01-2024-rc-1671-2022-ecli.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-3-2-en-la-sts-11-01-2024-rc-641-2023-ecli": {
-      "id": "2023-2024-sala-1a-3-2-en-la-sts-11-01-2024-rc-641-2023-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En la STS 11-01-2024 (Rc 641/2023, ECLI:ES:TS:2024:64) se",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-3-2-en-la-sts-11-01-2024-rc-641-2023-ecli.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-4212": {
       "id": "ecli-es-ts-2023-4212",
       "anio": "2023-2024",
@@ -11410,17 +8814,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-1a/ecli-es-ts-2023-4212.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-1a-4-3-la-sts-30-05-2024-rc-2404-2023-ecli-es": {
-      "id": "2023-2024-sala-1a-4-3-la-sts-30-05-2024-rc-2404-2023-ecli-es",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 30-05-2024 (Rc 2404/2023, ECLI:ES:TS:2024:2920)",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-4-3-la-sts-30-05-2024-rc-2404-2023-ecli-es.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2024-1843": {
       "id": "ecli-es-ts-2024-1843",
       "anio": "2023-2024",
@@ -11430,28 +8823,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "En los casos examinados por la SSTS 12-04-2024 (Rc 5856/2019,",
       "ideaClave": "",
       "archivo": "j/2023-2024/sala-1a/ecli-es-ts-2024-1843.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-6-1-la-sts-12-12-2023-rc-3641-2019-ecli-es": {
-      "id": "2023-2024-sala-1a-6-1-la-sts-12-12-2023-rc-3641-2019-ecli-es",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "La STS 12-12-2023 (Rc 3641/2019, ECLI:ES:TS:2023:5389)",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-6-1-la-sts-12-12-2023-rc-3641-2019-ecli-es.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-1a-7-1-en-el-ats-02-11-2023-rc-3155-2019-ecli": {
-      "id": "2023-2024-sala-1a-7-1-en-el-ats-02-11-2023-rc-3155-2019-ecli",
-      "anio": "2023-2024",
-      "sala": "Sala 1ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En el ATS 02/11/2023 (Rc 3155/2019, ECLI:ES:TS:2023:14703 A) la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-1a/2023-2024-sala-1a-7-1-en-el-ats-02-11-2023-rc-3155-2019-ecli.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2024-472": {
@@ -11564,17 +8935,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-2a/ecli-es-ts-2023-4425.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-2a-1-5-1-en-general": {
-      "id": "2023-2024-sala-2a-1-5-1-en-general",
-      "anio": "2023-2024",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 18-7-2023 (Rc 4283/2021)",
-      "titulo": "En general",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-2a/2023-2024-sala-2a-1-5-1-en-general.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2024-1698": {
       "id": "ecli-es-ts-2024-1698",
       "anio": "2023-2024",
@@ -11650,17 +9010,6 @@ window.BOE_NOTAS_TS = {
       "titulo": "JUICIO ORAL",
       "ideaClave": "",
       "archivo": "j/2023-2024/sala-2a/ecli-es-ts-2023-2959.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-2a-4-1-recurso-de-apelacion": {
-      "id": "2023-2024-sala-2a-4-1-recurso-de-apelacion",
-      "anio": "2023-2024",
-      "sala": "Sala 2ª",
-      "ecli": "",
-      "resolucion": "STS 13-7-2023 (Rc 5276/2021)",
-      "titulo": "Recurso de Apelación",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-2a/2023-2024-sala-2a-4-1-recurso-de-apelacion.md",
       "iaPendiente": true
     },
     "ecli-es-ts-2023-3879": {
@@ -12081,94 +9430,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-2a/ecli-es-ts-2024-116.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-3a-5-corporaciones": {
-      "id": "2023-2024-sala-3a-5-corporaciones",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "CORPORACIONES",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-5-corporaciones.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-6-1-9-energia-electrica-nuevas-instalaciones": {
-      "id": "2023-2024-sala-3a-6-1-9-energia-electrica-nuevas-instalaciones",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Energía eléctrica. Nuevas instalaciones de producción de energía eléctrica",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-6-1-9-energia-electrica-nuevas-instalaciones.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-6-2-3-cuantia-de-la-compensacion-economica-del": {
-      "id": "2023-2024-sala-3a-6-2-3-cuantia-de-la-compensacion-economica-del",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Cuantía de la compensación económica del art. 19.4 de la Ley 7/2010",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-6-2-3-cuantia-de-la-compensacion-economica-del.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-6-3-6-concesion-de-estatuto-de-persona-denunci": {
-      "id": "2023-2024-sala-3a-6-3-6-concesion-de-estatuto-de-persona-denunci",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Concesión de estatuto de persona denunciante a funcionario por denuncia",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-6-3-6-concesion-de-estatuto-de-persona-denunci.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-6-5-3-investigacion-accidente-ferroviario-ind": {
-      "id": "2023-2024-sala-3a-6-5-3-investigacion-accidente-ferroviario-ind",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Investigación accidente ferroviario. Independencia, imparcialidad y",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-6-5-3-investigacion-accidente-ferroviario-ind.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-6-6-5-efectos-que-la-distincion-entre-mercado": {
-      "id": "2023-2024-sala-3a-6-6-5-efectos-que-la-distincion-entre-mercado",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Efectos que la distinción entre mercado relevante y mercado afectado",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-6-6-5-efectos-que-la-distincion-entre-mercado.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-12-1-sanidad-conservacion-de-las-celulas-mad": {
-      "id": "2023-2024-sala-3a-12-1-sanidad-conservacion-de-las-celulas-mad",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Sanidad. Conservación de las células madre del cordón umbilical",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-12-1-sanidad-conservacion-de-las-celulas-mad.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-3a-13-7-empresas-que-reciben-fondos-publicos-si": {
-      "id": "2023-2024-sala-3a-13-7-empresas-que-reciben-fondos-publicos-si",
-      "anio": "2023-2024",
-      "sala": "Sala 3ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Empresas que reciben fondos públicos. Situación ventajosa incompatible",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-3a/2023-2024-sala-3a-13-7-empresas-que-reciben-fondos-publicos-si.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-3750": {
       "id": "ecli-es-ts-2023-3750",
       "anio": "2023-2024",
@@ -12565,17 +9826,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-4a/ecli-es-ts-2024-72.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-5a-2-falta-muy-grave-de-utilizar-los-medios-t": {
-      "id": "2023-2024-sala-5a-2-falta-muy-grave-de-utilizar-los-medios-t",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Falta muy grave de utilizar los medios técnicos regulados en la normativa legal",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-2-falta-muy-grave-de-utilizar-los-medios-t.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-3798": {
       "id": "ecli-es-ts-2023-3798",
       "anio": "2023-2024",
@@ -12642,61 +9892,6 @@ window.BOE_NOTAS_TS = {
       "archivo": "j/2023-2024/sala-5a/ecli-es-ts-2024-2917.md",
       "iaPendiente": true
     },
-    "2023-2024-sala-5a-1-partiendo-de-la-extensa-y-razonada-funda": {
-      "id": "2023-2024-sala-5a-1-partiendo-de-la-extensa-y-razonada-funda",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Partiendo de la extensa y razonada fundamentación jurídica de la",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-1-partiendo-de-la-extensa-y-razonada-funda.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-5a-2-respecto-del-delito-continuado-de-abuso": {
-      "id": "2023-2024-sala-5a-2-respecto-del-delito-continuado-de-abuso",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "Respecto del delito continuado de abuso de autoridad, en su",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-2-respecto-del-delito-continuado-de-abuso.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-5a-3-tambien-considera-la-sala-que-concurren": {
-      "id": "2023-2024-sala-5a-3-tambien-considera-la-sala-que-concurren",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "También considera la Sala que concurren los elementos del delito",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-3-tambien-considera-la-sala-que-concurren.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-5a-4-en-cuanto-a-la-continuidad-delictiva-co": {
-      "id": "2023-2024-sala-5a-4-en-cuanto-a-la-continuidad-delictiva-co",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "",
-      "titulo": "En cuanto a la continuidad delictiva, considera la Sala que los hechos",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-4-en-cuanto-a-la-continuidad-delictiva-co.md",
-      "iaPendiente": true
-    },
-    "2023-2024-sala-5a-7-auto-de-sobreseimiento-definitivo-trans": {
-      "id": "2023-2024-sala-5a-7-auto-de-sobreseimiento-definitivo-trans",
-      "anio": "2023-2024",
-      "sala": "Sala 5ª",
-      "ecli": "",
-      "resolucion": "STS 26-6-2024 (Rc 16/24)",
-      "titulo": "Auto de sobreseimiento definitivo. Transcurso del plazo máximo de",
-      "ideaClave": "",
-      "archivo": "j/2023-2024/sala-5a/2023-2024-sala-5a-7-auto-de-sobreseimiento-definitivo-trans.md",
-      "iaPendiente": true
-    },
     "ecli-es-ts-2023-5425": {
       "id": "ecli-es-ts-2023-5425",
       "anio": "2023-2024",
@@ -12725,42 +9920,27 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-39": [
-          "2024-2025-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin",
           "ecli-es-ts-2024-6333",
-          "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-ordin",
           "ecli-es-ts-2025-5477",
-          "2021-2022-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit",
           "ecli-es-ts-2021-2931",
-          "2022-2023-tribunal-conflictos-art-38-lopj-2-competencia-de-la-jurisdiccion-ordin",
           "ecli-es-ts-2022-4359",
           "ecli-es-ts-2023-2242",
-          "2023-2024-tribunal-conflictos-art-38-lopj-1-competencia-de-la-jurisdiccion-milit",
           "ecli-es-ts-2023-4132"
         ],
         "art-42": [
-          "2024-2025-tribunal-supremo-1-competencia-de-la-jurisdiccion-penal",
           "ecli-es-ts-2025-2931a",
-          "2025-2026-tribunal-supremo-1-competencia-de-la-jurisdiccion-civil",
           "ecli-es-ts-2025-10381a",
-          "2021-2022-tribunal-supremo-2-competencia-de-la-jurisdiccion-civil",
           "ecli-es-ts-2021-13848a",
-          "ecli-es-ts-2022-10695a",
-          "2023-2024-sala-3a-1-competencia-de-la-jurisdiccion-contencio",
-          "2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional"
+          "ecli-es-ts-2022-10695a"
         ],
         "art-87": [
           "ecli-es-ts-2025-2934a"
         ],
         "art-61": [
-          "2024-2025-sala-5a-1-diferencia-con-la-revision-civil",
           "ecli-es-ts-2024-6352",
-          "2025-2026-sala-2a-1-inadmision-del-recurso-promovido-frente",
           "ecli-es-ts-2025-11665a",
-          "2021-2022-sala-1a-1-desestimacion",
           "ecli-es-ts-2021-10766a",
-          "2022-2023-sala-1a-1-traslado-previo-al-ministerio-fiscal",
-          "ecli-es-ts-2022-11303a",
-          "2023-2024-tribunal-supremo-1-sala-del-articulo-61-de-la-lopj"
+          "ecli-es-ts-2022-11303a"
         ],
         "art-23": [
           "ecli-es-ts-2024-4618",
@@ -12770,23 +9950,17 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-365"
         ],
         "art-38": [
-          "2025-2026-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion",
           "ecli-es-ts-2025-5319",
-          "2021-2022-tribunal-conflictos-art-38-lopj-2-competencia-de-la-administracion",
           "ecli-es-ts-2021-4940",
-          "2022-2023-tribunal-conflictos-art-38-lopj-1-competencia-de-la-administracion",
-          "ecli-es-ts-2022-4286",
-          "2023-2024-tribunal-conflictos-art-38-lopj-1-tribunal-de-conflictos-de-jurisdicci"
+          "ecli-es-ts-2022-4286"
         ],
         "art-9": [
           "ecli-es-ts-2025-10381a",
           "ecli-es-ts-2021-3581a",
           "ecli-es-ts-2021-10766a",
-          "ecli-es-ts-2021-4175",
-          "2023-2024-sala-3a-1-competencia"
+          "ecli-es-ts-2021-4175"
         ],
         "art-343": [
-          "2025-2026-sala-3a-12-3-provision-de-plazas-de-magistrado-de-la",
           "ecli-es-ts-2026-1049"
         ],
         "art-294": [
@@ -12815,10 +9989,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-45": [
           "ecli-es-ts-2021-16541a"
-        ],
-        "art-44": [
-          "2021-2022-tribunal-supremo-1-comienza-la-sala-por-estimar-que-para-re",
-          "2021-2022-tribunal-supremo-4-entiende-la-sala-que-a-partir-de-esta-u"
         ],
         "art-11": [
           "ecli-es-ts-2021-10766a"
@@ -12853,7 +10023,6 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2015-11070": {
       "generales": [
         "ecli-es-ts-2024-6333",
-        "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
         "ecli-es-ts-2021-4371"
       ],
       "articulos": {
@@ -12972,7 +10141,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-5465"
         ],
         "art-60": [
-          "2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman",
           "ecli-es-ts-2022-1251"
         ],
         "art-11": [
@@ -12992,10 +10160,8 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2025-2065",
           "ecli-es-ts-2021-3654",
-          "2022-2023-tribunal-supremo-2-de-la-ausencia-de-actividad-prestacional",
           "ecli-es-ts-2022-3548",
           "ecli-es-ts-2022-3381",
-          "2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional",
           "ecli-es-ts-2024-580"
         ],
         "art-124": [
@@ -13024,7 +10190,6 @@ window.BOE_NOTAS_TS = {
         "art-71": [
           "ecli-es-ts-2025-1511",
           "ecli-es-ts-2024-4750",
-          "2022-2023-sala-4a-10-1-caducidad",
           "ecli-es-ts-2023-987",
           "ecli-es-ts-2023-581"
         ],
@@ -13067,9 +10232,7 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2024"
         ],
         "art-148": [
-          "ecli-es-ts-2024-4750",
-          "2022-2023-tribunal-supremo-4-este-razonamiento-se-ve-reforzado-por-la",
-          "2023-2024-sala-3a-4-este-razonamiento-se-ve-reforzado-por-la"
+          "ecli-es-ts-2024-4750"
         ],
         "art-149": [
           "ecli-es-ts-2024-4750"
@@ -13214,9 +10377,6 @@ window.BOE_NOTAS_TS = {
         "art-155": [
           "ecli-es-ts-2021-2480"
         ],
-        "art-178": [
-          "2021-2022-sala-4a-3-9-1-ambito-del-proceso"
-        ],
         "art-137": [
           "ecli-es-ts-2021-4701",
           "ecli-es-ts-2022-3383"
@@ -13246,9 +10406,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-139": [
           "ecli-es-ts-2023-2433"
-        ],
-        "art-117": [
-          "2022-2023-sala-4a-10-1-caducidad"
         ],
         "art-83": [
           "ecli-es-ts-2023-972"
@@ -13295,23 +10452,16 @@ window.BOE_NOTAS_TS = {
       }
     },
     "BOE-A-1995-25444": {
-      "generales": [
-        "2024-2025-sala-5a-2-la-segunda-consiste-en-que-aunque-las",
-        "2021-2022-tribunal-supremo-2-recuerda-la-sala-que-el-cp-considera-al"
-      ],
+      "generales": [],
       "articulos": {
         "art-24": [
           "ecli-es-ts-2025-2934a"
         ],
         "art-248": [
-          "2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion",
           "ecli-es-ts-2024-5615",
           "ecli-es-ts-2025-398",
           "ecli-es-ts-2025-3272",
           "ecli-es-ts-2023-55"
-        ],
-        "art-1105": [
-          "2024-2025-sala-1a-1-1-1-en-la-sts-23-07-2024-rc-5419-2019-ecl"
         ],
         "art-192": [
           "ecli-es-ts-2024-4618",
@@ -13640,9 +10790,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-7072a",
           "ecli-es-ts-2024-575"
         ],
-        "art-5": [
-          "2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima"
-        ],
         "art-153": [
           "ecli-es-ts-2022-441",
           "ecli-es-ts-2022-51",
@@ -13834,14 +10981,9 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-328": [
-          "ecli-es-ts-2024-6352",
-          "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala"
-        ],
-        "art-4": [
-          "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala"
+          "ecli-es-ts-2024-6352"
         ],
         "art-8": [
-          "2024-2025-sala-3a-4-corporaciones",
           "ecli-es-ts-2024-5247"
         ],
         "art-486": [
@@ -13870,12 +11012,10 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-1": [
-          "ecli-es-ts-2024-6352",
-          "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala"
+          "ecli-es-ts-2024-6352"
         ],
         "art-954": [
           "ecli-es-ts-2024-6352",
-          "2024-2025-sala-5a-4-como-consecuencia-de-todo-ello-la-sala",
           "ecli-es-ts-2025-2896",
           "ecli-es-ts-2023-5065"
         ],
@@ -13906,8 +11046,7 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-4932",
           "ecli-es-ts-2021-4053",
           "ecli-es-ts-2022-3048",
-          "ecli-es-ts-2023-4425",
-          "2023-2024-sala-5a-7-auto-de-sobreseimiento-definitivo-trans"
+          "ecli-es-ts-2023-4425"
         ],
         "art-384": [
           "ecli-es-ts-2024-4286"
@@ -13949,9 +11088,6 @@ window.BOE_NOTAS_TS = {
         "art-375": [
           "ecli-es-ts-2025-3537"
         ],
-        "art-111": [
-          "2021-2022-tribunal-supremo-1-comienza-la-sala-por-estimar-que-para-re"
-        ],
         "art-182": [
           "ecli-es-ts-2022-247"
         ],
@@ -13959,7 +11095,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3944"
         ],
         "art-416": [
-          "2021-2022-sala-2a-1-6-3-prueba-testifical",
           "ecli-es-ts-2023-1403"
         ],
         "art-459": [
@@ -14001,54 +11136,20 @@ window.BOE_NOTAS_TS = {
         ]
       }
     },
-    "BOE-A-2011-16173": {
-      "generales": [],
-      "articulos": {
-        "art-12": [
-          "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida"
-        ],
-        "art-8": [
-          "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida"
-        ],
-        "art-5": [
-          "2024-2025-sala-1a-1-1-5-accion-colectiva-de-cesacion-y-accion-ac"
-        ]
-      }
-    },
     "BOE-A-1999-2938": {
       "generales": [
         "ecli-es-ts-2022-4843",
         "ecli-es-ts-2023-13842"
       ],
-      "articulos": {
-        "art-1": [
-          "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida"
-        ],
-        "art-82": [
-          "2024-2025-sala-1a-1-1-5-accion-colectiva-de-cesacion-y-accion-ac"
-        ]
-      }
+      "articulos": {}
     },
     "BOE-A-1889-4763": {
       "generales": [],
       "articulos": {
-        "art-1261": [
-          "2024-2025-sala-1a-1-1-2-contrato-de-tarjeta-revolving-abusivida"
-        ],
         "art-1964": [
-          "2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion",
-          "2023-2024-sala-1a-2-4-fraude-de-ley-fijado-en-tasacion-de-cos",
           "ecli-es-ts-2023-5200"
         ],
-        "art-259": [
-          "2024-2025-sala-1a-4-1-necesidad-de-establecer-medidas-judicial"
-        ],
-        "art-1303": [
-          "2024-2025-sala-1a-1-1-3-en-la-sts-05-03-2025-rc-6868-2022-ecl",
-          "2023-2024-sala-1a-1-1-1-en-la-sts-07-09-2023-rc-5930-2019-ecli"
-        ],
         "art-1969": [
-          "2024-2025-sala-1a-1-1-3-en-la-sts-05-03-2025-rc-6868-2022-ecl",
           "ecli-es-ts-2024-4750"
         ],
         "art-1101": [
@@ -14072,33 +11173,19 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-4184"
         ],
         "art-1124": [
-          "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d",
           "ecli-es-ts-2026-98",
           "ecli-es-ts-2026-2377",
           "ecli-es-ts-2023-5913"
         ],
         "art-1903": [
-          "2025-2026-sala-1a-4-1-responsabilidad-del-tutor-conforme-al-ar",
           "ecli-es-ts-2026-1958",
-          "ecli-es-ts-2026-1534",
-          "2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi"
-        ],
-        "art-1354": [
-          "2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad"
-        ],
-        "art-1357": [
-          "2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad"
-        ],
-        "art-1361": [
-          "2025-2026-sala-1a-5-1-regimen-economico-matrimonial-sociedad"
+          "ecli-es-ts-2026-1534"
         ],
         "art-1006": [
-          "2025-2026-sala-1a-7-1-interpretacion-y-aplicacion-del-art-100",
           "ecli-es-ts-2026-2455"
         ],
         "art-1902": [
-          "ecli-es-ts-2026-1958",
-          "2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi"
+          "ecli-es-ts-2026-1958"
         ],
         "art-1256": [
           "ecli-es-ts-2025-4240",
@@ -14130,26 +11217,10 @@ window.BOE_NOTAS_TS = {
         "art-4": [
           "ecli-es-ts-2025-4499"
         ],
-        "art-1904": [
-          "2021-2022-sala-1a-1-3-2-instalacion-por-el-fabricante-de-disposi"
-        ],
-        "art-1966": [
-          "2021-2022-sala-1a-6-1-gastos-de-la-comunidad-prescripcion-de",
-          "2021-2022-sala-1a-6-1-la-sts-04-10-2021-rc-4821-2018-ecli-e"
-        ],
         "art-1": [
-          "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent",
           "ecli-es-ts-2023-1452"
         ],
-        "art-255": [
-          "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent",
-          "2023-2024-sala-1a-4-2-guarda-de-hecho-interpretacion-de-los-a"
-        ],
-        "art-256": [
-          "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent"
-        ],
         "art-1301": [
-          "2021-2022-sala-1a-1-1-2-la-sala-primera-del-tribunal-supremo-vie",
           "ecli-es-ts-2023-1287"
         ],
         "art-1126": [
@@ -14164,46 +11235,18 @@ window.BOE_NOTAS_TS = {
         "art-1129": [
           "ecli-es-ts-2023-1287"
         ],
-        "art-250": [
-          "2023-2024-sala-1a-4-2-guarda-de-hecho-interpretacion-de-los-a"
-        ],
         "art-6": [
           "ecli-es-ts-2023-5200"
-        ],
-        "art-648": [
-          "2023-2024-sala-1a-6-1-la-sts-12-12-2023-rc-3641-2019-ecli-es"
         ],
         "art-1935": [
           "ecli-es-ts-2023-3972"
         ]
       }
     },
-    "BOE-A-1996-1072": {
-      "generales": [],
-      "articulos": {
-        "art-2": [
-          "2024-2025-sala-1a-1-1-3-prescripcion-de-la-accion-de-restitucion"
-        ]
-      }
-    },
     "BOE-A-2000-323": {
       "generales": [],
       "articulos": {
-        "art-617": [
-          "2024-2025-sala-1a-2-2-procedimiento-de-ejecucion-hipotecaria"
-        ],
-        "art-2": [
-          "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur"
-        ],
-        "art-477": [
-          "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur"
-        ],
-        "art-5": [
-          "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur"
-        ],
         "art-671": [
-          "2024-2025-sala-1a-2-1-la-sts-12-02-2025-rc-7399-2021-ecli-e",
-          "2021-2022-sala-1a-7-2-alcance-de-la-funcion-calificadora-del-r",
           "ecli-es-ts-2021-4764"
         ],
         "art-607": [
@@ -14279,12 +11322,6 @@ window.BOE_NOTAS_TS = {
         "art-40": [
           "ecli-es-ts-2022-7072a"
         ],
-        "art-815": [
-          "2021-2022-sala-1a-2-3-en-el-ats-06-04-2022-rc-372-2021-ecli"
-        ],
-        "art-150": [
-          "2021-2022-sala-1a-7-1-en-la-sts-09-09-2021-rc-2833-2018-ecl"
-        ],
         "art-670": [
           "ecli-es-ts-2021-4764"
         ],
@@ -14316,7 +11353,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-312"
         ],
         "art-518": [
-          "2023-2024-sala-1a-2-4-fraude-de-ley-fijado-en-tasacion-de-cos",
           "ecli-es-ts-2023-5200"
         ],
         "art-50": [
@@ -14349,9 +11385,6 @@ window.BOE_NOTAS_TS = {
     "BOE-A-1999-24570": {
       "generales": [],
       "articulos": {
-        "art-617": [
-          "2024-2025-sala-1a-2-2-procedimiento-de-ejecucion-hipotecaria"
-        ],
         "art-10": [
           "ecli-es-ts-2025-4111"
         ],
@@ -14367,21 +11400,17 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-18": [
-          "2024-2025-sala-1a-3-3-derecho-a-la-intimidad-personal-protecc",
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2026-2703",
           "ecli-es-ts-2026-484",
           "ecli-es-ts-2026-1172",
           "ecli-es-ts-2026-2676",
-          "2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima",
           "ecli-es-ts-2022-3405",
           "ecli-es-ts-2022-2882",
-          "2023-2024-sala-3a-6-6-5-efectos-que-la-distincion-entre-mercado",
           "ecli-es-ts-2024-342"
         ],
         "art-9": [
-          "2024-2025-sala-3a-4-corporaciones",
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
           "ecli-es-ts-2026-2692",
@@ -14395,9 +11424,7 @@ window.BOE_NOTAS_TS = {
         "art-38": [
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
-          "2025-2026-sala-3a-6-4-1-la-obligacion-de-remitir-a-las-administr",
           "ecli-es-ts-2026-745",
-          "2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de",
           "ecli-es-ts-2022-3405",
           "ecli-es-ts-2023-3426"
         ],
@@ -14487,17 +11514,12 @@ window.BOE_NOTAS_TS = {
         ],
         "art-23": [
           "ecli-es-ts-2026-1049",
-          "2021-2022-sala-3a-1-1-acreditacion-ante-la-administracion-de",
-          "2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que",
           "ecli-es-ts-2021-3718",
           "ecli-es-ts-2022-1643",
           "ecli-es-ts-2022-4184"
         ],
         "art-73": [
           "ecli-es-ts-2025-3261"
-        ],
-        "art-4": [
-          "2021-2022-sala-1a-9-2-por-su-parte-el-auto-ats-10-09-2021-r"
         ],
         "art-29": [
           "ecli-es-ts-2022-1643"
@@ -14515,9 +11537,7 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-2248"
         ],
         "art-20": [
-          "2022-2023-sala-3a-6-2-1-orden-de-interrupcion-del-acceso-a-sitio",
           "ecli-es-ts-2022-3405",
-          "2023-2024-sala-3a-6-6-5-efectos-que-la-distincion-entre-mercado",
           "ecli-es-ts-2024-342"
         ],
         "art-3": [
@@ -14542,14 +11562,10 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2025-390",
         "ecli-es-ts-2025-4133",
         "ecli-es-ts-2021-3115",
-        "2022-2023-sala-1a-3-3-demanda-de-proteccion-del-honor-por-incl",
         "ecli-es-ts-2022-4607",
         "ecli-es-ts-2022-4754"
       ],
       "articulos": {
-        "art-32": [
-          "2024-2025-sala-1a-3-3-derecho-a-la-intimidad-personal-protecc"
-        ],
         "art-64": [
           "ecli-es-ts-2024-5247"
         ],
@@ -14563,20 +11579,12 @@ window.BOE_NOTAS_TS = {
         "art-8": [
           "ecli-es-ts-2022-3193",
           "ecli-es-ts-2023-5692"
-        ],
-        "art-85": [
-          "2023-2024-sala-1a-3-1-en-la-sts-11-01-2024-rc-1671-2022-ecli"
         ]
       }
     },
     "BOE-A-2021-7351": {
       "generales": [
-        "2024-2025-sala-1a-4-1-necesidad-de-establecer-medidas-judicial",
-        "2024-2025-sala-1a-4-1-en-la-sts-04-11-2024-rc-9015-2023-ecl",
-        "2025-2026-sala-1a-4-1-responsabilidad-del-tutor-conforme-al-ar",
         "ecli-es-ts-2026-1534",
-        "2021-2022-sala-1a-5-1-regimen-de-provision-de-apoyos-judiciale",
-        "2021-2022-sala-1a-5-1-en-la-sts-08-09-2021-rc-4187-2019-ecl",
         "ecli-es-ts-2022-637",
         "ecli-es-ts-2023-1403",
         "ecli-es-ts-2023-4212",
@@ -14585,26 +11593,11 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {}
     },
-    "BOE-A-2015-7045": {
-      "generales": [
-        "2024-2025-sala-1a-9-1-recurso-de-la-direccion-general-de-segur"
-      ],
-      "articulos": {
-        "art-1": [
-          "2024-2025-sala-1a-9-2-recurso-contra-la-resolucion-de-la-dgsjy",
-          "2024-2025-sala-1a-9-1-la-sts-15-01-2025-rc-5862-2024-ecli-e"
-        ]
-      }
-    },
     "BOE-A-2004-21688": {
       "generales": [
         "ecli-es-ts-2021-4371"
       ],
-      "articulos": {
-        "art-44": [
-          "2024-2025-sala-1a-1-1-1-en-la-sts-23-07-2024-rc-5419-2019-ecl"
-        ]
-      }
+      "articulos": {}
     },
     "BOE-A-1980-22501": {
       "generales": [
@@ -14612,10 +11605,8 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-3": [
-          "2024-2025-sala-1a-1-2-1-la-sts-21-04-2025-rc-7831-2022-ecli-e",
           "ecli-es-ts-2026-97",
-          "ecli-es-ts-2026-99",
-          "2022-2023-sala-1a-1-2-1-en-la-sts-25-01-2023-rc-1594-2019-ecl"
+          "ecli-es-ts-2026-99"
         ],
         "art-20": [
           "ecli-es-ts-2021-3581a",
@@ -14628,29 +11619,13 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-10766a"
         ],
         "art-43": [
-          "2021-2022-sala-1a-1-2-1-en-la-sts-07-10-2021-rc-638-2017-ecli",
           "ecli-es-ts-2023-13842"
         ]
       }
     },
-    "BOE-A-2012-2722": {
-      "generales": [
-        "2024-2025-sala-1a-1-3-1-el-recurso-por-infraccion-procesal-resue"
-      ],
-      "articulos": {}
-    },
     "BOE-A-1994-26003": {
       "generales": [],
       "articulos": {
-        "art-26": [
-          "2024-2025-sala-1a-6-1-en-la-sts-24-07-2024-rc-2913-2023-ecl"
-        ],
-        "art-25": [
-          "2024-2025-sala-1a-6-3-la-sts-21-04-2025-rc-456-2022-ecli-es"
-        ],
-        "art-47": [
-          "2024-2025-sala-1a-6-3-la-sts-21-04-2025-rc-456-2022-ecli-es"
-        ],
         "art-10": [
           "ecli-es-ts-2025-4240"
         ]
@@ -14658,22 +11633,12 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2020-17339": {
       "generales": [
-        "2024-2025-sala-1a-6-1-en-la-sts-24-07-2024-rc-2913-2023-ecl",
         "ecli-es-ts-2025-5947"
       ],
       "articulos": {}
     },
-    "BOE-A-2019-3108": {
-      "generales": [],
-      "articulos": {
-        "art-17": [
-          "2024-2025-sala-1a-7-1-la-sts-03-10-2024-rc-8972-2022-ecli-e"
-        ]
-      }
-    },
     "BOE-A-2022-14680": {
       "generales": [
-        "2024-2025-sala-1a-10-1-la-sts-20-03-2025-rc-9481-2021-ecli-e",
         "ecli-es-ts-2024-5247",
         "ecli-es-ts-2026-441"
       ],
@@ -14725,7 +11690,6 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2024-3772",
         "ecli-es-ts-2025-4086",
         "ecli-es-ts-2022-1677",
-        "2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que",
         "ecli-es-ts-2022-1643",
         "ecli-es-ts-2023-1223",
         "ecli-es-ts-2023-3356"
@@ -14741,15 +11705,12 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-34": [
           "ecli-es-ts-2024-3867",
-          "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d",
           "ecli-es-ts-2026-98"
         ],
         "art-32": [
-          "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d",
           "ecli-es-ts-2026-98"
         ],
         "art-37": [
-          "2025-2026-sala-1a-1-5-1-resolucion-del-contrato-de-compraventa-d",
           "ecli-es-ts-2026-98"
         ]
       }
@@ -14779,9 +11740,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2023-628": {
       "generales": [
-        "ecli-es-ts-2024-5201",
-        "2022-2023-tribunal-supremo-4-este-razonamiento-se-ve-reforzado-por-la",
-        "2023-2024-sala-3a-4-este-razonamiento-se-ve-reforzado-por-la"
+        "ecli-es-ts-2024-5201"
       ],
       "articulos": {}
     },
@@ -14796,7 +11755,6 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-58": [
-          "2024-2025-sala-3a-4-corporaciones",
           "ecli-es-ts-2024-5247"
         ]
       }
@@ -14805,14 +11763,12 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-52": [
-          "2024-2025-sala-3a-4-corporaciones",
           "ecli-es-ts-2024-5247"
         ]
       }
     },
     "BOE-A-2006-18870": {
       "generales": [
-        "2024-2025-sala-3a-4-corporaciones",
         "ecli-es-ts-2024-5247"
       ],
       "articulos": {}
@@ -14906,19 +11862,15 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4940"
         ],
         "art-136": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-140": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-191": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-27": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-119": [
@@ -14927,11 +11879,9 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2022-4184"
         ],
         "art-250": [
-          "2022-2023-sala-3a-7-2-art-95-bis-lgt-publicacion-de-lista-de",
           "ecli-es-ts-2023-215"
         ],
         "art-95-bis": [
-          "2022-2023-sala-3a-7-2-art-95-bis-lgt-publicacion-de-lista-de",
           "ecli-es-ts-2023-215"
         ],
         "art-187": [
@@ -14967,7 +11917,6 @@ window.BOE_NOTAS_TS = {
         "art-20": [
           "ecli-es-ts-2024-5247",
           "ecli-es-ts-2024-365",
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-24": [
@@ -15004,9 +11953,6 @@ window.BOE_NOTAS_TS = {
         "art-25": [
           "ecli-es-ts-2025-5979"
         ],
-        "art-31": [
-          "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es"
-        ],
         "art-1": [
           "ecli-es-ts-2021-16817a"
         ],
@@ -15017,21 +11963,14 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-16817a"
         ],
         "art-128": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371",
-          "2023-2024-sala-3a-13-7-empresas-que-reciben-fondos-publicos-si",
           "ecli-es-ts-2024-2237"
         ],
         "art-30": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ],
         "art-46": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
-        ],
-        "art-81": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad"
         ],
         "art-42": [
           "ecli-es-ts-2021-4371"
@@ -15044,7 +11983,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4371"
         ],
         "art-33": [
-          "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley",
           "ecli-es-ts-2022-3360",
           "ecli-es-ts-2023-1452",
           "ecli-es-ts-2022-4184"
@@ -15104,7 +12042,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-34": [
           "ecli-es-ts-2025-390",
-          "2025-2026-sala-4a-2-2-contenido-de-la-demanda",
           "ecli-es-ts-2025-5133",
           "ecli-es-ts-2025-3626",
           "ecli-es-ts-2025-5161",
@@ -15280,7 +12217,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-3842"
         ],
         "art-48-bis": [
-          "2025-2026-sala-4a-2-2-contenido-de-la-demanda",
           "ecli-es-ts-2026-1216",
           "ecli-es-ts-2024-404"
         ],
@@ -15318,7 +12254,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2023-987"
         ],
         "art-20": [
-          "2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador",
           "ecli-es-ts-2022-2248",
           "ecli-es-ts-2023-5913"
         ],
@@ -15388,8 +12323,7 @@ window.BOE_NOTAS_TS = {
       "generales": [
         "ecli-es-ts-2025-4471",
         "ecli-es-ts-2025-5997",
-        "ecli-es-ts-2025-3261",
-        "2023-2024-sala-3a-1-competencia"
+        "ecli-es-ts-2025-3261"
       ],
       "articulos": {
         "art-153": [
@@ -15456,7 +12390,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-3977",
           "ecli-es-ts-2025-1511",
           "ecli-es-ts-2025-2065",
-          "2025-2026-sala-4a-20-3-concrecion-horaria-denegada-denegaci",
           "ecli-es-ts-2025-5639se",
           "ecli-es-ts-2025-4499",
           "ecli-es-ts-2023-5913",
@@ -15498,7 +12431,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2025-2065",
           "ecli-es-ts-2024-4750",
           "ecli-es-ts-2025-5639se",
-          "2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador",
           "ecli-es-ts-2022-2248",
           "ecli-es-ts-2021-3692",
           "ecli-es-ts-2022-3548",
@@ -15509,7 +12441,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2026-1405"
         ],
         "art-280": [
-          "2025-2026-sala-4a-2-2-contenido-de-la-demanda",
           "ecli-es-ts-2026-180"
         ],
         "art-267": [
@@ -15677,8 +12608,6 @@ window.BOE_NOTAS_TS = {
     "BOE-A-2015-5633": {
       "generales": [
         "ecli-es-ts-2021-3993",
-        "2022-2023-tribunal-supremo-3-por-el-contrario-la-normativa-aplicable",
-        "2023-2024-sala-3a-3-por-el-contrario-la-normativa-aplicable",
         "ecli-es-ts-2023-987"
       ],
       "articulos": {
@@ -15726,15 +12655,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-130": [
           "ecli-es-ts-2022-711"
-        ],
-        "art-203": [
-          "2023-2024-sala-3a-1-competencia"
-        ],
-        "art-204": [
-          "2023-2024-sala-3a-1-competencia"
-        ],
-        "art-205": [
-          "2023-2024-sala-3a-1-competencia"
         ]
       }
     },
@@ -15770,7 +12690,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2007-12946": {
       "generales": [
-        "2025-2026-sala-3a-6-5-1-la-referencia-del-articulo-63-1-c-de-la",
         "ecli-es-ts-2026-1337",
         "ecli-es-ts-2026-1875"
       ],
@@ -15793,7 +12712,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-13645": {
       "generales": [
-        "2022-2023-sala-3a-5-corporaciones",
         "ecli-es-ts-2023-3510"
       ],
       "articulos": {
@@ -15892,7 +12810,6 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2024-5247",
         "ecli-es-ts-2024-365",
         "ecli-es-ts-2025-3783",
-        "2021-2022-sala-3a-3-3-aguas-sancion-y-reposicion-del-dominio",
         "ecli-es-ts-2022-1686",
         "ecli-es-ts-2023-1452",
         "ecli-es-ts-2022-2371",
@@ -15958,8 +12875,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2018-17769": {
       "generales": [
-        "ecli-es-ts-2024-5247",
-        "2021-2022-sala-1a-9-3-en-el-ats-12-05-2022-rc-4370-2018-ecl"
+        "ecli-es-ts-2024-5247"
       ],
       "articulos": {}
     },
@@ -16006,7 +12922,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-8167": {
       "generales": [
-        "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
         "ecli-es-ts-2021-4371"
       ],
       "articulos": {
@@ -16015,9 +12930,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-22": [
           "ecli-es-ts-2026-1597"
-        ],
-        "art-61": [
-          "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es"
         ]
       }
     },
@@ -16061,7 +12973,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-365"
         ],
         "art-94": [
-          "2022-2023-sala-3a-1-3-organo-administrativo-que-encarga-a-una",
           "ecli-es-ts-2023-1613"
         ]
       }
@@ -16082,10 +12993,6 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-42": [
           "ecli-es-ts-2024-365"
-        ],
-        "art-145": [
-          "2022-2023-tribunal-supremo-2-de-la-ausencia-de-actividad-prestacional",
-          "2023-2024-sala-3a-2-de-la-ausencia-de-actividad-prestacional"
         ]
       }
     },
@@ -16140,7 +13047,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1992-28740": {
       "generales": [
-        "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
         "ecli-es-ts-2021-4371"
       ],
       "articulos": {
@@ -16161,7 +13067,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1993-25359": {
       "generales": [
-        "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
         "ecli-es-ts-2021-4371"
       ],
       "articulos": {
@@ -16191,7 +13096,6 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-77": [
-          "2021-2022-sala-3a-6-2-1-derecho-de-acceso-a-los-recintos-en-que",
           "ecli-es-ts-2022-1643"
         ]
       }
@@ -16249,7 +13153,6 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-22": [
-          "2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman",
           "ecli-es-ts-2022-1251"
         ]
       }
@@ -16263,8 +13166,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-12888": {
       "generales": [
-        "ecli-es-ts-2024-365",
-        "2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de"
+        "ecli-es-ts-2024-365"
       ],
       "articulos": {
         "art-5": [
@@ -16293,7 +13195,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-10566": {
       "generales": [
-        "2021-2022-sala-3a-8-1-delimitacion-de-conceptos-que-conforman",
         "ecli-es-ts-2022-1251",
         "ecli-es-ts-2024-342"
       ],
@@ -16302,7 +13203,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2024-6187"
         ],
         "art-4": [
-          "2025-2026-sala-3a-2-queda-expresamente-prohibido-el-cobro-de",
           "ecli-es-ts-2023-3972"
         ],
         "art-29": [
@@ -16352,8 +13252,7 @@ window.BOE_NOTAS_TS = {
         ],
         "art-34": [
           "ecli-es-ts-2021-3842",
-          "ecli-es-ts-2022-2248",
-          "2023-2024-sala-3a-1-competencia"
+          "ecli-es-ts-2022-2248"
         ],
         "art-25": [
           "ecli-es-ts-2023-5913"
@@ -16421,24 +13320,13 @@ window.BOE_NOTAS_TS = {
         "art-55": [
           "ecli-es-ts-2021-4940"
         ],
-        "art-178": [
-          "2021-2022-tribunal-supremo-2-competencia-de-la-jurisdiccion-civil"
-        ],
         "art-84": [
           "ecli-es-ts-2021-10660a"
         ],
-        "art-142": [
-          "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la"
-        ],
-        "art-143": [
-          "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la"
-        ],
         "art-261": [
-          "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la",
           "ecli-es-ts-2022-7072a"
         ],
         "art-262": [
-          "2021-2022-tribunal-supremo-5-descartada-tal-prohibicion-entiende-la",
           "ecli-es-ts-2022-7072a"
         ],
         "art-519": [
@@ -16455,9 +13343,6 @@ window.BOE_NOTAS_TS = {
         ],
         "art-144": [
           "ecli-es-ts-2022-18389a"
-        ],
-        "art-9": [
-          "2023-2024-sala-3a-1-competencia"
         ],
         "art-169": [
           "ecli-es-ts-2023-581"
@@ -16691,22 +13576,10 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {}
     },
-    "BOE-A-2007-20555": {
-      "generales": [],
-      "articulos": {
-        "art-24": [
-          "2025-2026-sala-1a-2024-1-1-2-legitimacion-activa-de-una-cooper"
-        ],
-        "art-37": [
-          "2025-2026-sala-1a-2024-1-1-2-legitimacion-activa-de-una-cooper"
-        ]
-      }
-    },
     "BOE-A-2010-10544": {
       "generales": [],
       "articulos": {
         "art-329": [
-          "2025-2026-sala-1a-14-derecho-de-sociedades",
           "ecli-es-ts-2026-2471"
         ],
         "art-150": [
@@ -16751,9 +13624,6 @@ window.BOE_NOTAS_TS = {
       "articulos": {
         "art-25": [
           "ecli-es-ts-2025-5168"
-        ],
-        "art-37": [
-          "2021-2022-sala-1a-9-3-en-el-ats-12-05-2022-rc-4370-2018-ecl"
         ]
       }
     },
@@ -16780,7 +13650,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2024-26931": {
       "generales": [
-        "2025-2026-sala-3a-6-7-1-nulidad-parcial-del-real-decreto-1312-20",
         "ecli-es-ts-2026-2148"
       ],
       "articulos": {}
@@ -16813,8 +13682,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-6732": {
       "generales": [
-        "ecli-es-ts-2025-3458",
-        "2022-2023-sala-3a-6-2-1-orden-de-interrupcion-del-acceso-a-sitio"
+        "ecli-es-ts-2025-3458"
       ],
       "articulos": {
         "art-11": [
@@ -16842,9 +13710,7 @@ window.BOE_NOTAS_TS = {
         "ecli-es-ts-2025-3826",
         "ecli-es-ts-2026-2029",
         "ecli-es-ts-2021-4175",
-        "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley",
         "ecli-es-ts-2023-1452",
-        "2023-2024-sala-3a-6-2-3-cuantia-de-la-compensacion-economica-del",
         "ecli-es-ts-2023-3372",
         "ecli-es-ts-2024-342"
       ],
@@ -16923,9 +13789,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2015-10727": {
       "generales": [
-        "ecli-es-ts-2025-4452",
-        "2021-2022-sala-1a-6-1-gastos-de-la-comunidad-prescripcion-de",
-        "2021-2022-sala-1a-6-1-la-sts-04-10-2021-rc-4821-2018-ecli-e"
+        "ecli-es-ts-2025-4452"
       ],
       "articulos": {}
     },
@@ -17021,12 +13885,6 @@ window.BOE_NOTAS_TS = {
         ]
       }
     },
-    "BOE-A-2025-6597": {
-      "generales": [
-        "2025-2026-sala-4a-2-2-contenido-de-la-demanda"
-      ],
-      "articulos": {}
-    },
     "BOE-A-2022-22677": {
       "generales": [],
       "articulos": {
@@ -17096,7 +13954,6 @@ window.BOE_NOTAS_TS = {
           "ecli-es-ts-2021-4940"
         ],
         "art-149": [
-          "2021-2022-sala-3a-13-1-los-centros-en-los-que-se-aplican-tratam",
           "ecli-es-ts-2021-3993"
         ],
         "art-67": [
@@ -17115,24 +13972,9 @@ window.BOE_NOTAS_TS = {
         ]
       }
     },
-    "BOE-A-1992-14038": {
-      "generales": [],
-      "articulos": {
-        "art-303": [
-          "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es"
-        ]
-      }
-    },
     "BOE-A-1976-11506": {
       "generales": [
-        "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es",
         "ecli-es-ts-2023-3972"
-      ],
-      "articulos": {}
-    },
-    "BOE-A-1979-2886": {
-      "generales": [
-        "2021-2022-tribunal-supremo-2-ademas-de-los-antecedentes-en-los-que-es"
       ],
       "articulos": {}
     },
@@ -17155,23 +13997,9 @@ window.BOE_NOTAS_TS = {
         ]
       }
     },
-    "BOE-A-1984-3139": {
-      "generales": [],
-      "articulos": {
-        "art-7": [
-          "2021-2022-sala-1a-4-1-derecho-al-honor-intimidad-y-propia-ima"
-        ],
-        "art-3": [
-          "2023-2024-sala-1a-3-1-en-la-sts-11-01-2024-rc-1671-2022-ecli"
-        ]
-      }
-    },
     "BOE-A-2000-955": {
       "generales": [],
       "articulos": {
-        "art-822": [
-          "2021-2022-sala-1a-8-1-peticion-de-herencia-ocultacion-de-sent"
-        ],
         "art-607": [
           "ecli-es-ts-2023-5724"
         ]
@@ -17199,7 +14027,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-1986-33252": {
       "generales": [
-        "2021-2022-sala-3a-1-1-acreditacion-ante-la-administracion-de",
         "ecli-es-ts-2021-3718",
         "ecli-es-ts-2024-342"
       ],
@@ -17207,16 +14034,13 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2013-1117": {
       "generales": [
-        "2021-2022-sala-3a-3-3-aguas-sancion-y-reposicion-del-dominio",
         "ecli-es-ts-2022-1686",
         "ecli-es-ts-2023-1613"
       ],
       "articulos": {}
     },
     "BOE-A-2014-12099": {
-      "generales": [
-        "2021-2022-sala-3a-2021-6-derecho-de-los-sectores-regulados-y"
-      ],
+      "generales": [],
       "articulos": {
         "art-2": [
           "ecli-es-ts-2022-2512"
@@ -17228,7 +14052,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2014-9133": {
       "generales": [
-        "2021-2022-sala-3a-13-1-los-centros-en-los-que-se-aplican-tratam",
         "ecli-es-ts-2021-3993"
       ],
       "articulos": {}
@@ -17237,7 +14060,6 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-83": [
-          "2021-2022-sala-3a-1-1-en-los-casos-en-los-que-de-conformidad",
           "ecli-es-ts-2021-4371"
         ]
       }
@@ -17250,8 +14072,7 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2000-413": {
       "generales": [
-        "ecli-es-ts-2022-1686",
-        "2023-2024-sala-3a-1-competencia"
+        "ecli-es-ts-2022-1686"
       ],
       "articulos": {}
     },
@@ -17303,7 +14124,6 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {
         "art-19": [
-          "2023-2024-sala-3a-6-2-3-cuantia-de-la-compensacion-economica-del",
           "ecli-es-ts-2023-3372"
         ]
       }
@@ -17370,7 +14190,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2011-13242": {
       "generales": [
-        "2021-2022-sala-4a-23-6-retirada-por-la-empresa-de-ordenador",
         "ecli-es-ts-2021-3692",
         "ecli-es-ts-2022-3548",
         "ecli-es-ts-2023-5913"
@@ -17443,9 +14262,7 @@ window.BOE_NOTAS_TS = {
       "articulos": {}
     },
     "BOE-A-2003-4924": {
-      "generales": [
-        "2022-2023-sala-1a-2-2-juicio-de-precario-idoneidad-del-juicio"
-      ],
+      "generales": [],
       "articulos": {
         "art-4": [
           "ecli-es-ts-2022-2248"
@@ -17535,23 +14352,9 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {}
     },
-    "BOE-A-1996-4447": {
-      "generales": [
-        "2022-2023-tribunal-supremo-3-por-el-contrario-la-normativa-aplicable",
-        "2023-2024-sala-3a-3-por-el-contrario-la-normativa-aplicable"
-      ],
-      "articulos": {}
-    },
-    "BOE-A-2003-20331": {
-      "generales": [
-        "2022-2023-sala-1a-1-1-5-en-la-sts-22-12-2022-rc-3104-2019-ecl"
-      ],
-      "articulos": {}
-    },
     "BOE-A-2009-5391": {
       "generales": [
         "ecli-es-ts-2023-462",
-        "2022-2023-sala-3a-7-4-actuacion-inspectora-de-la-dependencia-r",
         "ecli-es-ts-2023-2643"
       ],
       "articulos": {}
@@ -17577,9 +14380,7 @@ window.BOE_NOTAS_TS = {
       "articulos": {}
     },
     "BOE-A-2020-10923": {
-      "generales": [
-        "2022-2023-sala-4a-2020-y-aun-entendiendo-que-la-erronea-presen"
-      ],
+      "generales": [],
       "articulos": {
         "art-14": [
           "ecli-es-ts-2022-2818"
@@ -17590,14 +14391,12 @@ window.BOE_NOTAS_TS = {
       "generales": [],
       "articulos": {
         "art-18": [
-          "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley",
           "ecli-es-ts-2023-1452"
         ]
       }
     },
     "BOE-A-2006-13010": {
       "generales": [
-        "2022-2023-sala-3a-13-1-interpretacion-del-articulo-6-de-la-ley",
         "ecli-es-ts-2023-1452"
       ],
       "articulos": {
@@ -17708,14 +14507,6 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {}
     },
-    "BOE-A-2021-463": {
-      "generales": [],
-      "articulos": {
-        "art-1": [
-          "2022-2023-sala-4a-2020-y-aun-entendiendo-que-la-erronea-presen"
-        ]
-      }
-    },
     "BOE-A-2023-5364": {
       "generales": [
         "ecli-es-ts-2023-5030a",
@@ -17723,17 +14514,8 @@ window.BOE_NOTAS_TS = {
       ],
       "articulos": {}
     },
-    "BOE-A-2001-942": {
-      "generales": [],
-      "articulos": {
-        "art-6": [
-          "2023-2024-sala-3a-1-competencia"
-        ]
-      }
-    },
     "BOE-A-2023-4513": {
       "generales": [
-        "2023-2024-sala-3a-1-competencia",
         "ecli-es-ts-2023-5913",
         "ecli-es-ts-2023-505"
       ],
@@ -17741,7 +14523,6 @@ window.BOE_NOTAS_TS = {
     },
     "BOE-A-2023-3511": {
       "generales": [
-        "2023-2024-sala-3a-13-7-empresas-que-reciben-fondos-publicos-si",
         "ecli-es-ts-2023-3972"
       ],
       "articulos": {}

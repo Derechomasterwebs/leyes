@@ -1,7 +1,0 @@
-# Planeamiento urbanístico. Informes sectoriales vinculantes y nulidad
-
-**Crónica TS:** 2025-2026 · **Órgano:** Sala 3ª · **Resolución:** STS de 17 de noviembre de 2025 (RC 3501/2023)
-
-
-
-total o parcial del plan Mediante STS de 17 de noviembre de 2025 (RC 3501/2023), ECLI:ES:TS:2026, la Sala examina si la nulidad de un plan general puede limitarse a aquellos aspectos y determinaciones afectados por un informe sectorial vinculante incumplido, o si, por el contrario, la infracción obliga a anular el instrumento completo. El supuesto versaba sobre un informe vinculante de carreteras que condicionaba la ubicación de glorietas y elementos viarios. En respuesta a la cuestión de interés casacional planteada, la sentencia establece como doctrina jurisprudencial que el mero carácter indicativo de las determinaciones urbanísticas no neutraliza la fuerza vinculante del informe sectorial, ni permite desconocerlo. Por ello, se determina que la contravención de un informe sectorial vinculante conlleva la nulidad del instrumento de planeamiento en su conjunto, salvo que sea posible aislar las determinaciones afectadas sin comprometer la coherencia del plan, lo que no sucede en el caso. De esta forma, la Sala concluye que no resulta viable la declaración de nulidad parcial cuando el informe vinculante afecta a elementos estructurales del plan, y el carácter “indicativo” no permita eludir su cumplimiento.
