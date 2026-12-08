@@ -1,10 +1,34 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-07T23:32:04.905676+00:00",
-  "desde": "2026-11-07",
-  "hasta": "2026-12-07",
-  "total": 102,
+  "generado": "2026-12-08T00:02:17.932200+00:00",
+  "desde": "2026-11-08",
+  "hasta": "2026-12-08",
+  "total": 104,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-18282",
+      "titulo": "Ley 4/2026, de 2 de julio, de Caza y Pesca de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-07",
+      "totalArticulos": 191,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-18282/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2025-5522",
+      "titulo": "Ley 7/2024, de 26 de diciembre, de medidas para un desarrollo equilibrado en materia de medio ambiente y ordenación del territorio.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-07",
+      "totalArticulos": 12,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2025-5522/indice.js"
+    },
     {
       "idBoe": "BOE-A-2026-23176",
       "titulo": "Real Decreto 957/2026, de 4 de noviembre, de desarrollo del régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave en el sistema de la Seguridad Social.",
