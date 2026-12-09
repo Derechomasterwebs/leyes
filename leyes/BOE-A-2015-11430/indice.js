@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2015-11430.
+// Índice de artículos de BOE-A-2015-11430 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2015-11430"] = {
   "idBoe": "BOE-A-2015-11430",
@@ -7,1080 +7,1278 @@ window.BOE_INDICES["BOE-A-2015-11430"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20151023",
   "fechaPublicacion": "20151024",
-  "fechaActualizacionBoe": "20261204T104227Z",
+  "fechaVigencia": "20151113",
+  "fechaActualizacionBoe": "20261209T083335Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rdlg/2015/10/23/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 4,
   "articulos": [
     {
       "id": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-del-",
       "titulo": "Artículo único. Aprobación del texto refundido de la Ley del Estatuto de los Trabajadores.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-11430/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Ámbito de aplicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Ámbito y fuentes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Relaciones laborales de carácter especial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Ámbito y fuentes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Fuentes de la relación laboral.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Ámbito y fuentes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Derechos laborales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Derechos y deberes laborales básicos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Deberes laborales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Derechos y deberes laborales básicos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Trabajo de los menores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 3.ª Elementos y eficacia del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Capacidad para contratar.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 3.ª Elementos y eficacia del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Forma del contrato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 3.ª Elementos y eficacia del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Validez del contrato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 3.ª Elementos y eficacia del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Trabajo en común y contrato de grupo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 4.ª Modalidades del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Contrato formativo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 4.ª Modalidades del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Contrato a tiempo parcial y contrato de relevo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 4.ª Modalidades del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Trabajo a distancia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 4.ª Modalidades del contrato de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Periodo de prueba.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 1.ª Duración del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Duración del contrato de trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 1.ª Duración del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Contrato fijo-discontinuo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 1.ª Duración del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. No discriminación en las relaciones laborales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Inviolabilidad de la persona del trabajador.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Seguridad y salud en el trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Dirección y control de la actividad laboral.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20-bis",
       "titulo": "Artículo 20 bis. Derechos de los trabajadores a la intimidad en relación con el entorno digital y a la desconexión.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Pacto de no concurrencia y de permanencia en la empresa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21-bis",
       "titulo": "Artículo 21 bis. Transición a otra forma de empleo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 2.ª Derechos y deberes derivados del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Sistema de clasificación profesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 3.ª Clasificación profesional y promoción en el trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Promoción y formación profesional en el trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 3.ª Clasificación profesional y promoción en el trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Ascensos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 3.ª Clasificación profesional y promoción en el trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Promoción económica.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 3.ª Clasificación profesional y promoción en el trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Del salario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Salario mínimo interprofesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Igualdad de remuneración por razón de sexo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Liquidación y pago.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Imposibilidad de la prestación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Gratificaciones extraordinarias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Garantías del salario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. El Fondo de Garantía Salarial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 4.ª Salarios y garantías salariales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Jornada.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 5.ª Tiempo de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Horas extraordinarias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 5.ª Tiempo de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Trabajo nocturno, trabajo a turnos y ritmo de trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 5.ª Tiempo de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Descanso semanal, fiestas y permisos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 5.ª Tiempo de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Vacaciones anuales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO II — Contenido del contrato de trabajo",
       "seccion": "Sección 5.ª Tiempo de trabajo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Movilidad funcional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 1.ª Movilidad funcional y geográfica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Movilidad geográfica.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 1.ª Movilidad funcional y geográfica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Modificaciones sustanciales de condiciones de trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 1.ª Movilidad funcional y geográfica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Subcontratación de obras y servicios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 2.ª Garantías por cambio de empresario",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Cesión de trabajadores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 2.ª Garantías por cambio de empresario",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. La sucesión de empresa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 2.ª Garantías por cambio de empresario",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Causas y efectos de la suspensión.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Excedencias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Reducción de jornada o suspensión del contrato por causas económicas, técnicas, organizativas o de producción o derivadas de fuerza mayor.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47-bis",
       "titulo": "Artículo 47 bis. Mecanismo RED de Flexibilidad y Estabilización del Empleo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Suspensión con reserva de puesto de trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48-bis",
       "titulo": "Artículo 48 bis.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 3.ª Suspensión del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Extinción del contrato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Extinción por voluntad del trabajador.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Despido colectivo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Extinción del contrato por causas objetivas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Forma y efectos de la extinción por causas objetivas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Despido disciplinario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Forma y efectos del despido disciplinario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Despido improcedente.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 4.ª Extinción del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Procedimiento concursal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO III — Modificación, suspensión y extinción del contrato de trabajo",
       "seccion": "Sección 5.ª Procedimiento concursal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Faltas y sanciones de los trabajadores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO IV — Faltas y sanciones de los trabajadores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Prescripción y caducidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO V — Plazos de prescripción",
       "seccion": "Sección 1.ª Prescripción de acciones derivadas del contrato",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Prescripción.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-11430/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — De la relación individual de trabajo",
       "capitulo": "CAPÍTULO V — Plazos de prescripción",
       "seccion": "Sección 2.ª Prescripción de las infracciones y faltas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Participación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Delegados de personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Comités de empresa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Derechos de información y consulta y competencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Capacidad y sigilo profesional.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Composición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Promoción de elecciones y mandato electoral.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Garantías.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 1.ª Órganos de representación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Elección.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Votación para delegados.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Elección para el comité de empresa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Representantes de quienes presten servicios en trabajos fijos-discontinuos y de trabajadores no fijos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Mesa electoral.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Funciones de la mesa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Votación para delegados y comités de empresa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Reclamaciones en materia electoral.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO I — Del derecho de representación colectiva",
       "seccion": "Sección 2.ª Procedimiento electoral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Las asambleas de trabajadores.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO II — Del derecho de reunión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Lugar de reunión.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO II — Del derecho de reunión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Convocatoria.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO II — Del derecho de reunión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Votaciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO II — Del derecho de reunión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Locales y tablón de anuncios.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-11430/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de representación colectiva y de reunión de los trabajadores en la empresa",
       "capitulo": "CAPÍTULO II — Del derecho de reunión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Concepto y eficacia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Naturaleza y efectos de los convenios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Unidades de negociación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Naturaleza y efectos de los convenios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Concurrencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Naturaleza y efectos de los convenios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Contenido.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Naturaleza y efectos de los convenios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Vigencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Naturaleza y efectos de los convenios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Legitimación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Legitimación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Comisión negociadora.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Legitimación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Tramitación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO II — Procedimiento",
       "seccion": "Sección 1.ª Tramitación, aplicación e interpretación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Validez.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO II — Procedimiento",
       "seccion": "Sección 1.ª Tramitación, aplicación e interpretación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Aplicación e interpretación del convenio colectivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO II — Procedimiento",
       "seccion": "Sección 1.ª Tramitación, aplicación e interpretación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Adhesión y extensión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-11430/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la negociación colectiva y de los convenios colectivos",
       "capitulo": "CAPÍTULO II — Procedimiento",
       "seccion": "Sección 2.ª Adhesión y extensión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

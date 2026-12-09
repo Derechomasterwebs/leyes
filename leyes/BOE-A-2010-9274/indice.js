@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2010-9274.
+// Índice de artículos de BOE-A-2010-9274 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2010-9274"] = {
   "idBoe": "BOE-A-2010-9274",
@@ -7,200 +7,238 @@ window.BOE_INDICES["BOE-A-2010-9274"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20100528",
   "fechaPublicacion": "20100612",
-  "fechaActualizacionBoe": "20261204T104227Z",
+  "fechaVigencia": "20101001",
+  "fechaActualizacionBoe": "20261209T083335Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2010/05/28/713",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 3,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2010-9274/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2010-9274/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Registros de convenios y acuerdos colectivos de trabajo.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2010-9274/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Naturaleza jurídica.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2010-9274/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Soporte informático de la base de datos central de convenios y acuerdos colectivos de trabajo.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2010-9274/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Solicitud de inscripción.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Documentación adjunta.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Tramitación del procedimiento de inscripción.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Cómputo de plazos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Sistema de consulta y seguimiento en la tramitación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Comunicaciones de oficio.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Subsanación de defectos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Asignación de código.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Sistemas de firma electrónica admitidos por el registro de convenios y acuerdos colectivos de trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Documentos originales en soporte informático.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Representación legal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2010-9274/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Regulación del procedimiento de inscripción de convenios y acuerdos colectivos de trabajo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Base de datos central de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2010-9274/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Base de datos central de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

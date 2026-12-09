@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2021-15781.
+// Índice de artículos de BOE-A-2021-15781 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2021-15781"] = {
   "idBoe": "BOE-A-2021-15781",
@@ -7,420 +7,498 @@ window.BOE_INDICES["BOE-A-2021-15781"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20210928",
   "fechaPublicacion": "20210929",
-  "fechaActualizacionBoe": "20261204T104855Z",
+  "fechaVigencia": "20211019",
+  "fechaActualizacionBoe": "20261209T084233Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 8,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2021-15781/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2021-15781/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Títulos universitarios oficiales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Principios rectores en el diseño de los planes de estudios de los títulos universitarios oficiales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Planes de estudios de los títulos universitarios oficiales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Programas de Doctorado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Implantación de los planes de estudios de nuevas enseñanzas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Efectos académicos y la expedición de títulos universitarios oficiales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Contabilización y calificación del trabajo académico del estudiantado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Procedimientos de reconocimiento y transferencias de créditos académicos en los títulos universitarios oficiales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. De las prácticas académicas externas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Precios públicos de las enseñanzas universitarias oficiales en las universidades públicas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2021-15781/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Organización de las enseñanzas universitarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Objetivos y organización de las enseñanzas universitarias oficiales de Grado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2021-15781/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización básica de las enseñanzas universitarias oficiales de Grado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Directrices generales para el diseño de los planes de estudios de las enseñanzas de Grado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2021-15781/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización básica de las enseñanzas universitarias oficiales de Grado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Acceso y admisión a las enseñanzas universitarias oficiales de Grado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2021-15781/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización básica de las enseñanzas universitarias oficiales de Grado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Objetivos y organización de las enseñanzas universitarias oficiales de Máster Universitario.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2021-15781/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Organización básica de las enseñanzas universitarias oficiales de Máster",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Directrices generales para el diseño de los planes de estudios de las enseñanzas de Máster Universitario.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2021-15781/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Organización básica de las enseñanzas universitarias oficiales de Máster",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Acceso y admisión a las enseñanzas oficiales de Máster Universitario.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2021-15781/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Organización básica de las enseñanzas universitarias oficiales de Máster",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Objetivos y organización de las enseñanzas universitarias oficiales de Doctorado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2021-15781/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Organización básica de las enseñanzas universitarias oficiales de Doctorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Acceso y admisión a las enseñanzas universitarias oficiales de Doctorado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2021-15781/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Organización básica de las enseñanzas universitarias oficiales de Doctorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Estructuras curriculares específicas y de innovación docente.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2021-15781/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VI — Estructuras curriculares específicas y de innovación docente en las enseñanzas universitarias oficiales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Mención Dual en las enseñanzas universitarias oficiales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2021-15781/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VI — Estructuras curriculares específicas y de innovación docente en las enseñanzas universitarias oficiales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Programas de enseñanzas de Grado con itinerario académico abierto.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2021-15781/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VI — Estructuras curriculares específicas y de innovación docente en las enseñanzas universitarias oficiales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Programas académicos de simultaneidad de dobles titulaciones con itinerario específico.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2021-15781/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VI — Estructuras curriculares específicas y de innovación docente en las enseñanzas universitarias oficiales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Aseguramiento de la calidad de las enseñanzas universitarias oficiales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Procedimiento de verificación de planes de estudios de las enseñanzas oficiales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 1.ª Verificación de los planes de estudios y establecimiento del carácter oficial de los títulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Carácter oficial e inscripción de los títulos universitarios oficiales en el Registro de Universidades, Centros y Títulos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 1.ª Verificación de los planes de estudios y establecimiento del carácter oficial de los títulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Procedimiento de seguimiento de los títulos que se imparten en centros universitarios no acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 2.ª Seguimiento de los títulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Procedimiento de seguimiento de los títulos que se imparten en centros universitarios acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 2.ª Seguimiento de los títulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Procedimiento para la modificación no sustancial de los planes de estudios impartidos en centros universitarios no acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 3.ª Modificación de los planes de estudios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Procedimiento para la modificación no sustancial de los planes de estudios impartidos en centros universitarios acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 3.ª Modificación de los planes de estudios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Procedimiento para la modificación sustancial de los planes de estudios impartidos en centros universitarios no acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 3.ª Modificación de los planes de estudios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Procedimiento para la modificación sustancial de los planes de estudios impartidos en centros universitarios acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 3.ª Modificación de los planes de estudios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Procedimiento de renovación de la acreditación de los títulos impartidos en centros universitarios no acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 4.ª Renovación de la acreditación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Procedimiento de renovación de la acreditación de los títulos que se imparten en centros universitarios acreditados institucionalmente.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2021-15781/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Procedimientos de aseguramiento de la calidad de las enseñanzas universitarias oficiales",
       "seccion": "Sección 4.ª Renovación de la acreditación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Las enseñanzas propias universitarias.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2021-15781/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — Las enseñanzas propias de las universidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. La formación permanente.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2021-15781/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — Las enseñanzas propias de las universidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -8,12 +8,14 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
   "fechaDisposicion": "20110905",
   "fechaPublicacion": "20111020",
   "fechaVigencia": "20111021",
-  "fechaActualizacionBoe": "20261124T104814Z",
+  "fechaActualizacionBoe": "20261209T084745Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rdlg/2011/09/05/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
   "totalBloques": 17,
   "articulos": [
@@ -27,7 +29,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
@@ -39,7 +42,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Objeto de la ley",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -51,7 +55,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Puertos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -63,7 +68,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Puertos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -75,7 +81,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Puertos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -87,7 +94,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Puertos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
@@ -99,7 +107,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Marina Mercante",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
@@ -111,7 +120,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Marina Mercante",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -123,7 +133,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Marina Mercante",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
@@ -135,7 +146,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Marina Mercante",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
@@ -147,7 +159,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Marina Mercante",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
@@ -159,7 +172,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
@@ -171,7 +185,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
@@ -183,7 +198,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
@@ -195,7 +211,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
@@ -207,7 +224,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
@@ -219,7 +237,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
@@ -231,7 +250,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
@@ -243,7 +263,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
@@ -255,7 +276,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
@@ -267,7 +289,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
@@ -279,7 +302,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
@@ -291,7 +315,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
@@ -303,7 +328,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 1.ª Organismo Público Puertos del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
@@ -315,7 +341,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
@@ -327,7 +354,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
@@ -339,7 +367,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
@@ -351,7 +380,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
@@ -363,7 +393,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
@@ -375,7 +406,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
@@ -387,7 +419,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
@@ -399,7 +432,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
@@ -411,7 +445,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
@@ -423,7 +458,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
@@ -435,7 +471,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
@@ -447,7 +484,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Organización y Gestión",
       "capitulo": "CAPÍTULO II — Administración portuaria estatal",
       "seccion": "Sección 2.ª Autoridades Portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
@@ -459,7 +497,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO I — Régimen presupuestario",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
@@ -471,7 +510,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO I — Régimen presupuestario",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
@@ -483,7 +523,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO I — Régimen presupuestario",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
@@ -495,7 +536,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO II — Régimen contable",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
@@ -507,7 +549,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO III — Régimen de fiscalización y control",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
@@ -519,7 +562,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO IV — Régimen tributario",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
@@ -531,7 +575,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO V — Régimen patrimonial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
@@ -543,7 +588,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO V — Régimen patrimonial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
@@ -555,7 +601,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO V — Régimen patrimonial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
@@ -567,7 +614,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO V — Régimen patrimonial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
@@ -579,7 +627,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPITULO V — Régimen patrimonial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
@@ -591,7 +640,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO VI — Régimen de los recursos humanos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
@@ -603,7 +653,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO VI — Régimen de los recursos humanos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
@@ -615,7 +666,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO VI — Régimen de los recursos humanos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
@@ -627,7 +679,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO VI — Régimen de los recursos humanos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
@@ -639,7 +692,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Régimen presupuestario, tributario, patrimonial, de funcionamiento y control",
       "capitulo": "CAPÍTULO VI — Régimen de los recursos humanos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
@@ -651,7 +705,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO I — Planificación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
@@ -663,7 +718,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO I — Planificación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
@@ -675,7 +731,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO I — Planificación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
@@ -687,7 +744,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO I — Planificación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
@@ -699,7 +757,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO II — Consideración urbanística de los puertos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
@@ -711,7 +770,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO III — Régimen de las obras portuarias",
       "seccion": "Sección 1.ª Construcción y modificación de los puertos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
@@ -723,7 +783,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO III — Régimen de las obras portuarias",
       "seccion": "Sección 1.ª Construcción y modificación de los puertos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
@@ -735,7 +796,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO III — Régimen de las obras portuarias",
       "seccion": "Sección 2.ª Otras obras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
@@ -747,7 +809,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO III — Régimen de las obras portuarias",
       "seccion": "Sección 3.ª Disposiciones comunes a las obras portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
@@ -759,7 +822,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Régimen de planificación y construcción de los puertos de interés general",
       "capitulo": "CAPÍTULO III — Régimen de las obras portuarias",
       "seccion": "Sección 3.ª Disposiciones comunes a las obras portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
@@ -771,7 +835,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Medio ambiente y seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
@@ -783,7 +848,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Medio ambiente y seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
@@ -795,7 +861,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Medio ambiente y seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
@@ -807,7 +874,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Medio ambiente y seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
@@ -819,7 +887,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO I — Modelo de gestión",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
@@ -831,7 +900,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO II — Dominio público portuario",
       "seccion": "Sección 1.ª Bienes integrantes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
@@ -843,7 +913,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO II — Dominio público portuario",
       "seccion": "Sección 1.ª Bienes integrantes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
@@ -855,7 +926,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO II — Dominio público portuario",
       "seccion": "Sección 2.ª Espacios y Usos Portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
@@ -867,7 +939,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO II — Dominio público portuario",
       "seccion": "Sección 2.ª Espacios y Usos Portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
@@ -879,7 +952,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO II — Dominio público portuario",
       "seccion": "Sección 2.ª Espacios y Usos Portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
@@ -891,7 +965,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
@@ -903,7 +978,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
@@ -915,7 +991,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
@@ -927,7 +1004,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
@@ -939,7 +1017,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
@@ -951,7 +1030,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
@@ -963,7 +1043,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
@@ -975,7 +1056,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
@@ -987,7 +1069,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 2.ª Autorizaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
@@ -999,7 +1082,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
@@ -1011,7 +1095,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
@@ -1023,7 +1108,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
@@ -1035,7 +1121,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
@@ -1047,7 +1134,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
@@ -1059,7 +1147,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
@@ -1071,7 +1160,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
@@ -1083,7 +1173,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
@@ -1095,7 +1186,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
@@ -1107,7 +1199,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
@@ -1119,7 +1212,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
@@ -1131,7 +1225,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
@@ -1143,7 +1238,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
@@ -1155,7 +1251,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
@@ -1167,7 +1264,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 3.ª Concesiones demaniales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
@@ -1179,7 +1277,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 4.ª Extinción de autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
@@ -1191,7 +1290,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 4.ª Extinción de autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
@@ -1203,7 +1303,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 4.ª Extinción de autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
@@ -1215,7 +1316,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 4.ª Extinción de autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
@@ -1227,7 +1329,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 4.ª Extinción de autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
@@ -1239,7 +1342,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 5.ª Contrato de concesión de obras públicas portuarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
@@ -1251,7 +1355,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 6.ª Medios de ejecución",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
@@ -1263,7 +1368,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO V — Dominio público portuario estatal",
       "capitulo": "CAPÍTULO III — Utilización del dominio público portuario estatal",
       "seccion": "Sección 6.ª Medios de ejecución",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
@@ -1275,7 +1381,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO I — Servicios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
@@ -1287,7 +1394,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO I — Servicios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
@@ -1299,7 +1407,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO II — Servicios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
@@ -1311,7 +1420,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO II — Servicios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
@@ -1323,7 +1433,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
@@ -1335,7 +1446,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
@@ -1347,7 +1459,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
@@ -1359,7 +1472,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
@@ -1371,7 +1485,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
@@ -1383,7 +1498,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
@@ -1395,7 +1511,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
@@ -1407,7 +1524,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
@@ -1419,7 +1537,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
@@ -1431,7 +1550,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
@@ -1443,7 +1563,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
@@ -1455,7 +1576,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
@@ -1467,7 +1589,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
@@ -1479,7 +1602,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
@@ -1491,7 +1615,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
@@ -1503,7 +1628,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
@@ -1515,7 +1641,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
@@ -1527,7 +1654,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 1.ª Concepto y régimen de prestación de los servicios portuarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
@@ -1539,7 +1667,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 2.ª Servicios técnico-náuticos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
@@ -1551,7 +1680,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 2.ª Servicios técnico-náuticos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
@@ -1563,7 +1693,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 2.ª Servicios técnico-náuticos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
@@ -1575,7 +1706,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 3.ª Servicio al pasaje",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
@@ -1587,7 +1719,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 4.ª Servicio de manipulación de mercancías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
@@ -1599,7 +1732,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 4.ª Servicio de manipulación de mercancías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
@@ -1611,7 +1745,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 5.ª Servicio de recepción de desechos generados por buques",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
@@ -1623,7 +1758,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 6.ª Servicios portuarios en régimen de autoprestación e integración de servicios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
@@ -1635,7 +1771,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 6.ª Servicios portuarios en régimen de autoprestación e integración de servicios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
@@ -1647,7 +1784,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 6.ª Servicios portuarios en régimen de autoprestación e integración de servicios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
@@ -1659,7 +1797,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO III — Servicios portuarios",
       "seccion": "Sección 6.ª Servicios portuarios en régimen de autoprestación e integración de servicios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
@@ -1671,7 +1810,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO IV — Servicio de señalización marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
@@ -1683,7 +1823,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO V — Servicios comerciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
@@ -1695,7 +1836,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO V — Servicios comerciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
@@ -1707,7 +1849,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO V — Servicios comerciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
@@ -1719,7 +1862,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO V — Servicios comerciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
@@ -1731,7 +1875,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
@@ -1743,7 +1888,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
@@ -1755,7 +1901,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
@@ -1767,7 +1914,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
@@ -1779,7 +1927,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
@@ -1791,7 +1940,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
@@ -1803,7 +1953,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 1.ª Sociedades de gestión de la puesta a disposición de trabajadores",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
@@ -1815,7 +1966,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 2.ª Régimen laboral aplicable a los trabajadores del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
@@ -1827,7 +1979,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 2.ª Régimen laboral aplicable a los trabajadores del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
@@ -1839,7 +1992,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 2.ª Régimen laboral aplicable a los trabajadores del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
@@ -1851,7 +2005,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 2.ª Régimen laboral aplicable a los trabajadores del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
@@ -1863,7 +2018,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 3.ª Requisitos de capacitación de los trabajadores que realicen actividades del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
@@ -1875,7 +2031,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 3.ª Requisitos de capacitación de los trabajadores que realicen actividades del servicio portuario de manipulación de mercancías",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
@@ -1887,7 +2044,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VI — Prestación de servicios",
       "capitulo": "CAPÍTULO VI — Régimen de gestión de los trabajadores para la prestación del servicio portuario de manipulación de mercancías",
       "seccion": "Sección 4.ª Utilización de los servicios de la SAGEP por las empresas autorizadas a la realización de actividades comerciales del artículo 130.3.c) de esta ley",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
@@ -1899,7 +2057,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
@@ -1911,7 +2070,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
@@ -1923,7 +2083,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
@@ -1935,7 +2096,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159-bis",
@@ -1947,7 +2109,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
@@ -1959,7 +2122,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO I — Principios y compensación y asistencia interportuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
@@ -1971,7 +2135,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
@@ -1983,7 +2148,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
@@ -1995,7 +2161,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
@@ -2007,7 +2174,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
@@ -2019,7 +2187,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
@@ -2031,7 +2200,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
@@ -2043,7 +2213,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
@@ -2055,7 +2226,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
@@ -2067,7 +2239,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
@@ -2079,7 +2252,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
@@ -2091,7 +2265,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
@@ -2103,7 +2278,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 1.ª Tasas portuarias; disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
@@ -2115,7 +2291,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
@@ -2127,7 +2304,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
@@ -2139,7 +2317,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
@@ -2151,7 +2330,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
@@ -2163,7 +2343,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
@@ -2175,7 +2356,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
@@ -2187,7 +2369,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
@@ -2199,7 +2382,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
@@ -2211,7 +2395,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
@@ -2223,7 +2408,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 2.ª Tasa de ocupación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
@@ -2235,7 +2421,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
@@ -2247,7 +2434,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
@@ -2259,7 +2447,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
@@ -2271,7 +2460,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
@@ -2283,7 +2473,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
@@ -2295,7 +2486,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
@@ -2307,7 +2499,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
@@ -2319,7 +2512,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
@@ -2331,7 +2525,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
@@ -2343,7 +2538,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 3.ª Tasa de actividad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
@@ -2355,7 +2551,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
@@ -2367,7 +2564,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
@@ -2379,7 +2577,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
@@ -2391,7 +2590,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-197",
@@ -2403,7 +2603,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
@@ -2415,7 +2616,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-199",
@@ -2427,7 +2629,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-200",
@@ -2439,7 +2642,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
@@ -2451,7 +2655,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
@@ -2463,7 +2668,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-203",
@@ -2475,7 +2681,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
@@ -2487,7 +2694,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
@@ -2499,7 +2707,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-206",
@@ -2511,7 +2720,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
@@ -2523,7 +2733,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
@@ -2535,7 +2746,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
@@ -2547,7 +2759,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
@@ -2559,7 +2772,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
@@ -2571,7 +2785,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
@@ -2583,7 +2798,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
@@ -2595,7 +2811,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
@@ -2607,7 +2824,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
@@ -2619,7 +2837,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
@@ -2631,7 +2850,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
@@ -2643,7 +2863,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
@@ -2655,7 +2876,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
@@ -2667,7 +2889,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
@@ -2679,7 +2902,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-221",
@@ -2691,7 +2915,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
@@ -2703,7 +2928,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
@@ -2715,7 +2941,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-224",
@@ -2727,7 +2954,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-225",
@@ -2739,7 +2967,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-226",
@@ -2751,7 +2980,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-227",
@@ -2763,7 +2993,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-228",
@@ -2775,7 +3006,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-229",
@@ -2787,7 +3019,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-230",
@@ -2799,7 +3032,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-231",
@@ -2811,7 +3045,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-232",
@@ -2823,7 +3058,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-233",
@@ -2835,7 +3071,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-234",
@@ -2847,7 +3084,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-235",
@@ -2859,7 +3097,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236",
@@ -2871,7 +3110,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 4.ª Tasas de utilización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-237",
@@ -2883,7 +3123,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-238",
@@ -2895,7 +3136,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-239",
@@ -2907,7 +3149,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-240",
@@ -2919,7 +3162,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-241",
@@ -2931,7 +3175,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-241-bis",
@@ -2943,7 +3188,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-242",
@@ -2955,7 +3201,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-243",
@@ -2967,7 +3214,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-244",
@@ -2979,7 +3227,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 5.ª Tasa de ayudas a la navegación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-245",
@@ -2991,7 +3240,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO II — Régimen económico de la utilización del dominio público y de la prestación de los servicios portuarios",
       "seccion": "Sección 6.ª Bonificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-246",
@@ -3003,7 +3253,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO III — Precios privados por servicios comerciales prestados por las Autoridades Portuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-247",
@@ -3015,7 +3266,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO III — Precios privados por servicios comerciales prestados por las Autoridades Portuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-248",
@@ -3027,7 +3279,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO III — Precios privados por servicios comerciales prestados por las Autoridades Portuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-249",
@@ -3039,7 +3292,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO III — Precios privados por servicios comerciales prestados por las Autoridades Portuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-250",
@@ -3051,7 +3305,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO VII — Régimen económico",
       "capitulo": "CAPÍTULO III — Precios privados por servicios comerciales prestados por las Autoridades Portuarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-251",
@@ -3063,7 +3318,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO I — Buques y Empresas Navieras",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-252",
@@ -3075,7 +3331,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO I — Buques y Empresas Navieras",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-253",
@@ -3087,7 +3344,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO I — Buques y Empresas Navieras",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-254",
@@ -3099,7 +3357,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO I — Buques y Empresas Navieras",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-255",
@@ -3111,7 +3370,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO II — Comercio exterior de buques",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-256",
@@ -3123,7 +3383,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO III — Navegación interior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-257",
@@ -3135,7 +3396,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO IV — Navegación de cabotaje",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-258",
@@ -3147,7 +3409,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO V — Navegación exterior y extranacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-259",
@@ -3159,7 +3422,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO VI — Consignatarios de buques",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-260",
@@ -3171,7 +3435,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO VII — Establecimiento de obligaciones de servicio público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-261",
@@ -3183,7 +3448,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO VIII — Conferencias marítimas y consejos de usuarios",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-262",
@@ -3195,7 +3461,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Explotación Naviera y Régimen de las Navegaciones",
       "capitulo": "CAPÍTULO VIII — Conferencias marítimas y consejos de usuarios",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-263",
@@ -3207,7 +3474,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO I — Administración central",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-264",
@@ -3219,7 +3487,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO I — Administración central",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-265",
@@ -3231,7 +3500,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO I — Administración central",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-266",
@@ -3243,7 +3513,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO II — Administración periférica",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-267",
@@ -3255,7 +3526,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-268",
@@ -3267,7 +3539,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-269",
@@ -3279,7 +3552,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-270",
@@ -3291,7 +3565,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-271",
@@ -3303,7 +3578,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-272",
@@ -3315,7 +3591,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-273",
@@ -3327,7 +3604,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-274",
@@ -3339,7 +3617,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-275",
@@ -3351,7 +3630,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-276",
@@ -3363,7 +3643,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-277",
@@ -3375,7 +3656,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO III — Sociedad de Salvamento y Seguridad Marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-278",
@@ -3387,7 +3669,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Administración marítima",
       "capitulo": "CAPÍTULO IV — Cuerpos de la Marina Civil",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-279",
@@ -3399,7 +3682,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Servicio de practicaje",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-280",
@@ -3411,7 +3695,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Servicio de practicaje",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-281",
@@ -3423,7 +3708,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Servicio de practicaje",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-282",
@@ -3435,7 +3721,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO I — Tasas por servicios de inspección y control",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-283",
@@ -3447,7 +3734,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-284",
@@ -3459,7 +3747,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-285",
@@ -3471,7 +3760,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-286",
@@ -3483,7 +3773,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-287",
@@ -3495,7 +3786,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-288",
@@ -3507,7 +3799,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO II — Tasas por actuaciones registrales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-289",
@@ -3519,7 +3812,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO III — Tasa por la emisión o renovación de la libreta marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-290",
@@ -3531,7 +3825,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO III — Tasa por la emisión o renovación de la libreta marítima",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-291",
@@ -3543,7 +3838,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO IV — Tasas por la emisión de certificado de seguro o de otra garantía financiera relativa a la responsabilidad civil por daños debidos a contaminación por hidrocarburos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-292",
@@ -3555,7 +3851,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO IV — Tasas por la emisión de certificado de seguro o de otra garantía financiera relativa a la responsabilidad civil por daños debidos a contaminación por hidrocarburos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-293",
@@ -3567,7 +3864,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO V — Tasa por la emisión de documento del registro sinóptico continuo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-294",
@@ -3579,7 +3877,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Tasas",
       "capitulo": "CAPÍTULO V — Tasa por la emisión de documento del registro sinóptico continuo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-295",
@@ -3591,7 +3890,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO I — Reglamento de Explotación y Policía de los puertos del Estado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-296",
@@ -3603,7 +3903,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO II — Funciones de policía especial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-297",
@@ -3615,7 +3916,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-298",
@@ -3627,7 +3929,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-299",
@@ -3639,7 +3942,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-300",
@@ -3651,7 +3955,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-301",
@@ -3663,7 +3968,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-302",
@@ -3675,7 +3981,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-303",
@@ -3687,7 +3994,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-304",
@@ -3699,7 +4007,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO III — Medidas que garantizan la actividad portuaria y la navegación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-305",
@@ -3711,7 +4020,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-306",
@@ -3723,7 +4033,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-307",
@@ -3735,7 +4046,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-308",
@@ -3747,7 +4059,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-309",
@@ -3759,7 +4072,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-310",
@@ -3771,7 +4085,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO I — Infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-311",
@@ -3783,7 +4098,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-312",
@@ -3795,7 +4111,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 2.ª Sanciones aplicables",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-313",
@@ -3807,7 +4124,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 2.ª Sanciones aplicables",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-314",
@@ -3819,7 +4137,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 2.ª Sanciones aplicables",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-315",
@@ -3831,7 +4150,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 2.ª Sanciones aplicables",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-316",
@@ -3843,7 +4163,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 3.ª Indemnización por daños y perjuicios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-317",
@@ -3855,7 +4176,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 4.ª Procedimiento, medios de ejecución y medidas cautelares",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-318",
@@ -3867,7 +4189,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 4.ª Procedimiento, medios de ejecución y medidas cautelares",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-319",
@@ -3879,7 +4202,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 4.ª Procedimiento, medios de ejecución y medidas cautelares",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-320",
@@ -3891,7 +4215,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 4.ª Procedimiento, medios de ejecución y medidas cautelares",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-321",
@@ -3903,7 +4228,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 5.ª Medidas cautelares en colaboración con otros órganos u organismos públicos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-322",
@@ -3915,7 +4241,8 @@ window.BOE_INDICES["BOE-A-2011-16467"] = {
       "tituloNorma": "TÍTULO IV — Régimen sancionador",
       "capitulo": "CAPÍTULO II — Sanciones y otras medidas",
       "seccion": "Sección 5.ª Medidas cautelares en colaboración con otros órganos u organismos públicos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

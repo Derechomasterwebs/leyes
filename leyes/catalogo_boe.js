@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T09:04:44.900940+00:00",
+  "actualizado": "2026-12-09T09:34:10.380650+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -655,177 +655,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261204T104855Z",
+      "fechaActualizacionBoe": "20261209T084233Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20211019",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2021-15781/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 37,
+      "totalBloques": 8,
       "articulosConHistorial": 8,
-      "modificadosUltimaPasada": 37,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Títulos universitarios oficiales.",
-          "nota": "Se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba las referencias indicadas en el apartado 3, por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios rectores en el diseño de los planes de estudios de los títulos universitarios oficiales.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Planes de estudios de los títulos universitarios oficiales.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Programas de Doctorado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Implantación de los planes de estudios de nuevas enseñanzas.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Efectos académicos y la expedición de títulos universitarios oficiales.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Contabilización y calificación del trabajo académico del estudiantado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Procedimientos de reconocimiento y transferencias de créditos académicos en los títulos universitarios oficiales.",
-          "nota": "Se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba las referencias indicadas en el apartado 9.a) y b), por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. De las prácticas académicas externas.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Precios públicos de las enseñanzas universitarias oficiales en las universidades públicas.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Objetivos y organización de las enseñanzas universitarias oficiales de Grado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Directrices generales para el diseño de los planes de estudios de las enseñanzas de Grado.",
-          "nota": "Se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba las referencias indicadas en los apartados 3 y 4, por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Acceso y admisión a las enseñanzas universitarias oficiales de Grado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Objetivos y organización de las enseñanzas universitarias oficiales de Máster Universitario.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Directrices generales para el diseño de los planes de estudios de las enseñanzas de Máster Universitario.",
-          "nota": "Se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba las referencias indicadas en el apartado 2, por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Acceso y admisión a las enseñanzas oficiales de Máster Universitario.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Objetivos y organización de las enseñanzas universitarias oficiales de Doctorado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Acceso y admisión a las enseñanzas universitarias oficiales de Doctorado.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Estructuras curriculares específicas y de innovación docente.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Mención Dual en las enseñanzas universitarias oficiales.",
-          "nota": "Téngase en cuenta que se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba el apartado 4, por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Programas de enseñanzas de Grado con itinerario académico abierto.",
-          "nota": "Se declara la nulidad del Real Decreto 905/2025, de 7 de octubre, que modificaba las referencias indicadas en el apartado 1, por Sentencia del TS de 6 de octubre de 2026. Ref. BOE-A-2026-22083",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Programas académicos de simultaneidad de dobles titulaciones con itinerario específico.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Aseguramiento de la calidad de las enseñanzas universitarias oficiales.",
-          "nota": "Ref. BOE-A-2021-15781 (vigencia 2021-10-19)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20211019",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "822/2021"
@@ -838,129 +689,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20100528",
       "fechaPublicacion": "20100612",
-      "fechaActualizacionBoe": "20261204T104227Z",
+      "fechaActualizacionBoe": "20261209T083335Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20101001",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2010/05/28/713",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2010-9274/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 17,
+      "totalBloques": 3,
       "articulosConHistorial": 5,
-      "modificadosUltimaPasada": 17,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Registros de convenios y acuerdos colectivos de trabajo.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Naturaleza jurídica.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Soporte informático de la base de datos central de convenios y acuerdos colectivos de trabajo.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Solicitud de inscripción.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Documentación adjunta.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Tramitación del procedimiento de inscripción.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Cómputo de plazos.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Sistema de consulta y seguimiento en la tramitación.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Comunicaciones de oficio.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Subsanación de defectos.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Asignación de código.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Sistemas de firma electrónica admitidos por el registro de convenios y acuerdos colectivos de trabajo.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Documentos originales en soporte informático.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Representación legal.",
-          "nota": "Ref. BOE-A-2010-9274 (vigencia 2010-10-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Base de datos central de convenios colectivos, acuerdos colectivos de trabajo y planes de igualdad.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20101001",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "713/2010"
@@ -973,177 +723,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151023",
       "fechaPublicacion": "20151024",
-      "fechaActualizacionBoe": "20261204T104227Z",
+      "fechaActualizacionBoe": "20261209T083335Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20151113",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rdlg/2015/10/23/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-11430/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 97,
+      "totalBloques": 4,
       "articulosConHistorial": 36,
-      "modificadosUltimaPasada": 97,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-del-",
-          "titulo": "Artículo único. Aprobación del texto refundido de la Ley del Estatuto de los Trabajadores.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Relaciones laborales de carácter especial.",
-          "nota": "Se modifica la letra e) del apartado 1 por el art. 1 del Real Decreto-ley 5/2022, de 22 de marzo. Ref. BOE-A-2022-4583#ap",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Fuentes de la relación laboral.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Derechos laborales.",
-          "nota": "Se reordena la letra h) como i) y se añade una nueva h) en el apartado 2 por el art. 1.1 y 2 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Deberes laborales.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Trabajo de los menores.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Capacidad para contratar.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Forma del contrato.",
-          "nota": "Se modifica el apartado 5 por el art. 1.3 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Validez del contrato.",
-          "nota": "Se añade el apartado 3 por el art. 2.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a2",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Trabajo en común y contrato de grupo.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Contrato formativo.",
-          "nota": "Se modifica la letra b) del apartado 4 por la disposición final 14.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-14",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Contrato a tiempo parcial y contrato de relevo.",
-          "nota": "Se modifican los apartados 4.e) y 5.d) por el art. 1.4 y 5 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Trabajo a distancia.",
-          "nota": "Se modifica por la disposición final 3.1 de la Ley 10/2021, de 9 de julio. Ref. BOE-A-2021-11472#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Periodo de prueba.",
-          "nota": "Se modifica por el art. 1.6 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Duración del contrato de trabajo.",
-          "nota": "Se modifica el apartado 7 por el art. 1.7 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Contrato fijo-discontinuo.",
-          "nota": "Se suprime el apartado 7 y se renumera el 8 como 7 por el art. 1.8 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. No discriminación en las relaciones laborales.",
-          "nota": "Se modifica el apartado 1 por el art. 1.9 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Inviolabilidad de la persona del trabajador.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Seguridad y salud en el trabajo.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Dirección y control de la actividad laboral.",
-          "nota": "Ref. BOE-A-2015-11430 (vigencia 2015-11-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20-bis",
-          "titulo": "Artículo 20 bis. Derechos de los trabajadores a la intimidad en relación con el entorno digital y a la desconexión.",
-          "nota": "Se añade por la disposición final 13 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-13",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Pacto de no concurrencia y de permanencia en la empresa.",
-          "nota": "Se modifica el apartado 1 por el art. 1.10 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-21-bis",
-          "titulo": "Artículo 21 bis. Transición a otra forma de empleo.",
-          "nota": "Se añade por el art. 1.11 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Sistema de clasificación profesional.",
-          "nota": "Se modifica el apartado 3 por el art. 2.6 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a2",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20151113",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 5,
       "alias": [
         "et",
@@ -1159,177 +760,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261204T103313Z",
+      "fechaActualizacionBoe": "20261209T084836Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161002",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-10566/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 166,
+      "totalBloques": 4,
       "articulosConHistorial": 19,
-      "modificadosUltimaPasada": 166,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito Subjetivo.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios generales.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios de intervención de las Administraciones Públicas para el desarrollo de una actividad.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Órganos administrativos.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Instrucciones y órdenes de servicio.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Órganos consultivos.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Competencia.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Delegación de competencias.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Avocación.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Encomiendas de gestión.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Delegación de firma.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Suplencia.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Decisiones sobre competencia.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Régimen.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Secretario.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Convocatorias y sesiones.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Actas.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Régimen de los órganos colegiados de la Administración General del Estado y de las Entidades de Derecho Público vinculadas o dependientes de ella.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Requisitos para constituir órganos colegiados.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Clasificación y composición de los órganos colegiados.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Creación, modificación y supresión de órganos colegiados.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Abstención.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Recusación.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Principio de legalidad.",
-          "nota": "Ref. BOE-A-2015-10566 (vigencia 2016-10-02)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20161002",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 5,
       "alias": [
         "lrjsp",
@@ -3861,117 +3313,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19830420",
       "fechaPublicacion": "19830527",
-      "fechaActualizacionBoe": "20261203T124004Z",
+      "fechaActualizacionBoe": "20261209T083519Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19830527",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1983/04/20/1358",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1983-15108/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 15,
+      "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 15,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1983-15108 (vigencia 1983-05-27)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19830527",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "1358/1983"
@@ -27371,178 +26734,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110905",
       "fechaPublicacion": "20111020",
-      "fechaActualizacionBoe": "20261124T104814Z",
+      "fechaActualizacionBoe": "20261209T084745Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
       "fechaVigencia": "20111021",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rdlg/2011/09/05/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-16467/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 325,
       "totalBloques": 17,
       "articulosConHistorial": 69,
-      "modificadosUltimaPasada": 325,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-de-p",
-          "titulo": "Artículo único. Aprobación del Texto Refundido de la Ley de Puertos del Estado y de la Marina Mercante.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la ley.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Puertos marítimos: Concepto.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Puertos comerciales.",
-          "nota": "Redactado el apartado 3.a) conforme a la corrección de errores publicada en BOE núm. 73, de 26 de marzo de 2012. Ref. BOE-A-2012-4126.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Puertos de interés general.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Espacios portuarios de competencia autonómica.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Marina Mercante.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Objetivos.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Zonas y tipos de navegación.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Flota civil y plataformas fijas.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Empresas navieras.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Competencia de la Administración General del Estado.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Puertos e instalaciones gestionadas por el Ministerio de Fomento.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Gestión.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Otros puertos e instalaciones dependientes de la Administración General del Estado.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Reserva de zonas.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Denominación y naturaleza.",
-          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 73, de 26 de marzo de 2012. Ref. BOE-A-2012-4126.",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Competencias.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Funciones.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Recursos económicos de Puertos del Estado.",
-          "nota": "Se modifica el apartado 1.b) por la disposición final 25.1 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-26",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Órganos rectores.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Consejo Rector: Composición y funciones.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Presidente: Nombramiento y funciones.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Consejo Consultivo de Puertos del Estado.",
-          "nota": "Ref. BOE-A-2011-16467 (vigencia 2011-10-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Denominación y naturaleza.",
-          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 73, de 26 de marzo de 2012. Ref. BOE-A-2012-4126.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "2/2011"
@@ -43585,7 +42798,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20181105",
       "fechaPublicacion": "20181106",
-      "fechaActualizacionBoe": "20261112T084602Z",
+      "fechaActualizacionBoe": "20261209T083519Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -43593,171 +42806,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20181106",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2018/11/05/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2018-15138/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 202,
       "totalBloques": 9,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 202,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Archipiélago atlántico.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Los poderes de Canarias.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Lejanía, insularidad y ultraperiferia.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Ámbito espacial.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Capitalidad y sede de la Presidencia.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Condición política de canarios.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Símbolos.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Las comunidades canarias en el exterior.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Titulares.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Aplicación e interpretación.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Derecho de igualdad y cooperación.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Familia.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Derechos de las personas menores de edad.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Derechos de las personas jóvenes.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Derechos de las personas mayores.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Derechos de las personas en situación de discapacidad y de dependencia.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derecho a la igualdad entre mujeres y hombres.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Derecho a la orientación sexual.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Derechos en el ámbito de la salud.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Derecho a formular instrucciones previas.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Derechos en el ámbito de la educación.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Derecho de acceso a la vivienda.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Derechos en el ámbito laboral y profesional.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Derecho a una renta de ciudadanía.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Derechos de consumidores y usuarios.",
-          "nota": "Ref. BOE-A-2018-15138 (vigencia 2018-11-06)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 1,
       "alias": [
         "1/2018"
@@ -166692,7 +165754,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19790914",
       "fechaPublicacion": "19791009",
-      "fechaActualizacionBoe": "20251230T073440Z",
+      "fechaActualizacionBoe": "20261209T084457Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -166700,171 +165762,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19791029",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1979/09/14/2329",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1979-23945/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 62,
       "totalBloques": 11,
       "articulosConHistorial": 6,
-      "modificadosUltimaPasada": 62,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1-2",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Implantación.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Unidad de cobertura.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Participación de los agricultores.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Riesgos agrícolas.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Riesgos pecuarios.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Riesgos forestales.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Zonas.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Producciones.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Voluntariedad del Seguro.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Suscripción del Seguro.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Declaración del Seguro y convenio para ejecución del Plan anual.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Pago de primas y entrada en vigor del Seguro.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Caducidad.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Capital asegurado.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Duración del Seguro.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Medidas preventivas y técnicas de cultivo o explotación.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Daños y gastos indemnizables y exclusiones.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Catástrofe o calamidad nacional.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Proposición, pólizas y tarifas.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Siniestro y su notificación.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Regla proporcional y franquicia.",
-          "nota": "Ref. BOE-A-1979-23945 (vigencia 1979-10-29)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2329/1979",

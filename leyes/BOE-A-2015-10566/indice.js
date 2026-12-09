@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2015-10566.
+// Índice de artículos de BOE-A-2015-10566 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2015-10566"] = {
   "idBoe": "BOE-A-2015-10566",
@@ -7,1839 +7,2175 @@ window.BOE_INDICES["BOE-A-2015-10566"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20151001",
   "fechaPublicacion": "20151002",
-  "fechaActualizacionBoe": "20261204T103313Z",
+  "fechaVigencia": "20161002",
+  "fechaActualizacionBoe": "20261209T084836Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 4,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito Subjetivo.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Principios generales.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Principios de intervención de las Administraciones Públicas para el desarrollo de una actividad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Órganos administrativos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 1.ª De los órganos administrativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Instrucciones y órdenes de servicio.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 1.ª De los órganos administrativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Órganos consultivos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 1.ª De los órganos administrativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Competencia.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Delegación de competencias.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Avocación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Encomiendas de gestión.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Delegación de firma.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Suplencia.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Decisiones sobre competencia.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 2.ª Competencia",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Régimen.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Secretario.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Convocatorias y sesiones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Actas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Régimen de los órganos colegiados de la Administración General del Estado y de las Entidades de Derecho Público vinculadas o dependientes de ella.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Requisitos para constituir órganos colegiados.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Clasificación y composición de los órganos colegiados.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Creación, modificación y supresión de órganos colegiados.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 3.ª Órganos colegiados de las distintas administraciones públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Abstención.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 4.ª Abstención y recusación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Recusación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO II — De los órganos de las Administraciones Públicas",
       "seccion": "Sección 4.ª Abstención y recusación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Principio de legalidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Irretroactividad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Principio de tipicidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Responsabilidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Principio de proporcionalidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Prescripción.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Concurrencia de sanciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO III — Principios de la potestad sancionadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Principios de la responsabilidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 1.ª Responsabilidad patrimonial de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Responsabilidad concurrente de las Administraciones Públicas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 1.ª Responsabilidad patrimonial de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Indemnización.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 1.ª Responsabilidad patrimonial de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Responsabilidad de Derecho Privado.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 1.ª Responsabilidad patrimonial de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Exigencia de la responsabilidad patrimonial de las autoridades y personal al servicio de las Administraciones Públicas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 2.ª Responsabilidad de las autoridades y personal al servicio de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Responsabilidad penal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO IV — De la responsabilidad patrimonial de las Administraciones Públicas",
       "seccion": "Sección 2.ª Responsabilidad de las autoridades y personal al servicio de las Administraciones Públicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. La sede electrónica.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Portal de internet.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Sistemas de identificación de las Administraciones Públicas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Actuación administrativa automatizada.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Sistemas de firma para la actuación administrativa automatizada.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Firma electrónica del personal al servicio de las Administraciones Públicas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Intercambio electrónico de datos en entornos cerrados de comunicación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Aseguramiento e interoperabilidad de la firma electrónica.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Archivo electrónico de documentos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46-bis",
       "titulo": "Artículo 46 bis. Ubicación de los sistemas de información y comunicaciones para el registro de datos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO V — Funcionamiento electrónico del sector público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Definición y tipos de convenios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Requisitos de validez y eficacia de los convenios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Contenido de los convenios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Trámites preceptivos para la suscripción de convenios y sus efectos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Extinción de los convenios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Efectos de la resolución de los convenios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Remisión de convenios al Tribunal de Cuentas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2015-10566/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales, principios de actuación y funcionamiento del sector público",
       "capitulo": "CAPÍTULO VI — De los convenios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Principios y competencias de organización y funcionamiento de la Administración General del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO I — Organización administrativa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Estructura de la Administración General del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO I — Organización administrativa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55-bis",
       "titulo": "Artículo 55 bis. Presencia equilibrada de mujeres y hombres en los órganos superiores y directivos de la Administración General del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO I — Organización administrativa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Elementos organizativos básicos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO I — Organización administrativa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Los Ministerios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Organización interna de los Ministerios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Creación, modificación y supresión de órganos y unidades administrativas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Ordenación jerárquica de los órganos ministeriales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Los Ministros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Los Secretarios de Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Los Subsecretarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Los Secretarios generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Los Secretarios generales técnicos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Los Directores generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Los Subdirectores generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Reglas generales sobre los servicios comunes de los Ministerios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO II — Los Ministerios y su estructura interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Las Delegaciones y las Subdelegaciones del Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 1.ª La organización territorial de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Los Directores Insulares de la Administración General del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 1.ª La organización territorial de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Los servicios territoriales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 1.ª La organización territorial de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Los Delegados del Gobierno en las Comunidades Autónomas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 2.ª Los Delegados del Gobierno en las Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Competencias de los Delegados del Gobierno en las Comunidades Autónomas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 2.ª Los Delegados del Gobierno en las Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Los Subdelegados del Gobierno en las provincias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 3.ª Los Subdelegados del Gobierno en las provincias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Competencias de los Subdelegados del Gobierno en las provincias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 3.ª Los Subdelegados del Gobierno en las provincias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Estructura de las Delegaciones y Subdelegaciones del Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 4.ª La estructura de las delegaciones del gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Asistencia jurídica y control económico financiero de las Delegaciones y Subdelegaciones del Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 4.ª La estructura de las delegaciones del gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. La Comisión interministerial de coordinación de la Administración periférica del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 5.ª Órganos colegiados",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Los órganos colegiados de asistencia al Delegado y al Subdelegado del Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO III — Órganos territoriales",
       "seccion": "Sección 5.ª Órganos colegiados",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. El Servicio Exterior del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2015-10566/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Administración General del Estado",
       "capitulo": "CAPÍTULO IV — De la Administración General del Estado en el exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Principios generales de actuación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO I — Del sector público institucional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. El Inventario de Entidades del Sector Público Estatal, Autonómico y Local.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO I — Del sector público institucional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Inscripción en el Inventario de Entidades del Sector Público Estatal, Autonómico y Local.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO I — Del sector público institucional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Composición y clasificación del sector público institucional estatal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO II — Organización y funcionamiento del sector público institucional estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84-bis",
       "titulo": "Artículo 84 bis. Presencia equilibrada entre mujeres y hombres en las entidades del sector público institucional estatal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO II — Organización y funcionamiento del sector público institucional estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Control de eficacia y supervisión continua.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO II — Organización y funcionamiento del sector público institucional estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Medio propio y servicio técnico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO II — Organización y funcionamiento del sector público institucional estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Transformaciones de las entidades integrantes del sector público institucional estatal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO II — Organización y funcionamiento del sector público institucional estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Definición y actividades propias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Personalidad jurídica y potestades.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Estructura organizativa en el sector público estatal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Creación de organismos públicos estatales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Contenido y efectos del plan de actuación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Contenido de los estatutos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Fusión de organismos públicos estatales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Gestión compartida de servicios comunes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Disolución de organismos públicos estatales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Liquidación y extinción de organismos públicos estatales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 2.ª Organismos autónomos estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 2.ª Organismos autónomos estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Régimen jurídico del personal y de contratación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 2.ª Organismos autónomos estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Régimen económico-financiero y patrimonial.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 2.ª Organismos autónomos estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Régimen presupuestario, de contabilidad y control económico-financiero.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 2.ª Organismos autónomos estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Ejercicio de potestades administrativas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Régimen jurídico del personal y de contratación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Régimen económico-financiero y patrimonial.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Régimen presupuestario, de contabilidad y control económico-financiero.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 3.ª Las entidades públicas empresariales de ámbito estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-bis",
       "titulo": "Artículo 108 bis. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 4.ª Agencias estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-ter",
       "titulo": "Artículo 108 ter. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 4.ª Agencias estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-quater",
       "titulo": "Artículo 108 quater. Régimen jurídico de personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 4.ª Agencias estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-quinquies",
       "titulo": "Artículo 108 quinquies. Régimen económico financiero y contratación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 4.ª Agencias estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-sexies",
       "titulo": "Artículo 108 sexies. Régimen presupuestario, de contabilidad y control económico financiero.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO III — De los organismos públicos estatales",
       "seccion": "Sección 4.ª Agencias estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO IV — Las autoridades administrativas independientes de ámbito estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO IV — Las autoridades administrativas independientes de ámbito estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Principios rectores.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Creación y extinción.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Régimen de responsabilidad aplicable a los miembros de los consejos de administración de las sociedades mercantiles estatales designados por la Administración General del Estado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Tutela.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Régimen presupuestario, de contabilidad, control económico-financiero y de personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO V — De las sociedades mercantiles estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Definición y actividades propias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Régimen de adscripción.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Régimen de personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Régimen presupuestario, de contabilidad, control económico-financiero y patrimonial.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Creación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Contenido de los estatutos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Causas y procedimiento para el ejercicio del derecho de separación de un consorcio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Efectos del ejercicio del derecho de separación de un consorcio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Disolución del consorcio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VI — De los consorcios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Definición y actividades propias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Régimen de adscripción de las fundaciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Régimen de contratación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Régimen presupuestario, de contabilidad, de control económico-financiero y de personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Creación de fundaciones del sector público estatal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Protectorado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Estructura organizativa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Fusión, disolución, liquidación y extinción.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VII — De las fundaciones del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Creación y extinción.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VIII — De los fondos carentes de personalidad jurídica del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VIII — De los fondos carentes de personalidad jurídica del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Régimen presupuestario, de contabilidad y de control económico-financiero.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2015-10566/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Organización y funcionamiento del sector público institucional",
       "capitulo": "CAPÍTULO VIII — De los fondos carentes de personalidad jurídica del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. Principios de las relaciones interadministrativas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO I — Principios generales de las relaciones interadministrativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Deber de colaboración entre las Administraciones Públicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO II — Deber de colaboración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Técnicas de colaboración.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO II — Deber de colaboración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. Cooperación entre Administraciones Públicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 1.ª Técnicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. Técnicas de Cooperación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 1.ª Técnicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Órganos de cooperación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Conferencia de Presidentes.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Conferencias Sectoriales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Funciones de las Conferencias Sectoriales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Convocatoria de las reuniones de las Conferencias Sectoriales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. Secretaría de las Conferencias Sectoriales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. Clases de decisiones de la Conferencia Sectorial.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Comisiones Sectoriales y Grupos de trabajo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Comisiones Bilaterales de Cooperación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Comisiones Territoriales de Coordinación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO III — Relaciones de cooperación",
       "seccion": "Sección 2.ª Técnicas orgánicas de cooperación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Transmisiones de datos entre Administraciones Públicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO IV — Relaciones electrónicas entre las Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Esquema Nacional de Interoperabilidad y Esquema Nacional de Seguridad.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO IV — Relaciones electrónicas entre las Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Reutilización de sistemas y aplicaciones de propiedad de la Administración.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO IV — Relaciones electrónicas entre las Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Transferencia de tecnología entre Administraciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2015-10566/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Relaciones interadministrativas",
       "capitulo": "CAPÍTULO IV — Relaciones electrónicas entre las Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
