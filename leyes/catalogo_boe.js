@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T07:34:39.042722+00:00",
+  "actualizado": "2026-12-09T08:04:09.204287+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -1614,177 +1614,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261204T091527Z",
+      "fechaActualizacionBoe": "20261209T061613Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19820816",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1982/08/10/13",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1982-20824/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 77,
+      "totalBloques": 4,
       "articulosConHistorial": 18,
-      "modificadosUltimaPasada": 77,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Se modifica la letra c) por el art. único.1 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Se modifica el apartado 2 por el art. único.2 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435.",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Se modifica por el art. único.3 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435.",
-          "derogado": false
-        },
-        {
-          "slug": "art-18-bis",
-          "titulo": "Artículo 18 bis.",
-          "nota": "Se añade por el art. único.4 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435.",
-          "derogado": false
-        },
-        {
-          "slug": "art-18-ter",
-          "titulo": "Artículo 18 ter.",
-          "nota": "Se añade por el art. único.5 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435.",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21-bis",
-          "titulo": "Artículo 21 bis.",
-          "nota": "Se añade por el art. único.6 de la Ley Orgánica 7/2010, de 27 de octubre. Ref. BOE-A-2010-16435",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Ref. BOE-A-1982-20824 (vigencia 1982-08-16)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19820816",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "13/1982"
@@ -118631,7 +118482,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20130201",
       "fechaPublicacion": "20130208",
-      "fechaActualizacionBoe": "20260605T064726Z",
+      "fechaActualizacionBoe": "20261209T065623Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -118639,171 +118490,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20130209",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2013/02/01/53",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2013-1337/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 45,
       "totalBloques": 7,
       "articulosConHistorial": 10,
-      "modificadosUltimaPasada": 45,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Se modifica el apartado 4 por el art. único.1 del Real Decreto 1386/2018, de 19 de noviembre. Ref. BOE-A-2018-15797",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Definiciones.",
-          "nota": "Redactadas las letras b), d), y renombradas las siguientes conforme a la corrección de errores publicada en BOE núm. 100, de 26 de abril de 2013. Ref. BOE-A-2013-4413.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principio de reemplazo, reducción y refinamiento.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Finalidad de los procedimientos.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Condiciones generales de alojamiento y cuidado de los animales.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Métodos de eutanasia.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Puesta en común de órganos y tejidos.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Transporte de los animales.",
-          "nota": "Redactado el apartado 3 conforme a la corrección de errores publicada en BOE núm. 100, de 26 de abril de 2013. Ref. BOE-A-2013-4413.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Identificación de los animales.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Identificación de los sistemas de confinamiento.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Registros de los animales.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Requisitos adicionales para perros, gatos y primates.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Requisitos generales.",
-          "nota": "Se modifica la letra b) del apartado 4 por el art. único.2 del Real Decreto 1386/2018, de 19 de noviembre. Ref. BOE-A-2018-15797",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Requisitos aplicables al personal.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Autorización de criadores, suministradores y usuarios.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Registro de criadores, suministradores y usuarios.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Requisitos adicionales para los criadores de primates.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Animales criados para ser utilizados en procedimientos.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Animales de especies amenazadas.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Primates.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Animales capturados en la naturaleza.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Animales asilvestrados y animales vagabundos de especies domésticas.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Elección de los métodos.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Condiciones generales de los procedimientos.",
-          "nota": "Ref. BOE-A-2013-1337 (vigencia 2013-02-09)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "53/2013"
@@ -407900,7 +407600,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20070404",
       "fechaPublicacion": "20070515",
-      "fechaActualizacionBoe": "20261112T090658Z",
+      "fechaActualizacionBoe": "20261209T061613Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -407908,171 +407608,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20080101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-nc/lf/2007/04/04/13",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-9829/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 140,
       "totalBloques": 7,
       "articulosConHistorial": 38,
-      "modificadosUltimaPasada": 140,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la Ley Foral.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Sector público foral.",
-          "nota": "Se modifica por la disposición final 1.1 de la Ley Foral 2/2024, de 13 de marzo. Ref. BOE-A-2024-5989",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sistema de fuentes.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Materias que deben regularse por Ley Foral.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Facultades del Gobierno de Navarra en materia de Hacienda Pública.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Convenios y acuerdos de cooperación con otras Administraciones Públicas.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Concepto de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Derechos integrantes de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Límites a los que están sujetos los derechos económicos de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Normas generales.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Prerrogativas correspondientes a los derechos de naturaleza pública de la Hacienda Pública de Navarra.",
-          "nota": "Se modifica por la disposición final 1 de la Ley Foral 21/2020, de 29 de diciembre. Ref. BOE-A-2021-1355#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Providencia de apremio y suspensión del procedimiento de apremio.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Aplazamiento o fraccionamiento de las cantidades adeudadas a la Hacienda Pública de Navarra.",
-          "nota": "Se añade el apartado 3, con efectos para las solicitudes de aplazamiento o fraccionamiento que se presenten a partir de 1 de enero de 2026, por el art. 9 de la Ley Foral 17/2025, de 22 de diciembre. Ref. BOE-A-2026-3910",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Compensación de deudas.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Prescripción de los derechos de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derechos económicos de baja cuantía.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Intereses de demora.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Derechos de naturaleza privada de la Hacienda Pública de Navarra.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Fuentes de las obligaciones.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Exigibilidad de las obligaciones.",
-          "nota": "Se modifica el apartado 2 por la disposición final 2.1 del Decreto-ley Foral 4/2021, de 14 de abril. Ref. BOE-A-2021-9240#df-2",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Extinción de las obligaciones.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Prerrogativas.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Intereses de demora.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Prescripción de las obligaciones.",
-          "nota": "Ref. BOE-A-2007-9829 (vigencia 2008-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "13/2007"
