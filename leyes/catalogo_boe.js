@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T08:34:12.771584+00:00",
+  "actualizado": "2026-12-09T09:04:44.900940+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -1614,7 +1614,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261209T061613Z",
+      "fechaActualizacionBoe": "20261209T080006Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -32454,7 +32454,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261205T061529Z",
+      "fechaActualizacionBoe": "20261209T075739Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -32464,7 +32464,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/1982/08/10/9",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1982-20820/indice.js",
-      "actualizadoLocal": "2026-12-05",
+      "actualizadoLocal": "2026-12-09",
       "esNuevaAlta": false,
       "totalArticulos": 54,
       "totalBloques": 7,
@@ -380758,7 +380758,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20020207",
       "fechaPublicacion": "20020402",
-      "fechaActualizacionBoe": "20261205T061528Z",
+      "fechaActualizacionBoe": "20261209T075738Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -380766,69 +380766,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20020223",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-cm/l/2002/02/07/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2002-6235/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 8,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 8,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-primero-objeto-y-ambito-de-aplicacion",
-          "titulo": "Artículo primero. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-segundo-vivienda-con-proteccion-publica",
-          "titulo": "Artículo segundo. Vivienda con protección pública.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-tercero-promocion-publica",
-          "titulo": "Artículo tercero. Promoción pública.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-cuarto-superficie-maxima-y-tipos",
-          "titulo": "Artículo cuarto. Superficie máxima y tipos.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-quinto-regimen",
-          "titulo": "Artículo quinto. Régimen.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-sexto-promotores-propietarios-y-usuarios",
-          "titulo": "Artículo sexto. Promotores, propietarios y usuarios.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-septimo-intervencion-de-la-junta-de-comunidades",
-          "titulo": "Artículo séptimo. Intervención de la Junta de Comunidades.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-octavo-infracciones-y-sanciones",
-          "titulo": "Artículo octavo. Infracciones y sanciones.",
-          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2/2002"
@@ -406957,7 +406908,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20070404",
       "fechaPublicacion": "20070515",
-      "fechaActualizacionBoe": "20261209T061613Z",
+      "fechaActualizacionBoe": "20261209T080006Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",

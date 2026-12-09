@@ -4271,5 +4271,9 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2011-7411": {
     "fechaAct": "20261208T231003Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-1981-8598": {
+    "fechaAct": "20261209T075643Z",
+    "motivo": "sin fecha informada"
   }
 };
