@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T09:34:10.380650+00:00",
+  "actualizado": "2026-12-09T10:05:26.326536+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261209T084233Z",
+      "fechaActualizacionBoe": "20261209T091444Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -6625,177 +6625,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261201T085318Z",
+      "fechaActualizacionBoe": "20261209T091444Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230412",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 100,
+      "totalBloques": 11,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 100,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Funciones del sistema universitario.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Autonomía de las universidades.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Creación y reconocimiento de las universidades.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. La calidad del sistema universitario.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. La función docente.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Los títulos universitarios.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Los títulos universitarios oficiales.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Estructura de las enseñanzas oficiales.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Convalidación o adaptación de estudios, homologación y declaración de equivalencia de títulos extranjeros, validación de experiencia y reconocimiento de créditos.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Normas generales.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ciudadana.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Desarrollo de proyectos para la investigación, creación y transferencia e intercambio del conocimiento.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Cooperación y coordinación en el sistema universitario.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. La Conferencia General de Política Universitaria.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. El Consejo de Universidades.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. El Consejo de Estudiantes Universitario del Estado.",
-          "nota": "Se modifican los apartados 1 y 4 por el art. 15 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#ad-5",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Cohesión social y territorial.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. La cultura en la Universidad.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Universidad y diversidad lingüística.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. El patrimonio histórico, artístico y cultural universitario y las bibliotecas.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. El deporte y la actividad física en la Universidad.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Fomento de la internacionalización del sistema universitario.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Estrategia de Internacionalización del Sistema Universitario.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Alianzas interuniversitarias.",
-          "nota": "Ref. BOE-A-2023-7500 (vigencia 2023-04-12)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20230412",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "2/2023"
@@ -6808,177 +6659,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20010720",
       "fechaPublicacion": "20010724",
-      "fechaActualizacionBoe": "20261201T082812Z",
+      "fechaActualizacionBoe": "20261209T085905Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20010725",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rdlg/2001/07/20/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2001-14276/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 154,
+      "totalBloques": 10,
       "articulosConHistorial": 49,
-      "modificadosUltimaPasada": 154,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la Ley.",
-          "nota": "Se añade un apartado 2 y reenumera los anteriores apartados con un inciso nuevo en el 5 por el art. 129.1 a .3 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936.",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definición de dominio público hidráulico.",
-          "nota": "Se modifica el apartado e) por la disposición final 1.1 de la Ley 11/2005, de 22 de junio. Ref. BOE-A-2005-10622.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Modificación de la fase atmosférica.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Definición de cauce.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Cauces de dominio privado.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Definición de riberas.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Trabajos de protección en las márgenes.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Modificaciones de los cauces.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Lecho o fondo de los lagos, lagunas y embalses superficiales.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Las charcas situadas en predios de propiedad privada.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Las zonas inundables.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. El dominio público de los acuíferos.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. De la desalación, concepto y requisitos.",
-          "nota": "Se modifica por la disposición final 3 de la ley 42/2007, de 13 de diciembre. Ref. BOE-A-2007-21490.",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Principios rectores de la gestión en materia de aguas.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Derecho a la información.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Definición de cuenca hidrográfica.",
-          "nota": "Se modifica por el art. 129.6 de la Ley 62/2003, dde 30 de diciembre. Ref. BOE-A-2003-23936.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16-bis",
-          "titulo": "Artículo 16 bis. Demarcación hidrográfica",
-          "nota": "Se añade por el art. 129.7 de la Ley 62/2003, dde 30 de diciembre. Ref. BOE-A-2003-23936.",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Funciones del Estado en relación con el dominio público hidráulico.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Régimen jurídico básico aplicable a las Comunidades Autónomas.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. El Consejo Nacional del Agua.",
-          "nota": "Se modifica por la disposición final 4 de la Ley 42/2007, de 13 de diciembre. Ref. BOE-A-2007-21490.",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Materias sometidas a informe preceptivo del Consejo Nacional del Agua.",
-          "nota": "Se modifica el apartado 1 c) por el art. 129.8 de la Ley 62/2003, de 30 de diciembre. Ref. BOE-A-2003-23936.",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Los organismos de cuenca.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Naturaleza y régimen jurídico de los organismos de cuenca.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Funciones.",
-          "nota": "Ref. BOE-A-2001-14276 (vigencia 2001-07-25)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20010725",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "1/2001"
@@ -18270,7 +17972,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20140325",
       "fechaPublicacion": "20140326",
-      "fechaActualizacionBoe": "20261209T075109Z",
+      "fechaActualizacionBoe": "20261209T091513Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -45897,7 +45599,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261104",
       "fechaPublicacion": "20261106",
-      "fechaActualizacionBoe": "20261106T124739Z",
+      "fechaActualizacionBoe": "20261209T090601Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -45905,171 +45607,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20270701",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/11/04/952",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-23267/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 27,
       "totalBloques": 6,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 27,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Autoridades competentes.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Registro Oficial de Biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Comunicaciones en materia de registro.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Comercialización y uso de biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Registro Oficial de Establecimientos y Servicios Biocidas (ROESB).",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Condiciones para la fabricación y el almacenamiento de biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Condiciones para la comercialización de biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Etiquetado.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Requerimientos básicos de los servicios biocidas para realizar tratamientos con biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Conservación de la documentación de las actividades realizadas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Registro de transacciones de biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Exportación.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Tipos de productos biocidas que requieren formación para la realización de tratamientos.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Formación mínima del personal técnico aplicador (personal profesional especializado) para realizar tratamientos con biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Funciones y formación mínima de la persona responsable técnica de los servicios biocidas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Intercambio de información y alertas.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Controles oficiales.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Sujetos responsables de las infracciones.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Infracciones.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Infracciones muy graves.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Infracciones graves.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Infracciones leves.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Régimen de sanciones, principios y procedimiento sancionador.",
-          "nota": "Ref. BOE-A-2026-23267 (vigencia 2027-07-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "20270701",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "952/2026"
@@ -46619,7 +46170,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261104",
       "fechaPublicacion": "20261106",
-      "fechaActualizacionBoe": "20261106T103844Z",
+      "fechaActualizacionBoe": "20261209T090601Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -46627,159 +46178,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20271106",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/11/04/950",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-23265/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 23,
       "totalBloques": 5,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 23,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Definiciones.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Requisitos de calidad nutricional y de sostenibilidad para la contratación, adquisición y oferta de alimentos y bebidas.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Requisitos y criterios generales de calidad nutricional para la oferta de alimentos y bebidas en cafeterías y comedores para profesionales, personas visitantes o población general.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Requisitos de los menús infantiles.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Requisitos de programación para los establecimientos que ofrezcan una única comida principal.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Requisitos de programación de los menús para los establecimientos que ofrezcan régimen de pensión completa.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Requisitos sobre técnicas culinarias aplicadas a la oferta alimentaria.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Medidas sobre instalaciones y organización del servicio de restauración.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Requisitos para el suministro de alimentos y bebidas a través de servicios de venta automática y otros establecimientos.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Criterios de adjudicación.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Cribado nutricional.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Entorno, instalaciones y condiciones para la alimentación.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Enfoque multidisciplinar en la atención nutricional hospitalaria y sociosanitaria.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Requisitos nutricionales de las dietas basales en centros sanitarios y sociosanitarios.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Respeto a la autonomía de la persona usuaria.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Menús especiales y necesidades nutricionales específicas en centros sanitarios y sociosanitarios.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Adquisiciones y disponibilidad excepcionales.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Formación.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Requisitos nutricionales y de sostenibilidad que deben cumplir los centros y servicios sanitarios y sociosanitarios de titularidad privada.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Vigilancia y control.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Régimen sancionador.",
-          "nota": "Ref. BOE-A-2026-23265 (vigencia 2027-11-06)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "20271106",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "950/2026"
@@ -77825,7 +77237,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19981223",
       "fechaPublicacion": "19990126",
-      "fechaActualizacionBoe": "20261001T072928Z",
+      "fechaActualizacionBoe": "20261209T092324Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -77833,171 +77245,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19990726",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1998/12/23/2822",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1999-1826/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 54,
       "totalBloques": 5,
       "articulosConHistorial": 14,
-      "modificadosUltimaPasada": 54,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Autorizaciones y sus efectos.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Registro Nacional de Vehículos.",
-          "nota": "Se modifica por el art. único.2 del Real Decreto 52/2026, de 28 de enero. Ref. BOE-A-2026-2140",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Conceptos básicos.",
-          "nota": "Se suprime la letra k) por el art. único.3 del Real Decreto 52/2026, de 28 de enero. Ref. BOE-A-2026-2140",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Clasificación de los vehículos.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Homologación de tipo de vehículos de motor, remolques y semirremolques y exenciones.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Requisitos de los componentes y unidades técnicas independientes.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Reformas de importancia.",
-          "nota": "Se modifica el apartado 2 por la disposición final 2 del Real Decreto 866/2010, de 2 de julio. Ref. BOE-A-2010-11154.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Marcas.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Conjuntos de vehículos.",
-          "nota": "Téngase en cuenta que esta última actualización, por la que se suprimen los apartados 3 y 4 y se renumera el apartado 5 como 3, establecida por la disposición final 2.1 del Real Decreto 159/2021, de 16 de marzo. Ref. BOE-A-2021-4194#df-2, entra en vigor el 1 de julio de 2021, según determina su disposición final 7.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Inspecciones técnicas de vehículos.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Generalidades. Condiciones técnicas.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Otras condiciones.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Condiciones técnicas de los dispositivos de acoplamiento y otros elementos de los remolques.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Masas y dimensiones.",
-          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 38, de 13 de febrero de 1999. Ref. BOE-A-1999-3698.",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Condiciones técnicas de los dispositivos de alumbrado y señalización óptica.",
-          "nota": "Redactado el apartado 5 conforme a la corrección de errores publicada en BOE núm. 38, de 13 de febrero de 1999. Ref. BOE-A-1999-3698.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Dispositivos obligatorios de alumbrado y señalización óptica.",
-          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 38, de 13 de febrero de 1999. Ref. BOE-A-1999-3698.",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Dispositivos facultativos de alumbrado y señalización óptica.",
-          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 38, de 13 de febrero de 1999. Ref. BOE-A-1999-3698.",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Señales en los vehículos.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Accesorios, repuestos y herramientas de los vehículos en circulación.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Condicionamiento de los dispositivos en función del progreso técnico.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Homologación y características técnicas.",
-          "nota": "Ref. BOE-A-1999-1826 (vigencia 1999-07-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Ciclos y bicicletas.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-22-bis",
-          "titulo": "Artículo 22 bis. Vehículos de movilidad personal.",
-          "nota": "Se modifica por el art. único.4 del Real Decreto 52/2026, de 28 de enero. Ref. BOE-A-2026-2140",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Vehículos de tracción animal.",
-          "nota": "Redactado el apartado 5 conforme a la corrección de errores publicada en BOE núm. 38, de 13 de febrero de 1999. Ref. BOE-A-1999-3698.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2822/1998"
@@ -131245,7 +130506,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19970530",
       "fechaPublicacion": "19970613",
-      "fechaActualizacionBoe": "20260421T064644Z",
+      "fechaActualizacionBoe": "20261209T090838Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -131253,129 +130514,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19970913",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1997/05/30/775",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1997-12854/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 18,
       "totalBloques": 5,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 18,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Requisitos para la homologación.",
-          "nota": "Se suprimen los apartados 2, 3 y se modifica el apartado 1.g) por la disposición final 1 del Real Decreto 256/2013, de 12 de abril. Ref. BOE-A-2013-3908.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Procedimiento para la homologación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Inscripción en el registro oficial de sociedades de tasación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Incompatibilidades de las sociedades de tasación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Ámbito de actuación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Requisitos para la homologación e inscripción.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Procedimiento para la homologación e inscripción.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Incompatibilidades de los servicios de tasación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Obligaciones de secreto.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Obligaciones y responsabilidades.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Incompatibilidades de los profesionales.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Registros especiales.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Supervisión de los servicios y sociedades de tasación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Procedimiento sancionador.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Competencias sancionadoras.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Pérdida de la homologación.",
-          "nota": "Ref. BOE-A-1997-12854 (vigencia 1997-09-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "775/1997"
@@ -138659,7 +137811,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071029",
       "fechaPublicacion": "20071113",
-      "fechaActualizacionBoe": "20261209T075109Z",
+      "fechaActualizacionBoe": "20261209T091512Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",

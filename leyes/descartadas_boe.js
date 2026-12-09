@@ -4273,7 +4273,7 @@ window.BOE_DESCARTADAS = {
     "motivo": "sin fecha informada"
   },
   "BOE-A-1981-8598": {
-    "fechaAct": "20261209T075643Z",
+    "fechaAct": "20261209T091036Z",
     "motivo": "sin fecha informada"
   }
 };

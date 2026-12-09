@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2001-14276.
+// Índice de artículos de BOE-A-2001-14276 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2001-14276"] = {
   "idBoe": "BOE-A-2001-14276",
@@ -7,1707 +7,2019 @@ window.BOE_INDICES["BOE-A-2001-14276"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20010720",
   "fechaPublicacion": "20010724",
-  "fechaActualizacionBoe": "20261201T082812Z",
+  "fechaVigencia": "20010725",
+  "fechaActualizacionBoe": "20261209T085905Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rdlg/2001/07/20/1",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 10,
   "articulos": [
     {
       "id": "articulo-unico",
       "titulo": "Artículo único.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2001-14276/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto de la Ley.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2001-14276/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Definición de dominio público hidráulico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO I — De los bienes que lo integran",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Modificación de la fase atmosférica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO I — De los bienes que lo integran",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Definición de cauce.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO II — De los cauces, riberas y márgenes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Cauces de dominio privado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO II — De los cauces, riberas y márgenes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Definición de riberas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO II — De los cauces, riberas y márgenes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Trabajos de protección en las márgenes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO II — De los cauces, riberas y márgenes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Modificaciones de los cauces.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO II — De los cauces, riberas y márgenes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Lecho o fondo de los lagos, lagunas y embalses superficiales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO III — De los lagos, lagunas, embalses y terrenos inundables",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Las charcas situadas en predios de propiedad privada.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO III — De los lagos, lagunas, embalses y terrenos inundables",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Las zonas inundables.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO III — De los lagos, lagunas, embalses y terrenos inundables",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. El dominio público de los acuíferos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO IV — De los acuíferos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. De la desalación, concepto y requisitos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2001-14276/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del dominio público hidráulico del Estado",
       "capitulo": "CAPÍTULO V — De las aguas procedentes de la desalación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Principios rectores de la gestión en materia de aguas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Derecho a la información.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Definición de cuenca hidrográfica.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16-bis",
       "titulo": "Artículo 16 bis. Demarcación hidrográfica",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Funciones del Estado en relación con el dominio público hidráulico.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Régimen jurídico básico aplicable a las Comunidades Autónomas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. El Consejo Nacional del Agua.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO II — Del Consejo Nacional del Agua",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Materias sometidas a informe preceptivo del Consejo Nacional del Agua.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO II — Del Consejo Nacional del Agua",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Los organismos de cuenca.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 1.ª Configuración y funciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Naturaleza y régimen jurídico de los organismos de cuenca.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 1.ª Configuración y funciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Funciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 1.ª Configuración y funciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Otras atribuciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 1.ª Configuración y funciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Colaboración con las Comunidades Autónomas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 1.ª Configuración y funciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Órganos de Gobierno, Administración y Cooperación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Composición de la Junta de Gobierno.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Atribuciones de la Junta de Gobierno.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Nombramiento de los Presidentes de organismos de cuenca.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Funciones del Presidente del Organismo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. La Asamblea de Usuarios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Las Juntas de Explotación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. La Comisión de Desembalse.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Las Juntas de Obras.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Consejo del Agua de la cuenca.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Composición.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-bis",
       "titulo": "Artículo 36 bis. Comité de Autoridades Competentes.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-ter",
       "titulo": "Artículo 36 ter. Notificación de autoridades competentes.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 2.ª Órganos de Gobierno, Administración y Cooperación.",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Adscripción de bienes a los organismos de cuenca.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 3.ª Hacienda y Patrimonio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Patrimonio propio.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 3.ª Hacienda y Patrimonio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Ingresos del organismo",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2001-14276/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De la administración pública del agua",
       "capitulo": "CAPÍTULO III — De los organismos de cuenca",
       "seccion": "Sección 3.ª Hacienda y Patrimonio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Objetivos y criterios de la planificación hidrológica:",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40-bis",
       "titulo": "Artículo 40 bis. Definiciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Elaboración de los planes hidrológicos de cuenca.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Contenido de los planes hidrológicos de cuenca.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Previsiones de los planes hidrológicos de cuenca.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Declaración de utilidad pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Contenido del Plan Hidrológico Nacional.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Obras hidráulicas de interés general.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2001-14276/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la planificación hidrológica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Obligaciones de los predios inferiores.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO I — Servidumbres legales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Régimen jurídico de la servidumbre de acueducto.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO I — Servidumbres legales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Titularidad de los elementos de la servidumbre.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO I — Servidumbres legales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Usos comunes.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Usos comunes especiales sujetos a declaración responsable.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Formas de adquirir el derecho al uso privativo.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Extinción del derecho al uso privativo.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Usos privativos por disposición legal.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Facultades del organismo de cuenca en relación con el aprovechamiento y control de los caudales concedidos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Masas de agua subterránea en riesgo de no alcanzar el buen estado cuantitativo o químico.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Aprovechamientos mineros.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Situaciones excepcionales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO II — De los usos comunes y privativos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Concesión administrativa.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Orden de preferencia de usos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Condiciones generales de las concesiones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Concesiones para riego en régimen de servicio público.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Transmisión de aprovechamientos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Modificación de las características de la concesión.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Revisión de las concesiones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Caducidad de las concesiones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 1.ª La concesión de aguas en general",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Del contrato de cesión de derechos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Formalización, autorización y registro del contrato de cesión.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Objeto del contrato de cesión.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Instalaciones e infraestructuras hidráulicas necesarias.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Centros de intercambio de derechos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Infraestructuras de conexión intercuencas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 2.ª Cesión de derechos al uso privativo de las aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Preferencia para el otorgamiento de autorizaciones de investigación de aguas subterráneas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 3.ª Alumbramiento y utilización de aguas subterráneas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Autorizaciones para investigación de aguas subterráneas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 3.ª Alumbramiento y utilización de aguas subterráneas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Determinación del lugar de emplazamiento de las instalaciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 3.ª Alumbramiento y utilización de aguas subterráneas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Afección a captaciones anteriores.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 3.ª Alumbramiento y utilización de aguas subterráneas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Aprovechamiento de los cauces o bienes situados en ellos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 4.ª Otras autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77-bis",
       "titulo": "Artículo 77 bis. Instalación de plantas fotovoltaicas flotantes en el dominio público hidráulico.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 4.ª Otras autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Navegación recreativa en embalses.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 4.ª Otras autorizaciones y concesiones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Procedimiento para otorgar concesiones y autorizaciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 5.ª Procedimiento",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Características del Registro de Aguas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO III — De las autorizaciones y concesiones",
       "seccion": "Sección 6.ª Registro de Aguas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Obligación de constituir comunidades de usuarios.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Naturaleza y régimen jurídico de las comunidades de usuarios.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Facultades de las comunidades de usuarios.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Órganos de las comunidades de usuarios.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Pervivencia de organizaciones tradicionales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Titularidad de las obras que integran el aprovechamiento.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Comunidades de usuarios de unidades hidrogeológicas y de acuíferos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Comunidades de aprovechamiento conjunto de aguas superficiales y subterráneas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Requisitos para el abastecimiento a varias poblaciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Comunidades de usuarios de vertidos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Otras comunidades de usuarios. Normas de aplicación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2001-14276/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la utilización del dominio público hidráulico",
       "capitulo": "CAPÍTULO IV — De las comunidades de usuarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Objetivos de la protección.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92-bis",
       "titulo": "Artículo 92 bis. Objetivos medioambientales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92-ter",
       "titulo": "Artículo 92 ter. Estados de las masas de agua.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92-quater",
       "titulo": "Artículo 92 quáter. Programas de medidas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Concepto de contaminación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Policía de aguas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Apeo y deslinde de los cauces de dominio público.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Zona de servidumbre y policía en embalses superficiales, lagos y lagunas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Actuaciones contaminantes prohibidas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Limitaciones medioambientales a las autorizaciones y concesiones.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Protección de las aguas subterráneas frente a intrusiones de aguas salinas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99-bis",
       "titulo": "Artículo 99 bis. Registro de Zonas Protegidas",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Concepto.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Autorización de vertido.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Autorización de vertido en acuíferos y aguas subterráneas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Limitaciones a las actuaciones industriales contaminantes.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Revisión de las autorizaciones de vertido.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Vertidos no autorizados.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Suspensión de actividades que originan vertidos no autorizados.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Explotación de depuradoras por el Organismo de cuenca.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Empresas de vertido.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 1.ª Vertidos al dominio público hidráulico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108-bis",
       "titulo": "Artículo 108 bis. Principios generales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO II — De los vertidos",
       "seccion": "Sección 2.ª Vertidos marinos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. La reutilización de las aguas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO III — De la reutilización de las aguas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109-bis",
       "titulo": "Artículo 109 bis. Régimen jurídico del uso de las aguas regeneradas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO III — De la reutilización de las aguas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109-ter",
       "titulo": "Artículo 109 ter. Régimen jurídico de la producción y suministro de aguas regeneradas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO III — De la reutilización de las aguas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109-quater",
       "titulo": "Artículo 109 quater. Control del cumplimiento de la autorización otorgada.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO III — De la reutilización de las aguas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109-quinquies",
       "titulo": "Artículo 109 quinquies. Costes asociados a la reutilización de aguas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO III — De la reutilización de las aguas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Ayudas del Estado para actividades que mejoren la calidad de las aguas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO IV — De los auxilios del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Concepto y características.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2001-14276/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la protección del dominio público hidráulico y de la calidad de las aguas.",
       "capitulo": "CAPÍTULO V — De las zonas húmedas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111-bis",
       "titulo": "Artículo 111 bis. Principios generales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Canon de utilización de los bienes del dominio público hidráulico.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112-bis",
       "titulo": "Artículo 112 bis. Canon por utilización de las aguas continentales para la producción de energía eléctrica.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Canon de control de vertidos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Canon de regulación y tarifa de utilización del agua.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Naturaleza económico-administrativa de las liquidaciones.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2001-14276/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del régimen económico-financiero de la utilización del dominio público hidráulico",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Acciones constitutivas de infracción.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Calificación de las infracciones.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Indemnizaciones por daños y perjuicios al dominio público hidráulico.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Multas coercitivas.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Infracciones constitutivas de delito o falta.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Jurisdicción competente.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121-bis",
       "titulo": "Artículo 121 bis. Responsabilidad comunitaria.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2001-14276/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las infracciones y sanciones y de la competencia de los Tribunales",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Concepto de obra hidráulica.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Régimen jurídico de la obra hidráulica.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123-bis",
       "titulo": "Artículo 123 bis. Seguridad de presas y embalses.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Competencias para la ejecución, gestión y explotación de las obras hidráulicas públicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Encomienda de gestión. Concesiones sin competencia de proyectos.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Gastos de conservación y funcionamiento.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Prerrogativas de la obra hidráulica de interés general.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Coordinación de competencias concurrentes.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Evaluación de impacto ambiental.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Declaración de utilidad pública y necesidad de ocupación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Declaración de una obra hidráulica como de interés general.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO I — Concepto y naturaleza jurídica de las obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Régimen jurídico de las sociedades estatales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO II — De las sociedades estatales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Régimen jurídico.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO III — De los contratos de concesión de obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Plazos.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO III — De los contratos de concesión de obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Pliego de condiciones administrativas particulares.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2001-14276/title10.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — De las obras hidráulicas",
       "capitulo": "CAPÍTULO III — De los contratos de concesión de obras hidráulicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

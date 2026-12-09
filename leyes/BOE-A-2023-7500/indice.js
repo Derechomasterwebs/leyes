@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2023-7500.
+// Índice de artículos de BOE-A-2023-7500 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2023-7500"] = {
   "idBoe": "BOE-A-2023-7500",
@@ -7,1113 +7,1317 @@ window.BOE_INDICES["BOE-A-2023-7500"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20230322",
   "fechaPublicacion": "20230323",
-  "fechaActualizacionBoe": "20261201T085318Z",
+  "fechaVigencia": "20230412",
+  "fechaActualizacionBoe": "20261209T091444Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 11,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-7500/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Funciones del sistema universitario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-7500/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Funciones del sistema universitario y autonomía de las universidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Autonomía de las universidades.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-7500/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Funciones del sistema universitario y autonomía de las universidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Creación y reconocimiento de las universidades.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-7500/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Creación y reconocimiento de las universidades y calidad del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. La calidad del sistema universitario.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-7500/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Creación y reconocimiento de las universidades y calidad del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. La función docente.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-7500/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización de enseñanzas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Los títulos universitarios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-7500/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización de enseñanzas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Los títulos universitarios oficiales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-7500/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización de enseñanzas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Estructura de las enseñanzas oficiales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-7500/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización de enseñanzas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Convalidación o adaptación de estudios, homologación y declaración de equivalencia de títulos extranjeros, validación de experiencia y reconocimiento de créditos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-7500/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización de enseñanzas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Normas generales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-7500/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Investigación y transferencia e intercambio del conocimiento e innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Fomento de la Ciencia Abierta y Ciencia Ciudadana.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-7500/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Investigación y transferencia e intercambio del conocimiento e innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Desarrollo de proyectos para la investigación, creación y transferencia e intercambio del conocimiento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-7500/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Investigación y transferencia e intercambio del conocimiento e innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Cooperación y coordinación en el sistema universitario.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-7500/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Cooperación, coordinación y participación en el sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. La Conferencia General de Política Universitaria.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-7500/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Cooperación, coordinación y participación en el sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. El Consejo de Universidades.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-7500/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Cooperación, coordinación y participación en el sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. El Consejo de Estudiantes Universitario del Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-7500/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Cooperación, coordinación y participación en el sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Cohesión social y territorial.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-7500/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Universidad, sociedad y cultura",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. La cultura en la Universidad.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-7500/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Universidad, sociedad y cultura",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Universidad y diversidad lingüística.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-7500/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Universidad, sociedad y cultura",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. El patrimonio histórico, artístico y cultural universitario y las bibliotecas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-7500/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Universidad, sociedad y cultura",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. El deporte y la actividad física en la Universidad.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-7500/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Universidad, sociedad y cultura",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Fomento de la internacionalización del sistema universitario.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Estrategia de Internacionalización del Sistema Universitario.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Alianzas interuniversitarias.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Títulos y programas conjuntos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Movilidad internacional de la comunidad universitaria.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Atracción de talento.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Centros en el extranjero.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Cooperación internacional universitaria para la solidaridad y el desarrollo.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-7500/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Internacionalización del sistema universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Derecho de acceso.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Becas y ayudas al estudio.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Derechos relativos a la formación académica.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Derechos de participación y representación.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Eficacia y garantía de los derechos.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Deberes del estudiantado.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Equidad y no discriminación.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-7500/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — El estudiantado en el Sistema Universitario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Régimen jurídico.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Rendición de cuentas, transparencia e integridad.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Centros y estructuras.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Creación, modificación y supresión de centros y estructuras.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Adscripción de centros.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Unidades básicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO I — Régimen jurídico y estructura de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Normas generales de gobernanza, representación y participación en las universidades públicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. El Claustro Universitario.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. El Consejo de Gobierno.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. El Consejo Social.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. El Consejo de Estudiantes.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Otros órganos colegiados.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. El Rector o la Rectora y su Equipo de Gobierno.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. La elección del Rector o la Rectora.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Otros órganos unipersonales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO II — Gobernanza de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Marco normativo.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Autonomía económica y financiera.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Suficiencia financiera.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Programación y sistema de financiación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Presupuesto.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Patrimonio.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Transparencia y rendición de cuentas en la gestión económico-financiera.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Colaboración con otras entidades o personas físicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Entidades o empresas basadas en el conocimiento.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Consideración de los proyectos de investigación, desarrollo e innovación como unidades funcionales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Creación de fundaciones públicas y otras personas jurídicas públicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO III — Régimen económico y financiero de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Personal docente e investigador.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Promoción de la equidad entre el personal docente e investigador.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Movilidad temporal del personal docente e investigador.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Formación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Cuerpos docentes universitarios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Acreditación de los cuerpos docentes universitarios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Personal de los cuerpos docentes universitarios que ocupe plaza vinculada a servicios asistenciales y de salud pública de instituciones sanitarias.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Concursos para el acceso a plazas de los cuerpos docentes universitarios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Concursos de movilidad del profesorado.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Comisiones de reclamaciones.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Reingreso de excedentes al servicio activo.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Régimen de dedicación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Retribuciones del personal docente e investigador funcionario.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 1.ª El profesorado de los cuerpos docentes universitarios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Normas generales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Profesoras y Profesores Ayudantes Doctoras/es.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Profesoras y Profesores Asociadas/os.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Profesoras y Profesores Sustitutas/os.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Profesoras y Profesores Eméritas/os.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Profesoras y Profesores Permanentes Laborales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Profesoras y Profesores Visitantes.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Profesoras y Profesores Distinguidas/os.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Acreditación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Concursos para el acceso a plazas de personal docente e investigador laboral.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Retribuciones del personal docente e investigador laboral.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 2.ª El personal docente e investigador laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Profesorado de la Unión Europea.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO IV — Personal docente e investigador de las universidades públicas",
       "seccion": "Sección 3.ª El profesorado de la Unión Europea",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Personal técnico, de gestión y de administración y servicios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Carrera profesional.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Acceso a plazas de personal técnico, de gestión y de administración y servicios de las universidades públicas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Provisión de puestos de trabajo.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Retribuciones.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Formación y movilidad.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-7500/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Régimen específico de las universidades públicas",
       "capitulo": "CAPÍTULO V — Personal técnico, de gestión y de administración y servicios de las universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Régimen jurídico.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Creación de universidades y centros universitarios.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Centros y estructuras.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Órganos de gobierno.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Personal docente e investigador.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Régimen económico-financiero.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-7500/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Régimen específico de las universidades privadas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
