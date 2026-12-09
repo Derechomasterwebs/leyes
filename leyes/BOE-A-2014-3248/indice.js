@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2014-3248"] = {
   "fechaDisposicion": "20140325",
   "fechaPublicacion": "20140326",
   "fechaVigencia": "20140327",
-  "fechaActualizacionBoe": "20261209T093903Z",
+  "fechaActualizacionBoe": "20261209T101754Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

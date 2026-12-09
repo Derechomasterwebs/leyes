@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2011-9617.
+// Índice de artículos de BOE-A-2011-9617 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2011-9617"] = {
   "idBoe": "BOE-A-2011-9617",
@@ -7,673 +7,797 @@ window.BOE_INDICES["BOE-A-2011-9617"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20110601",
   "fechaPublicacion": "20110602",
-  "fechaActualizacionBoe": "20261127T094203Z",
+  "fechaVigencia": "20111202",
+  "fechaActualizacionBoe": "20261209T100254Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2011/06/01/14",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 5,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Objetivos generales.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Sistema Español de Ciencia, Tecnología e Innovación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Principios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4-bis",
       "titulo": "Artículo 4 bis. Transversalidad de género.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4-ter",
       "titulo": "Artículo 4 ter. Medidas para la igualdad efectiva.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. La evaluación en la asignación de los recursos públicos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2011-9617/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Estrategia Española de Ciencia, Tecnología e Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Estrategia Española de Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Consejo de Política Científica, Tecnológica y de Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Consejo Asesor de Ciencia, Tecnología e Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Comité Español de Ética de la Investigación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Sistema de Información sobre Ciencia, Tecnología e Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11-bis",
       "titulo": "Artículo 11 bis. Evaluación externa e independiente del Plan Estatal de Investigación Científica y Técnica y de Innovación y de la Estrategia Española de Ciencia, Tecnología e Innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2011-9617/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Gobernanza del Sistema Español de Ciencia, Tecnología e Innovación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Ámbito de aplicación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Personal investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Derechos del personal investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Deberes del personal investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Criterios de selección del personal investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Movilidad del personal de investigación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Participación del personal de investigación de los agentes de ejecución del sector público en sociedades mercantiles.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Personas colaboradoras y expertas o especialistas científicas y tecnológicas y de innovación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Modalidades contractuales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Contrato predoctoral.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Contrato de acceso de personal investigador doctor.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-bis",
       "titulo": "Artículo 22 bis. Reconocimiento del certificado R3 como investigador/a establecido/a y participación en procesos selectivos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Contrato de investigador/a distinguido/a.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23-bis",
       "titulo": "Artículo 23 bis. Contrato de actividades científico-técnicas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO I — Personal Investigador al servicio de las Universidades públicas, de los Organismos Públicos de Investigación y de los Organismos de investigación de otras Administraciones Públicas",
       "seccion": "Sección 2.ª Contratación del personal investigador de carácter laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Ámbito de aplicación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 1.ª Personal investigador al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Carrera profesional del personal investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 1.ª Personal investigador al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Acceso al empleo público y promoción interna.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 1.ª Personal investigador al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Personal de investigación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 2.ª Personal de investigación al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Derechos y deberes del personal técnico al servicio de los Organismos Públicos de Investigación de la Administración General del Estado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 2.ª Personal de investigación al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Personal técnico funcionario al servicio de los Organismos Públicos de Investigación de la Administración General del Estado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 2.ª Personal de investigación al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Contratación de personal técnico laboral para la realización de proyectos específicos de investigación científica y técnica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO II — Especificidades aplicables al personal al servicio de los Organismos Públicos de Investigación de la Administración General del Estado",
       "seccion": "Sección 2.ª Personal de investigación al servicio de los organismos públicos de Investigación de la Administración General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Acceso a los cuerpos docentes universitarios de las Universidades públicas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO III — Especificidades aplicables al personal docente e investigador al servicio de las Universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Dedicación del personal docente e investigador.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO III — Especificidades aplicables al personal docente e investigador al servicio de las Universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32-bis",
       "titulo": "Artículo 32 bis. Contratos para la realización de proyectos y para la ejecución de planes y programas públicos de investigación científica y técnica o de innovación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2011-9617/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos humanos dedicados a la investigación",
       "capitulo": "CAPÍTULO III — Especificidades aplicables al personal docente e investigador al servicio de las Universidades públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Medidas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Convenios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Titularidad y carácter patrimonial de los resultados de la actividad investigadora y del derecho a solicitar los correspondientes títulos y recurrir a mecanismos de salvaguarda de la propiedad industrial e intelectual, las obtenciones vegetales y los secretos empresariales para su protección.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35-bis",
       "titulo": "Artículo 35 bis. Valorización y transferencia del conocimiento.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Aplicación del Derecho privado a los contratos relativos a la promoción y gestión de resultados de la actividad de investigación, desarrollo e innovación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-bis",
       "titulo": "Artículo 36 bis. Aplicación del Derecho privado a las transmisiones a terceros de derechos sobre los resultados de la actividad investigadora por Organismos Públicos de Investigación, universidades públicas y entidades dependientes de la Administración General del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-ter",
       "titulo": "Artículo 36 ter. Aplicación del Derecho privado a las transmisiones a terceros de derechos sobre los resultados de la actividad investigadora por organismos de investigación de otras Administraciones Públicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-quater",
       "titulo": "Artículo 36 quater. Cooperación de los agentes públicos de ejecución con el sector privado a través de la participación en entidades basadas en el conocimiento.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-quinquies",
       "titulo": "Artículo 36 quinquies. Mecanismos de evaluación de las actividades de transferencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-sexies",
       "titulo": "Artículo 36 sexies. Compra pública de innovación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36-septies",
       "titulo": "Artículo 36 septies. Colaboración con otras entidades o personas físicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Ciencia abierta.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Cultura científica y tecnológica.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO II — Transferencia y difusión de los resultados de la actividad de investigación, desarrollo e innovación y cultura científica, tecnológica e innovadora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Internacionalización del Sistema Español de Ciencia, Tecnología e Innovación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO III — Internacionalización del sistema y cooperación al desarrollo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Cooperación al desarrollo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2011-9617/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Impulso de la investigación científica y técnica, la innovación, la transferencia del conocimiento, la difusión y la cultura científica, tecnológica e innovadora",
       "capitulo": "CAPÍTULO III — Internacionalización del sistema y cooperación al desarrollo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Comisión Delegada del Gobierno para Política Científica, Tecnológica y de Innovación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO I — Gobernanza",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Plan Estatal de Investigación Científica y Técnica y de Innovación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO I — Gobernanza",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Plan Estatal de Innovación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO I — Gobernanza",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Ejes prioritarios del Plan Estatal de Innovación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO I — Gobernanza",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Agentes de financiación adscritos al Ministerio de Ciencia e Innovación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO II — Agentes de financiación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Agentes de ejecución de la Administración General del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO III — Agentes de ejecución",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Organismos Públicos de Investigación de la Administración General del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2011-9617/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Fomento y coordinación de la investigación científica y técnica en la Administración General del Estado",
       "capitulo": "CAPÍTULO III — Agentes de ejecución",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

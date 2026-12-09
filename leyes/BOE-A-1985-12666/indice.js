@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1985-12666"] = {
   "fechaDisposicion": "19850701",
   "fechaPublicacion": "19850702",
   "fechaVigencia": "19850703",
-  "fechaActualizacionBoe": "20261209T095428Z",
+  "fechaActualizacionBoe": "20261209T102207Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

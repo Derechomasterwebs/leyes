@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T10:35:14.615190+00:00",
+  "actualizado": "2026-12-09T11:05:17.087646+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261209T094935Z",
+      "fechaActualizacionBoe": "20261209T102324Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -3899,7 +3899,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19850701",
       "fechaPublicacion": "19850702",
-      "fechaActualizacionBoe": "20261209T095428Z",
+      "fechaActualizacionBoe": "20261209T102207Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -3914,159 +3914,8 @@ window.BOE_CATALOGO = {
       "totalArticulos": 700,
       "totalBloques": 41,
       "articulosConHistorial": 406,
-      "modificadosUltimaPasada": 45,
-      "ultimosCambios": [
-        {
-          "slug": "art-107",
-          "titulo": "Artículo 107.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-108",
-          "titulo": "Artículo 108.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-109",
-          "titulo": "Artículo 109.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-110",
-          "titulo": "Artículo 110.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-111",
-          "titulo": "Artículo 111.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-112",
-          "titulo": "Artículo 112.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-113",
-          "titulo": "Artículo 113.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-114",
-          "titulo": "Artículo 114.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-115",
-          "titulo": "Artículo 115.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-116",
-          "titulo": "Artículo 116.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-117",
-          "titulo": "Artículo 117.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-118",
-          "titulo": "Artículo 118.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-119",
-          "titulo": "Artículo 119.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-120",
-          "titulo": "Artículo 120.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-121",
-          "titulo": "Artículo 121.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-122",
-          "titulo": "Artículo 122.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-123",
-          "titulo": "Artículo 123.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-124",
-          "titulo": "Artículo 124.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-125",
-          "titulo": "Artículo 125.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-126",
-          "titulo": "Artículo 126.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-127",
-          "titulo": "Artículo 127.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-128",
-          "titulo": "Artículo 128.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-129",
-          "titulo": "Artículo 129.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-130",
-          "titulo": "Artículo 130.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        },
-        {
-          "slug": "art-131",
-          "titulo": "Artículo 131.",
-          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
-          "derogado": true
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
@@ -5187,177 +5036,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031117",
       "fechaPublicacion": "20031118",
-      "fechaActualizacionBoe": "20261203T081031Z",
+      "fechaActualizacionBoe": "20261209T100255Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040218",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2003/11/17/38",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-20977/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 69,
+      "totalBloques": 5,
       "articulosConHistorial": 23,
-      "modificadosUltimaPasada": 69,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Concepto de subvención.",
-          "nota": "Se añade la letra j) al apartado 4 por la disposición final 7 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-7",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación subjetivo.",
-          "nota": "Se declara la constitucionalidad del apartado 4.a), siempre que se interprete en los términos establecidos en el fundamento jurídico 9 A), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206 y en los términos del fundamento jurídico 4.a), por Sentencia del TC 135/2013, de 6 de junio. Ref. BOE-A-2013-7211",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Exclusiones del ámbito de aplicación de la ley.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Régimen jurídico de las subvenciones.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Régimen jurídico de las subvenciones financiadas con cargo a fondos de la Unión Europea.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Responsabilidad financiera derivada de la gestión de fondos procedentes de la Unión Europea.",
-          "nota": "Se declara la insconstitucionalidad y nulidad del apartado 1.a), en la redacción dada por la disposición final 2 del Real Decreto-ley 7/2013, de 28 de junio, por Sentencia del TC 70/2016, de 14 de abril de 2016. Ref. BOE-A-2016-4854.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Principios generales.",
-          "nota": "Se modifica el apartado 1 por la disposición final 13.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Requisitos para el otorgamiento de las subvenciones.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Órganos competentes para la concesión de subvenciones.",
-          "nota": "Se modifica el apartado 2 por la disposición final 16.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-17",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Beneficiarios.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Entidades colaboradoras.",
-          "nota": "Se declara la constitucionalidad del apartado 1, según lo indicado en el fundamento jurídico 9 F) a), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Requisitos para obtener la condición de beneficiario o entidad colaboradora.",
-          "nota": "Se modifica el apartado 3 bis por el art. 214 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-26",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Obligaciones de los beneficiarios.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Obligaciones de las entidades colaboradoras.",
-          "nota": "Se declara la constitucionalidad de las letras a) y b) del apartado 1, según lo indicado en el fundamento jurídico 9 F) b), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Convenios y contratos con Entidades Colaboradoras.",
-          "nota": "Téngase en cuenta que se declara inconstitucional la disposición final 11 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. que da redacción al título y a los apartados 5 y 6 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia del TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223.",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Bases reguladoras de la concesión de las subvenciones.",
-          "nota": "Téngase en cuenta que se declara la inconstitucionalidad del inciso destacado en negrita del apartado 3.b) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-A-2018-6825",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Publicidad de las subvenciones.",
-          "nota": "Téngase en cuenta que esta redacción será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Financiación de las actividades subvencionadas.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Base de Datos Nacional de Subvenciones (BDNS).",
-          "nota": "Se modifican los apartados 5 y 8 por la disposición final 13.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Régimen de garantías.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Procedimientos de concesión.",
-          "nota": "Se modifica el apartado 2.a) por la disposición final 12 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Iniciación.",
-          "nota": "Téngase en cuenta que esta redacción del primer párrafo del apartado 2 será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Instrucción.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Resolución.",
-          "nota": "Ref. BOE-A-2003-20977 (vigencia 2004-02-18)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20040218",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "38/2003",
@@ -17974,7 +17674,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20140325",
       "fechaPublicacion": "20140326",
-      "fechaActualizacionBoe": "20261209T093903Z",
+      "fechaActualizacionBoe": "20261209T101754Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -18380,177 +18080,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110601",
       "fechaPublicacion": "20110602",
-      "fechaActualizacionBoe": "20261127T094203Z",
+      "fechaActualizacionBoe": "20261209T100254Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20111202",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2011/06/01/14",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-9617/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 60,
+      "totalBloques": 5,
       "articulosConHistorial": 36,
-      "modificadosUltimaPasada": 60,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2011-9617 (vigencia 2011-12-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Objetivos generales.",
-          "nota": "Se modifica por el art. único.1 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sistema Español de Ciencia, Tecnología e Innovación.",
-          "nota": "Se modifica el apartado 2 y se añade el 5 por el art. único.2 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios.",
-          "nota": "Se modifica el apartado 1 por el art. único.3 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis. Transversalidad de género.",
-          "nota": "Se añade por el art. único.4 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-ter",
-          "titulo": "Artículo 4 ter. Medidas para la igualdad efectiva.",
-          "nota": "Se añade por el art. único.5 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. La evaluación en la asignación de los recursos públicos.",
-          "nota": "Ref. BOE-A-2011-9617 (vigencia 2011-12-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Estrategia Española de Ciencia, Tecnología e Innovación.",
-          "nota": "Se modifica por el art. único.6 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Estrategia Española de Innovación.",
-          "nota": "Se suprime por el art. único.7 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": true
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Consejo de Política Científica, Tecnológica y de Innovación.",
-          "nota": "Se modifican los apartados 1, 2 y 4 por el art. único.8 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Consejo Asesor de Ciencia, Tecnología e Innovación.",
-          "nota": "Se modifican los apartados 2 y 3 por el art. único.9 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Comité Español de Ética de la Investigación.",
-          "nota": "Se modifican los apartados 1 y 2 por el art. único.10 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Sistema de Información sobre Ciencia, Tecnología e Innovación.",
-          "nota": "Se modifica por el art. único.11 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-11-bis",
-          "titulo": "Artículo 11 bis. Evaluación externa e independiente del Plan Estatal de Investigación Científica y Técnica y de Innovación y de la Estrategia Española de Ciencia, Tecnología e Innovación.",
-          "nota": "Se añade por el art. único.12 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-9617 (vigencia 2011-12-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Personal investigador.",
-          "nota": "Ref. BOE-A-2011-9617 (vigencia 2011-12-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Derechos del personal investigador.",
-          "nota": "Se modifica la letra a) y se añade la letra m) por el art. único.13 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Deberes del personal investigador.",
-          "nota": "Se modifica por el art. único.14 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Criterios de selección del personal investigador.",
-          "nota": "Ref. BOE-A-2011-9617 (vigencia 2011-12-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Movilidad del personal de investigación.",
-          "nota": "Se modifican los apartado 5 y 9 por el art. 27.1 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-9",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Participación del personal de investigación de los agentes de ejecución del sector público en sociedades mercantiles.",
-          "nota": "Se modifica por el art. único.16 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Personas colaboradoras y expertas o especialistas científicas y tecnológicas y de innovación.",
-          "nota": "Se modifica por el art. único.17 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Modalidades contractuales.",
-          "nota": "Se modifican los apartados 1, 2 y 4 por el art. único.18 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#au",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Contrato predoctoral.",
-          "nota": "Se modifica la letra b) por el art. 27.2 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-9",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Contrato de acceso de personal investigador doctor.",
-          "nota": "Se modifica la letra e) del apartado 1 por el art. 27.3 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-9",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20111202",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "14/2011",
@@ -37483,7 +37034,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20250102",
       "fechaPublicacion": "20250103",
-      "fechaActualizacionBoe": "20261117T082110Z",
+      "fechaActualizacionBoe": "20261209T102207Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -37491,165 +37042,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20250403",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2025/01/02/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2025-76/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 24,
       "totalBloques": 2,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 24,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Modificación de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
-          "nota": "h) La prohibición o la propuesta de modificación de reuniones previstas en la Ley Orgánica 9/1983, de 15 de julio, reguladora del derecho de reunión.",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Concepto y caracterización de los medios adecuados de solución de controversias en vía no jurisdiccional.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación de los medios adecuados de solución de controversias.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principio de autonomía privada en el desarrollo de los medios adecuados de solución de controversias.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Requisito de procedibilidad.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Asistencia letrada.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Efectos de la apertura del proceso de negociación y de su terminación sin acuerdo.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Actuaciones desarrolladas por medios telemáticos.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Confidencialidad y protección de datos.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Acreditación del intento de negociación y terminación del proceso sin acuerdo.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Honorarios de los profesionales que intervengan.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Formalización del acuerdo.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Validez y eficacia del acuerdo.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Medios adecuados de solución de controversias en vía no jurisdiccional con regulación especial.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Conciliación privada.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Funciones de la persona conciliadora.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Oferta vinculante confidencial.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Opinión de persona experta independiente.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Proceso de Derecho colaborativo.",
-          "nota": "Ref. BOE-A-2025-76 (vigencia 2025-04-03)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Modificación de la Ley de Enjuiciamiento Criminal, aprobada mediante el Real Decreto de 14 de septiembre de 1882.",
-          "nota": "La denuncia que se haga por escrito deberá estar firmada por el denunciante de forma autógrafa o manuscrita, si es presencial, y si no pudiere hacerlo, por otra persona a su ruego; o si se interpone por vía telemática, con firma electrónica conforme a lo establecido en artículo 10 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en el Reglamento (UE) n.º 910/2014 del Parlamento Europeo y del Consejo, de 23 de julio de 2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE. En el caso de las personas jurídicas, se firmará con certificado electrónico cualificado con atributo de representante o los medios previstos en la regulación de firma digital que permitan identificar la persona jurídica, así como la persona física que formula la denuncia.",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Modificación de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.",
-          "nota": "«a) De los recursos que se deduzcan en relación con las disposiciones generales y los actos de los Ministros, aun cuando se adopten previo informe o acuerdo del Consejo de Ministros o de las Comisiones Delegadas del Gobierno, y de los Secretarios de Estado, en general y en materia de personal cuando se refieran al nacimiento o extinción de la relación de servicio de funcionarios de carrera. Asimismo, conocerá de los recursos contra los actos de cualesquiera órganos centrales del Ministerio de Defensa referidos a ascensos, orden y antigüedad en el escalafón y destinos».",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Modificación de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.",
-          "nota": "La sentencia se dictará al concluir el mismo acto de la vista en presencia de las partes, sin perjuicio de su ulterior redacción por el juez, la jueza o el magistrado o la magistrada. Se expresará si la sentencia es o no firme, indicando, en este caso, los recursos que procedan, órgano ante el cual deben interponerse y plazo para ello.",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Modificación de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.",
-          "nota": "«Artículo 4. Derechos de las víctimas y de las personas perjudicadas.",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Modificación de la Ley 36/2011, de 10 de octubre, reguladora de la jurisdicción social.",
-          "nota": "Su dictado tendrá lugar al concluir el mismo acto de la vista en presencia de las partes, quedando documentada en el soporte audiovisual del acto, sin perjuicio de la ulterior redacción por el juez, la jueza o el magistrado o la magistrada del encabezamiento, los hechos probados y la mera referencia a la motivación pronunciada de viva voz, dándose por reproducida, y el fallo integro, con expresa indicación de su firmeza o, en su caso, de los recursos que procedan, órgano ante el que deben interponerse y plazo para ello.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "1/2025"
@@ -137758,7 +137164,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071029",
       "fechaPublicacion": "20071113",
-      "fechaActualizacionBoe": "20261209T093903Z",
+      "fechaActualizacionBoe": "20261209T101753Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
