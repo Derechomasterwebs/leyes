@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2014-3248.
+// Índice de artículos de BOE-A-2014-3248 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2014-3248"] = {
   "idBoe": "BOE-A-2014-3248",
@@ -7,673 +7,797 @@ window.BOE_INDICES["BOE-A-2014-3248"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20140325",
   "fechaPublicacion": "20140326",
-  "fechaActualizacionBoe": "20261127T102534Z",
+  "fechaVigencia": "20140327",
+  "fechaActualizacionBoe": "20261209T075109Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2014/03/25/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 4,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto y definiciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2014-3248/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Principios y objetivos de la Política Exterior.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2014-3248/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Principios rectores de la Acción Exterior del Estado.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2014-3248/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. La Corona.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Sujetos de la Acción Exterior del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. El Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Las Cortes Generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Las Fuerzas Armadas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Las Fuerzas y Cuerpos de Seguridad del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. El Consejo General del Poder Judicial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Las Comunidades Autónomas y entidades que integran la Administración Local.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. De las Oficinas de las Comunidades y Ciudades Autónomas en el exterior.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Los organismos públicos, las sociedades estatales, fundaciones y entidades consorciadas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO I — Sujetos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Ámbitos de la Acción Exterior del Estado y su relación con la Política Exterior.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Acción Exterior en materia de defensa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Acción Exterior en materia de derechos humanos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Acción Exterior en materia tributaria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Acción Exterior en materia de justicia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Acción Exterior en materia de seguridad pública y asuntos de interior.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Acción Exterior en materia económica, comercial, financiera y de apoyo a la internacionalización de la economía española.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Acción Exterior en materia de investigación, desarrollo e innovación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Acción Exterior en materia de empleo y seguridad social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Acción Exterior en materia de emigración e inmigración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Acción Exterior en materia de cooperación para el desarrollo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Acción Exterior en materia cultural.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Acción Exterior en materia educativa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Acción Exterior en materia de deporte.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Acción Exterior en materia de turismo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Acción Exterior en materia agraria, alimentaria, pesquera y medioambiental.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Acción Exterior en materia de cambio climático.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Acción Exterior en materia de salud.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Acción Exterior en materia de energía.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Acción Exterior en materia de infraestructuras, transporte y vivienda.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2014-3248/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Sujetos y ámbitos de la Acción Exterior",
       "capitulo": "CAPÍTULO II — Ámbitos de la Acción Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Planificación y seguimiento de la Acción Exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. La Estrategia de Acción Exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. De la promoción de la imagen de España y de la acción informativa en el exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. El Informe Anual de Acción Exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. El Consejo de Política Exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. El Consejo Ejecutivo de Política Exterior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Grupo de emergencia consular.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2014-3248/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Planificación, seguimiento y coordinación de la Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Del Servicio Exterior del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. De las Misiones Diplomáticas Permanentes y la Representación Permanente ante la Unión Europea y otras organizaciones internacionales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. De las funciones de las Misiones Diplomáticas y Representaciones Permanentes en la Acción Exterior del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Jefatura de la Misión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Organización de la Misión Diplomática o Representación Permanente.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Misiones Diplomáticas Especiales y Delegaciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. De las Oficinas Consulares.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Clases de Oficinas Consulares y organización.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO I — Organización del Servicio Exterior del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Incorporación a delegaciones de la Unión Europea, Misiones Diplomáticas Conjuntas y órganos técnicos especializados conjuntos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO II — Del Servicio Exterior del Estado en el marco de la Unión Europea y de la Comunidad Iberoamericana de Naciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Oficinas Consulares conjuntas con Estados miembros de la Unión Europea.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO II — Del Servicio Exterior del Estado en el marco de la Unión Europea y de la Comunidad Iberoamericana de Naciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Promoción profesional en la Unión Europea y en organizaciones internacionales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO II — Del Servicio Exterior del Estado en el marco de la Unión Europea y de la Comunidad Iberoamericana de Naciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Creación de órganos técnicos especializados conjuntos en el marco de la Comunidad Iberoamericana de Naciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO II — Del Servicio Exterior del Estado en el marco de la Unión Europea y de la Comunidad Iberoamericana de Naciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Cumbres Iberoamericanas de Jefes de Estado y de Gobierno.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO II — Del Servicio Exterior del Estado en el marco de la Unión Europea y de la Comunidad Iberoamericana de Naciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. De las clases de personal.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO III — Del personal del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. De los cuerpos que integran el servicio exterior con funciones atribuidas en exclusiva.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO III — Del personal del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Inspección de los Servicios y potestad disciplinaria.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO III — Del personal del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Nombramiento, cese y acreditación del personal del Servicio Exterior.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO III — Del personal del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. De la formación del personal del Servicio Exterior del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO III — Del personal del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Del apoyo a las familias.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO IV — De los familiares de los funcionarios del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Trabajo de los familiares en el exterior.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2014-3248/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración General del Estado en el exterior: El Servicio Exterior del Estado",
       "capitulo": "CAPÍTULO IV — De los familiares de los funcionarios del Servicio Exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1998-10407.
+// Índice de artículos de BOE-A-1998-10407 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1998-10407"] = {
   "idBoe": "BOE-A-1998-10407",
@@ -7,90 +7,108 @@ window.BOE_INDICES["BOE-A-1998-10407"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19980504",
   "fechaPublicacion": "19980505",
-  "fechaActualizacionBoe": "20261130T102156Z",
+  "fechaVigencia": "19980525",
+  "fechaActualizacionBoe": "20261209T074607Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/1998/05/04/13",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 1,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Liberalización del mercado de tabacos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Régimen jurídico de la fabricación de labores de tabaco.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Régimen jurídico de la importación y distribución al por mayor de labores de tabaco.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Del comercio al por menor de labores de tabaco.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Del Organismo autónomo Comisionado para el Mercado de Tabacos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. De la actividad promocional y de la publicidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. De las infracciones y sanciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-10407/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

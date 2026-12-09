@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T08:04:09.204287+00:00",
+  "actualizado": "2026-12-09T08:34:12.771584+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -11310,69 +11310,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19980504",
       "fechaPublicacion": "19980505",
-      "fechaActualizacionBoe": "20261130T102156Z",
+      "fechaActualizacionBoe": "20261209T074607Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19980525",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1998/05/04/13",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1998-10407/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 7,
+      "totalBloques": 1,
       "articulosConHistorial": 6,
-      "modificadosUltimaPasada": 7,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Liberalización del mercado de tabacos.",
-          "nota": "Se modifica el apartado 2.c) por la disposición final 1.2 de la Ley 14/2013, de 27 de septiembre. Ref. BOE-A-2013-10074.",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Régimen jurídico de la fabricación de labores de tabaco.",
-          "nota": "Se modifica el apartado 2 por el art. 43.1 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Régimen jurídico de la importación y distribución al por mayor de labores de tabaco.",
-          "nota": "Se modifica por el art. 43.2 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Del comercio al por menor de labores de tabaco.",
-          "nota": "Se modifica el apartado 9 por la disposición final 1 del Real Decreto-ley 17/2017, de 17 de noviembre. Ref. BOE-A-2017-13277",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Del Organismo autónomo Comisionado para el Mercado de Tabacos.",
-          "nota": "Se modifican los apartados 4.l) y 10 por la disposición final 1.9 y 10 de la Ley 14/2013, de 27 de septiembre. Ref. BOE-A-2013-10074.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. De la actividad promocional y de la publicidad.",
-          "nota": "Ref. BOE-A-1998-10407 (vigencia 1998-05-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. De las infracciones y sanciones.",
-          "nota": "Se modifica el apartado 3.1 y 2 por la disposición final 1.11 a 13 de la Ley 14/2013, de 27 de septiembre. Ref. BOE-A-2013-10074.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19980525",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "13/1998",
@@ -18948,177 +18907,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20140325",
       "fechaPublicacion": "20140326",
-      "fechaActualizacionBoe": "20261127T102534Z",
+      "fechaActualizacionBoe": "20261209T075109Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20140327",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2014/03/25/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2014-3248/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 60,
+      "totalBloques": 4,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 60,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y definiciones.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Principios y objetivos de la Política Exterior.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios rectores de la Acción Exterior del Estado.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. La Corona.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Sujetos de la Acción Exterior del Estado.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. El Gobierno.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Las Cortes Generales.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Las Fuerzas Armadas.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Las Fuerzas y Cuerpos de Seguridad del Estado.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. El Consejo General del Poder Judicial.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm 117, de 14 de mayo de 2014. Ref. BOE-A-2014-5106.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Las Comunidades Autónomas y entidades que integran la Administración Local.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. De las Oficinas de las Comunidades y Ciudades Autónomas en el exterior.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Los organismos públicos, las sociedades estatales, fundaciones y entidades consorciadas.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Ámbitos de la Acción Exterior del Estado y su relación con la Política Exterior.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 117, de 14 de mayo de 2014. Ref. BOE-A-2014-5106.",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Acción Exterior en materia de defensa.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Acción Exterior en materia de derechos humanos.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Acción Exterior en materia tributaria.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Acción Exterior en materia de justicia.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Acción Exterior en materia de seguridad pública y asuntos de interior.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Acción Exterior en materia económica, comercial, financiera y de apoyo a la internacionalización de la economía española.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Acción Exterior en materia de investigación, desarrollo e innovación.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Acción Exterior en materia de empleo y seguridad social.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Acción Exterior en materia de emigración e inmigración.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Acción Exterior en materia de cooperación para el desarrollo.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Acción Exterior en materia cultural.",
-          "nota": "Ref. BOE-A-2014-3248 (vigencia 2014-03-27)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20140327",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "2/2014"
@@ -38229,7 +38039,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110128",
       "fechaPublicacion": "20110129",
-      "fechaActualizacionBoe": "20261205T061530Z",
+      "fechaActualizacionBoe": "20261209T075507Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -38239,7 +38049,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2011/01/28/1",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-1638/indice.js",
-      "actualizadoLocal": "2026-12-05",
+      "actualizadoLocal": "2026-12-09",
       "esNuevaAlta": false,
       "totalArticulos": 92,
       "totalBloques": 9,
@@ -139787,7 +139597,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071029",
       "fechaPublicacion": "20071113",
-      "fechaActualizacionBoe": "20260406T104535Z",
+      "fechaActualizacionBoe": "20261209T075109Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -139795,171 +139605,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20071213",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2007/10/29/1390",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-19488/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 27,
       "totalBloques": 3,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 27,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento",
-          "titulo": "Artículo único. Aprobación del Reglamento.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Definición.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Establecimiento de Oficinas consulares honorarias.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Circunscripción consular.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Propuesta de establecimiento de una Oficina consular honoraria.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Contenido de la propuesta.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Supresión de la Oficina consular honoraria, modificación de circunscripciones y cambio de sede.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Ejercicio de las funciones consulares por los Agentes consulares honorarios.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Nombramiento.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Propuesta de nombramiento y de prórroga.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Contenido de la propuesta.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Condiciones requeridas.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Carta patente.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Aceptación y toma de posesión del Jefe de la Oficina consular honoraria.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Atribuciones.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Comunicación con las autoridades locales y con particulares.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Uso de bandera y escudo nacionales.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Compensaciones económicas.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Informe anual.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Deber de custodia de la correspondencia.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Encargado interino de la Oficina consular honoraria.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Nombramiento de la misma persona por un tercer Estado.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Cese de los agentes consulares honorarios.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Dimisión.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Condiciones que permiten proponer el cese.",
-          "nota": "Ref. BOE-A-2007-19488 (vigencia 2007-12-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1390/2007"
@@ -381031,7 +380690,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20020228",
       "fechaPublicacion": "20020417",
-      "fechaActualizacionBoe": "20261205T061530Z",
+      "fechaActualizacionBoe": "20261209T075506Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -381039,171 +380698,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20020327",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ex/l/2002/02/28/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2002-7297/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 137,
       "totalBloques": 9,
       "articulosConHistorial": 18,
-      "modificadosUltimaPasada": 137,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Del objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. De los poderes de la Comunidad Autónoma.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. De los órganos de Gobierno y Administración.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Del régimen jurídico.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. De los principios generales.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. De la elección y nombramiento.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. De los derechos.",
-          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 21 de mayo de 2014 por la disposición derogatoria única de la Ley 1/2014, de 18 de febrero. Ref. BOE-A-2014-2383:",
-          "derogado": true
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. De las incompatibilidades.",
-          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 21 de mayo de 2014 por la disposición derogatoria única de la Ley 1/2014, de 18 de febrero. Ref. BOE-A-2014-2383:",
-          "derogado": true
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Del fuero procesal.",
-          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 21 de mayo de 2014 por la disposición derogatoria única de la Ley 1/2014, de 18 de febrero. Ref. BOE-A-2014-2383:",
-          "derogado": true
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Del Estatuto de los ex-Presidentes.",
-          "nota": "Téngase en cuenta que este artículo se deroga con efectos de 21 de mayo de 2014 por la disposición derogatoria única de la Ley 1/2014, de 18 de febrero. Ref. BOE-A-2014-2383:",
-          "derogado": true
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. De las atribuciones como Presidente de la Comunidad Autónoma.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. De las atribuciones como representante ordinario del Estado en la Comunidad Autónoma.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. De las atribuciones como Presidente de la Junta.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Otras atribuciones.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Del cese.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. De la sustitución.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. De las suplencias y ausencias temporales.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Del Presidente en funciones.",
-          "nota": "Se deroga por la disposición derogatoria única de la Ley 4/2015, de 26 de febrero. Ref. BOE-A-2015-3183#ddunica",
-          "derogado": true
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. De la naturaleza jurídica.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. De la composición.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Del cese.",
-          "nota": "Se deroga por la disposición derogatoria única de la Ley 4/2015, de 26 de febrero. Ref. BOE-A-2015-3183#ddunica",
-          "derogado": true
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. De la Junta de Extremadura en funciones.",
-          "nota": "Se deroga por la disposición derogatoria única de la Ley 4/2015, de 26 de febrero. Ref. BOE-A-2015-3183#ddunica",
-          "derogado": true
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. De las atribuciones.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. De la convocatoria de las reuniones.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. De la constitución y toma de decisiones.",
-          "nota": "Ref. BOE-A-2002-7297 (vigencia 2002-03-27)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1/2002"
@@ -381216,7 +380724,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20150324",
       "fechaPublicacion": "20150416",
-      "fechaActualizacionBoe": "20261205T061529Z",
+      "fechaActualizacionBoe": "20261209T075506Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -381224,171 +380732,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20150626",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ex/l/2015/03/24/6",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-4102/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 351,
       "totalBloques": 10,
       "articulosConHistorial": 29,
-      "modificadosUltimaPasada": 351,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Fines de la ley.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito objetivo.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Ámbito territorial.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Definiciones generales.",
-          "nota": "Se modifica la letra h) del apartado 5 por el art. 40.1 del Decreto-ley 5/2026, de 1 de septiembre. Ref. BOE-A-2026-21876",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Principios de la política autonómica en materia de producción agrícola y ganadera.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Prácticas beneficiosas para la agricultura y la ganadería.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Protección del suelo rural de valor agrícola y ganadero.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Desarrollo de la agricultura y ganadería en zonas con limitaciones medioambientales.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Libertad de ordenación de pastos, hierbas y rastrojeras.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Cambio a uso agrícola.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Agrupaciones de productores agrarios y sus uniones.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Preservación de recursos genéticos.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Certámenes de ganado selecto.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Instrumentos de aseguramiento de las rentas frente a adversidades naturales.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Principios rectores en materia de sanidad vegetal.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Información fitosanitaria.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Prevención de plagas.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Gestión integrada de plagas.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Declaración oficial de existencia de una plaga y calificación de utilidad pública de la lucha contra la misma.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Uso sostenible de productos fitosanitarios.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Programas de control en materia de sanidad vegetal.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Medidas fitosanitarias.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Material vegetal de reproducción.",
-          "nota": "Ref. BOE-A-2015-4102 (vigencia 2015-06-26)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "6/2015"
