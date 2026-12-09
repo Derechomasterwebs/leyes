@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T18:35:08.336065+00:00",
+  "actualizado": "2026-12-09T19:10:05.837759+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -787,7 +787,8 @@ window.BOE_CATALOGO = {
         "lrjsp",
         "regimen juridico sector publico",
         "ley 40/2015",
-        "40/2015"
+        "40/2015",
+        "ljsp"
       ]
     },
     "BOE-A-2011-11264": {
@@ -1056,7 +1057,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "25/2014"
+        "25/2014",
+        "lta"
       ]
     },
     "BOE-A-1982-20824": {
@@ -4109,7 +4111,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "5/2015"
+        "5/2015",
+        "lebep"
       ]
     },
     "BOE-A-1986-21944": {
@@ -10430,7 +10433,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "38/2015"
+        "38/2015",
+        "lsf"
       ]
     },
     "BOE-A-2026-24928": {
@@ -11455,7 +11459,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "24/2013"
+        "24/2013",
+        "lse"
       ]
     },
     "BOE-A-2015-8646": {
@@ -20715,7 +20720,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "5/2015"
+        "5/2015",
+        "lfie"
       ]
     },
     "BOE-A-2026-24702": {
@@ -23473,7 +23479,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "20/2013"
+        "20/2013",
+        "lgum"
       ]
     },
     "BOE-A-2014-6726": {
@@ -23657,7 +23664,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "10/2014"
+        "10/2014",
+        "losc"
       ]
     },
     "BOE-A-2003-20331": {
@@ -27566,7 +27574,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "27/2014"
+        "27/2014",
+        "lis"
       ]
     },
     "BOE-A-1985-151": {
@@ -27907,7 +27916,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "20/2015"
+        "20/2015",
+        "losse"
       ]
     },
     "BOE-A-2023-625": {
@@ -32657,7 +32667,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2015"
+        "6/2015",
+        "loigp"
       ]
     },
     "BOE-A-2016-12601": {
@@ -32842,7 +32853,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2016"
+        "1/2016",
+        "lpcc"
       ]
     },
     "BOE-A-2024-8193": {
@@ -34536,7 +34548,8 @@ window.BOE_CATALOGO = {
         "lpac",
         "procedimiento administrativo",
         "ley 39/2015",
-        "39/2015"
+        "39/2015",
+        "lpa"
       ]
     },
     "BOE-A-2026-22614": {
@@ -65113,7 +65126,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "36/2015"
+        "36/2015",
+        "lsn"
       ]
     },
     "BOE-A-2007-9692": {
@@ -65900,7 +65914,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "7/2015"
+        "7/2015",
+        "lsu"
       ]
     },
     "BOE-A-2003-8717": {
@@ -66717,7 +66732,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "17/2015"
+        "17/2015",
+        "lspc"
       ]
     },
     "BOE-A-2023-14679": {
@@ -76839,7 +76855,8 @@ window.BOE_CATALOGO = {
         "trebep",
         "ebep",
         "empleado publico",
-        "6/2015"
+        "6/2015",
+        "ltv"
       ]
     },
     "BOE-A-2003-4786": {
@@ -88486,7 +88503,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "30/2014"
+        "30/2014",
+        "lpn"
       ]
     },
     "BOE-A-2007-13409": {
@@ -92105,7 +92123,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "24/2015"
+        "24/2015",
+        "lpp"
       ]
     },
     "BOE-A-1996-8930": {
@@ -92542,7 +92561,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "1/2019"
+        "1/2019",
+        "lse"
       ]
     },
     "BOE-A-2023-10054": {
@@ -93775,7 +93795,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "43/2015"
+        "43/2015",
+        "ltss"
       ]
     },
     "BOE-A-2014-13613": {
@@ -98561,7 +98582,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2015"
+        "22/2015",
+        "lac"
       ]
     },
     "BOE-A-2021-1351": {
@@ -113260,7 +113282,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "27/2013"
+        "27/2013",
+        "lral"
       ]
     },
     "BOE-A-1990-23337": {
@@ -114606,7 +114629,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "15/2014"
+        "15/2014",
+        "lrsp"
       ]
     },
     "BOE-A-2006-12687": {
@@ -121557,7 +121581,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "29/2014"
+        "29/2014",
+        "lrpgc"
       ]
     },
     "BOE-A-2026-7966": {
@@ -126600,7 +126625,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "9/2015"
+        "9/2015",
+        "lorpn"
       ]
     },
     "BOE-A-2016-6167": {
@@ -133559,7 +133585,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2013"
+        "22/2013",
+        "lpg"
       ]
     },
     "BOE-A-2020-5899": {
@@ -146792,7 +146819,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "15/2015"
+        "15/2015",
+        "ljv"
       ]
     },
     "BOE-A-1998-16718": {
@@ -158936,7 +158964,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2014"
+        "5/2014",
+        "lsp"
       ]
     },
     "BOE-A-2025-15653": {
@@ -161549,7 +161578,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "21/2013"
+        "21/2013",
+        "lea"
       ]
     },
     "BOE-A-2007-15820": {
@@ -223610,7 +223640,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "3/2017"
+        "3/2017",
+        "pge"
       ]
     },
     "BOE-A-2017-7165": {
@@ -233697,7 +233728,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "48/2015"
+        "48/2015",
+        "pge"
       ]
     },
     "BOE-A-2015-11431": {
@@ -234913,7 +234945,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/2015"
+        "14/2015",
+        "lopcm"
       ]
     },
     "BOE-A-2015-11071": {
@@ -235068,7 +235101,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "44/2015"
+        "44/2015",
+        "lslp"
       ]
     },
     "BOE-A-2015-10927": {
@@ -242389,7 +242423,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "4/2015"
+        "4/2015",
+        "lssc"
       ]
     },
     "BOE-A-2015-3182": {
@@ -244042,7 +244077,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "36/2014"
+        "36/2014",
+        "lpg"
       ]
     },
     "BOE-A-2014-13261": {
@@ -246429,7 +246465,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "19/2014"
+        "19/2014",
+        "lgcdn"
       ]
     },
     "BOE-A-2014-10059": {
@@ -248152,7 +248189,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "14/2014"
+        "14/2014",
+        "lnm"
       ]
     },
     "BOE-A-2014-7684": {
@@ -250528,7 +250566,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "9/2014"
+        "9/2014",
+        "lgt"
       ]
     },
     "BOE-A-2014-4515": {
@@ -258066,7 +258105,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2013"
+        "8/2013",
+        "lrru"
       ]
     },
     "BOE-A-2013-7062": {
