@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T06:34:10.505973+00:00",
-  "totalNormas": 5663,
+  "actualizado": "2026-12-09T07:04:21.268618+00:00",
+  "totalNormas": 5662,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -385915,40 +385915,6 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "10/1988"
-      ]
-    },
-    "BOE-A-2011-7411": {
-      "idBoe": "BOE-A-2011-7411",
-      "titulo": "Ley Foral 11/2011, de 1 de abril, de Juventud.",
-      "rango": "Ley Foral",
-      "ambito": "Autonómico",
-      "fechaDisposicion": "20110401",
-      "fechaPublicacion": "20110426",
-      "fechaActualizacionBoe": "20261130T133336Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "20110501",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es-nc/lf/2011/04/01/11",
-      "metadatosAuditados": false,
-      "indiceScript": "leyes/BOE-A-2011-7411/indice.js",
-      "actualizadoLocal": "2026-12-09",
-      "esNuevaAlta": false,
-      "totalArticulos": 42,
-      "totalBloques": 5,
-      "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 0,
-      "ultimosCambios": [],
-      "proximaVigenciaBoe": "",
-      "historialCompleto": true,
-      "remisionesPendientes": false,
-      "seoPendiente": false,
-      "busquedaIndexada": true,
-      "relevancia": 2,
-      "alias": [
-        "11/2011"
       ]
     },
     "BOE-A-2026-25030": {

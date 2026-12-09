@@ -4267,5 +4267,9 @@ window.BOE_DESCARTADAS = {
   "BOE-A-1999-4973": {
     "fechaAct": "20251218T180328Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2011-7411": {
+    "fechaAct": "20261208T231003Z",
+    "motivo": "sin fecha informada"
   }
 };

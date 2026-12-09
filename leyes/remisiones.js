@@ -1,4 +1,4 @@
-// Grafo bidireccional de remisiones y concordancias entre normas y artículos.
+// Grafo de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
   "actualizado": "2026-12-09T00:05:05.425855+00:00",
   "normas": {
@@ -536349,19 +536349,6 @@ window.BOE_REMISIONES = {
             "idBoe": "BOE-A-1989-3082",
             "articulo": "art-11-d",
             "texto": "artículo 11 d"
-          }
-        ]
-      }
-    },
-    "BOE-A-2011-7411": {
-      "citasSalientes": [],
-      "citadaPor": [],
-      "articulos": {
-        "art-10": [
-          {
-            "idBoe": "BOE-A-2011-7411",
-            "articulo": "art-3-d",
-            "texto": "artículo 3 d"
           }
         ]
       }
