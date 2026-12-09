@@ -15,8 +15,8 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "",
-  "actualizadoLocal": "2026-12-06",
-  "proximaVigenciaBoe": "20261209",
+  "actualizadoLocal": "2026-12-09",
+  "proximaVigenciaBoe": "",
   "totalBloques": 6,
   "articulos": [
     {
@@ -30,7 +30,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -43,7 +43,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -56,7 +56,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -69,7 +69,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -82,7 +82,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
@@ -95,7 +95,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
@@ -108,7 +108,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -121,7 +121,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
@@ -134,7 +134,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
@@ -147,7 +147,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
@@ -160,7 +160,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
@@ -173,7 +173,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
@@ -186,7 +186,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
@@ -199,7 +199,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
@@ -212,7 +212,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
@@ -225,7 +225,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
@@ -238,7 +238,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
@@ -251,7 +251,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
@@ -264,7 +264,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Organizaciones para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
@@ -277,7 +277,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Organizaciones para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
@@ -290,7 +290,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Organizaciones para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
@@ -303,7 +303,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Organizaciones para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
@@ -316,7 +316,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 1.ª Organizaciones para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
@@ -329,7 +329,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
@@ -342,7 +342,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
@@ -355,7 +355,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
@@ -368,7 +368,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
@@ -381,7 +381,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
@@ -394,7 +394,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
@@ -407,7 +407,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "Sección 2.ª Otros cauces complementarios para la participación juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
@@ -420,7 +420,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Consejos de la juventud y Foro de la Juventud de Navarra",
       "seccion": "Sección 1.ª Foro de la Juventud de Navarra",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
@@ -433,7 +433,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Consejos de la juventud y Foro de la Juventud de Navarra",
       "seccion": "Sección 1.ª Foro de la Juventud de Navarra",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
@@ -446,7 +446,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Consejos de la juventud y Foro de la Juventud de Navarra",
       "seccion": "Sección 1.ª Foro de la Juventud de Navarra",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
@@ -459,7 +459,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Consejos de la juventud y Foro de la Juventud de Navarra",
       "seccion": "Sección 2.ª Consejos comarcales y locales de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
@@ -472,7 +472,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
@@ -485,7 +485,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
@@ -498,7 +498,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
@@ -511,7 +511,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 1.ª Información y asesoramiento juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
@@ -524,7 +524,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 1.ª Información y asesoramiento juvenil",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
@@ -537,7 +537,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 2.ª Educación no formal",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
@@ -550,7 +550,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 3.ª Servicios y actividades juveniles",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
@@ -563,7 +563,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 3.ª Servicios y actividades juveniles",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
@@ -576,7 +576,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 3.ª Servicios y actividades juveniles",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
@@ -589,7 +589,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 4.ª Instalaciones y equipamientos para la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
@@ -602,7 +602,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 5.ª Profesionales del ámbito de la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
@@ -615,7 +615,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 5.ª Profesionales del ámbito de la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
@@ -628,7 +628,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 5.ª Profesionales del ámbito de la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
@@ -641,7 +641,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 5.ª Profesionales del ámbito de la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
@@ -654,7 +654,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 6.ª Reconocimientos en materia de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
@@ -667,7 +667,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Políticas específicas en materia de juventud",
       "seccion": "Sección 6.ª Reconocimientos en materia de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
@@ -680,7 +680,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 1.ª Justicia intergeneracional",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
@@ -693,7 +693,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 1.ª Justicia intergeneracional",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
@@ -706,7 +706,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 2.ª Políticas básicas para la autonomía",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
@@ -719,7 +719,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 2.ª Políticas básicas para la autonomía",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
@@ -732,7 +732,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 2.ª Políticas básicas para la autonomía",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
@@ -745,7 +745,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 2.ª Políticas básicas para la autonomía",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
@@ -758,7 +758,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 3.ª Políticas para el desarrollo personal",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
@@ -771,7 +771,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 3.ª Políticas para el desarrollo personal",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
@@ -784,7 +784,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 3.ª Políticas para el desarrollo personal",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
@@ -797,7 +797,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 3.ª Políticas para el desarrollo personal",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
@@ -810,7 +810,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
@@ -823,7 +823,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
@@ -836,7 +836,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
@@ -849,7 +849,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
@@ -862,7 +862,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
@@ -875,7 +875,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
@@ -888,7 +888,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
@@ -901,7 +901,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
@@ -914,7 +914,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
@@ -927,7 +927,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
@@ -940,7 +940,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Políticas transversales",
       "seccion": "Sección 4.ª Políticas de acceso y relaciones con el entorno",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
@@ -953,7 +953,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 1.ª Planificación de las políticas de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
@@ -966,7 +966,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 1.ª Planificación de las políticas de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
@@ -979,7 +979,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 1.ª Planificación de las políticas de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
@@ -992,7 +992,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 1.ª Planificación de las políticas de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
@@ -1005,7 +1005,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 1.ª Planificación de las políticas de juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
@@ -1018,7 +1018,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO III — Planificación de las políticas de juventud y evaluación de las realidades de la juventud",
       "seccion": "Sección 2.ª Evaluación de las realidades de la juventud",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
@@ -1031,7 +1031,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
@@ -1044,7 +1044,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
@@ -1057,7 +1057,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Inspección en materia de juventud",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
@@ -1070,7 +1070,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO I — Inspección en materia de juventud",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
@@ -1083,7 +1083,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 1.ª Infracciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
@@ -1096,7 +1096,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 1.ª Infracciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
@@ -1109,7 +1109,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 1.ª Infracciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
@@ -1122,7 +1122,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 1.ª Infracciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
@@ -1135,7 +1135,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 1.ª Infracciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
@@ -1148,7 +1148,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 2.ª Sanciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
@@ -1161,7 +1161,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 2.ª Sanciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
@@ -1174,7 +1174,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 2.ª Sanciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
@@ -1187,7 +1187,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 2.ª Sanciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
@@ -1200,7 +1200,7 @@ window.BOE_INDICES["BOE-A-2026-25031"] = {
       "capitulo": "CAPÍTULO II — Régimen sancionador",
       "seccion": "Sección 2.ª Sanciones",
       "derogado": false,
-      "proximaVigencia": "20261209"
+      "proximaVigencia": ""
     }
   ]
 };

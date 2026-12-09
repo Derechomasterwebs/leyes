@@ -15,8 +15,8 @@ window.BOE_INDICES["BOE-A-2011-7411"] = {
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es-nc/lf/2011/04/01/11",
-  "actualizadoLocal": "2026-12-06",
-  "proximaVigenciaBoe": "20261209",
+  "actualizadoLocal": "2026-12-09",
+  "proximaVigenciaBoe": "",
   "totalBloques": 5,
   "articulos": [
     {

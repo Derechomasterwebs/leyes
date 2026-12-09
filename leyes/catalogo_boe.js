@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-08T23:33:39.891466+00:00",
+  "actualizado": "2026-12-09T00:05:17.211029+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -385932,171 +385932,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20110501",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-nc/lf/2011/04/01/11",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-7411/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 42,
       "totalBloques": 5,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 42,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios generales.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Oportunidades y responsabilidades de las personas jóvenes.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias de la Administración de la Comunidad Foral de Navarra.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Competencias del Departamento competente en materia de juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Competencias de las entidades locales.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Diálogo estructurado.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. La Estrategia Foral de Juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Los Planes de Juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Evaluación de las políticas de juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Priorización de las políticas de juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Tipología de las políticas de juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Políticas específicas de juventud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Jóvenes y salud.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Jóvenes y deporte.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Jóvenes y seguridad vial.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Jóvenes y relaciones interpersonales.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Jóvenes y educación.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Jóvenes y empleo.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Jóvenes y espíritu emprendedor.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Jóvenes y familia.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Jóvenes y vivienda.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Jóvenes, movilidad e internacionalización.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Jóvenes y servicios sociales.",
-          "nota": "Ref. BOE-A-2011-7411 (vigencia 2011-05-01)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "20261209",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "11/2011"
@@ -386302,171 +386151,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20261209",
       "vigenciaAgotada": "N",
       "urlEli": "",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-25031/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 91,
       "totalBloques": 6,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 91,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Finalidad.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito objetivo de aplicación.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Ámbito subjetivo de aplicación.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Principios generales.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Derechos y deberes de las personas jóvenes.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Administraciones públicas con competencias en materia de juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Tipos de competencias en materia de juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Competencias de la Administración de la Comunidad Foral de Navarra en materia de juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Competencias del departamento competente en materia de juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Instituto Navarro de la Juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Órganos colegiados consultivos y de coordinación.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Competencias de las entidades locales en materia de juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Definición.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Cauces de participación juvenil.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Promoción de la participación juvenil.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Voluntariado juvenil.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Participación juvenil transnacional.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Participación a través de las organizaciones juveniles.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Promoción del asociacionismo y las organizaciones juveniles.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Representatividad de las organizaciones juveniles.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Grupos informales de personas jóvenes.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Censo de organizaciones juveniles.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Participación democrática a través de cauces complementarios especializados.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Diálogo con la juventud.",
-          "nota": "Ref. BOE-A-2026-25031 (vigencia 2026-12-09)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "20261209",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "16/2026"
