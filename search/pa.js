@@ -161015,6 +161015,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-3",
+      "Artículo 3. Promoción pública."
     ]
   ],
   "patologica": [

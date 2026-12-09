@@ -60669,6 +60669,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-115",
       "Artículo 115. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-17",
+      "Artículo 17. El parque público de vivienda social de la"
     ]
   ],
   "cero": [
@@ -72637,6 +72643,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-67",
       "Artículo 67. Funciones."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión y explotación del patrimonio."
     ]
   ],
   "cercanas": [

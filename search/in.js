@@ -568191,6 +568191,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones generales de las instalaciones "
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "intradiario": [

@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T12:35:22.946363+00:00",
+  "actualizado": "2026-12-09T13:04:34.851455+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -25840,7 +25840,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110905",
       "fechaPublicacion": "20111020",
-      "fechaActualizacionBoe": "20261209T114332Z",
+      "fechaActualizacionBoe": "20261209T121034Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378038,7 +378038,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20020207",
       "fechaPublicacion": "20020402",
-      "fechaActualizacionBoe": "20261209T075738Z",
+      "fechaActualizacionBoe": "20261209T122117Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378050,11 +378050,162 @@ window.BOE_CATALOGO = {
       "indiceScript": "leyes/BOE-A-2002-6235/indice.js",
       "actualizadoLocal": "2026-12-09",
       "esNuevaAlta": false,
-      "totalArticulos": 8,
-      "totalBloques": 1,
-      "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 0,
-      "ultimosCambios": [],
+      "totalArticulos": 27,
+      "totalBloques": 4,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Vivienda con protección pública.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Promoción pública.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Superficie máxima y tipos.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Promotores, propietarios y usuarios.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Intervención de la Junta de Comunidades.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2002-6235 (vigencia 2002-02-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Titularidad y composición de los parques públicos de vivienda social.",
+          "nota": "Se añade por el art. 1.2 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Naturaleza y destino del patrimonio público residencial de la Junta de Comunidades de Castilla-La Mancha.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Composición del patrimonio público residencial de la Junta de Comunidades de Castilla-La Mancha.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Gestión y explotación del patrimonio.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Instrumentos de administración del patrimonio público residencial.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Defensa del patrimonio público residencial.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Resolución administrativa de los contratos de arrendamiento y de cesión de uso de las viviendas integrantes del patrimonio público residencial.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Desahucio administrativo.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. El parque público de vivienda social de la Junta de Comunidades.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Conservación, administración y aseguramiento de las viviendas.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Adjudicación y cesión de las viviendas del parque público.",
+          "nota": "Se añade por el art. 1.3 de la Ley 7/2026, de 23 de octubre. Ref. BOE-A-2026-25580",
+          "derogado": false
+        },
+        {
+          "slug": "articulo-cuarto-superficie-maxima-y-tipos",
+          "titulo": "Artículo cuarto. Superficie máxima y tipos.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-octavo-infracciones-y-sanciones",
+          "titulo": "Artículo octavo. Infracciones y sanciones.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-primero-objeto-y-ambito-de-aplicacion",
+          "titulo": "Artículo primero. Objeto y ámbito de aplicación.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-quinto-regimen",
+          "titulo": "Artículo quinto. Régimen.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-segundo-vivienda-con-proteccion-publica",
+          "titulo": "Artículo segundo. Vivienda con protección pública.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        },
+        {
+          "slug": "articulo-septimo-intervencion-de-la-junta-de-comunidades",
+          "titulo": "Artículo séptimo. Intervención de la Junta de Comunidades.",
+          "nota": "Suprimido del texto consolidado BOE",
+          "derogado": true
+        }
+      ],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
@@ -749110,179 +749261,28 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20261001",
       "fechaPublicacion": "20261205",
-      "fechaActualizacionBoe": "20261209T104245Z",
+      "fechaActualizacionBoe": "20261209T121116Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
       "fechaAnulacion": "",
       "fechaVigencia": "20270108",
       "vigenciaAgotada": "N",
-      "urlEli": "",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2026/10/01/6",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-25579/indice.js",
       "actualizadoLocal": "2026-12-09",
-      "esNuevaAlta": true,
+      "esNuevaAlta": false,
       "totalArticulos": 74,
       "totalBloques": 7,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 74,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Prohibiciones y suspensiones de espectáculos públicos y actividades recreativas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias autonómicas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Competencias municipales.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Relaciones entre Administraciones públicas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Objeto, naturaleza y adscripción.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Funciones de la Comisión.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Registro autonómico de los espectáculos públicos y actividades recreativas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Registro de datos.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Régimen jurídico de la intervención administrativa.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Relación electrónica.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Clasificación.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Exenciones.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Condiciones técnicas generales.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Accesibilidad universal.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Régimen de los espectáculos públicos y actividades recreativas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Espectáculos públicos y actividades recreativas sometidas a autorización.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Declaración responsable de espectáculos públicos y actividades recreativas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Procedimiento de autorización de espectáculos públicos y actividades recreativas.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Contenido y eficacia de la autorización.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Transmisión del espectáculo público y de la actividad recreativa.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Modificación y ampliaciones de las autorizaciones.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Extinción de la autorización.",
-          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "20270108",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "6/2026"

@@ -26319,6 +26319,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-36",
       "Artículo 36. Clasificación."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "llevo": [

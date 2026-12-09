@@ -75003,6 +75003,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-41",
       "Artículo 41. Prohibiciones espaciales o temporales."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjudicación y cesión de las viviendas del"
     ]
   ],
   "mobiliarias": [
@@ -89937,6 +89943,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 23/2003, de 23 de di"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "montadores": [

@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "title1",
       "articulo-cuarto-superficie-maxima-y-tipos",
       "Artículo cuarto. Superficie máxima y tipos."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficie máxima y tipos."
     ]
   ],
   "13eut": [

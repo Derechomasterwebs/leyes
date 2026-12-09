@@ -1,10 +1,10 @@
-<!-- ART:articulo-primero-objeto-y-ambito-de-aplicacion -->
-# Artículo primero. Objeto y ámbito de aplicación.
+<!-- ART:art-1 -->
+# Artículo 1. Objeto y ámbito de aplicación.
 
 La presente Ley tiene por objeto fomentar el acceso a la vivienda en el ámbito territorial de la Comunidad Autónoma de Castilla-La Mancha, estableciendo el régimen de las viviendas con protección pública para su aplicación a actuaciones en materia de vivienda y suelo.
 
-<!-- ART:articulo-segundo-vivienda-con-proteccion-publica -->
-# Artículo segundo. Vivienda con protección pública.
+<!-- ART:art-2 -->
+# Artículo 2. Vivienda con protección pública.
 
 1. Se entiende por vivienda con protección pública la que, destinada a residencia habitual y permanente, cumpla las condiciones de uso, conservación, precio y calidad que se establecen en la presente Ley, y sea calificada o declarada como tal por la Junta de Comunidades de Castilla-La Mancha.
 
@@ -24,13 +24,13 @@ Que tengan reconocidas ayudas públicas a la adquisición o urbanización.
 
 d) Las que se promuevan sobre suelos en los que el planeamiento urbanístico establezca los requisitos necesarios, conforme a lo establecido en los apartados 3 y 4 del artículo 24 de la Ley 2/1998, de 4 de junio, de Ordenación del Territorio y de la Actividad Urbanística, para la construcción de viviendas en las que la Administración esté habilitada al menos para tasar su precio.
 
-<!-- ART:articulo-tercero-promocion-publica -->
-# Artículo tercero. Promoción pública.
+<!-- ART:art-3 -->
+# Artículo 3. Promoción pública.
 
 Tendrán la consideración de viviendas de promoción pública, aquellas viviendas con protección pública que, calificadas como tales por la Junta de Comunidades de Castilla-La Mancha, se incluyan en promociones desarrolladas sin ánimo de lucro por la misma, bien directamente o mediante convenio con cualquier Administración, por medio de patronatos o sociedades constituidas al efecto, con empresas mixtas con participación mayoritaria de entes públicos o con otras entidades de carácter público.
 
-<!-- ART:articulo-cuarto-superficie-maxima-y-tipos -->
-# Artículo cuarto. Superficie máxima y tipos.
+<!-- ART:art-4 -->
+# Artículo 4. Superficie máxima y tipos.
 
 1. La superficie máxima y tipología de las viviendas con protección pública serán las que se establezcan en las normas especificadas de desarrollo de planes de vivienda de ámbito estatal o autonómico.
 
@@ -60,8 +60,8 @@ Que se destine a la construcción de viviendas de promoción pública, al menos 
 
 4. El ámbito de referencia para aplicación de los apartados 3.a) y 3.b) será el del área de reparto. Si ésta no se hubiera establecido, se tomará el del Plan Parcial o el del Plan Especial de Reforma Interior y, cuando no resulte necesaria la formulación de ninguno de estos planes, se adoptará el de la unidad de actuación.
 
-<!-- ART:articulo-quinto-regimen -->
-# Artículo quinto. Régimen.
+<!-- ART:art-5 -->
+# Artículo 5. Régimen.
 
 1. Las condiciones de uso, conservación, precio y calidad de las viviendas con protección pública serán las establecidas a continuación:
 
@@ -79,8 +79,8 @@ d) En cuanto a las exigencias sobre calidad de estas viviendas será de aplicaci
 
 2. Cuando no se establezca por Ley o por norma reglamentaria otro plazo, el régimen legal relativo al uso, conservación, aprovechamiento y precio máximo de venta será de diez años a partir de su calificación, y en todo caso se mantendrá en cuanto subsista financiación cualificada.
 
-<!-- ART:articulo-sexto-promotores-propietarios-y-usuarios -->
-# Artículo sexto. Promotores, propietarios y usuarios.
+<!-- ART:art-6 -->
+# Artículo 6. Promotores, propietarios y usuarios.
 
 1. Podrán ser promotores de viviendas con protección pública las personas físicas o jurídicas, públicas o privadas, con o sin ánimo de lucro.
 
@@ -88,12 +88,12 @@ d) En cuanto a las exigencias sobre calidad de estas viviendas será de aplicaci
 
 3. Sólo podrán ser usuarios de las viviendas con protección pública las personas físicas.
 
-<!-- ART:articulo-septimo-intervencion-de-la-junta-de-comunidades -->
-# Artículo séptimo. Intervención de la Junta de Comunidades.
+<!-- ART:art-7 -->
+# Artículo 7. Intervención de la Junta de Comunidades.
 
 La intervención de la Junta de Comunidades en la promoción, construcción o financiación de las viviendas a las que se refiere la presente Ley podrá efectuarse directamente, o mediante convenios con las otras Administraciones Públicas o con entidades, públicas o privadas, en los términos que se establezcan reglamentariamente.
 
-<!-- ART:articulo-octavo-infracciones-y-sanciones -->
-# Artículo octavo. Infracciones y sanciones.
+<!-- ART:art-8 -->
+# Artículo 8. Infracciones y sanciones.
 
 Las infracciones y sanciones aplicables a las actuaciones comprendidas en la presente Ley serán las establecidas en el régimen sancionador en materia de vivienda de la Junta de Comunidades de Castilla-La Mancha.

@@ -236631,6 +236631,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-16-bis",
       "Artículo 16 bis. Inmovilización del vehículo."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen."
     ]
   ],
   "sustitutoria": [
@@ -252817,6 +252823,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "sujetan": [
@@ -257275,6 +257287,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de administración del patrimo"
     ]
   ],
   "superpuestas": [

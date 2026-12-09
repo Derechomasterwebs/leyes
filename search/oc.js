@@ -29167,6 +29167,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "ocde": [

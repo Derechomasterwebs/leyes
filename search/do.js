@@ -24249,6 +24249,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de administración del patrimo"
     ]
   ],
   "domingos": [
@@ -64047,6 +64053,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Catálogo Regional de Patrimonio Arquitectón"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title2",
+      "art-9",
+      "Artículo 9. Titularidad y composición de los parques pú"
     ]
   ],
   "dorado": [
@@ -65663,6 +65675,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Deducciones sobre la cuota íntegra autonóm"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición del patrimonio público residen"
     ]
   ],
   "domain": [

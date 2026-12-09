@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-09T12:35:14.504334+00:00",
+  "actualizado": "2026-12-09T13:04:22.301352+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -531840,7 +531840,7 @@ window.BOE_REMISIONES = {
       "citasSalientes": [],
       "citadaPor": [],
       "articulos": {
-        "articulo-segundo-vivienda-con-proteccion-publica": [
+        "art-2": [
           {
             "idBoe": "BOE-A-2002-6235",
             "articulo": "art-24-d",

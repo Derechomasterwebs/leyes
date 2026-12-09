@@ -123953,6 +123953,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-60",
       "Artículo 60. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "adjunte": [

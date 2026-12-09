@@ -41349,6 +41349,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-26",
       "Artículo 26. Creación."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y destino del patrimonio públic"
     ]
   ],
   "barrio": [

@@ -34787,6 +34787,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen."
     ]
   ],
   "bies": [

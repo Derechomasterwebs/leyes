@@ -1575,6 +1575,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "ilegal": [
@@ -10561,6 +10567,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "ilmo": [

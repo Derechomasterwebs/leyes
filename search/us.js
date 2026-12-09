@@ -14597,6 +14597,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-28",
       "Artículo 28. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "usarlas": [
@@ -15959,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-11",
       "Artículo 11. Recuperación posesoria."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "usucapion": [

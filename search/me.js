@@ -96497,6 +96497,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-149",
       "Artículo 149. Impugnación de actos con extralimitación "
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "medioambiente": [

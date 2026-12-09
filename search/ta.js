@@ -37751,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-2",
+      "Artículo 2. Vivienda con protección pública."
     ]
   ],
   "tarado": [

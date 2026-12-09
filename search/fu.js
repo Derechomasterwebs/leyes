@@ -45599,6 +45599,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-14",
       "Artículo 14. Procedimiento de alteración de términos mu"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "fundacionales": [

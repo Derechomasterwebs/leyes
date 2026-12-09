@@ -116401,6 +116401,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-1",
       "Artículo 1. Fondo Canario de Financiación Municipal."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-11",
+      "Artículo 11. Composición del patrimonio público residen"
     ]
   ],
   "codigo": [
@@ -716983,6 +716989,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-208",
       "Artículo 208. Actuación a través de un agente edificado"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "concurrira": [
@@ -718403,6 +718415,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación parcial de la Ley 9/1990, de 8"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-13",
+      "Artículo 13. Instrumentos de administración del patrimo"
     ]
   ],
   "comenzado": [
@@ -729147,6 +729165,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-66",
       "Artículo 66. Reembolso de las aportaciones."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "concluirlo": [
@@ -1103441,6 +1103465,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficie máxima y tipos."
     ]
   ],
   "congregar": [

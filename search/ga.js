@@ -29315,6 +29315,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-34",
       "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-12",
+      "Artículo 12. Gestión y explotación del patrimonio."
     ]
   ],
   "galvanicos": [

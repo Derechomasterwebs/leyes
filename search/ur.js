@@ -17637,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title31",
       "art-179",
       "Artículo 179."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title2",
+      "art-9",
+      "Artículo 9. Titularidad y composición de los parques pú"
     ]
   ],
   "urbanizadas": [

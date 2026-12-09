@@ -388141,6 +388141,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-297",
       "Artículo 297. Exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "dejadas": [
@@ -551731,6 +551737,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Plan Rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y destino del patrimonio públic"
     ]
   ],
   "desagregadas": [

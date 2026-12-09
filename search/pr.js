@@ -109189,6 +109189,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-14",
       "Artículo 14. Refugios de fauna acuática."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficie máxima y tipos."
     ]
   ],
   "produjera": [
@@ -508741,6 +508747,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-184",
       "Artículo 184. Utilización de los bienes patrimoniales."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjudicación y cesión de las viviendas del"
     ]
   ],
   "prescritos": [

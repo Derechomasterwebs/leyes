@@ -532143,6 +532143,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-210",
       "Artículo 210. Normas generales de la gestión indirecta."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y destino del patrimonio públic"
     ]
   ],
   "retribuira": [
@@ -553551,6 +553557,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-29",
       "Artículo 29. Devengo."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-19",
+      "Artículo 19. Adjudicación y cesión de las viviendas del"
     ]
   ],
   "reduciendo": [
@@ -684617,6 +684629,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Procedimiento de modificación de las titul"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-16",
+      "Artículo 16. Desahucio administrativo."
     ]
   ],
   "rellenos": [
@@ -758757,6 +758775,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-31",
       "Artículo 31. Contenido básico."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-10",
+      "Artículo 10. Naturaleza y destino del patrimonio públic"
     ]
   ],
   "redujeron": [

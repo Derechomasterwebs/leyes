@@ -17343,6 +17343,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title11",
       "art-53",
       "Artículo 53. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title3",
+      "art-15",
+      "Artículo 15. Resolución administrativa de los contratos"
     ]
   ],
   "dane": [
