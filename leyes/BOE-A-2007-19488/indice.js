@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2007-19488"] = {
   "fechaDisposicion": "20071029",
   "fechaPublicacion": "20071113",
   "fechaVigencia": "20071213",
-  "fechaActualizacionBoe": "20261209T091512Z",
+  "fechaActualizacionBoe": "20261209T093903Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

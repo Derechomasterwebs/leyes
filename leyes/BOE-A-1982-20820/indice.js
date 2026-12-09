@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1982-20820"] = {
   "fechaDisposicion": "19820810",
   "fechaPublicacion": "19820816",
   "fechaVigencia": "19820817",
-  "fechaActualizacionBoe": "20261209T075739Z",
+  "fechaActualizacionBoe": "20261209T095022Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

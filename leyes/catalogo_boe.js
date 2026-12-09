@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T10:05:26.326536+00:00",
+  "actualizado": "2026-12-09T10:35:14.615190+00:00",
   "totalNormas": 5662,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261209T091444Z",
+      "fechaActualizacionBoe": "20261209T094935Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261209T084836Z",
+      "fechaActualizacionBoe": "20261209T094438Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -3899,167 +3899,172 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19850701",
       "fechaPublicacion": "19850702",
-      "fechaActualizacionBoe": "20261203T093411Z",
+      "fechaActualizacionBoe": "20261209T095428Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19850703",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1985/07/01/6",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1985-12666/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 700,
-      "articulosConHistorial": 361,
-      "modificadosUltimaPasada": 700,
+      "totalBloques": 41,
+      "articulosConHistorial": 406,
+      "modificadosUltimaPasada": 45,
       "ultimosCambios": [
         {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-107",
+          "titulo": "Artículo 107.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se modifica por el art. 1.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1",
-          "derogado": false
+          "slug": "art-108",
+          "titulo": "Artículo 108.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Se modifica el apartado 1 por el art. 1.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1",
-          "derogado": false
+          "slug": "art-109",
+          "titulo": "Artículo 109.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-110",
+          "titulo": "Artículo 110.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis.",
-          "nota": "Se añade por el art. único.2 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.",
-          "derogado": false
+          "slug": "art-111",
+          "titulo": "Artículo 111.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752",
-          "derogado": false
+          "slug": "art-112",
+          "titulo": "Artículo 112.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-5-bis",
-          "titulo": "Artículo 5 bis.",
-          "nota": "Se añade por el art. único.3 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.",
-          "derogado": false
+          "slug": "art-113",
+          "titulo": "Artículo 113.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752",
-          "derogado": false
+          "slug": "art-114",
+          "titulo": "Artículo 114.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica el apartado 3 por el art. 1.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1",
-          "derogado": false
+          "slug": "art-115",
+          "titulo": "Artículo 115.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-116",
+          "titulo": "Artículo 116.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Se modifican los apartados 1 y 2 por el art. 1.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1",
-          "derogado": false
+          "slug": "art-117",
+          "titulo": "Artículo 117.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752",
-          "derogado": false
+          "slug": "art-118",
+          "titulo": "Artículo 118.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Se modifican los apartados 2 y 3 por el art. 1.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1",
-          "derogado": false
+          "slug": "art-119",
+          "titulo": "Artículo 119.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-120",
+          "titulo": "Artículo 120.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-121",
+          "titulo": "Artículo 121.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-122",
+          "titulo": "Artículo 122.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-123",
+          "titulo": "Artículo 123.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752",
-          "derogado": false
+          "slug": "art-124",
+          "titulo": "Artículo 124.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752",
-          "derogado": false
+          "slug": "art-125",
+          "titulo": "Artículo 125.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-126",
+          "titulo": "Artículo 126.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Se añaden los apartados 5 y 6 por el art. único de la Ley Orgánica 10/2021, de 14 de diciembre. Ref. BOE-A-2021-20629#au",
-          "derogado": false
+          "slug": "art-127",
+          "titulo": "Artículo 127.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Ref. BOE-A-1985-12666 (vigencia 1985-07-03)",
-          "derogado": false
+          "slug": "art-128",
+          "titulo": "Artículo 128.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se modifica el apartado 2 por la disposición final 3 de la Ley Orgánica 16/2015, de 27 de octubre. Ref. BOE-A-2015-11545#dftercera.",
-          "derogado": false
+          "slug": "art-129",
+          "titulo": "Artículo 129.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Se modifica por el art. único.5 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.",
-          "derogado": false
+          "slug": "art-130",
+          "titulo": "Artículo 130.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         },
         {
-          "slug": "art-22-bis",
-          "titulo": "Artículo 22 bis.",
-          "nota": "Se añade por el art. único.6 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.",
-          "derogado": false
+          "slug": "art-131",
+          "titulo": "Artículo 131.",
+          "nota": "Se derogan en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y el resto desde el 4 de diciembre de 2013, fecha en que se constituyó el primer Consejo elegido de conformidad con la Ley Orgánica 4/2013, de 28 de junio, según establece la disposición derogatoria.1 y 2 de la citada Ley Orgánica. Ref. BOE-A-2013-7061.",
+          "derogado": true
         }
       ],
       "proximaVigenciaBoe": "",
@@ -4067,9 +4072,6 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19850703",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 5,
       "alias": [
         "lopj",
@@ -6625,7 +6627,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261209T091444Z",
+      "fechaActualizacionBoe": "20261209T094717Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -17972,7 +17974,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20140325",
       "fechaPublicacion": "20140326",
-      "fechaActualizacionBoe": "20261209T091513Z",
+      "fechaActualizacionBoe": "20261209T093903Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -31369,7 +31371,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261209T075739Z",
+      "fechaActualizacionBoe": "20261209T095022Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -32937,7 +32939,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20240507",
       "fechaPublicacion": "20240508",
-      "fechaActualizacionBoe": "20261120T081852Z",
+      "fechaActualizacionBoe": "20261209T094438Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -32945,75 +32947,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20240509",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2024/05/07/472",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2024-9155/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 9,
       "totalBloques": 1,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 9,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Organización general del departamento.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. La Secretaría de Estado de Ciencia, Innovación y Universidades.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. La Secretaría General de Investigación.",
-          "nota": "Se modifica el apartado 1.h) por el art. único.1 del Real Decreto 265/2026, de 1 de abril. Ref. BOE-A-2026-7443",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. La Secretaría General de Universidades.",
-          "nota": "Se modifican los apartados 1, 2 y 6 por el art. único.2 a 6 del Real Decreto 265/2026, de 1 de abril. Ref. BOE-A-2026-7443",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. La Secretaría General de Innovación.",
-          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 119, de 16 de mayo de 2024. Ref. BOE-A-2024-9849",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. El Comisionado del PERTE para la Salud de Vanguardia.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. La Dirección General de Planificación, Coordinación y Transferencia de Conocimiento.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. La Subsecretaría de Ciencia, Innovación y Universidades.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. La Secretaría General Técnica.",
-          "nota": "Ref. BOE-A-2024-9155 (vigencia 2024-05-09)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "472/2024"
@@ -77237,7 +77184,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19981223",
       "fechaPublicacion": "19990126",
-      "fechaActualizacionBoe": "20261209T092324Z",
+      "fechaActualizacionBoe": "20261209T093306Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -130506,7 +130453,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19970530",
       "fechaPublicacion": "19970613",
-      "fechaActualizacionBoe": "20261209T090838Z",
+      "fechaActualizacionBoe": "20261209T092623Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -137811,7 +137758,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071029",
       "fechaPublicacion": "20071113",
-      "fechaActualizacionBoe": "20261209T091512Z",
+      "fechaActualizacionBoe": "20261209T093903Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378855,7 +378802,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20110321",
       "fechaPublicacion": "20110503",
-      "fechaActualizacionBoe": "20261205T061528Z",
+      "fechaActualizacionBoe": "20261209T095023Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378863,171 +378810,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20110420",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-cm/l/2011/03/21/7",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-7840/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 56,
       "totalBloques": 5,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 56,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y definiciones.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Prohibiciones.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Competencias autonómicas.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias municipales.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Relaciones de cooperación y colaboración.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Declaraciones responsables, autorizaciones y licencias.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Régimen jurídico de las declaraciones responsables.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Régimen jurídico de autorizaciones y licencias.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Obligación de resolver y plazo.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Autorizaciones y licencias en edificios de valor cultural.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Otras licencias.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Publicidad de declaraciones responsables, licencias y autorizaciones.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Información.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Declaración responsable.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Licencia municipal de funcionamiento.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Procedimiento.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Instalaciones eventuales, portátiles o desmontables.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Espacio abierto y vía pública.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Condiciones y requisitos.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Seguros.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Obligaciones de vigilancia y control de acceso.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Organizador.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Registro de organizadores y establecimientos.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Obligaciones.",
-          "nota": "Ref. BOE-A-2011-7840 (vigencia 2011-04-20)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "7/2011"

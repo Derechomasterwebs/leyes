@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1999-1826"] = {
   "fechaDisposicion": "19981223",
   "fechaPublicacion": "19990126",
   "fechaVigencia": "19990726",
-  "fechaActualizacionBoe": "20261209T092324Z",
+  "fechaActualizacionBoe": "20261209T093306Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

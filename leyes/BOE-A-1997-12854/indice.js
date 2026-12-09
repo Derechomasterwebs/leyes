@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1997-12854"] = {
   "fechaDisposicion": "19970530",
   "fechaPublicacion": "19970613",
   "fechaVigencia": "19970913",
-  "fechaActualizacionBoe": "20261209T090838Z",
+  "fechaActualizacionBoe": "20261209T092623Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

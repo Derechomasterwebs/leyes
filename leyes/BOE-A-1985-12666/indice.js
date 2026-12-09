@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1985-12666.
+// Índice de artículos de BOE-A-1985-12666 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1985-12666"] = {
   "idBoe": "BOE-A-1985-12666",
@@ -7,7713 +7,9117 @@ window.BOE_INDICES["BOE-A-1985-12666"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19850701",
   "fechaPublicacion": "19850702",
-  "fechaActualizacionBoe": "20261203T093411Z",
+  "fechaVigencia": "19850703",
+  "fechaActualizacionBoe": "20261209T095428Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/1985/07/01/6",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-09",
   "proximaVigenciaBoe": "",
+  "totalBloques": 41,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4-bis",
       "titulo": "Artículo 4 bis.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5-bis",
       "titulo": "Artículo 5 bis.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1985-12666/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Del Poder Judicial y del ejercicio de la potestad jurisdiccional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-bis",
       "titulo": "Artículo 22 bis.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-ter",
       "titulo": "Artículo 22 ter.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-quater",
       "titulo": "Artículo 22 quáter.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-quinquies",
       "titulo": "Artículo 22 quinquies.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-sexies",
       "titulo": "Artículo 22 sexies.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-septies",
       "titulo": "Artículo 22 septies.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-octies",
       "titulo": "Artículo 22 octies.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-2",
       "titulo": "Artículo 22 nonies.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1985-12666/title2.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO I — De la extensión y límites de la jurisdicción",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO I — De los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO I — De los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO I — De los Tribunales",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO I — De los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1985-12666/title3.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO II — De la planta y organización territorial",
       "capitulo": "CAPÍTULO II — De la división territorial en lo judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO I — De los conflictos de jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO I — De los conflictos de jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO I — De los conflictos de jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO I — De los conflictos de jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO II — De los conflictos de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO III — De las cuestiones de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1985-12666/title4.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO III — De los conflictos de jurisdicción y de los conflictos y cuestiones de competencia",
       "capitulo": "CAPÍTULO III — De las cuestiones de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55-bis",
       "titulo": "Artículo 55 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61-bis",
       "titulo": "Artículo 61 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61-ter",
       "titulo": "Artículo 61 ter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61-quater",
       "titulo": "Artículo 61 quáter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61-quinquies",
       "titulo": "Artículo 61 quinquies.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61-sexies",
       "titulo": "Artículo 61 sexies.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO I — Del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64-bis",
       "titulo": "Artículo 64 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO II — De la Audiencia Nacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO III — De los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO IV — De las Audiencias Provinciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO IV — De las Audiencias Provinciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO IV — De las Audiencias Provinciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82-bis",
       "titulo": "Artículo 82 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO IV — De las Audiencias Provinciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO IV — De las Audiencias Provinciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86-bis",
       "titulo": "Artículo 86 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86-ter",
       "titulo": "Artículo 86 ter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86-quater",
       "titulo": "Artículo 86 quáter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86-quinquies",
       "titulo": "Artículo 86 quinquies.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87-bis",
       "titulo": "Artículo 87 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87-ter",
       "titulo": "Artículo 87 ter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87-quater",
       "titulo": "Artículo 87 quáter.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89-bis",
       "titulo": "Artículo 89 bis.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO V — De los Tribunales de Instancia y del Tribunal Central de Instancia",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO VI — De los Jueces y las Juezas de Paz",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": true,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO VI — De los Jueces y las Juezas de Paz",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO VI — De los Jueces y las Juezas de Paz",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO VI — De los Jueces y las Juezas de Paz",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1985-12666/title5.md",
       "historial": false,
       "libro": "LIBRO I — DE LA EXTENSIÓN Y LÍMITES DE LA JURISDICCIÓN Y DE LA PLANTA Y ORGANIZACIÓN DE LOS TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la composición y atribuciones de los órganos jurisdiccionales",
       "capitulo": "CAPÍTULO VI — De los Jueces y las Juezas de Paz",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1985-12666/title6.md",
       "historial": false,
       "libro": "LIBRO II — DEL GOBIERNO DEL PODER JUDICIAL",
       "tituloNorma": "TÍTULO I — De los órganos de Gobierno del Poder Judicial",
       "capitulo": "Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1985-12666/title6.md",
       "historial": false,
       "libro": "LIBRO II — DEL GOBIERNO DEL PODER JUDICIAL",
       "tituloNorma": "TÍTULO I — De los órganos de Gobierno del Poder Judicial",
       "capitulo": "Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1985-12666/title6.md",
       "historial": true,
       "libro": "LIBRO II — DEL GOBIERNO DEL PODER JUDICIAL",
       "tituloNorma": "TÍTULO I — De los órganos de Gobierno del Poder Judicial",
       "capitulo": "Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1985-12666/title7.md",
-      "historial": false,
+      "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección primera. De la composición de las Salas de Gobierno y de la designación y sustitución de sus miembros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección primera. De la composición de las Salas de Gobierno y de la designación y sustitución de sus miembros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección primera. De la composición de las Salas de Gobierno y de la designación y sustitución de sus miembros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección segunda. De las atribuciones de las Salas de Gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO I — De las Salas de Gobierno del Tribunal Supremo, Audiencia Nacional y Tribunales Superiores de Justicia",
       "seccion": "Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de sus actos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO II — De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales Superiores de Justicia y de las Audiencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO II — De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales Superiores de Justicia y de las Audiencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO II — De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales Superiores de Justicia y de las Audiencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO II — De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales Superiores de Justicia y de las Audiencias",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO II — De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales Superiores de Justicia y de las Audiencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO III — De los Presidentes y las Presidentas de las Salas y de los jueces, juezas, magistrados y magistradas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO IV — De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las Juntas de Jueces y Juezas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO IV — De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las Juntas de Jueces y Juezas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO IV — De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las Juntas de Jueces y Juezas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO IV — De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las Juntas de Jueces y Juezas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO IV — De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las Juntas de Jueces y Juezas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": false,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO V — De la inspección de los Juzgados y Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1985-12666/title8.md",
       "historial": true,
       "libro": "Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Gobierno interno de los Tribunales y Juzgados",
       "capitulo": "CAPÍTULO VI — De las Secretarías de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — Del período ordinario de actividad de los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — Del período ordinario de actividad de los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — Del período ordinario de actividad de los Tribunales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO II — Del tiempo hábil para las actuaciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
       "titulo": "Artículo 183.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO II — Del tiempo hábil para las actuaciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
       "titulo": "Artículo 184.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO II — Del tiempo hábil para las actuaciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
       "titulo": "Artículo 185.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1985-12666/title9.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO I — Del tiempo de las actuaciones judiciales",
       "capitulo": "CAPÍTULO II — Del tiempo hábil para las actuaciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
       "titulo": "Artículo 186.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
       "titulo": "Artículo 187.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
       "titulo": "Artículo 188.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
       "titulo": "Artículo 189.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
       "titulo": "Artículo 190.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
       "titulo": "Artículo 191.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
       "titulo": "Artículo 192.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
       "titulo": "Artículo 193.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
       "titulo": "Artículo 194.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
       "titulo": "Artículo 195.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO I — De la audiencia pública",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
       "titulo": "Artículo 196.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-197",
       "titulo": "Artículo 197.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
       "titulo": "Artículo 198.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-199",
       "titulo": "Artículo 199.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-200",
       "titulo": "Artículo 200.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
       "titulo": "Artículo 201.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
       "titulo": "Artículo 202.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO II — De la formación de las Salas y de los Magistrados suplentes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-203",
       "titulo": "Artículo 203.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO III — Del Magistrado ponente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
       "titulo": "Artículo 204.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO III — Del Magistrado ponente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
       "titulo": "Artículo 205.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO III — Del Magistrado ponente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-206",
       "titulo": "Artículo 206.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO III — Del Magistrado ponente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
       "titulo": "Artículo 207.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
       "titulo": "Artículo 208.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
       "titulo": "Artículo 209.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
       "titulo": "Artículo 210.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
       "titulo": "Artículo 211.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
       "titulo": "Artículo 212.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
       "titulo": "Artículo 213.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
       "titulo": "Artículo 214.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
       "titulo": "Artículo 215.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
       "titulo": "Artículo 216.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV — De las sustituciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216-bis",
       "titulo": "Artículo 216 bis.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV BIS — De las medidas de refuerzo en la titularidad de los órganos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216-bis-2",
       "titulo": "Artículo 216 bis 2.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV BIS — De las medidas de refuerzo en la titularidad de los órganos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216-bis-3",
       "titulo": "Artículo 216 bis 3.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV BIS — De las medidas de refuerzo en la titularidad de los órganos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216-bis-4",
       "titulo": "Artículo 216 bis 4.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO IV BIS — De las medidas de refuerzo en la titularidad de los órganos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
       "titulo": "Artículo 217.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
       "titulo": "Artículo 218.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
       "titulo": "Artículo 219.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
       "titulo": "Artículo 220.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-221",
       "titulo": "Artículo 221.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
       "titulo": "Artículo 222.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
       "titulo": "Artículo 223.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-224",
       "titulo": "Artículo 224.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-225",
       "titulo": "Artículo 225.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-226",
       "titulo": "Artículo 226.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-227",
       "titulo": "Artículo 227.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-228",
       "titulo": "Artículo 228.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1985-12666/title10.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO II — Del modo de constituirse los Juzgados y Tribunales",
       "capitulo": "CAPÍTULO V — De la abstención y recusación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-229",
       "titulo": "Artículo 229.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-230",
       "titulo": "Artículo 230.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-231",
       "titulo": "Artículo 231.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-232",
       "titulo": "Artículo 232.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-233",
       "titulo": "Artículo 233.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-234",
       "titulo": "Artículo 234.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-235",
       "titulo": "Artículo 235.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-235-bis",
       "titulo": "Artículo 235 bis.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-235-ter",
       "titulo": "Artículo 235 ter.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236",
       "titulo": "Artículo 236.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I — De la oralidad, publicidad y lengua oficial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-bis",
       "titulo": "Artículo 236 bis.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-ter",
       "titulo": "Artículo 236 ter.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-quater",
       "titulo": "Artículo 236 quáter.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-quinquies",
       "titulo": "Artículo 236 quinquies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-sexies",
       "titulo": "Artículo 236 sexies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-septies",
       "titulo": "Artículo 236 septies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-octies",
       "titulo": "Artículo 236 octies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-2",
       "titulo": "Artículo 236 nonies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236-decies",
       "titulo": "Artículo 236 decies.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO I BIS — Protección de datos de carácter personal en el ámbito de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-237",
       "titulo": "Artículo 237.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO II — Del impulso procesal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-238",
       "titulo": "Artículo 238.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-239",
       "titulo": "Artículo 239.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-240",
       "titulo": "Artículo 240.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-241",
       "titulo": "Artículo 241.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-242",
       "titulo": "Artículo 242.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-243",
       "titulo": "Artículo 243.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO III — De la nulidad de los actos judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-244",
       "titulo": "Artículo 244.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO IV — De las resoluciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-245",
       "titulo": "Artículo 245.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO IV — De las resoluciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-246",
       "titulo": "Artículo 246.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO IV — De las resoluciones judiciales",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-247",
       "titulo": "Artículo 247.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO IV — De las resoluciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-248",
       "titulo": "Artículo 248.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO IV — De las resoluciones judiciales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-249",
       "titulo": "Artículo 249.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-250",
       "titulo": "Artículo 250.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-251",
       "titulo": "Artículo 251.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-252",
       "titulo": "Artículo 252.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-253",
       "titulo": "Artículo 253.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-254",
       "titulo": "Artículo 254.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-255",
       "titulo": "Artículo 255.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-256",
       "titulo": "Artículo 256.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-257",
       "titulo": "Artículo 257.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-258",
       "titulo": "Artículo 258.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-259",
       "titulo": "Artículo 259.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-260",
       "titulo": "Artículo 260.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-261",
       "titulo": "Artículo 261.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-262",
       "titulo": "Artículo 262.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-263",
       "titulo": "Artículo 263.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-264",
       "titulo": "Artículo 264.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-265",
       "titulo": "Artículo 265.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-266",
       "titulo": "Artículo 266.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-267",
       "titulo": "Artículo 267.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO V — De la vista, votación y fallo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-268",
       "titulo": "Artículo 268.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VI — Del lugar en que deben practicarse las actuaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-269",
       "titulo": "Artículo 269.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VI — Del lugar en que deben practicarse las actuaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-270",
       "titulo": "Artículo 270.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VII — De las notificaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-271",
       "titulo": "Artículo 271.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VII — De las notificaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-272",
       "titulo": "Artículo 272.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VII — De las notificaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-273",
       "titulo": "Artículo 273.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-274",
       "titulo": "Artículo 274.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-275",
       "titulo": "Artículo 275.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-276",
       "titulo": "Artículo 276.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-277",
       "titulo": "Artículo 277.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-278",
       "titulo": "Artículo 278.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-1985-12666/title11.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO III — De las actuaciones judiciales",
       "capitulo": "CAPÍTULO VIII — De la cooperación jurisdiccional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-279",
       "titulo": "Artículo 279 a 291.",
+      "bloque": "title12",
       "archivo": "leyes/BOE-A-1985-12666/title12.md",
-      "historial": false,
+      "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO IV — De la fe pública judicial y de la documentación",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-292",
       "titulo": "Artículo 292.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-293",
       "titulo": "Artículo 293.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-294",
       "titulo": "Artículo 294.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-295",
       "titulo": "Artículo 295.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": false,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-296",
       "titulo": "Artículo 296.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-297",
       "titulo": "Artículo 297.",
+      "bloque": "title13",
       "archivo": "leyes/BOE-A-1985-12666/title13.md",
       "historial": true,
       "libro": "LIBRO III — DEL RÉGIMEN DE LOS JUZGADOS Y TRIBUNALES",
       "tituloNorma": "TÍTULO V — De la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-298",
       "titulo": "Artículo 298.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO I — De la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-299",
       "titulo": "Artículo 299.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO I — De la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-300",
       "titulo": "Artículo 300.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO I — De la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-301",
       "titulo": "Artículo 301.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-302",
       "titulo": "Artículo 302.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-303",
       "titulo": "Artículo 303.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-304",
       "titulo": "Artículo 304.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-305",
       "titulo": "Artículo 305.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-306",
       "titulo": "Artículo 306.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-307",
       "titulo": "Artículo 307.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-308",
       "titulo": "Artículo 308.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-309",
       "titulo": "Artículo 309.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-310",
       "titulo": "Artículo 310.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-311",
       "titulo": "Artículo 311.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-312",
       "titulo": "Artículo 312.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-313",
       "titulo": "Artículo 313.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-314",
       "titulo": "Artículo 314.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-315",
       "titulo": "Artículo 315.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO II — Del ingreso y ascenso en la Carrera Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-316",
       "titulo": "Artículo 316.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-317",
       "titulo": "Artículo 317.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-318",
       "titulo": "Artículo 318.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-319",
       "titulo": "Artículo 319.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-320",
       "titulo": "Artículo 320.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-321",
       "titulo": "Artículo 321.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-322",
       "titulo": "Artículo 322.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-323",
       "titulo": "Artículo 323.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO III — Del nombramiento y posesión de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-324",
       "titulo": "Artículo 324.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO IV — De los honores y tratamientos de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-325",
       "titulo": "Artículo 325.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO IV — De los honores y tratamientos de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-326",
       "titulo": "Artículo 326.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-327",
       "titulo": "Artículo 327.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-328",
       "titulo": "Artículo 328.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-329",
       "titulo": "Artículo 329.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-330",
       "titulo": "Artículo 330.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-331",
       "titulo": "Artículo 331.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-332",
       "titulo": "Artículo 332.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-333",
       "titulo": "Artículo 333.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-334",
       "titulo": "Artículo 334.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-335",
       "titulo": "Artículo 335.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-336",
       "titulo": "Artículo 336.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-337",
       "titulo": "Artículo 337.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-338",
       "titulo": "Artículo 338.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-339",
       "titulo": "Artículo 339.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-340",
       "titulo": "Artículo 340.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-341",
       "titulo": "Artículo 341.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO V — De la provisión de plazas en los Juzgados, en las Audiencias y en los Tribunales Superiores de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-342",
       "titulo": "Artículo 342.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-342-bis",
       "titulo": "Artículo 342 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-343",
       "titulo": "Artículo 343.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-344",
       "titulo": "Artículo 344.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-344-bis",
       "titulo": "Artículo 344 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-345",
       "titulo": "Artículo 345.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-346",
       "titulo": "Artículo 346.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-347",
       "titulo": "Artículo 347.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI — De la provisión de plazas en el Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-347-bis",
       "titulo": "Artículo 347 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VI bis — De los Jueces de adscripción territorial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-348",
       "titulo": "Artículo 348.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-348-bis",
       "titulo": "Artículo 348 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-349",
       "titulo": "Artículo 349.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-350",
       "titulo": "Artículo 350.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-351",
       "titulo": "Artículo 351.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-352",
       "titulo": "Artículo 352.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-353",
       "titulo": "Artículo 353.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-354",
       "titulo": "Artículo 354.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-355",
       "titulo": "Artículo 355.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-355-bis",
       "titulo": "Artículo 355 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-356",
       "titulo": "Artículo 356.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-357",
       "titulo": "Artículo 357.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-358",
       "titulo": "Artículo 358.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-359",
       "titulo": "Artículo 359.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-360",
       "titulo": "Artículo 360.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-360-bis",
       "titulo": "Artículo 360 bis.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-361",
       "titulo": "Artículo 361.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-362",
       "titulo": "Artículo 362.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-363",
       "titulo": "Artículo 363.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-364",
       "titulo": "Artículo 364.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-365",
       "titulo": "Artículo 365.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-366",
       "titulo": "Artículo 366.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-367",
       "titulo": "Artículo 367.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-368",
       "titulo": "Artículo 368.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-369",
       "titulo": "Artículo 369.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VII — De la situación de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-370",
       "titulo": "Artículo 370.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-371",
       "titulo": "Artículo 371.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-372",
       "titulo": "Artículo 372.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-373",
       "titulo": "Artículo 373.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-374",
       "titulo": "Artículo 374.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-375",
       "titulo": "Artículo 375.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-376",
       "titulo": "Artículo 376.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-377",
       "titulo": "Artículo 377.",
+      "bloque": "title14",
       "archivo": "leyes/BOE-A-1985-12666/title14.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO I — De la Carrera Judicial y de la provisión de destinos",
       "capitulo": "CAPÍTULO VIII — De las licencias y permisos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-378",
       "titulo": "Artículo 378.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-379",
       "titulo": "Artículo 379.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-380",
       "titulo": "Artículo 380.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-381",
       "titulo": "Artículo 381.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-382",
       "titulo": "Artículo 382.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-383",
       "titulo": "Artículo 383.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-384",
       "titulo": "Artículo 384.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-385",
       "titulo": "Artículo 385.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-386",
       "titulo": "Artículo 386.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-387",
       "titulo": "Artículo 387.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-388",
       "titulo": "Artículo 388.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO I — De la inamovilidad de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-389",
       "titulo": "Artículo 389.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-390",
       "titulo": "Artículo 390.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-391",
       "titulo": "Artículo 391",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-392",
       "titulo": "Artículo 392",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-393",
       "titulo": "Artículo 393.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-394",
       "titulo": "Artículo 394.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-395",
       "titulo": "Artículo 395.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-396",
       "titulo": "Artículo 396.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-397",
       "titulo": "Artículo 397.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO II — De las incompatibilidades y prohibiciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-398",
       "titulo": "Artículo 398.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO III — De la inmunidad judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-399",
       "titulo": "Artículo 399.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO III — De la inmunidad judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-400",
       "titulo": "Artículo 400.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO III — De la inmunidad judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-401",
       "titulo": "Artículo 401.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO IV — Del régimen de asociación profesional de los Jueces y Magistrados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-402",
       "titulo": "Artículo 402.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO V — De la independencia económica",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-403",
       "titulo": "Artículo 403.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO V — De la independencia económica",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-404",
       "titulo": "Artículo 404.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO V — De la independencia económica",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-404-bis",
       "titulo": "Artículo 404 bis.",
+      "bloque": "title15",
       "archivo": "leyes/BOE-A-1985-12666/title15.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO II — De la independencia judicial",
       "capitulo": "CAPÍTULO V — De la independencia económica",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-405",
       "titulo": "Artículo 405.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-406",
       "titulo": "Artículo 406.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-407",
       "titulo": "Artículo 407.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-408",
       "titulo": "Artículo 408.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-409",
       "titulo": "Artículo 409.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-410",
       "titulo": "Artículo 410.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO I — De la responsabilidad penal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-411",
       "titulo": "Artículo 411.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO II — De la responsabilidad civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-412",
       "titulo": "Artículo 412.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
-      "historial": false,
+      "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO II — De la responsabilidad civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-413",
       "titulo": "Artículo 413.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
-      "historial": false,
+      "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO II — De la responsabilidad civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-414",
       "titulo": "Artículo 414.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-415",
       "titulo": "Artículo 415.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-416",
       "titulo": "Artículo 416.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-417",
       "titulo": "Artículo 417.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-418",
       "titulo": "Artículo 418.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-419",
       "titulo": "Artículo 419.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-420",
       "titulo": "Artículo 420.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-421",
       "titulo": "Artículo 421.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-422",
       "titulo": "Artículo 422.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-423",
       "titulo": "Artículo 423.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-424",
       "titulo": "Artículo 424.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-425",
       "titulo": "Artículo 425.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-425-bis",
       "titulo": "Artículo 425 bis.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-426",
       "titulo": "Artículo 426.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-427",
       "titulo": "Artículo 427.",
+      "bloque": "title16",
       "archivo": "leyes/BOE-A-1985-12666/title16.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO III — De la responsabilidad de los Jueces y Magistrados",
       "capitulo": "CAPÍTULO III — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-428",
       "titulo": "Artículo 428.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-429",
       "titulo": "Artículo 429.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-430",
       "titulo": "Artículo 430.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": false,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-431",
       "titulo": "Artículo 431.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-432",
       "titulo": "Artículo 432.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-433",
       "titulo": "Artículo 433.",
+      "bloque": "title17",
       "archivo": "leyes/BOE-A-1985-12666/title17.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO IV — De los Jueces en régimen de provisión temporal",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-433-bis",
       "titulo": "Artículo 433 bis.",
+      "bloque": "title18",
       "archivo": "leyes/BOE-A-1985-12666/title18.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO V — De la formación continua de los jueces y magistrados",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-434",
       "titulo": "Artículo 434.",
+      "bloque": "title19",
       "archivo": "leyes/BOE-A-1985-12666/title19.md",
       "historial": true,
       "libro": "LIBRO IV — DE LOS JUECES Y MAGISTRADOS",
       "tituloNorma": "TÍTULO VI — Del Centro de Estudios Jurídicos de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-434-bis",
       "titulo": "Artículo 434 bis.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO I — De la coordinación y cooperación entre Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-434-ter",
       "titulo": "Artículo 434 ter.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO I — De la coordinación y cooperación entre Administraciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-435",
       "titulo": "Artículo 435.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO II — De la oficina judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-436",
       "titulo": "Artículo 436.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO II — De la oficina judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-437",
       "titulo": "Artículo 437.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO II — De la oficina judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-438",
       "titulo": "Artículo 438.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO II — De la oficina judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439",
       "titulo": "Artículo 439.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO III — De las unidades administrativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439-bis",
       "titulo": "Artículo 439 bis.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO III — De las unidades administrativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439-ter",
       "titulo": "Artículo 439 ter.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO IV — De las Oficinas de Justicia en los municipios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439-quater",
       "titulo": "Artículo 439 quater.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO IV — De las Oficinas de Justicia en los municipios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439-quinquies",
       "titulo": "Artículo 439 quinquies.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO IV — De las Oficinas de Justicia en los municipios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-439-sexies",
       "titulo": "Artículo 439 sexies.",
+      "bloque": "title20",
       "archivo": "leyes/BOE-A-1985-12666/title20.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO I — Régimen de coordinación, organización y funcionamiento de la administración al servicio de jueces y juezas y tribunales",
       "capitulo": "CAPÍTULO V — De la oficina fiscal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-440",
       "titulo": "Artículo 440.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-441",
       "titulo": "Artículo 441.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-442",
       "titulo": "Artículo 442.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-443",
       "titulo": "Artículo 443.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-443-bis",
       "titulo": "Artículo 443 bis.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-444",
       "titulo": "Artículo 444.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-445",
       "titulo": "Artículo 445.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-446",
       "titulo": "Artículo 446.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-447",
       "titulo": "Artículo 447.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-448",
       "titulo": "Artículo 448.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-449",
       "titulo": "Artículo 449.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-450",
       "titulo": "Artículo 450.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-451",
       "titulo": "Artículo 451.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-452",
       "titulo": "Artículo 452.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-453",
       "titulo": "Artículo 453.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-454",
       "titulo": "Artículo 454.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-455",
       "titulo": "Artículo 455.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-456",
       "titulo": "Artículo 456.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-457",
       "titulo": "Artículo 457.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-458",
       "titulo": "Artículo 458.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-459",
       "titulo": "Artículo 459.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-460",
       "titulo": "Artículo 460.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-461",
       "titulo": "Artículo 461.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-462",
       "titulo": "Artículo 462.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO II — De las funciones de los letrados de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-463",
       "titulo": "Artículo 463.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO III — De la ordenación del Cuerpo de Secretarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-464",
       "titulo": "Artículo 464.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO III — De la ordenación del Cuerpo de Secretarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-465",
       "titulo": "Artículo 465.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO III — De la ordenación del Cuerpo de Secretarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-466",
       "titulo": "Artículo 466.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO III — De la ordenación del Cuerpo de Secretarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-467",
       "titulo": "Artículo 467.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO III — De la ordenación del Cuerpo de Secretarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-468",
       "titulo": "Artículo 468.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-468-bis",
       "titulo": "Artículo 468 bis.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-468-ter",
       "titulo": "Artículo 468 ter.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-468-quater",
       "titulo": "Artículo 468 quáter.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-469",
       "titulo": "Artículo 469.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": true,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-469-bis",
       "titulo": "Artículo 469 bis.",
+      "bloque": "title21",
       "archivo": "leyes/BOE-A-1985-12666/title21.md",
       "historial": false,
       "libro": "LIBRO V — DE LA COORDINACIÓN ENTRE ADMINISTRACIONES, LA OFICINA JUDICIAL Y LOS LETRADOS Y LETRADAS DE LA ADMINISTRACIÓN DE JUSTICIA",
       "tituloNorma": "TÍTULO II — Del cuerpo de los letrados de la Administración de Justicia",
       "capitulo": "CAPÍTULO IV — De la responsabilidad disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-470",
       "titulo": "Artículo 470.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-471",
       "titulo": "Artículo 471.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-472",
       "titulo": "Artículo 472.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-473",
       "titulo": "Artículo 473.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-474",
       "titulo": "Artículo 474.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-475",
       "titulo": "Artículo 475.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-476",
       "titulo": "Artículo 476.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-477",
       "titulo": "Artículo 477.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-478",
       "titulo": "Artículo 478.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-479",
       "titulo": "Artículo 479.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-480",
       "titulo": "Artículo 480.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO I — Del personal de los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y Administrativa y de Auxilio Procesal, de Ayudantes de Laboratorio y de otro personal al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-481",
       "titulo": "Artículo 481.",
+      "bloque": "title22",
       "archivo": "leyes/BOE-A-1985-12666/title22.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO I — Disposiciones comunes",
       "capitulo": "CAPÍTULO II — Registro de personal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-482",
       "titulo": "Artículo 482.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO I — Oferta de empleo público",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-483",
       "titulo": "Artículo 483.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-484",
       "titulo": "Artículo 484.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-485",
       "titulo": "Artículo 485.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-486",
       "titulo": "Artículo 486.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-487",
       "titulo": "Artículo 487.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-488",
       "titulo": "Artículo 488.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-489",
       "titulo": "Artículo 489.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II — Selección del personal funcionario al servicio de la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-489-bis",
       "titulo": "Artículo 489 bis.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO II BIS — De la cooperación y coordinación en la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-490",
       "titulo": "Artículo 490.",
+      "bloque": "title23",
       "archivo": "leyes/BOE-A-1985-12666/title23.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO II — De la oferta de empleo público, ingreso y promoción profesional",
       "capitulo": "CAPÍTULO III — De la promoción interna",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-491",
       "titulo": "Artículo 491.",
+      "bloque": "title24",
       "archivo": "leyes/BOE-A-1985-12666/title24.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO III — Adquisición y pérdida de la condición de funcionario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-492",
       "titulo": "Artículo 492.",
+      "bloque": "title24",
       "archivo": "leyes/BOE-A-1985-12666/title24.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO III — Adquisición y pérdida de la condición de funcionario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-493",
       "titulo": "Artículo 493.",
+      "bloque": "title24",
       "archivo": "leyes/BOE-A-1985-12666/title24.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO III — Adquisición y pérdida de la condición de funcionario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-494",
       "titulo": "Artículo 494.",
+      "bloque": "title24",
       "archivo": "leyes/BOE-A-1985-12666/title24.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO III — Adquisición y pérdida de la condición de funcionario",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-495",
       "titulo": "Artículo 495.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO I — Derechos, deberes e incompatibilidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-496",
       "titulo": "Artículo 496.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO I — Derechos, deberes e incompatibilidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-497",
       "titulo": "Artículo 497.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO I — Derechos, deberes e incompatibilidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-498",
       "titulo": "Artículo 498.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO I — Derechos, deberes e incompatibilidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-499",
       "titulo": "Artículo 499.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO I — Derechos, deberes e incompatibilidades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-500",
       "titulo": "Artículo 500.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO II — Jornada y horarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-501",
       "titulo": "Artículo 501.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO II — Jornada y horarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-502",
       "titulo": "Artículo 502.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO III — Vacaciones, permisos y licencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-503",
       "titulo": "Artículo 503.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO III — Vacaciones, permisos y licencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-504",
       "titulo": "Artículo 504.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO III — Vacaciones, permisos y licencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-505",
       "titulo": "Artículo 505.",
+      "bloque": "title25",
       "archivo": "leyes/BOE-A-1985-12666/title25.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IV — Derechos, deberes e incompatibilidades",
       "capitulo": "CAPÍTULO III — Vacaciones, permisos y licencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-506",
       "titulo": "Artículo 506.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-507",
       "titulo": "Artículo 507.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-508",
       "titulo": "Artículo 508.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-509",
       "titulo": "Artículo 509.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-510",
       "titulo": "Artículo 510.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-511",
       "titulo": "Artículo 511.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-512",
       "titulo": "Artículo 512.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-513",
       "titulo": "Artículo 513.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-514",
       "titulo": "Artículo 514.",
+      "bloque": "title26",
       "archivo": "leyes/BOE-A-1985-12666/title26.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO V — Situaciones administrativas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-515",
       "titulo": "Artículo 515.",
+      "bloque": "title27",
       "archivo": "leyes/BOE-A-1985-12666/title27.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VI — Régimen retributivo",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-516",
       "titulo": "Artículo 516.",
+      "bloque": "title27",
       "archivo": "leyes/BOE-A-1985-12666/title27.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VI — Régimen retributivo",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-517",
       "titulo": "Artículo 517.",
+      "bloque": "title27",
       "archivo": "leyes/BOE-A-1985-12666/title27.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VI — Régimen retributivo",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-518",
       "titulo": "Artículo 518.",
+      "bloque": "title27",
       "archivo": "leyes/BOE-A-1985-12666/title27.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VI — Régimen retributivo",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-519",
       "titulo": "Artículo 519.",
+      "bloque": "title27",
       "archivo": "leyes/BOE-A-1985-12666/title27.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VI — Régimen retributivo",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-520",
       "titulo": "Artículo 520.",
+      "bloque": "title28",
       "archivo": "leyes/BOE-A-1985-12666/title28.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VII — Ordenación de la actividad profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-521",
       "titulo": "Artículo 521.",
+      "bloque": "title28",
       "archivo": "leyes/BOE-A-1985-12666/title28.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VII — Ordenación de la actividad profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-522",
       "titulo": "Artículo 522.",
+      "bloque": "title28",
       "archivo": "leyes/BOE-A-1985-12666/title28.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VII — Ordenación de la actividad profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-523",
       "titulo": "Artículo 523.",
+      "bloque": "title28",
       "archivo": "leyes/BOE-A-1985-12666/title28.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VII — Ordenación de la actividad profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-524",
       "titulo": "Artículo 524.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-525",
       "titulo": "Artículo 525.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-526",
       "titulo": "Artículo 526.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-527",
       "titulo": "Artículo 527.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-528",
       "titulo": "Artículo 528.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-529",
       "titulo": "Artículo 529.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-530",
       "titulo": "Artículo 530.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-531",
       "titulo": "Artículo 531.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-532",
       "titulo": "Artículo 532.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-533",
       "titulo": "Artículo 533.",
+      "bloque": "title29",
       "archivo": "leyes/BOE-A-1985-12666/title29.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO VIII — Provisión de puestos de trabajo y movilidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-534",
       "titulo": "Artículo 534.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-535",
       "titulo": "Artículo 535.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-536",
       "titulo": "Artículo 536.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-537",
       "titulo": "Artículo 537.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-538",
       "titulo": "Artículo 538.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": true,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-539",
       "titulo": "Artículo 539.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-540",
       "titulo": "Artículo 540.",
+      "bloque": "title30",
       "archivo": "leyes/BOE-A-1985-12666/title30.md",
       "historial": false,
       "libro": "LIBRO VI — De los Cuerpos de Funcionarios al Servicio de la Administración de Justicia y de otro personal",
       "tituloNorma": "TÍTULO IX — Responsabilidad disciplinaria",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-541",
       "titulo": "Artículo 541.",
+      "bloque": "title31",
       "archivo": "leyes/BOE-A-1985-12666/title31.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO I — Del Ministerio Fiscal y la Fiscalía Europea",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-541-bis",
       "titulo": "Artículo 541 bis.",
+      "bloque": "title31",
       "archivo": "leyes/BOE-A-1985-12666/title31.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO I — Del Ministerio Fiscal y la Fiscalía Europea",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-542",
       "titulo": "Artículo 542.",
+      "bloque": "title32",
       "archivo": "leyes/BOE-A-1985-12666/title32.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO II — De los Abogados, Procuradores y Graduados Sociales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-543",
       "titulo": "Artículo 543.",
+      "bloque": "title32",
       "archivo": "leyes/BOE-A-1985-12666/title32.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO II — De los Abogados, Procuradores y Graduados Sociales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-544",
       "titulo": "Artículo 544.",
+      "bloque": "title32",
       "archivo": "leyes/BOE-A-1985-12666/title32.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO II — De los Abogados, Procuradores y Graduados Sociales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-545",
       "titulo": "Artículo 545.",
+      "bloque": "title32",
       "archivo": "leyes/BOE-A-1985-12666/title32.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO II — De los Abogados, Procuradores y Graduados Sociales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-546",
       "titulo": "Artículo 546.",
+      "bloque": "title32",
       "archivo": "leyes/BOE-A-1985-12666/title32.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO II — De los Abogados, Procuradores y Graduados Sociales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-547",
       "titulo": "Artículo 547.",
+      "bloque": "title33",
       "archivo": "leyes/BOE-A-1985-12666/title33.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO III — De la Policía Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-548",
       "titulo": "Artículo 548.",
+      "bloque": "title33",
       "archivo": "leyes/BOE-A-1985-12666/title33.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO III — De la Policía Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-549",
       "titulo": "Artículo 549.",
+      "bloque": "title33",
       "archivo": "leyes/BOE-A-1985-12666/title33.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO III — De la Policía Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-550",
       "titulo": "Artículo 550.",
+      "bloque": "title33",
       "archivo": "leyes/BOE-A-1985-12666/title33.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO III — De la Policía Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-551",
       "titulo": "Artículo 551.",
+      "bloque": "title34",
       "archivo": "leyes/BOE-A-1985-12666/title34.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO IV — De la representación y defensa del Estado y demás entes públicos",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-552",
       "titulo": "Artículo 552.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-553",
       "titulo": "Artículo 553.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-554",
       "titulo": "Artículo 554.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-555",
       "titulo": "Artículo 555.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-556",
       "titulo": "Artículo 556.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": true,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-557",
       "titulo": "Artículo 557.",
+      "bloque": "title35",
       "archivo": "leyes/BOE-A-1985-12666/title35.md",
       "historial": false,
       "libro": "LIBRO VII — Del Ministerio Fiscal, la Fiscalía Europea y demás personas e instituciones que cooperan con la Administración de Justicia",
       "tituloNorma": "TÍTULO V — De las sanciones que pueden imponerse a los que intervienen en los pleitos o causas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-558",
       "titulo": "Artículo 558.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-559",
       "titulo": "Artículo 559.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-560",
       "titulo": "Artículo 560.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-561",
       "titulo": "Artículo 561.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-562",
       "titulo": "Artículo 562.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-563",
       "titulo": "Artículo 563.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-564",
       "titulo": "Artículo 564.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-565",
       "titulo": "Artículo 565.",
+      "bloque": "title36",
       "archivo": "leyes/BOE-A-1985-12666/title36.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO I — De las atribuciones del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-566",
       "titulo": "Artículo 566.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-567",
       "titulo": "Artículo 567.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-568",
       "titulo": "Artículo 568.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-569",
       "titulo": "Artículo 569.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-570",
       "titulo": "Artículo 570.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-570-bis",
       "titulo": "Artículo 570 bis.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-571",
       "titulo": "Artículo 571.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Designación y sustitución de los Vocales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-572",
       "titulo": "Artículo 572.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-573",
       "titulo": "Artículo 573.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-574",
       "titulo": "Artículo 574.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-575",
       "titulo": "Artículo 575.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-576",
       "titulo": "Artículo 576.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-577",
       "titulo": "Artículo 577.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-578",
       "titulo": "Artículo 578.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Procedimiento de designación de Vocales de origen judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-579",
       "titulo": "Artículo 579.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-580",
       "titulo": "Artículo 580.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-581",
       "titulo": "Artículo 581.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-582",
       "titulo": "Artículo 582.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-583",
       "titulo": "Artículo 583.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-584",
       "titulo": "Artículo 584.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-584-bis",
       "titulo": "Artículo 584 bis.",
+      "bloque": "title37",
       "archivo": "leyes/BOE-A-1985-12666/title37.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO II — De los Vocales del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — Estatuto de los Vocales del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-585",
       "titulo": "Artículo 585.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-586",
       "titulo": "Artículo 586.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-587",
       "titulo": "Artículo 587.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-588",
       "titulo": "Artículo 588.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-589",
       "titulo": "Artículo 589.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-590",
       "titulo": "Artículo 590.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-591",
       "titulo": "Artículo 591.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-592",
       "titulo": "Artículo 592.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-593",
       "titulo": "Artículo 593.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y del Vicepresidente del Tribunal Supremo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-594",
       "titulo": "Artículo 594.",
+      "bloque": "title38",
       "archivo": "leyes/BOE-A-1985-12666/title38.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO III — Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Del Gabinete de la Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-595",
       "titulo": "Artículo 595.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-596",
       "titulo": "Artículo 596.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-597",
       "titulo": "Artículo 597.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — La Presidencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-598",
       "titulo": "Artículo 598.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — La Presidencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-598-bis",
       "titulo": "Artículo 598 bis.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — La Presidencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-599",
       "titulo": "Artículo 599.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — El Pleno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-600",
       "titulo": "Artículo 600.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — El Pleno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-601",
       "titulo": "Artículo 601.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — La Comisión Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-602",
       "titulo": "Artículo 602.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — La Comisión Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-603",
       "titulo": "Artículo 603.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-604",
       "titulo": "Artículo 604.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-605",
       "titulo": "Artículo 605.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-606",
       "titulo": "Artículo 606.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-607",
       "titulo": "Artículo 607.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-608",
       "titulo": "Artículo 608.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-609",
       "titulo": "Artículo 609.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO V — La Comisión de Asuntos Económicos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-610",
       "titulo": "Artículo 610.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO VI — La Comisión de Igualdad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-610-bis",
       "titulo": "Artículo 610 bis.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO VII — La Comisión de Calificación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-610-ter",
       "titulo": "Artículo 610 ter.",
+      "bloque": "title39",
       "archivo": "leyes/BOE-A-1985-12666/title39.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO IV — De los órganos del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO VIII — La Comisión de Supervisión y Control de Protección de Datos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-611",
       "titulo": "Artículo 611.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-612",
       "titulo": "Artículo 612.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 1.ª La Secretaría General",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-613",
       "titulo": "Artículo 613.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 1.ª La Secretaría General",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-614",
       "titulo": "Artículo 614.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 1.ª La Secretaría General",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-615",
       "titulo": "Artículo 615.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 2.ª El Servicio de Inspección del Consejo General del Poder Judicial",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-616",
       "titulo": "Artículo 616.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 3.ª El Gabinete Técnico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-617",
       "titulo": "Artículo 617.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 4.ª La Escuela Judicial",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-618",
       "titulo": "Artículo 618.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 4.ª La Escuela Judicial",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-619",
       "titulo": "Artículo 619.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 5.ª El Centro de Documentación Judicial",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-620",
       "titulo": "Artículo 620.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 6.ª La Oficina de Comunicación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-620-bis",
       "titulo": "Artículo 620 bis.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO II — Los órganos técnicos del Consejo General del Poder Judicial en particular",
       "seccion": "Sección 7.ª La Dirección de Supervisión y Control de Protección de Datos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-621",
       "titulo": "Artículo 621.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-622",
       "titulo": "Artículo 622.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-623",
       "titulo": "Artículo 623.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-624",
       "titulo": "Artículo 624.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-625",
       "titulo": "Artículo 625.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-626",
       "titulo": "Artículo 626.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-627",
       "titulo": "Artículo 627.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO III — El personal del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-628",
       "titulo": "Artículo 628.",
+      "bloque": "title40",
       "archivo": "leyes/BOE-A-1985-12666/title40.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO V — De los órganos técnicos y del personal del Consejo General del Poder Judicial",
       "capitulo": "CAPÍTULO IV — De las retribuciones de los miembros del Consejo General del Poder Judicial",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-629",
       "titulo": "Artículo 629.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-630",
       "titulo": "Artículo 630.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": true,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-631",
       "titulo": "Artículo 631.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-632",
       "titulo": "Artículo 632.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-633",
       "titulo": "Artículo 633.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-634",
       "titulo": "Artículo 634.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-635",
       "titulo": "Artículo 635.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-636",
       "titulo": "Artículo 636.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-637",
       "titulo": "Artículo 637.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-638",
       "titulo": "Artículo 638.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-639",
       "titulo": "Artículo 639.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-640",
       "titulo": "Artículo 640.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-641",
       "titulo": "Artículo 641.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-642",
       "titulo": "Artículo 642.",
+      "bloque": "title41",
       "archivo": "leyes/BOE-A-1985-12666/title41.md",
       "historial": false,
       "libro": "LIBRO VIII — Del Consejo General del Poder Judicial",
       "tituloNorma": "TÍTULO VI — Del régimen de los actos del Consejo General del Poder Judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
