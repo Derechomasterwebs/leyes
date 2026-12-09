@@ -20451,6 +20451,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-62",
       "Artículo 62. Aportaciones obligatorias al capital socia"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-20",
+      "Artículo 20. Declaración responsable de espectáculos pú"
     ]
   ],
   "quedado": [
@@ -33715,6 +33721,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-19",
+      "Artículo 19. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-28",
+      "Artículo 28. Los espectáculos pirotécnicos."
     ]
   ],
   "quieren": [

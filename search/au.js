@@ -94387,6 +94387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de los menores."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "autocopiativos": [
@@ -96153,6 +96159,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "aumentativas": [

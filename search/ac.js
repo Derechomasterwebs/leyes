@@ -116207,6 +116207,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-36",
       "Artículo 36. Voto por representación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "acuicultura": [
@@ -168389,6 +168395,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-119",
       "Artículo 119. Órganos competentes para la imposición de"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "aceptarse": [
@@ -185277,6 +185289,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-44",
       "Artículo 44. Catálogo en los instrumentos de planeamien"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de autorización de espectácu"
     ]
   ],
   "acabados": [
@@ -187257,6 +187275,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. De los destinatarios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acosada": [
@@ -188833,6 +188857,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-75",
       "Artículo 75. De los contratos de explotación de bienes "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "actora": [
@@ -205017,6 +205047,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. Prohibiciones de la actividad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "acusticos": [
@@ -210407,6 +210449,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-12",
       "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "acompasar": [
@@ -224497,6 +224545,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-8",
       "Artículo 8. De los objetivos de las actividades de fome"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "acotaciones": [

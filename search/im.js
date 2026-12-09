@@ -67595,6 +67595,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-29",
       "Artículo 29. Autorizaciones de gasto."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
     ]
   ],
   "imparta": [
@@ -80285,6 +80291,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Imputación de responsabilidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
     ]
   ],
   "imposible": [
@@ -129561,6 +129573,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-132",
       "Artículo 132. Ejecución."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "imaginaria": [
@@ -134083,6 +134107,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-60",
       "Artículo 60. Sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-74",
+      "Artículo 74. Prescripción de las sanciones."
     ]
   ],
   "imposibilitante": [
@@ -139601,6 +139631,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-96",
       "Artículo 96. Procedimiento de concesión de las ayudas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "impresionado": [
@@ -141799,6 +141835,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "imputasen": [

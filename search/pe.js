@@ -176035,6 +176035,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones del personal de control de acces"
     ]
   ],
   "periferico": [
@@ -193997,6 +194009,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-45",
       "Artículo 45. Rejillas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "peritacion": [
@@ -224291,6 +224315,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "petromyzon": [

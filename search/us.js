@@ -8005,6 +8005,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "usando": [

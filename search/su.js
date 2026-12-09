@@ -46695,6 +46695,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-70",
       "Artículo 70. Faltas y delitos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "superficies": [
@@ -76103,6 +76109,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-16",
       "Artículo 16. Declaración de Nueva Empresa."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-51",
+      "Artículo 51. Coordinación de las funciones de inspeccio"
     ]
   ],
   "superado": [
@@ -92665,6 +92677,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-94",
       "Artículo 94. Principios generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "suprimir": [
@@ -211669,6 +211687,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Gestión recaudatoria."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "subjetivos": [
@@ -214215,6 +214239,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "supranacionales": [
@@ -221281,6 +221311,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-14-quater",
       "Artículo 14 quáter. Ejercicio indirecto de la actividad"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "suiza": [
@@ -226241,6 +226283,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-8",
       "Artículo 8. Consecuencias de las situaciones de incompa"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "sustanciado": [
@@ -230223,6 +230271,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-13",
       "Artículo 13. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-51",
+      "Artículo 51. Coordinación de las funciones de inspeccio"
     ]
   ],
   "sustituirle": [
@@ -234939,6 +234993,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-11",
       "Artículo 11. Información pública."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "suministre": [
@@ -263259,6 +263319,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-72",
       "Artículo 72. Distribución de los excedentes. El retorno"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "subalterno": [
@@ -295769,6 +295841,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "sujeciones": [
@@ -306357,6 +306435,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "sudeste": [
@@ -329339,6 +329423,14 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-15",
       "Artículo 15. Programas de actuación."
+    ]
+  ],
+  "sublimite": [
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ]
 };

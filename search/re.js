@@ -317561,6 +317561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "repetitivo": [
@@ -358327,6 +358333,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-54",
       "Artículo 54. Graduación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "relevados": [
@@ -371097,6 +371109,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-392-ter",
       "Artículo 392 ter. Tasa por reconocimiento de la capacit"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "restringe": [
@@ -378051,6 +378069,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-85",
       "Artículo 85. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-73",
+      "Artículo 73. Prescripción de las infracciones."
     ]
   ],
   "recurrirla": [
@@ -378557,6 +378581,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento de reconocimiento de los niv"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-74",
+      "Artículo 74. Prescripción de las sanciones."
     ]
   ],
   "regulador": [
@@ -471301,6 +471331,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-30",
       "Artículo 30. Tramitación de los procedimientos sanciona"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "reiniciar": [
@@ -504681,6 +504717,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-47",
       "Artículo 47. De las medidas preventivas en el procedimi"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-58",
+      "Artículo 58. Medidas provisionales."
     ]
   ],
   "reclamara": [
@@ -563271,6 +563313,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "retenidas": [
@@ -587109,6 +587163,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-67",
       "Artículo 67. Reembolso de las aportaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
     ]
   ],
   "refugiadas": [
@@ -628373,6 +628433,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley y principios de actuación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "representando": [
@@ -675395,6 +675461,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-35",
+      "Artículo 35. Derechos del público."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "reaseguradas": [
@@ -683337,6 +683421,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-48-ter",
       "Artículo 48 ter. Encargos a los medios propios personif"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
     ]
   ],
   "recepciones": [
@@ -721509,6 +721599,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Contenido de los planes hidrológicos y red "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "retornadas": [
@@ -766733,6 +766829,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-65",
       "Artículo 65. Cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "rebasando": [
@@ -819591,6 +819693,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-6",
       "Artículo 6. Agentes intervinientes."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
     ]
   ],
   "referenciarse": [

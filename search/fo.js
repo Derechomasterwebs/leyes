@@ -64957,6 +64957,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-304",
       "Artículo 304. Exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "forjados": [
@@ -80591,6 +80597,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-39",
       "Artículo 39. Estimación de la base imponible."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-30",
+      "Artículo 30. Derechos generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-35",
+      "Artículo 35. Derechos del público."
     ]
   ],
   "forjado": [
@@ -86823,6 +86847,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Requisitos de participación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
     ]
   ],
   "fonprode": [

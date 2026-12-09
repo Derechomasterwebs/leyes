@@ -40163,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-36",
       "Artículo 36. Derecho de información."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "publicarlo": [
@@ -40407,6 +40413,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "puja": [
@@ -51579,6 +51591,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-82",
       "Artículo 82. Sanciones aplicables."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "publicitadas": [
@@ -58447,6 +58465,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-40",
       "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "publicitarse": [
@@ -61021,6 +61045,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-52",
       "Artículo 52. Publicidad discriminatoria."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "pulpar": [

@@ -75015,6 +75015,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-43",
       "Artículo 43. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "observadora": [

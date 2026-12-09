@@ -4317,6 +4317,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones de los organizadores y controlado"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "chapata": [

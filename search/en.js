@@ -47755,6 +47755,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-70",
       "Artículo 70. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encaminada": [
@@ -83179,6 +83185,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "enumerados": [
@@ -159099,6 +159111,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-347",
       "Artículo 347. Cuantía."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enajenante": [
@@ -170157,6 +170175,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen estacional y horario de usos de alu"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "entramados": [
@@ -175875,6 +175899,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y excepciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "enarbolar": [

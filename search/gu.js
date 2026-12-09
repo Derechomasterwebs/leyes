@@ -13175,6 +13175,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-11",
       "Artículo 11. De los derechos del cargo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos de la persona artista o ejecutant"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de la persona artista o ejecu"
     ]
   ],
   "guarderia": [
@@ -14455,6 +14467,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "gubernativos": [

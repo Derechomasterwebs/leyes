@@ -39679,6 +39679,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-8",
       "Artículo 8. Plan Director de Saneamiento y Depuración."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
     ]
   ],
   "agregar": [
@@ -45479,6 +45485,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-76",
       "Artículo 76. Previsiones estatutarias."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "agravado": [
@@ -55647,6 +55659,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-189",
       "Artículo 189. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agroindustriales": [
@@ -60933,6 +60951,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-88",
       "Artículo 88. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "agredieren": [

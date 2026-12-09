@@ -37913,6 +37913,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-35",
       "Artículo 35. De la función inspectora."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-71",
+      "Artículo 71. Caducidad del procedimiento."
     ]
   ],
   "causen": [
@@ -224513,6 +224519,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-347",
       "Artículo 347. Cuantía."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "cambiantes": [
@@ -252945,6 +252957,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Grado de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "capitalizada": [

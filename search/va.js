@@ -40615,6 +40615,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-252",
       "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "valencia": [

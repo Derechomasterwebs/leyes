@@ -87729,6 +87729,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-21",
       "Artículo 21. Elección del Consejo Comarcal."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-30",
+      "Artículo 30. Derechos generales."
     ]
   ],
   "producido": [
@@ -147241,6 +147247,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de autorización de espectácu"
     ]
   ],
   "prestaran": [
@@ -317431,6 +317443,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "procederse": [
@@ -329949,6 +329967,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-26",
       "Artículo 26. Naturaleza, objetivos y vinculación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "promulgarse": [
@@ -396279,6 +396303,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones y delitos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
     ]
   ],
   "proveera": [
@@ -453007,6 +453037,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-11-bis",
       "Artículo 11 bis. De la Adjuntía especial de igualdad en"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-38",
+      "Artículo 38. Terceras personas interesadas."
     ]
   ],
   "presuntas": [
@@ -498727,6 +498763,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "promesas": [
@@ -520421,6 +520463,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-16",
       "Artículo 16. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "prejuzgue": [
@@ -528733,6 +528781,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-54",
       "Artículo 54. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "premisas": [
@@ -591489,6 +591543,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "proclamada": [

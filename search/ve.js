@@ -71403,6 +71403,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "versan": [
@@ -78723,6 +78735,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-38",
+      "Artículo 38. Terceras personas interesadas."
     ]
   ],
   "vecinal": [
@@ -95841,6 +95859,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "venteada": [
@@ -102585,6 +102609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
     ]
   ],
   "vector": [
@@ -105971,6 +106001,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "velo": [

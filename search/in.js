@@ -238785,6 +238785,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-71",
+      "Artículo 71. Caducidad del procedimiento."
     ]
   ],
   "integrandose": [
@@ -252739,6 +252745,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-103-16",
       "Artículo 103 tricies. Exenciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "inexcusable": [
@@ -385569,6 +385581,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-54",
       "Artículo 54. De la no colaboración en la ejecución de l"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de adopción directa."
     ]
   ],
   "inscriba": [
@@ -405265,6 +405283,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
     ]
   ],
   "individualizadas": [
@@ -428391,6 +428415,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-63",
       "Artículo 63. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de adopción directa."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-58",
+      "Artículo 58. Medidas provisionales."
     ]
   ],
   "inteligible": [
@@ -461589,6 +461625,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-72",
       "Artículo 72. Caducidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias autonómicas."
     ]
   ],
   "inicia": [
@@ -478953,6 +479001,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "inputs": [
@@ -496967,6 +497021,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de la persona artista o ejecu"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "indultado": [
@@ -583439,6 +583505,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-30",
       "Artículo 30. Control administrativo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-70",
+      "Artículo 70. Procedimiento sancionador."
     ]
   ],
   "instando": [
@@ -671647,6 +671719,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-21",
       "Artículo 21. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "individualizable": [
@@ -677577,6 +677655,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "intensificando": [
@@ -689625,6 +689709,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-16",
       "Artículo 16. Obligaciones de los espectadores y asisten"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "inquebrantable": [
@@ -710215,6 +710305,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-20",
       "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-38",
+      "Artículo 38. Terceras personas interesadas."
     ]
   ],
   "indoor": [
@@ -715063,6 +715159,30 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-11",
       "Artículo 11. Otras obligaciones de las empresas turísti"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-54",
+      "Artículo 54. Subsanación de irregularidades."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones muy graves."
     ]
   ],
   "ina178": [
@@ -715897,6 +716017,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencia sancionadora."
     ]
   ],
   "intracorporales": [
@@ -728585,6 +728711,36 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-116",
       "Artículo 116. Cuantía."
+    ]
+  ],
+  "individualizandose": [
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ]
+  ],
+  "incitasen": [
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ]
+  ],
+  "indujese": [
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ]
 };

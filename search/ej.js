@@ -9785,6 +9785,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-58",
       "Artículo 58. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-74",
+      "Artículo 74. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -49045,6 +49051,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Destino de los excedentes y obra benéfico-"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-52",
+      "Artículo 52. Personal funcionario habilitado para funci"
     ]
   ],
   "ejercitados": [
@@ -50037,6 +50055,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-24",
       "Artículo 24. Personas responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación electrónica."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos de la persona artista o ejecutant"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "ejecutorio": [

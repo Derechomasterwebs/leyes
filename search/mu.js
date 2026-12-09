@@ -39001,6 +39001,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-73",
       "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "municipalizacion": [

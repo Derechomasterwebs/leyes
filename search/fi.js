@@ -56659,6 +56659,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-46",
       "Artículo 46. Fiestas de Interés Turístico Regional."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "finalizara": [

@@ -19931,6 +19931,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-197",
       "Artículo 197. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-64",
+      "Artículo 64. Sanciones."
     ]
   ],
   "gravedad": [
@@ -42401,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "grande": [

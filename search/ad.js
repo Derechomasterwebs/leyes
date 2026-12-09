@@ -92619,6 +92619,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-64",
       "Artículo 64. De la formación en drogodependencias y otr"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "adquieren": [
@@ -165367,6 +165373,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas preventivas generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "administrando": [

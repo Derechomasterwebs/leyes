@@ -10129,6 +10129,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-67",
+      "Artículo 67. Criterio atenuante de la infracción."
     ]
   ],
   "atender": [
@@ -43991,6 +43997,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos mínimos de los centros recreati"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "atarjeas": [
@@ -56939,6 +56951,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-88",
       "Artículo 88. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "atemorizar": [
@@ -57499,6 +57517,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-76",
       "Artículo 76. Previsiones estatutarias."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "atribuyendosele": [

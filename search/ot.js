@@ -12383,6 +12383,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-22",
       "Artículo 22. Admisión a trámite de la solicitud de auto"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "otorgantes": [

@@ -148763,6 +148763,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-59",
       "Artículo 59. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación electrónica."
     ]
   ],
   "trabaja": [
@@ -152439,6 +152445,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-18",
       "Artículo 18. De los cotos intensivos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-46",
+      "Artículo 46. Servicio de control de acceso y de segurid"
     ]
   ],
   "trienios": [
@@ -157463,6 +157475,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-44",
       "Artículo 44. Servicios municipales obligatorios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "trajera": [

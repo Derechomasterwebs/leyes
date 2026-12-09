@@ -25025,6 +25025,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "generalista": [

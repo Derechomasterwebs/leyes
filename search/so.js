@@ -39323,6 +39323,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-103-decies",
       "Artículo 103 decies. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "solidez": [
@@ -39907,6 +39913,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-388-bis",
       "Artículo 388 bis. Tasa por la evaluación de ensayos clí"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "solucion": [
@@ -102475,6 +102493,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-25",
       "Artículo 25. Rifas, tómbolas, combinaciones aleatorias "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "sobrepasare": [
@@ -113929,6 +113953,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Recursos económicos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "soportarlos": [
@@ -132681,6 +132711,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "sobrevendido": [

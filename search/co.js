@@ -313649,6 +313649,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-84",
       "Artículo 84. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-58",
+      "Artículo 58. Medidas provisionales."
     ]
   ],
   "conservarse": [
@@ -317385,6 +317391,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-60",
+      "Artículo 60. Infracciones administrativas."
     ]
   ],
   "conducen": [
@@ -428599,6 +428611,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-62",
       "Artículo 62. Nombramiento de los Consejeros Generales r"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencia sancionadora."
     ]
   ],
   "conocera": [
@@ -478715,6 +478733,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Sanciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
     ]
   ],
   "convocada": [
@@ -656177,6 +656201,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-30",
       "Artículo 30. Carreteras y planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencia sancionadora."
     ]
   ],
   "considerando": [
@@ -717389,6 +717419,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-54",
       "Artículo 54. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "corrigiera": [
@@ -732425,6 +732461,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-278",
       "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-58",
+      "Artículo 58. Medidas provisionales."
     ]
   ],
   "comercialice": [
@@ -751831,6 +751873,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos ambientales y gestión integrada d"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "condecoraciones": [
@@ -753865,6 +753913,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-113",
       "Artículo 113. Objeto, ámbito y normas generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones del personal de control de acces"
     ]
   ],
   "comercializadas": [
@@ -896323,6 +896377,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "consume": [
@@ -952881,6 +952941,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-73",
       "Artículo 73. Patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "consumiendo": [
@@ -958983,6 +959049,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title12",
       "art-58",
       "Artículo 58. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-73",
+      "Artículo 73. Prescripción de las infracciones."
     ]
   ],
   "competitivas": [
@@ -974061,6 +974133,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-53",
       "Artículo 53. Estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "comparandolas": [
@@ -977215,6 +977293,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-65",
       "Artículo 65. Medidas provisionales inmediatas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de adopción directa."
     ]
   ],
   "congestiones": [
@@ -1007309,6 +1007393,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-72",
       "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "concluyente": [
@@ -1046789,6 +1046879,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-19",
       "Artículo 19. Programas y Protocolos específicos para Ce"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
     ]
   ],
   "conseguidas": [
@@ -1055647,6 +1055743,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Venta de localidades."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "concibe": [
@@ -1060679,6 +1060781,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-18",
       "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "comisariados": [
@@ -1075615,6 +1075723,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "cosi3d": [
@@ -1108067,6 +1108181,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "conocible": [
@@ -1108509,6 +1108629,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción y patrocinio."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "coordinarlo": [
@@ -1113933,6 +1114059,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "consultan": [

@@ -46843,6 +46843,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-60",
       "Artículo 60. Registro Regional de Infractores."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro de datos."
     ]
   ],
   "centrales": [
@@ -78313,6 +78319,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35. Condiciones generales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-19",
+      "Artículo 19. Espectáculos públicos y actividades recrea"
     ]
   ],
   "certificadoras": [
@@ -79909,6 +79921,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibición y suspensión de espectáculos pú"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "cerrara": [
@@ -80515,6 +80533,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "certidumbre": [
@@ -88563,6 +88593,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen para la celebración o práctica de e"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
     ]
   ],
   "certificante": [

@@ -6735,6 +6735,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "esten": [
@@ -161755,6 +161761,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-14-bis",
       "Artículo 14 bis. Publicidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
     ]
   ],
   "estacionamientos": [
@@ -207701,6 +207713,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-10",
       "Artículo 10. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-38",
+      "Artículo 38. Terceras personas interesadas."
     ]
   ],
   "escucha": [

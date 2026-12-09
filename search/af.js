@@ -16133,6 +16133,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-338",
       "Artículo 338. Garantías para el cobro de las tasas port"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "afiliado": [
@@ -26949,6 +26961,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aficionados": [
@@ -27283,6 +27301,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24. Concepto."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "afiliarse": [
@@ -29511,6 +29535,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Estructura."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-54",
+      "Artículo 54. Subsanación de irregularidades."
     ]
   ],
   "afirmativas": [

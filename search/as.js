@@ -14859,6 +14859,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "asimilables": [

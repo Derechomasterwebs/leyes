@@ -25509,6 +25509,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-19",
+      "Artículo 19. Espectáculos públicos y actividades recrea"
     ]
   ],
   "sanitaria": [
@@ -57871,6 +57877,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-337",
       "Artículo 337. Prestación de servicio fuera del horario "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "sancione": [
@@ -76261,6 +76273,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title26",
       "art-1221",
       "Artículo 1221."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones del personal de control de acces"
     ]
   ],
   "saneada": [

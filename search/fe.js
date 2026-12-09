@@ -16441,6 +16441,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "ferroviarios": [
@@ -21119,6 +21125,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-141",
       "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-19",
+      "Artículo 19. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-69",
+      "Artículo 69. Competencia sancionadora."
     ]
   ],
   "feder": [
@@ -28983,6 +29037,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-230",
       "Artículo 230. Comienzo y término del período de prestac"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "ferreas": [
@@ -37915,6 +37975,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "fertilizadas": [

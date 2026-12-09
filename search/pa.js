@@ -104437,6 +104437,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-32",
       "Artículo 32. Prescripción."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "paraiso": [
@@ -111451,6 +111457,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-15",
+      "Artículo 15. Exenciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "paralimpico": [

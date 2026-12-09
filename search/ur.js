@@ -16667,6 +16667,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urbanizables": [
@@ -20515,6 +20521,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Ejecución del Proyecto Supramunicipal."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "urgel": [

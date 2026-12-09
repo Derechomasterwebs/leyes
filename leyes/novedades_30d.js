@@ -1,10 +1,22 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-09T11:02:31.390412+00:00",
+  "generado": "2026-12-09T11:32:10.151101+00:00",
   "desde": "2026-11-09",
   "hasta": "2026-12-09",
-  "total": 102,
+  "total": 104,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-25579",
+      "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-08",
+      "totalArticulos": 74,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-25579/indice.js"
+    },
     {
       "idBoe": "BOE-A-2026-18282",
       "titulo": "Ley 4/2026, de 2 de julio, de Caza y Pesca de la Comunidad de Madrid.",
@@ -772,6 +784,79 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2005-19154/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25579",
+      "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "nueva_norma",
+      "fecha": "2026-12-05",
+      "totalArticulos": 74,
+      "modificados": 74,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones y suspensiones de espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias autonómicas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias municipales.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relaciones entre Administraciones públicas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Objeto, naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro autonómico de los espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-25579/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-25364",

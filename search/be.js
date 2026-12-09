@@ -18615,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-168",
       "Artículo 168. Exenciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-65",
+      "Artículo 65. Proporcionalidad."
     ]
   ],
   "beneficiosas": [

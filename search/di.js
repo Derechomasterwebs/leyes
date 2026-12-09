@@ -185197,6 +185197,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title11",
       "art-252",
       "Artículo 252. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "dialogar": [
@@ -255363,6 +255369,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-59",
       "Artículo 59. Procedimiento aplicable y caducidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "diligenciamiento": [
@@ -281419,6 +281431,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-40",
       "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "diferimiento": [
@@ -294493,6 +294511,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "dispersantes": [
@@ -295559,6 +295583,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diurnos": [
@@ -297041,6 +297071,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "die": [
@@ -298339,6 +298375,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "dista": [
@@ -300823,6 +300865,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diagnotico": [

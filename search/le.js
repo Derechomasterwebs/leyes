@@ -50491,6 +50491,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Deber de información y secreto profesional"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-58",
+      "Artículo 58. Medidas provisionales."
     ]
   ],
   "legatarios": [
@@ -62425,6 +62431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-18",
       "Artículo 18. Salones de juego."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "lea": [
@@ -63283,6 +63295,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-25",
       "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de adopción directa."
     ]
   ],
   "letal": [
@@ -64023,6 +64041,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios que deben ser observados en la re"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "legionella": [

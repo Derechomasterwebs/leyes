@@ -17561,6 +17561,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-40",
       "Artículo 40. Otras limitaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "danar": [
@@ -18421,6 +18427,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "danando": [

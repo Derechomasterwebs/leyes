@@ -14547,6 +14547,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-42",
       "Artículo 42. Deberes y derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
     ]
   ],
   "flamenco": [

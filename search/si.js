@@ -72319,6 +72319,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Cabildos Insulares."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "sistemicos": [
@@ -100597,6 +100603,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-91",
       "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "sintetizara": [

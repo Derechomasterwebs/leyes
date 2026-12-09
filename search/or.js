@@ -76165,6 +76165,60 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-343-9",
       "Artículo 343 unvicies. Tasa por la autorización o la re"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-22",
+      "Artículo 22. Contenido y eficacia de la autorización."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-23",
+      "Artículo 23. Transmisión del espectáculo público y de l"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-26",
+      "Artículo 26. Particularidades de las celebraciones en l"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "organizada": [
@@ -87345,6 +87399,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "origenes": [

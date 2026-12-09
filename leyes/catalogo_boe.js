@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T11:05:17.087646+00:00",
-  "totalNormas": 5662,
+  "actualizado": "2026-12-09T11:43:00.911528+00:00",
+  "totalNormas": 5663,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -4485,177 +4485,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19850402",
       "fechaPublicacion": "19850403",
-      "fechaActualizacionBoe": "20261203T083556Z",
+      "fechaActualizacionBoe": "20261209T103407Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19850423",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1985/04/02/7",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1985-5392/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": false,
       "totalArticulos": 159,
+      "totalBloques": 9,
       "articulosConHistorial": 75,
-      "modificadosUltimaPasada": 159,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se modifica el apartado 1 por el art. 1.1 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Se modifica el apartado 2 por el art. 1.2 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica por el art. 1.3 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Se modifica el apartado 3 y se añade el 4 por el art. 1.4 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Se modifica el apartado 2 por el art. 128.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1985-5392 (vigencia 1985-04-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Se modifica por el art. único.2 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Se modifica por el art. 128.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Se modifican los apartados 1, 3 y 4 por el art. 128.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se deroga el apartado 1.ñ) y .p) por la disposición derogatoria única.b) de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Se modifica el apartado 2 por la disposición adicional 9.1 de la Ley del Suelo y Rehabilitación Urbana, texto refundido aprobado por Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#danovena.",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103",
-          "derogado": false
-        },
-        {
-          "slug": "art-24-bis",
-          "titulo": "Artículo 24 bis.",
-          "nota": "Se añade por el art. 1.7 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19850423",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "7/1985",
@@ -749237,6 +749088,191 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "12/1998"
+      ]
+    },
+    "BOE-A-2026-25579": {
+      "idBoe": "BOE-A-2026-25579",
+      "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20261001",
+      "fechaPublicacion": "20261205",
+      "fechaActualizacionBoe": "20261209T104245Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20270108",
+      "vigenciaAgotada": "N",
+      "urlEli": "",
+      "indiceScript": "leyes/BOE-A-2026-25579/indice.js",
+      "actualizadoLocal": "2026-12-09",
+      "esNuevaAlta": true,
+      "totalArticulos": 74,
+      "totalBloques": 7,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 74,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prohibiciones y suspensiones de espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Competencias autonómicas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias municipales.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Relaciones entre Administraciones públicas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Objeto, naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Funciones de la Comisión.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro autonómico de los espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Registro de datos.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Régimen jurídico de la intervención administrativa.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Relación electrónica.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Clasificación.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Exenciones.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Condiciones técnicas generales.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Accesibilidad universal.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de los espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Espectáculos públicos y actividades recreativas sometidas a autorización.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Declaración responsable de espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Procedimiento de autorización de espectáculos públicos y actividades recreativas.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Contenido y eficacia de la autorización.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Transmisión del espectáculo público y de la actividad recreativa.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Modificación y ampliaciones de las autorizaciones.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Extinción de la autorización.",
+          "nota": "Ref. BOE-A-2026-25579 (vigencia 2027-01-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "20270108",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2026"
       ]
     }
   }

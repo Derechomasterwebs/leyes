@@ -32245,6 +32245,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Tarifas de mercancías y reglas de aplicaci"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-66",
+      "Artículo 66. Sanciones accesorias."
     ]
   ],
   "identification": [

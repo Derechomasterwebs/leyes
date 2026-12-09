@@ -53415,6 +53415,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios de actuación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-47",
+      "Artículo 47. Requisitos del personal de control de acce"
     ]
   ],
   "domesticos": [

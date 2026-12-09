@@ -43929,6 +43929,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "ambigua": [
@@ -45815,6 +45821,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-39",
       "Artículo 39. Locales cerrados."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "ampliandolas": [

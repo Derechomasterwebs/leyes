@@ -84217,6 +84217,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-40",
       "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "virus": [
@@ -94841,6 +94847,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-388-22",
       "Artículo 388 octotricies. Bonificaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "viere": [
@@ -97097,6 +97109,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Horario."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "vibraciones": [
@@ -120671,6 +120689,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-43",
+      "Artículo 43. Particularidades en el régimen de horarios"
     ]
   ],
   "vicedirector": [
@@ -129313,6 +129337,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Usos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
     ]
   ],
   "videodiscos": [

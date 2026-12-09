@@ -43775,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos de la persona artista o ejecutant"
     ]
   ],
   "abreviado": [

@@ -39837,6 +39837,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-19",
       "Artículo 19. Régimen de Impugnación de los Actos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación y ampliaciones de las autoriz"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-25",
+      "Artículo 25. Extinción de la autorización."
     ]
   ],
   "emitirse": [

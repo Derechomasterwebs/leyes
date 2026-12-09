@@ -18901,6 +18901,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-68",
       "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-48",
+      "Artículo 48. Funciones del personal de control de acces"
     ]
   ],
   "heladas": [

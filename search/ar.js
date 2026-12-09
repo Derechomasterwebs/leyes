@@ -60471,6 +60471,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-25",
       "Artículo 25. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-33",
+      "Artículo 33. Derechos de la persona artista o ejecutant"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-34",
+      "Artículo 34. Obligaciones de la persona artista o ejecu"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "arancelarios": [
@@ -94085,6 +94109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones especiales y derecho de admisi"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
     ]
   ],
   "articulo15": [
@@ -95443,6 +95473,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Incompatibilidades, obligaciones y derechos"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "archivistas": [
@@ -111831,6 +111867,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Actividades recreativas y espectáculos púb"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-19",
+      "Artículo 19. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-28",
+      "Artículo 28. Los espectáculos pirotécnicos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguro de responsabilidad civil."
     ]
   ],
   "arrendare": [

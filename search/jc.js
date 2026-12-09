@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["jc"] = {
       "title1",
       "art-1",
       "Artículo 1. Práctica de las notificaciones por medios e"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación electrónica."
     ]
   ],
   "jcyl": [

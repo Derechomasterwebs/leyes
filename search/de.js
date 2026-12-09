@@ -194477,6 +194477,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Subsanación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de autorización de espectácu"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "desestimada": [
@@ -215673,6 +215685,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-33",
       "Artículo 33. Hospitalización de niños y adolescentes."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "dedicacion": [
@@ -238299,6 +238317,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Periodos excluidos de la consulta."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-71",
+      "Artículo 71. Caducidad del procedimiento."
     ]
   ],
   "descuento": [
@@ -284547,6 +284571,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-64",
       "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-68",
+      "Artículo 68. Decomiso."
     ]
   ],
   "demostrada": [
@@ -387491,6 +387521,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-14",
       "Artículo 14. Destino de bienes, efectos e instrumentos "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones leves."
     ]
   ],
   "deterioros": [
@@ -403567,6 +403603,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-68",
+      "Artículo 68. Decomiso."
     ]
   ],
   "despegue": [
@@ -460183,6 +460225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "debieren": [
@@ -462581,6 +462629,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "desaparecida": [
@@ -466717,6 +466771,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Carácter desestimatorio del silencio admin"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de autorización de espectácu"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "deja": [
@@ -470261,6 +470327,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Derechos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "desconcentrados": [
@@ -505917,6 +505989,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones y suspensiones de espectáculo"
     ]
   ],
   "desaladas": [
@@ -535809,6 +535887,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de las personas interesadas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "decisivos": [
@@ -539081,6 +539165,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos básicos de la edificación."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "desalojados": [
@@ -576587,6 +576677,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-121",
       "Artículo 121. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "desafectaciones": [
@@ -589647,6 +589743,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-32",
       "Artículo 32. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "destinandolas": [
@@ -596283,6 +596385,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-80",
       "Artículo 80. Decomiso de animales."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-68",
+      "Artículo 68. Decomiso."
     ]
   ],
   "despachantes": [
@@ -634283,6 +634391,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Medición y evaluación de ruidos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-62",
+      "Artículo 62. Infracciones graves."
     ]
   ],
   "decore": [

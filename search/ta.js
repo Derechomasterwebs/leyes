@@ -9251,6 +9251,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones especiales y derecho de admisi"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-41",
+      "Artículo 41. Venta de entradas."
     ]
   ],
   "tarde": [
@@ -39005,6 +39017,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "tampon": [

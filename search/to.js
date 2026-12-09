@@ -25103,6 +25103,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-296",
       "Artículo 296. Medición de los espacios ocupados."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "toxicos": [
@@ -29635,6 +29641,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "torre": [
@@ -31125,6 +31137,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-57",
+      "Artículo 57. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -32353,6 +32371,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-69",
       "Artículo 69. Cuantía."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "totalizadas": [

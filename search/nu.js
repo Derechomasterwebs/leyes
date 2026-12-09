@@ -18007,6 +18007,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-40",
+      "Artículo 40. Entradas."
     ]
   ],
   "numericas": [

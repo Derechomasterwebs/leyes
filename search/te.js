@@ -70109,6 +70109,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "tenerse": [
@@ -72029,6 +72035,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-458-ter",
       "Artículo 458 ter. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación electrónica."
     ]
   ],
   "telematicamente": [

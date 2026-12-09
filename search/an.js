@@ -62371,6 +62371,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "anunciarse": [
@@ -63479,6 +63485,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-35",
+      "Artículo 35. Derechos del público."
     ]
   ],
   "antecedente": [

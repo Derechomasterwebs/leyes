@@ -44613,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-40",
       "Artículo 40. Establecimientos y espectáculos."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de las personas menores de edad"
     ]
   ],
   "bajos": [

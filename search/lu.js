@@ -7377,6 +7377,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-391-bis",
       "Artículo 391 bis. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -10783,6 +10795,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title11",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "lucernarios": [

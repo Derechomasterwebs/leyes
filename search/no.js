@@ -28833,6 +28833,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-343-ter",
       "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-42",
+      "Artículo 42. Tipos de horario."
     ]
   ],
   "noventa": [
@@ -65631,6 +65637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-28",
       "Artículo 28. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-13",
+      "Artículo 13. Relación electrónica."
     ]
   ],
   "notificante": [

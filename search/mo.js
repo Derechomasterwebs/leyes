@@ -66983,6 +66983,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-51",
       "Artículo 51. Inscripción en el Registro de Empresas y A"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-32",
+      "Artículo 32. Obligaciones."
     ]
   ],
   "monopolisticas": [
@@ -80345,6 +80351,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "moratorios": [
@@ -81211,6 +81223,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Medición de vibraciones."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-16",
+      "Artículo 16. Condiciones técnicas generales."
     ]
   ],
   "molestias": [
@@ -90693,6 +90711,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones urbanísticas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title6",
+      "art-55",
+      "Artículo 55. Medidas de adopción directa."
     ]
   ],
   "motorizadas": [

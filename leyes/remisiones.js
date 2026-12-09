@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-09T11:05:05.120712+00:00",
+  "actualizado": "2026-12-09T11:42:49.545935+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813009,7 +813009,182 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-2026-25579": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-14",
+            "texto": "artículo 14"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-5-y",
+            "texto": "artículos 5 y"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-4-d",
+            "texto": "artículo 4 d"
+          }
+        ],
+        "art-20": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-27-y",
+            "texto": "artículo 27 y"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-27": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-20-y",
+            "texto": "artículos 20 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-32": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-101-d",
+            "texto": "artículo 101 d"
+          }
+        ],
+        "art-37": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-57-d",
+            "texto": "artículo 57 d"
+          }
+        ],
+        "art-39": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-47": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-57",
+            "texto": "artículo 57"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-37",
+            "texto": "artículo 37"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-5-y",
+            "texto": "artículos 5 y"
+          }
+        ],
+        "art-58": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-59": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-103-d",
+            "texto": "artículo 103 d"
+          }
+        ],
+        "art-62": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-61",
+            "texto": "artículo 61"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-62",
+            "texto": "artículo 62"
+          }
+        ],
+        "art-69": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-60-d",
+            "texto": "artículo 60 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-56-d",
+            "texto": "artículo 56 d"
+          }
+        ],
+        "art-71": [
+          {
+            "idBoe": "BOE-A-2026-25579",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5655
+  "totalNormasIndexadas": 5656
 };

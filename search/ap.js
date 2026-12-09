@@ -51803,6 +51803,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-138",
       "Artículo 138. Sanciones, reincidencia y descalificación"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title7",
+      "art-72",
+      "Artículo 72. Concurrencia de responsabilidades."
     ]
   ],
   "aprecien": [
@@ -86899,6 +86905,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title3",
+      "art-27",
+      "Artículo 27. Particularidades en los espectáculos y fes"
     ]
   ],
   "apartamentos": [
@@ -95835,6 +95847,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Normas de procedimiento."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-31",
+      "Artículo 31. Derecho de admisión y permanencia."
     ]
   ],
   "aporten": [
@@ -113745,6 +113763,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Parque Regional."
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-39",
+      "Artículo 39. Publicidad."
     ]
   ],
   "apelante": [
@@ -130851,6 +130875,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen estacional y horario de usos del al"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title5",
+      "art-44",
+      "Artículo 44. Desalojo."
     ]
   ],
   "aproximandose": [
@@ -131969,6 +131999,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-32",
       "Artículo 32. Medios audiovisuales, de telecomunicacione"
+    ],
+    [
+      "BOE-A-2026-25579",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones del público."
     ]
   ],
   "aplastar": [
