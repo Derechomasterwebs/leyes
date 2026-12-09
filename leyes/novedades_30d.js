@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-09T11:32:10.151101+00:00",
+  "generado": "2026-12-09T12:02:28.773750+00:00",
   "desde": "2026-11-09",
   "hasta": "2026-12-09",
-  "total": 104,
+  "total": 105,
   "items": [
     {
       "idBoe": "BOE-A-2026-25579",
@@ -16,6 +16,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-25579/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-7840",
+      "titulo": "Ley 7/2011, de 21 de marzo, de Espectáculos Públicos, Actividades Recreativas y Establecimientos Públicos de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-08",
+      "totalArticulos": 56,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-7840/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-18282",

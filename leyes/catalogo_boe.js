@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T11:43:00.911528+00:00",
+  "actualizado": "2026-12-09T12:04:08.723537+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -377991,7 +377991,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20150324",
       "fechaPublicacion": "20150416",
-      "fechaActualizacionBoe": "20261209T075506Z",
+      "fechaActualizacionBoe": "20261209T111603Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378005,9 +378005,22 @@ window.BOE_CATALOGO = {
       "esNuevaAlta": false,
       "totalArticulos": 351,
       "totalBloques": 10,
-      "articulosConHistorial": 29,
-      "modificadosUltimaPasada": 0,
-      "ultimosCambios": [],
+      "articulosConHistorial": 30,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-291",
+          "titulo": "Artículo 291. Composición y funcionamiento.",
+          "nota": "Se modifica el apartado 5 por la disposición final 1.1 del Decreto-ley 6/2026, de 27 de octubre. Ref. BOE-A-2026-25581",
+          "derogado": false
+        },
+        {
+          "slug": "art-299",
+          "titulo": "Artículo 299. Determinación de la representatividad.",
+          "nota": "Se añaden los apartados 3 y 4 por la disposición final 1.2 del Decreto-ley 6/2026, de 27 de octubre. Ref. BOE-A-2026-25581",
+          "derogado": false
+        }
+      ],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
@@ -378059,7 +378072,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20110321",
       "fechaPublicacion": "20110503",
-      "fechaActualizacionBoe": "20261209T095023Z",
+      "fechaActualizacionBoe": "20261209T110759Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -378076,7 +378089,7 @@ window.BOE_CATALOGO = {
       "articulosConHistorial": 2,
       "modificadosUltimaPasada": 0,
       "ultimosCambios": [],
-      "proximaVigenciaBoe": "",
+      "proximaVigenciaBoe": "20270108",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,

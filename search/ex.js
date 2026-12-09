@@ -125087,6 +125087,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-291",
+      "Artículo 291. Composición y funcionamiento."
     ]
   ],
   "expondra": [

@@ -41,6 +41,52 @@ Su composición deberá garantizar la representación equilibrada de hombres y m
 
 4. Podrán asistir al Consejo Asesor Agrario, expertos en los asuntos objeto del orden del día, así como funcionarios de la Consejería con competencias en materia agraria o de otras Consejerías a solicitud del presidente, que actuarán con voz pero sin voto.
 
+5. El mandato de los representantes del Consejo Asesor Agrario tendrá una duración de cinco años. En el supuesto de que dicho mandato expire durante un año natural en el que no se produzca la convocatoria ni celebración del correspondiente procedimiento electoral para la determinación de la representatividad de las organizaciones profesionales agrarias en la Comunidad Autónoma de Extremadura, debido a la concurrencia de las circunstancias a las que se refiere el apartado 3 del artículo 299, quedará prorrogado de pleno derecho hasta la celebración del correspondiente procedimiento electoral. Las organizaciones agrarias podrán proponer al presidente la sustitución de los representantes que las representen en cualquier momento de la vigencia de su mandato.
+
+6. El mandato de los representantes se entenderá en funciones desde la celebración de la nueva consulta hasta el nombramiento de los nuevos representantes, que deberá hacerse en un plazo máximo de dos meses desde el día de celebración de la consulta.
+
+7. El funcionamiento del Consejo no supondrá incremento del gasto público y será atendido con los medios materiales y de personal existentes en la Consejería con competencias en materia agraria.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-09 — Nota BOE: Se modifica el apartado 5 por la disposición final 1.1 del Decreto-ley 6/2026, de 27 de octubre. Ref. BOE-A-2026-25581)
+
+# Artículo 291. Composición y funcionamiento.
+
+1. El Consejo Asesor Agrario de Extremadura, que podrá actuar en pleno o a través de grupos de trabajo, se compone de diez representantes nombrados por el titular de la Consejería con competencias en materia agraria, a propuesta de las organizaciones agrarias más representativas, de acuerdo con los resultados obtenidos en el procedimiento de consulta para la determinación de la representatividad de las citadas organizaciones regulado en el Capítulo III del presente Título.
+
+Su composición deberá garantizar la representación equilibrada de hombres y mujeres en los términos previstos en la Ley 8/2011, de 23 de marzo, de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura.
+
+2. El Presidente del Consejo Asesor Agrario será el titular de la Consejería con competencias en materia agraria que podrá ser sustituido por el titular de la Secretaría General de dicha Consejería.
+
+3. Actuará como Secretario un funcionario de carrera, que pertenezca a cuerpos de titulados superiores clasificados en el subgrupo A1, designado por el titular de la Consejería, que actuará con voz pero sin voto.
+
+4. Podrán asistir al Consejo Asesor Agrario, expertos en los asuntos objeto del orden del día, así como funcionarios de la Consejería con competencias en materia agraria o de otras Consejerías a solicitud del presidente, que actuarán con voz pero sin voto.
+
+5. El mandato de los representantes del Consejo Asesor Agrario, tendrá una duración de cinco años. Las organizaciones agrarias podrán proponer al Presidente la sustitución de los representantes que las representen en cualquier momento de la vigencia de su mandato.
+
+6. El mandato de los representantes se entenderá en funciones desde la celebración de la nueva consulta hasta el nombramiento de los nuevos representantes, que deberá hacerse en un plazo máximo de dos meses desde el día de celebración de la consulta.
+
+7. El funcionamiento del Consejo no supondrá incremento del gasto público y será atendido con los medios materiales y de personal existentes en la Consejería con competencias en materia agraria.
+
+---
+
+### Anterior (vigente hasta el 2026-10-30 — en vigor desde 2015-06-26 | redacción BOE-A-2015-4102)
+
+# Artículo 291. Composición y funcionamiento.
+
+1. El Consejo Asesor Agrario de Extremadura, que podrá actuar en pleno o a través de grupos de trabajo, se compone de diez representantes nombrados por el titular de la Consejería con competencias en materia agraria, a propuesta de las organizaciones agrarias más representativas, de acuerdo con los resultados obtenidos en el procedimiento de consulta para la determinación de la representatividad de las citadas organizaciones regulado en el Capítulo III del presente Título.
+
+Su composición deberá garantizar la representación equilibrada de hombres y mujeres en los términos previstos en la Ley 8/2011, de 23 de marzo, de Igualdad entre Mujeres y Hombres y contra la Violencia de Género en Extremadura.
+
+2. El Presidente del Consejo Asesor Agrario será el titular de la Consejería con competencias en materia agraria que podrá ser sustituido por el titular de la Secretaría General de dicha Consejería.
+
+3. Actuará como Secretario un funcionario de carrera, que pertenezca a cuerpos de titulados superiores clasificados en el subgrupo A1, designado por el titular de la Consejería, que actuará con voz pero sin voto.
+
+4. Podrán asistir al Consejo Asesor Agrario, expertos en los asuntos objeto del orden del día, así como funcionarios de la Consejería con competencias en materia agraria o de otras Consejerías a solicitud del presidente, que actuarán con voz pero sin voto.
+
 5. El mandato de los representantes del Consejo Asesor Agrario, tendrá una duración de cinco años. Las organizaciones agrarias podrán proponer al Presidente la sustitución de los representantes que las representen en cualquier momento de la vigencia de su mandato.
 
 6. El mandato de los representantes se entenderá en funciones desde la celebración de la nueva consulta hasta el nombramiento de los nuevos representantes, que deberá hacerse en un plazo máximo de dos meses desde el día de celebración de la consulta.
@@ -143,9 +189,27 @@ Se regula al amparo del presente capitulo, el procedimiento de consulta para la 
 
 2. La Comunidad Autónoma de Extremadura convocará cada cinco años un nuevo procedimiento electoral para determinar la representatividad de las organizaciones agrarias mediante decreto aprobado por el Consejo de Gobierno, a propuesta de la consejería con competencias en materia agraria y previa consulta a las organizaciones profesionales agrarias con implantación en la Comunidad Autónoma de Extremadura.
 
+3. Sin perjuicio de lo establecido en el apartado anterior, no se producirá la convocatoria ni celebración del procedimiento electoral para la determinación de la representatividad de las organizaciones agrarias en aquellos años naturales en los que se produzca la convocatoria o celebración de elecciones locales, a la Asamblea de Extremadura, a las Cortes Generales o al Parlamento Europeo.
+
+4. Cuando concurra alguna de las circunstancias previstas en el apartado anterior, el procedimiento electoral para la determinación de la representatividad de las organizaciones agrarias se pospondrá al año natural inmediatamente siguiente.
+
+En ese año deberá convocarse y celebrarse el citado procedimiento electoral, sin que resulte aplicable la prohibición establecida en el apartado 3, aunque se convoquen o celebren otros procesos electorales.
+
+Hasta la celebración del nuevo procedimiento electoral se mantendrá la representatividad determinada en el procedimiento electoral anterior.
+
 <!-- HISTORIAL_BOE -->
 
 ## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-09 — Nota BOE: Se añaden los apartados 3 y 4 por la disposición final 1.2 del Decreto-ley 6/2026, de 27 de octubre. Ref. BOE-A-2026-25581)
+
+# Artículo 299. Determinación de la representatividad.
+
+1. La representatividad de las organizaciones agrarias se determinará mediante procedimiento electoral entre quienes tengan la condición de electores de acuerdo con lo dispuesto en el artículo 307 de la presente ley.
+
+2. La Comunidad Autónoma de Extremadura convocará cada cinco años un nuevo procedimiento electoral para determinar la representatividad de las organizaciones agrarias mediante decreto aprobado por el Consejo de Gobierno, a propuesta de la consejería con competencias en materia agraria y previa consulta a las organizaciones profesionales agrarias con implantación en la Comunidad Autónoma de Extremadura.
+
+---
 
 ### Anterior (vigente hasta el 2016-06-29 — en vigor desde 2015-06-26 | redacción BOE-A-2015-4102)
 

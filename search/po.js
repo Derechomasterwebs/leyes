@@ -115957,6 +115957,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-147",
       "Artículo 147. Propuesta de adopción nacional."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-299",
+      "Artículo 299. Determinación de la representatividad."
     ]
   ],
   "pondria": [
