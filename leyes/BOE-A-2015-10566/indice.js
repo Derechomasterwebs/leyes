@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2015-10566"] = {
   "fechaDisposicion": "20151001",
   "fechaPublicacion": "20151002",
   "fechaVigencia": "20161002",
-  "fechaActualizacionBoe": "20261209T094438Z",
+  "fechaActualizacionBoe": "20261209T114507Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

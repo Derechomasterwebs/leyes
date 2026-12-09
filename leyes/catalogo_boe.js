@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T12:04:08.723537+00:00",
+  "actualizado": "2026-12-09T12:35:22.946363+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261209T094438Z",
+      "fechaActualizacionBoe": "20261209T114507Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -25840,7 +25840,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110905",
       "fechaPublicacion": "20111020",
-      "fechaActualizacionBoe": "20261209T084745Z",
+      "fechaActualizacionBoe": "20261209T114332Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
