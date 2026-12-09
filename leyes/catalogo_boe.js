@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-09T13:34:26.233067+00:00",
+  "actualizado": "2026-12-09T14:04:55.041559+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -378223,7 +378223,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20110321",
       "fechaPublicacion": "20110503",
-      "fechaActualizacionBoe": "20261209T110759Z",
+      "fechaActualizacionBoe": "20261209T130508Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
