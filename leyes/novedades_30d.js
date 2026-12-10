@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-09T23:32:10.761146+00:00",
-  "desde": "2026-11-09",
-  "hasta": "2026-12-09",
-  "total": 105,
+  "generado": "2026-12-10T00:02:58.650480+00:00",
+  "desde": "2026-11-10",
+  "hasta": "2026-12-10",
+  "total": 104,
   "items": [
     {
       "idBoe": "BOE-A-2026-25579",
@@ -3130,79 +3130,6 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23603/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-23384",
-      "titulo": "Real Decreto 954/2026, de 4 de noviembre, por el que se aprueba el Reglamento de desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-09",
-      "totalArticulos": 106,
-      "modificados": 106,
-      "cambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-desarrollo-de-la",
-          "titulo": "Artículo único. Aprobación del Reglamento de desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito subjetivo.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Igualdad de género y respeto a la diversidad.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Actuaciones a favor de las víctimas españolas de violencia contra las mujeres residentes en el exterior y en el retorno.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Concepto de retorno.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Definición de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Acreditación de la condición de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Contenido del certificado de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Procedimiento para la expedición del certificado de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-23384/indice.js"
     }
   ]
 };
