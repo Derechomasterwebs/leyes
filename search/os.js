@@ -8115,6 +8115,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-46",
       "Artículo 46. Cese."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "oscilara": [
@@ -8825,6 +8831,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-55",
       "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "oscilar": [

@@ -9095,6 +9095,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "francas": [

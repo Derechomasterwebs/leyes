@@ -12039,6 +12039,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-229",
       "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "director": [
@@ -226987,6 +226993,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-35",
       "Artículo 35. Comisiones de estudio, informe y consulta."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "diputada": [
@@ -271453,6 +271465,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Efectos y obligaciones de la integración e"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "discurso": [
@@ -287219,6 +287237,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "disponerlos": [
@@ -293929,6 +293959,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-16",
       "Artículo 16. Período transitorio."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "diborano": [
@@ -309651,6 +309687,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-82",
       "Artículo 82. Prescripción."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "dibujantes": [

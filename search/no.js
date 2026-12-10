@@ -14235,6 +14235,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "normalidad": [
@@ -49635,6 +49641,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "notoriamente": [
@@ -50447,6 +50459,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-59",
       "Artículo 59. Régimen especial."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "notifican": [
@@ -70085,6 +70109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-39",
       "Artículo 39. Actividades prohibidas a los niños y adole"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "nociva": [

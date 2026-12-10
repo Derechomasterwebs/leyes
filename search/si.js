@@ -37067,6 +37067,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "sindicato": [
@@ -79983,6 +79989,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-229",
       "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "simplificada": [
@@ -82477,6 +82489,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "significa": [

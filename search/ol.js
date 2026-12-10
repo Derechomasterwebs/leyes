@@ -3765,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title4",
       "art-48",
       "Artículo 48. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "olavide": [

@@ -16981,6 +16981,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-48",
       "Artículo 48. Constitución."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "otc": [

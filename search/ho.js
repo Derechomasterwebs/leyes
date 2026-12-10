@@ -32839,6 +32839,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Población adscrita a una zona farmacéutica"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "hologramas": [

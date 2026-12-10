@@ -34425,6 +34425,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-53",
       "Artículo 53. Elección."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "funcionalidades": [
@@ -64785,6 +64803,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-53",
       "Artículo 53. Elección."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "futbolisticas": [

@@ -957,6 +957,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "labor": [
@@ -6165,6 +6177,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-229",
       "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "laboratorios": [
@@ -24937,6 +24955,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "late": [
@@ -25691,6 +25715,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "lasesa": [
@@ -25869,6 +25899,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "lavadero": [
@@ -28255,6 +28291,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "laxantes": [

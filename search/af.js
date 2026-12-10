@@ -30899,6 +30899,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "afianzar": [

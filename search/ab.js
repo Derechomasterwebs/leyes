@@ -52387,6 +52387,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-16",
       "Artículo 16. Período transitorio."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "abreviaturas": [
@@ -56607,6 +56613,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "abastecidas": [
@@ -62327,6 +62339,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "abriendo": [

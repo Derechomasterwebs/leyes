@@ -62397,6 +62397,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-140",
       "Artículo 140. Principio general."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "sesgos": [
@@ -89377,6 +89383,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Las carreteras y sus clases."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "senalizada": [
@@ -89679,6 +89691,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Señalización."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "separadas": [
@@ -108349,6 +108367,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-33",
       "Artículo 33. Deber de sigilo."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "senalamiento": [
@@ -128439,6 +128463,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-324",
       "Artículo 324. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "sendos": [
@@ -152387,6 +152423,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "semielaborado": [
@@ -159071,6 +159119,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "senalizarse": [
@@ -174699,6 +174753,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-53",
       "Artículo 53. Publicidad."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "septendecies": [

@@ -27955,6 +27955,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "llego": [

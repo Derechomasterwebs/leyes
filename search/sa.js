@@ -68777,6 +68777,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-26",
       "Artículo 26. Usos no domésticos."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "salvaguardas": [
@@ -79283,6 +79289,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "sacra": [
@@ -85479,6 +85491,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-38",
       "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "salabardos": [
@@ -86195,6 +86213,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-81",
       "Artículo 81. Responsables."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "salvacunetas": [
@@ -87065,6 +87089,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "sallavinera": [
@@ -87307,6 +87343,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "sancionadles": [
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

@@ -28019,6 +28019,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-24",
       "Artículo 24. Aguas de alta montaña y aguas habitadas po"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "habilitantes": [
@@ -59529,6 +59535,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-59",
       "Artículo 59. Determinaciones de carácter general."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "hallada": [
@@ -65269,6 +65281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-29",
       "Artículo 29. Centros o instalaciones de acuicultura."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "hacerla": [
@@ -70093,6 +70111,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "hallazgo": [
@@ -75685,6 +75709,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "haluros": [

@@ -6369,6 +6369,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-51",
       "Artículo 51. Composición y elección."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "bloqueables": [

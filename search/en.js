@@ -112525,6 +112525,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-113",
       "Artículo 113. Junta de portavoces."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "entrane": [
@@ -121031,6 +121037,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "entrevistas": [
@@ -124839,6 +124851,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "energeticas": [
@@ -140829,6 +140847,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "enervador": [
@@ -161637,6 +161661,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-39",
       "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "encendido": [
@@ -169313,6 +169349,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "encontrarian": [

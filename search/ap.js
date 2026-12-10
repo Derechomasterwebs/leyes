@@ -28275,6 +28275,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-48",
       "Artículo 48. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "apoyen": [
@@ -51809,6 +51815,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-72",
       "Artículo 72. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "aprecien": [
@@ -83939,6 +83951,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-47",
       "Artículo 47. Inspección farmacéutica."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "aparicion": [
@@ -123023,6 +123041,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-294",
       "Artículo 294. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "aproximar": [
@@ -125161,6 +125185,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title11",
       "art-107",
       "Artículo 107. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "apendices": [
@@ -135767,6 +135803,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "apca": [

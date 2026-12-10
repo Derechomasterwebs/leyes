@@ -29451,6 +29451,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-92",
       "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title5",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "ofrecerla": [

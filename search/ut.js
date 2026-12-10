@@ -19193,6 +19193,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-20",
       "Artículo 20. Selección."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "utilidades": [

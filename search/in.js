@@ -185891,6 +185891,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-7",
       "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "inscribible": [
@@ -190529,6 +190535,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-133-bis",
       "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "interactuar": [
@@ -252751,6 +252763,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-25",
       "Artículo 25. Extinción de la autorización."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "inexcusable": [
@@ -346745,6 +346763,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-55",
       "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "indicios": [
@@ -375741,6 +375765,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "incluyendose": [
@@ -394229,6 +394259,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "incendio": [
@@ -432105,6 +432147,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-133-bis",
       "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "interrelacionadas": [
@@ -485491,6 +485551,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "interceptadas": [
@@ -492631,6 +492703,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-25",
       "Artículo 25. Licencia."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "indocumentacion": [
@@ -510389,6 +510479,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-11",
       "Artículo 11. El Secretario del Consejo Rector."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "inocencia": [
@@ -523495,6 +523591,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-48",
       "Artículo 48. Funcionamiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "interinamente": [
@@ -571349,6 +571451,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-41",
       "Artículo 41. Requisitos para acceder al cargo."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "inutilidad": [
@@ -580703,6 +580811,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "inadecuaciones": [
@@ -613083,6 +613197,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "inodoro": [
@@ -618879,6 +618999,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "informales": [
@@ -648971,6 +649097,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "indeseables": [
@@ -674771,6 +674909,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "interactivo": [
@@ -676779,6 +676935,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-14",
       "Artículo 14. Inmovilización y aislamiento."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "interconectaran": [
@@ -708013,6 +708175,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-6",
       "Artículo 6. Reanillado."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "incumplira": [

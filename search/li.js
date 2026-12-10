@@ -24339,6 +24339,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-32",
       "Artículo 32. Otras asociaciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "limitada": [
@@ -101463,6 +101469,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "liderando": [

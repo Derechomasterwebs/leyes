@@ -25051,6 +25051,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-295",
       "Artículo 295. Cómputo del almacenaje."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "oculten": [
@@ -30109,6 +30115,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "ocultos": [
@@ -41529,6 +41541,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "oct": [

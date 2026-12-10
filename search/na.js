@@ -14245,6 +14245,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "navegabilidad": [

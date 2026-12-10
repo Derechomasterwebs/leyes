@@ -35861,6 +35861,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-48",
       "Artículo 48. Usos prohibidos."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "minoraciones": [
@@ -62035,6 +62083,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "microorganismo": [

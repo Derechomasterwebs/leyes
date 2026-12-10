@@ -31187,6 +31187,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "procedimiento": [
@@ -316185,6 +316191,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-48",
       "Artículo 48. Constitución."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "presidira": [
@@ -327565,6 +327577,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-58",
       "Artículo 58. Nombramiento."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "provista": [
@@ -343203,6 +343221,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-21",
       "Artículo 21. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "practicantes": [
@@ -384387,6 +384411,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-64",
       "Artículo 64. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "proporcionales": [
@@ -394229,6 +394259,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-15",
       "Artículo 15. Personal interino."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "preponderancia": [
@@ -397055,6 +397091,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-6",
       "Artículo 6. Naturaleza, ámbito territorial y régimen ju"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "prerrogativa": [
@@ -417871,6 +417913,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-81",
       "Artículo 81. Clasificación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "provoquen": [
@@ -440169,6 +440217,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "profesos": [
@@ -473573,6 +473627,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-48",
       "Artículo 48. Funcionamiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "prestarlos": [
@@ -504615,6 +504675,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Protectorado."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "preparara": [
@@ -506085,6 +506151,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "procedieran": [
@@ -510795,6 +510873,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-48",
       "Artículo 48. Variaciones de caudales."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "prorrateadas": [
@@ -548253,6 +548343,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "precocidad": [
@@ -615589,6 +615685,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-80",
       "Artículo 80. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-74",
+      "Artículo 74."
     ]
   ],
   "privaron": [

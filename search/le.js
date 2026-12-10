@@ -14853,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-296",
       "Artículo 296. Medición de los espacios ocupados."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "lenguaje": [
@@ -34239,6 +34245,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "leve": [
@@ -52143,6 +52155,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-63",
       "Artículo 63. Sanciones a explotaciones industriales."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "levantarla": [
@@ -61493,6 +61511,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "ley38": [

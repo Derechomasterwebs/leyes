@@ -40255,6 +40255,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "excepcionales": [
@@ -45511,6 +45517,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes técnicos de gestión."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "existira": [
@@ -164293,6 +164305,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-173",
       "Artículo 173. Prerrogativas."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "expedidas": [
@@ -192031,6 +192049,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "extendiendose": [
@@ -212551,6 +212575,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "extravio": [
@@ -226843,6 +226873,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "expira": [
@@ -229157,6 +229193,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-26",
       "Artículo 26. Votación y escrutinio."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "exigirlos": [
@@ -236937,6 +236979,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "exotermica": [
@@ -244459,6 +244513,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-25",
       "Artículo 25. Determinación de excedentes en grupos cons"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "extrapresupuestario": [

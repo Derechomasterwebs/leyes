@@ -47891,6 +47891,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-59",
       "Artículo 59. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "ejecutaba": [

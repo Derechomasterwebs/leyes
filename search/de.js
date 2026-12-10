@@ -403615,6 +403615,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-68",
       "Artículo 68. Decomiso."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "despegue": [
@@ -407979,6 +407985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-112",
       "Artículo 112. Cesiones gratuitas de propiedad de bienes"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "deportes": [
@@ -412511,6 +412523,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-403",
       "Artículo 403. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "decimo": [
@@ -507025,6 +507043,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "desarrollarlos": [
@@ -524825,6 +524849,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "descubriere": [
@@ -537321,6 +537351,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación e información mutua."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "despachando": [
@@ -538113,6 +538149,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-88",
       "Artículo 88. Normas generales."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "deseo": [
@@ -538959,6 +539001,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-114",
       "Artículo 114. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "desalojar": [
@@ -542419,6 +542467,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-103-17",
       "Artículo 103 untricies. Devengo."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "demuestran": [
@@ -545345,6 +545399,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "denegandola": [
@@ -555767,6 +555827,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Baja de mutualistas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "desacoplamiento": [
@@ -587801,6 +587867,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Cese."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "demersales": [
@@ -614827,6 +614899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Protectorado."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "desincentive": [
@@ -641537,6 +641615,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-47",
       "Artículo 47. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "desanzuelado": [
@@ -643577,6 +643667,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "detuviesen": [

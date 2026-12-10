@@ -75235,6 +75235,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "civeta": [

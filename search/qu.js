@@ -15933,6 +15933,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "queja": [
@@ -19963,6 +19969,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "quedase": [
@@ -27215,6 +27227,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "quebrantarse": [
@@ -37543,6 +37561,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "queserias": [

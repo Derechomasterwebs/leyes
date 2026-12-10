@@ -48981,6 +48981,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones del protectorado público."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "moral": [
@@ -75009,6 +75015,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-19",
       "Artículo 19. Adjudicación y cesión de las viviendas del"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "mobiliarias": [
@@ -105859,6 +105871,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "motivantes": [
@@ -106343,6 +106361,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "motobomba": [

@@ -14511,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Vedados de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "rio": [
@@ -15559,6 +15565,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-18",
       "Artículo 18. Cotos deportivos de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "rigurosos": [

@@ -2089,6 +2089,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-229",
       "Artículo 229. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "flote": [
@@ -16051,6 +16057,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "flag": [
@@ -17039,6 +17051,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "fleco": [

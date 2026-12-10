@@ -53821,6 +53821,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "multidivisa": [

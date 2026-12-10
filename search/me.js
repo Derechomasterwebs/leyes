@@ -87959,6 +87959,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y requisitos generales."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "metodologica": [
@@ -132237,6 +132249,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "medrar": [

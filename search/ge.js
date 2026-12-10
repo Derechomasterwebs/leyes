@@ -11557,6 +11557,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "geograficos": [

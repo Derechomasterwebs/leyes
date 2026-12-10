@@ -565,6 +565,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "artificiales": [
@@ -55265,6 +55271,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-67",
       "Artículo 67. Resolución voluntaria del contrato."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "arquitectonicas": [
@@ -73157,6 +73169,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-51",
       "Artículo 51. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "armonico": [
@@ -75381,6 +75399,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "arborea": [
@@ -96565,6 +96595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "archivistico": [
@@ -102561,6 +102597,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "arbitrarias": [
@@ -107133,6 +107181,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "aries": [
@@ -116257,6 +116311,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "artificialidad": [
@@ -116537,6 +116603,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "arribados": [

@@ -99031,6 +99031,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-67-sexies",
       "Artículo 67 sexies. Derecho de información."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "pasan": [
@@ -126927,6 +126933,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "palma": [
@@ -188719,6 +188731,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "parafarmacia": [
@@ -189653,6 +189677,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Regulación de las artes de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "paraolimpico": [

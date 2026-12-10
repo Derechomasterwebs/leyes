@@ -153,6 +153,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "oja": [

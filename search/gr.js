@@ -27573,6 +27573,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "gratuitas": [
@@ -47177,6 +47183,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-388-21",
       "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "grifos": [
@@ -57011,6 +57023,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "grafiar": [

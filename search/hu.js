@@ -26091,6 +26091,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "hubbard": [

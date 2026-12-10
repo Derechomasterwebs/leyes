@@ -111755,6 +111755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-81",
       "Artículo 81. Responsables."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "aseo": [
@@ -124923,6 +124929,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-31",
       "Artículo 31. Ingresos de la comarca."
+    ]
+  ],
+  "astacifactoria": [
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ]
 };

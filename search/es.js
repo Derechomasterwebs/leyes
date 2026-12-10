@@ -149605,6 +149605,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-70",
       "Artículo 70. Faltas y delitos."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "estipulada": [
@@ -160167,6 +160173,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-62",
       "Artículo 62. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "esencialmente": [
@@ -190405,6 +190417,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-15",
       "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "espontaneamente": [
@@ -196703,6 +196721,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "escoger": [
@@ -213287,6 +213311,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "esperan": [
@@ -231369,6 +231399,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "estereos": [
@@ -239735,6 +239771,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "espantadas": [
@@ -240947,6 +240995,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "estatuillas": [

@@ -9501,6 +9501,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "importe": [
@@ -111237,6 +111243,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Liquidación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-26-bis",
+      "Artículo 26 bis."
     ]
   ],
   "imputa": [
@@ -119993,6 +120005,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "imperantes": [
@@ -132315,6 +132333,54 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "impositor": [
@@ -142787,6 +142853,20 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-392-2",
       "Artículo 392 nonies. Expedición de la autorización para"
+    ]
+  ],
+  "impostor": [
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ]
 };

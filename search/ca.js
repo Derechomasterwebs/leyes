@@ -49083,6 +49083,30 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-26",
       "Artículo 26. Métodos, instrumentos y artes permitidos."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "carnicas": [
@@ -53047,6 +53071,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "canas": [
@@ -53265,6 +53295,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-64",
       "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "cancelaciones": [
@@ -131445,6 +131487,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-27",
       "Artículo 27. Destino de los excedentes y obra benéfico-"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "canalizado": [
@@ -218357,6 +218417,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "caramelos": [
@@ -223793,6 +223865,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "canalizados": [
@@ -244071,6 +244149,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "calarse": [
@@ -269293,6 +269377,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "caias": [
@@ -272123,6 +272237,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-11-2",
       "Artículo 11. Modificaciones."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "calderin": [
@@ -274173,6 +274299,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-137",
       "Artículo 137. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "calcinacion": [
@@ -280241,6 +280373,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "cazadoras": [
@@ -281159,6 +281303,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "caneras": [
@@ -281197,6 +281347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "capacitarla": [
@@ -283507,6 +283663,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "carmenes": [
@@ -283731,6 +283893,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-28",
       "Artículo 28. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "castellfollit": [
@@ -284827,6 +284995,28 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-343-5",
       "Artículo 343 septdecies."
+    ]
+  ],
+  "castillada": [
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
+    ]
+  ],
+  "carpfishing": [
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ]
 };

@@ -65781,6 +65781,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-30",
       "Artículo 30. Gestión local."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "venzan": [
@@ -75595,6 +75601,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonas de especial protección."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "verdad": [
@@ -85965,6 +85983,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-59",
       "Artículo 59. Infracciones y sus clases."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "vestirse": [
@@ -87501,6 +87525,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "vendido": [
@@ -98237,6 +98291,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-270",
       "Artículo 270. Coordinación con otras tasas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "vestigios": [
@@ -104151,6 +104223,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-24",
       "Artículo 24. Publicidad."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "velan": [
@@ -107315,6 +107393,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "venganza": [
@@ -107701,6 +107785,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "venturimetricos": [
@@ -109797,6 +109893,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "vecindarios": [
@@ -111547,6 +111649,14 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "vertimiento": [
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ]
 };

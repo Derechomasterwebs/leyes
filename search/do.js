@@ -60209,6 +60209,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-26",
       "Artículo 26. Los puntos limpios, plantas de transferenc"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "donantes": [
@@ -68659,6 +68665,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "doblada": [

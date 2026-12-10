@@ -9259,6 +9259,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "pinos": [
@@ -10021,6 +10033,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-123",
       "Artículo 123. Debate y votación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "pidieren": [
@@ -23611,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Lugar de realización del hecho imponible."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "pictografico": [
@@ -25093,6 +25117,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-20",
       "Artículo 20. Reserva de denominación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "pignorada": [

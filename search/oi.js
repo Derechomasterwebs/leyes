@@ -4537,6 +4537,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-21",
       "Artículo 21. Tramitación."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "oiran": [

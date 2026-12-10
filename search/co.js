@@ -170927,6 +170927,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-67-bis",
       "Artículo 67 bis. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "construidos": [
@@ -260021,6 +260027,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "constancia": [
@@ -282271,6 +282283,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "conclusion": [
@@ -651097,6 +651115,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cotejar": [
@@ -675609,6 +675633,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-6",
       "Artículo 6. Otras vías."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "conciertos": [
@@ -692811,6 +692841,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-9",
       "Artículo 9. Revocación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "contradicciones": [
@@ -706371,6 +706407,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-53",
       "Artículo 53. Declaración de la situación de desamparo e"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "corrija": [
@@ -707265,6 +707307,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-11",
       "Artículo 11. Cotos de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "comprueban": [
@@ -735553,6 +735601,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title8",
       "art-105",
       "Artículo 105. Estatuto personal."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "considerarian": [
@@ -754813,6 +754867,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-42",
       "Artículo 42. Constitución."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "convertidos": [
@@ -774697,6 +774757,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-8",
       "Artículo 8. Período transitorio."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "contabilizarse": [
@@ -845655,6 +845721,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "colectividades": [
@@ -857821,6 +857893,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-54",
       "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "correlativo": [
@@ -896853,6 +896931,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-76",
       "Artículo 76. Prescripción."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "cobrar": [
@@ -933003,6 +933087,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-32",
       "Artículo 32. Deberes de las organizaciones o asociacion"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "corrijan": [
@@ -965927,6 +966017,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "convoy": [
@@ -1009221,6 +1009317,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "colmenares": [
@@ -1013247,6 +1013355,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title5",
       "art-47",
       "Artículo 47. Mandato y reelección."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "compromisarios": [
@@ -1013549,6 +1013663,30 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "correduria": [
@@ -1037547,6 +1037685,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-47",
       "Artículo 47. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "consorciados": [
@@ -1043239,6 +1043383,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title4",
       "art-15",
       "Artículo 15. Solicitud de autorización de vertidos no d"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "concluyendose": [
@@ -1067459,6 +1067609,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-48",
       "Artículo 48. Variaciones de caudales."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "congelaran": [
@@ -1083023,6 +1083179,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "corralillos": [
@@ -1097605,6 +1097767,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title1",
       "art-7",
       "Artículo 7. Obligaciones especiales y derecho de admisi"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "compatibilizarla": [
@@ -1112081,6 +1112249,18 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "colateralizacion": [

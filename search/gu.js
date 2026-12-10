@@ -4729,6 +4729,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "guardadoras": [
@@ -13705,6 +13711,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-67",
       "Artículo 67. Guardas honorarios de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "gubernamental": [

@@ -16771,6 +16771,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "censo": [
@@ -35589,6 +35601,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Requisitos y clases de locales."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "cerrado": [
@@ -72649,6 +72679,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Gestión y explotación del patrimonio."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "cercanas": [
@@ -82925,6 +82967,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "centralizadamente": [
@@ -86325,6 +86373,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "cestones": [
@@ -94167,6 +94221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Artes y medios para la pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "certera": [
@@ -97055,6 +97115,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "centilitro": [
@@ -98771,6 +98837,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "centralita": [

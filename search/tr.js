@@ -77777,6 +77777,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-117",
       "Artículo 117. Sanciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "transmisiones": [
@@ -211829,6 +211835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "trasmitente": [
@@ -212953,6 +212965,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "tridentes": [
@@ -212997,6 +213027,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "transcriben": [
@@ -214703,6 +214745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-102",
       "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "trucheros": [

@@ -54515,6 +54515,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-61",
       "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "electas": [
@@ -72431,6 +72437,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "elec": [

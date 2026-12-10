@@ -7567,6 +7567,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-57",
       "Artículo 57. Irrevocabilidad del nombramiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "irse": [
@@ -9795,6 +9807,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-278",
       "Artículo 278. Cuantía."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "irrogarian": [

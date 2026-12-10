@@ -142113,6 +142113,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "acabadas": [
@@ -180667,6 +180673,30 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-39",
       "Artículo 39. Estimación de la base imponible."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title4",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "acomodan": [
@@ -182741,6 +182771,24 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-323-ter",
       "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "acondicionar": [
@@ -183417,6 +183465,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "acaecidos": [
@@ -189681,6 +189735,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-38",
       "Artículo 38. Contenido del plan técnico."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "acaecido": [
@@ -203005,6 +203065,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-34",
       "Artículo 34. Deber de caza ordenada."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "acumulativas": [
@@ -207123,6 +207189,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title9",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "accedieron": [
@@ -218445,6 +218517,36 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title6",
       "art-323-bis",
       "Artículo 323 bis. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "acidificadas": [

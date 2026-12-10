@@ -42511,6 +42511,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "amistosas": [

@@ -36991,6 +36991,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen urbanístico de los cementerios."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "hidrologicas": [
@@ -42869,6 +42875,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos generales."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "hito": [
@@ -50885,6 +50897,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-16",
       "Artículo 16. Cotos de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "hidrobiologico": [
@@ -51293,6 +51311,14 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-75",
       "Artículo 75. Hecho imponible."
+    ]
+  ],
+  "hidroterapeuticas": [
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

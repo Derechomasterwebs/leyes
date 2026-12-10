@@ -9979,6 +9979,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-133-bis",
       "Artículo 133 bis. Tasa por matrícula anual de cotos pri"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title5",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "federacion": [

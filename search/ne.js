@@ -11569,6 +11569,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-81",
       "Artículo 81. Responsables."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "negarse": [
@@ -14955,6 +14961,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-48-ter",
       "Artículo 48 ter. Encargos a los medios propios personif"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "negociados": [
@@ -25667,6 +25679,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-33",
       "Artículo 33. Autorización de obras."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "negociadores": [

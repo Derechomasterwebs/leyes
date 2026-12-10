@@ -13413,6 +13413,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-41",
       "Artículo 41. Revisión de los planes técnicos de pesca y"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "danoso": [
@@ -18439,6 +18445,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "danando": [

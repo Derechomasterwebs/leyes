@@ -45,20 +45,118 @@ La liquidación de la tasa se practicará por los órganos competentes de la Adm
 
 (Derogados).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 37. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos que se enumeran en las tarifas. Dichos servicios administrativos no estarán sujetos a esta exacción fiscal cuando estén gravados específicamente por otras tasas.
+
 <!-- ART:art-38 -->
 # Artículo 38.
 
 (Derogados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 38. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas y entidades del artículo 35.4 de la Ley General Tributaria, que soliciten los servicios constitutivos del hecho imponible.
 
 <!-- ART:art-39 -->
 # Artículo 39.
 
 (Derogados).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2016-05-31 | redacción BOE-A-2016-6725 | Se modifica por el art. 12.1 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725)
+
+# Artículo 39. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. (Suprimida)
+
+Tarifa 2. Compulsa de documentos:
+
+a) De 0 a 50 hojas: exentas.
+
+b) De 51 a 150 hojas: 0,20 euros por hoja compulsada.
+
+c) A partir de 151 hojas: 0,15 euros por hoja compulsada.
+
+Tarifa 3. (Suprimida)
+
+Tarifa 4. (Suprimida)
+
+Tarifa 5. Obtención de copias de los documentos que figuren en un expediente:
+
+a) De 0 a 50 hojas: exentas.
+
+b) De 51 a 150 hojas: 0,05 euros por hoja.
+
+c) A partir de 151 hojas: 0,10 euros por hoja.
+
+Tarifa 6: Bastanteo de documentos: 20,00 euros.
+
+---
+
+### Anterior (vigente hasta el 2016-05-31 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 39. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Expedición de certificados: 5,00 euros.
+
+Tarifa 2. Compulsa de documentos:
+
+a) de 0 a 100 hojas compulsadas: 0,20 euros por hoja compulsada.
+
+b) Más de 100 hojas compulsadas: 0,15 euros por hoja compulsada.
+
+Tarifa 3. Diligencia de libros y otros documentos:
+
+a) de 1 a 100 hojas: 0,05 euros por hoja.
+
+b) Por cada hoja adicional: 0,10 euros.
+
+Tarifa 4. Inscripción en registros oficiales: 3,00 euros.
+
+Tarifa 5. Obtención de copias de los documentos que figuran en un expediente:
+
+a) de 0 a 100 hojas: 0,05 euros por copia.
+
+b) Por cada hoja adicional: 0,10 euros.
+
+Tarifa 6: Bastanteo de documentos: 20,00 euros.
+
+Tarifa 7: Emisión de copias de documentos en soporte digital: 3,00 euros.
+
 <!-- ART:art-40 -->
 # Artículo 40.
 
 (Derogados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 40. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-41 -->
 # Artículo 41. Hecho imponible.
@@ -710,20 +808,60 @@ La tasa se devenga cuando se remita por los titulares de las estaciones ITV el r
 
 (Derogados).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 71. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la remisión de información por los órganos administrativos competentes vía mensajes cortos de texto a destinatarios cuyos datos de localización han sido cedidos a la administración regional sin que ésta pueda, a su vez, cederlos.
+
 <!-- ART:art-72 -->
 # Artículo 72.
 
 (Derogados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 72. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas, jurídicas, así como las entidades a las que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten el servicio que integra el hecho imponible.
 
 <!-- ART:art-73 -->
 # Artículo 73.
 
 (Derogados).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 73. Cuota tributaria.
+
+El importe de la tasa será de 0,25 euros por cada mensaje corto de texto.
+
 <!-- ART:art-74 -->
 # Artículo 74.
 
 (Derogados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 74. Devengo y Pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, sin perjuicio de la posibilidad de exigir el depósito previo.
 
 <!-- ART:art-75 -->
 # Artículo 75. Hecho imponible.
@@ -2815,20 +2953,60 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 131. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la tramitación por los órganos administrativos competentes, de la renovación, actualización o revisión de la autorización ambiental integrada.
+
 <!-- ART:art-132 -->
 # Artículo 132.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 132. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a las que se refiere el artículo 35.4 de la Ley General Tributaria, que deban proceder a la renovación, actualización o revisión de la autorización ambiental integrada.
 
 <!-- ART:art-133 -->
 # Artículo 133.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 133. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 400,00 euros por renovación.
+
 <!-- ART:art-134 -->
 # Artículo 134.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 134. Devengo y Pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-135 -->
 # Artículo 135. Hecho imponible.
@@ -2988,20 +3166,60 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 155. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la tramitación por el órgano administrativo competente, de la autorización como gestor de residuos.
+
 <!-- ART:art-156 -->
 # Artículo 156.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 156. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la autorización como gestor de residuos.
 
 <!-- ART:art-157 -->
 # Artículo 157.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 157. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 250,00 euros por solicitud.
+
 <!-- ART:art-158 -->
 # Artículo 158.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 158. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-159 -->
 # Artículo 159. Hecho imponible.
@@ -3358,20 +3576,60 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 200. Hecho imponible.
+
+Constituye el hecho imponible de la tasa, la emisión de informes en materia de Evaluación de Impacto Ambiental por los órganos administrativos competentes.
+
 <!-- ART:art-201 -->
 # Artículo 201.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 201. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión de informes en materia de Evaluación de Impacto Ambiental.
 
 <!-- ART:art-202 -->
 # Artículo 202.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 202. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 25,00 euros por solicitud.
+
 <!-- ART:art-203 -->
 # Artículo 203.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 203. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-204 -->
 # Artículo 204. Hecho imponible.
@@ -3458,20 +3716,60 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 212. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la inscripción registral por los órganos administrativos competentes, del Organismo de Control Autorizado en el área de atmósfera.
+
 <!-- ART:art-213 -->
 # Artículo 213.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 213. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la inscripción registral de Organismo de Control Autorizado en el área de atmósfera.
 
 <!-- ART:art-214 -->
 # Artículo 214.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 214. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 120,00 euros por solicitud.
+
 <!-- ART:art-215 -->
 # Artículo 215.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 215. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-216 -->
 # Artículo 216. Hecho imponible.
@@ -3508,60 +3806,180 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 220. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la inscripción registral de EMAS.
+
 <!-- ART:art-221 -->
 # Artículo 221.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 221. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la inscripción registral de EMAS.
 
 <!-- ART:art-222 -->
 # Artículo 222.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 222. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 120,00 euros por solicitud.
+
 <!-- ART:art-223 -->
 # Artículo 223.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 223. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-224 -->
 # Artículo 224.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 224. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la renovación de la inscripción registral de EMAS.
+
 <!-- ART:art-225 -->
 # Artículo 225.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 225. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la renovación de la inscripción registral de EMAS.
 
 <!-- ART:art-226 -->
 # Artículo 226.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 226. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 50,00 euros por renovación.
+
 <!-- ART:art-227 -->
 # Artículo 227.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 227. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-228 -->
 # Artículo 228.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 228. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la inscripción registral de equipamientos de educación ambiental.
+
 <!-- ART:art-229 -->
 # Artículo 229.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 229. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la inscripción registral de equipamientos de educación ambiental.
 
 <!-- ART:art-230 -->
 # Artículo 230.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 230. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 20,00 euros por solicitud.
+
 <!-- ART:art-231 -->
 # Artículo 231.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 231. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-232 -->
 # Artículo 232. Hecho imponible.
@@ -3593,25 +4011,91 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 237. Hecho imponible.
+
+1. Constituye el hecho imponible de la tasa la reproducción y envío de documentos por los órganos administrativos competentes, en cualquier soporte material, con información ambiental disponible en fondos documentales de esta Administración.
+
+2. No estarán sujetos a la tasa el examen in situ de la información solicitada y el acceso a cualquier lista o registro creado y mantenido en los términos previstos en el artículo 5.3.c) de la Ley 27/2006, de 18 de julio, por la que se regulan los derechos de acceso a la información, de participación pública y de acceso a la justicia en materia de medio ambiente.
+
 <!-- ART:art-238 -->
 # Artículo 238.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 238. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten el suministro de la información ambiental que constituye el hecho imponible.
 
 <!-- ART:art-239 -->
 # Artículo 239.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 239. Cuota tributaria.
+
+Las tasas se exigirán de acuerdo con las siguientes tarifas:
+
+a) Fotocopias en blanco y negro:
+
+1. Fotocopia hoja DIN A4: 0,06 euros.
+
+2. Fotocopia hoja DIN A3: 0,12 euros.
+
+b) Fotocopias en color:
+
+1. Fotocopia hoja DIN A4: 0,60 euros.
+
+2. Fotocopia hoja DIN A3: 1,00 euros.
+
+c) Grabación específica en CD-ROM: 2,00 euros.
+
 <!-- ART:art-240 -->
 # Artículo 240.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 240. Exenciones subjetivas.
+
+Estarán exentos del pago de la tasa los suministros de información ambiental realizados entre entidades y órganos pertenecientes a la Administración de la Junta de Comunidades de Castilla-La Mancha, así como los efectuados a entidades y órganos de otras Administraciones Públicas, excepción hecha de las entidades que integran la Administración corporativa.
+
 <!-- ART:art-241 -->
 # Artículo 241.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 241. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-242 -->
 # Artículo 242. Hecho imponible.
@@ -4974,20 +5458,66 @@ A tasa se devenga en el momento en que se presta el servicio o se ejecuta la act
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 296. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la revisión del grado de discapacidad efectuada al amparo del Real Decreto 1971/1999, de 23 de diciembre, para el reconocimiento, declaración y calificación del grado de discapacidad.
+
 <!-- ART:art-297 -->
 # Artículo 297.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 297. Sujetos pasivos y exenciones.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la revisión de grado de discapacidad regulada en el Real Decreto 1971/1999, de 23 de diciembre.
+
+Estarán exentos del pago de esta tasa aquellos solicitantes cuya capacidad económica personal sea igual o inferior al 75% de la cuantía del indicador público de renta de efectos múltiples.
 
 <!-- ART:art-298 -->
 # Artículo 298.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 298. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Por solicitud de revisión de grado de discapacidad: 30,00 euros.
+
+Tarifa 2. Por desplazamiento a domicilio para la valoración de la necesidad de concurso de tercera persona: 10,00 euros.
+
 <!-- ART:art-299 -->
 # Artículo 299.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 299. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-300 -->
 # Artículo 300.
@@ -5054,200 +5584,612 @@ Constituye el hecho imponible de la tasa la prestación por los órganos adminis
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 304. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la revisión del programa individual de atención (PIA) efectuada al amparo de la Ley 39/2006, de 14 de diciembre, de promoción de la autonomía y atención a las personas en situación de dependencia.
+
 <!-- ART:art-305 -->
 # Artículo 305.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 305. Sujetos pasivos y exenciones.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la revisión del PIA, regulada por la Ley 39/2006, de 14 de diciembre.
+
+Estarán exentos del pago de esta tasa aquellos solicitantes cuya capacidad económica personal sea igual o inferior al 75% de la cuantía del indicador público de renta de efectos múltiples.
 
 <!-- ART:art-306 -->
 # Artículo 306.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 306. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 15,00 euros por cada revisión del PIA.
+
 <!-- ART:art-307 -->
 # Artículo 307.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 307. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-308 -->
 # Artículo 308.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 308. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la emisión de la tarjeta de accesibilidad efectuada al amparo de la Orden de 22 de marzo de 2011, de la Consejería de Salud y Bienestar Social, del régimen jurídico aplicable a la tarjeta de accesibilidad en Castilla-La Mancha y de aprobación de su formato, y a la expedición, por causas no imputables a la Administración, de duplicados de dicha tarjeta.
+
 <!-- ART:art-309 -->
 # Artículo 309.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 309. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión de referida tarjeta de accesibilidad o, en su caso, el duplicado de la misma.
 
 <!-- ART:art-310 -->
 # Artículo 310.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 310. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Por solicitud de emisión de la tarjeta de accesibilidad: 8,00 euros.
+
+Tarifa 2. Por solicitud de duplicado de tarjeta o de segunda tarjeta por deterioro de la misma: 16,08 euros.
+
 <!-- ART:art-311 -->
 # Artículo 311.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 311. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-312 -->
 # Artículo 312.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 312. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la emisión del certificado de idoneidad como cuidador no profesional de personas en situación de dependencia, al amparo de la Ley 39/2006, de 14 de diciembre, de promoción de la autonomía y atención a las personas en situación de dependencia; del Real Decreto 615/2007, de 11 de mayo, por el que se regula la Seguridad Social de los cuidadores de las personas en situación de dependencia y demás requisitos que estos han de cumplir y de la normativa autonómica sobre el procedimiento para el reconocimiento de la situación de dependencia y del derecho a las prestaciones del sistema para la autonomía y atención a la dependencia.
+
 <!-- ART:art-313 -->
 # Artículo 313.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 313. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten el certificado de idoneidad como cuidador, no profesional, para el cuidado de personas en situación de dependencia en el entorno familiar.
 
 <!-- ART:art-314 -->
 # Artículo 314.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 314. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 35,00 euros por solicitud del certificado de idoneidad como cuidador, no profesional, para el cuidado de personas en situación de dependencia en el entorno familiar.
+
 <!-- ART:art-315 -->
 # Artículo 315.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 315. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-316 -->
 # Artículo 316.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 316. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la inscripción de las Entidades de Servicios Sociales en el Registro de Servicios Sociales.
+
 <!-- ART:art-317 -->
 # Artículo 317.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 317. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a las que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la inscripción en el Registro de Servicios Sociales.
 
 <!-- ART:art-318 -->
 # Artículo 318.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 318. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 30,62 euros por la inscripción de las Entidades de Servicios Sociales en el Registro de Servicios Sociales.
+
 <!-- ART:art-319 -->
 # Artículo 319.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 319. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-320 -->
 # Artículo 320.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 320. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos relativos a la acreditación como entidad de voluntariado y su inscripción o, en su caso, a la renovación de la inscripción en el Registro Central de Entidades de Voluntariado.
+
 <!-- ART:art-321 -->
 # Artículo 321.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 321. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la acreditación e inscripción o su renovación como entidades de voluntariado.
 
 <!-- ART:art-322 -->
 # Artículo 322.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 322. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 22,50 euros por la emisión de la acreditación y la inscripción o por la renovación en el Registro Central de Entidades de Voluntariado.
+
 <!-- ART:art-323 -->
 # Artículo 323.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 323. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-324 -->
 # Artículo 324.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 324. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la realización por los órganos administrativos competentes, del análisis de la documentación, la entrevista personal a la unidad de convivencia del menor adoptado, y la emisión del correspondiente informe de seguimiento de la adopción internacional, de acuerdo con lo previsto en el artículo 35 del Decreto 45/2005, de 19 de abril, por el que se regula la adopción de menores.
+
 <!-- ART:art-325 -->
 # Artículo 325.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 325. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión del informe de seguimiento de la adopción internacional.
 
 <!-- ART:art-326 -->
 # Artículo 326.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 326. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 48,50 euros por la emisión del informe de seguimiento de adopción internacional.
+
 <!-- ART:art-327 -->
 # Artículo 327.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 327. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-328 -->
 # Artículo 328.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 328. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la realización por los órganos administrativos competentes, del análisis de la documentación, la entrevista personal a cada uno de los miembros de la pareja solicitante de adopción internacional, así como al resto de la unidad de convivencia y la emisión del correspondiente informe de valoración psicosocial, según lo previsto en el artículo 15 del Decreto 45/2005, de 19 de abril, por el que se regula la adopción de menores.
+
 <!-- ART:art-329 -->
 # Artículo 329.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 329. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión del informe de idoneidad de adopción internacional.
 
 <!-- ART:art-330 -->
 # Artículo 330.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 330. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 132,50 euros por la emisión de informe de idoneidad de adopción internacional.
+
 <!-- ART:art-331 -->
 # Artículo 331.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 331. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-332 -->
 # Artículo 332.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 332. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la acreditación por los órganos administrativos competentes, de las entidades colaboradoras de adopción internacional, según lo establecido en el Decreto 44/2005, de 19 de abril, sobre acreditación, funcionamiento y control de las entidades colaboradoras de adopción internacional.
+
 <!-- ART:art-333 -->
 # Artículo 333.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 333. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la acreditación como entidades colaboradoras de adopción internacional.
 
 <!-- ART:art-334 -->
 # Artículo 334.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 334. Cuota tributaria.
+
+La tasa se exigirá según la siguiente tarifa: 176,50 euros por la emisión de la acreditación de entidad colaboradora de adopción internacional.
+
 <!-- ART:art-335 -->
 # Artículo 335.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 335. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-336 -->
 # Artículo 336.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 336. Hechos imponibles.
+
+1. Constituye el hecho imponible de la tasa la realización por los órganos administrativos competentes, del análisis de la documentación, la realización de visita al domicilio del solicitante y la emisión del correspondiente informe de disposición de vivienda adecuada y su envío a la oficina de extranjería.
+
+2. Constituye el hecho imponible de la tasa la realización por los órganos administrativos competentes, de las siguientes actividades: la petición de documentación, el análisis de la misma, la entrevista con el interesado y la emisión del correspondiente informe de arraigo y su envío a la oficina de extranjería.
+
 <!-- ART:art-337 -->
 # Artículo 337.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 337. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión de los informes de vivienda adecuada y de arraigo.
 
 <!-- ART:art-338 -->
 # Artículo 338.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 338. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. La tasa por la emisión del informe de disposición de vivienda adecuada será de 9,50 euros.
+
+Tarifa 2. La tasa por la emisión del informe de arraigo será de 19,50 euros.
+
 <!-- ART:art-339 -->
 # Artículo 339.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 339. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-340 -->
 # Artículo 340.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 340. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la realización por los órganos administrativos competentes, de la petición de documentación, el análisis de la misma, su estudio y valoración, la emisión del correspondiente informe de esfuerzo de integración y su remisión a la oficina de extranjería.
+
 <!-- ART:art-341 -->
 # Artículo 341.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 341. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten la emisión del informe de esfuerzo de integración.
 
 <!-- ART:art-342 -->
 # Artículo 342.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 342. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con la siguiente tarifa: 24,50 euros por la emisión del informe de esfuerzo de integración.
+
 <!-- ART:art-343 -->
 # Artículo 343.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 343. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-344 -->
 # Artículo 344. Hecho imponible.
@@ -5357,60 +6299,204 @@ La tasa se devenga en el momento en que se presta el servicio o se ejecuta la ac
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 352. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la realización, por los órganos administrativos competentes, de las tareas de control reglamentario inherentes a la celebración o realización de actividades recreativas o pruebas deportivas, cuyo recorrido se desarrolle por un territorio superior al término municipal en la Comunidad Autónoma de Castilla-La Mancha, sometidos a autorización o declaración responsable.
+
 <!-- ART:art-353 -->
 # Artículo 353.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 353. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas, así como las entidades del artículo 35.4 de la Ley General Tributaria, que soliciten los servicios constitutivos del hecho imponible.
 
 <!-- ART:art-354 -->
 # Artículo 354.
 
 (Suprimidos)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 354. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Pruebas o eventos que transcurran entre dos municipios hasta cuatro municipios: 12,61 euros.
+
+Tarifa 2. Pruebas o eventos que transcurran por más de cuatro municipios: 14,83 euros.
+
+Tarifa 3. Pruebas o eventos que transcurran por más de un municipio de distinta provincia: 16,03 euros.
+
 <!-- ART:art-355 -->
 # Artículo 355.
 
 (Suprimidos)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2016-05-11 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 355. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-356 -->
 # Artículo 356.
 
 (Derogada).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 356. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes, de los servicios administrativos que se enumeran en las tarifas, relativos a la inscripción en el Registro General de Asociaciones.
+
 <!-- ART:art-357 -->
 # Artículo 357.
 
 (Derogada).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 357. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten los servicios constitutivos del hecho imponible.
 
 <!-- ART:art-358 -->
 # Artículo 358.
 
 (Derogada).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 358. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Por la inscripción de la constitución de una asociación: 12,00 euros.
+
+Tarifa 2. Por la inscripción de una modificación de los estatutos de una asociación inscrita: 9,00 euros.
+
+Tarifa 3. Por inscripción de la junta directiva: 15,02 euros.
+
 <!-- ART:art-359 -->
 # Artículo 359.
 
 (Derogada).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 359. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-360 -->
 # Artículo 360.
 
 (Derogada).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 360. Hecho imponible.
+
+Constituye el hecho imponible de la tasa la prestación por los órganos administrativos competentes de los servicios administrativos que se enumeran en las tarifas, relativos a la inscripción en el Registro de fundaciones y a las actuaciones del protectorado de fundaciones.
+
 <!-- ART:art-361 -->
 # Artículo 361.
 
 (Derogada).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 361. Sujetos pasivos.
+
+Son sujetos pasivos de la tasa las personas físicas o jurídicas así como las entidades a que se refiere el artículo 35.4 de la Ley General Tributaria, que soliciten los servicios constitutivos del hecho imponible.
 
 <!-- ART:art-362 -->
 # Artículo 362.
 
 (Derogada).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 362. Cuota tributaria.
+
+La tasa se exigirá de acuerdo con las siguientes tarifas:
+
+Tarifa 1. Por la inscripción de la constitución de una fundación: 40,00 euros.
+
+Tarifa 2. Por la inscripción de una modificación estatutaria de una fundación inscrita: 15,00 euros.
+
+Tarifa 3. Por obtención de copia de estatutos, cuentas anuales u otro documento depositado en el registro:
+
+a) A partir de 6, por cada copia adicional en papel: 0,50 euros.
+
+b) Por cada copia electrónica: 17,50 euros.
+
+Tarifa 4. Por la autorización de enajenación, gravamen y arrendamiento de bienes: 25,00 euros.
+
 <!-- ART:art-363 -->
 # Artículo 363.
 
 (Derogada).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-01-19 — en vigor desde 2012-12-02 | redacción BOE-A-2013-2558)
+
+# Artículo 363. Devengo y pago.
+
+La tasa se devenga en el momento en que se presta el servicio o se ejecuta la actuación, pero puede ser exigida la justificación del ingreso en el momento de la presentación de la solicitud.
 
 <!-- ART:art-364 -->
 # Artículo 364. Hecho imponible.

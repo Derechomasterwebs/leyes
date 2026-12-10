@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-10T11:05:34.552541+00:00",
+  "actualizado": "2026-12-10T12:06:08.845166+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813191,7 +813191,325 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-1997-21911": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-11",
+            "texto": "artículos 11"
+          }
+        ],
+        "art-13": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-29",
+            "texto": "artículo 29"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-71-y",
+            "texto": "artículo 71 y"
+          }
+        ],
+        "art-18": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-45-d",
+            "texto": "artículo 45 d"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-2-d",
+            "texto": "artículo 2 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-28-d",
+            "texto": "artículo 28 d"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          }
+        ],
+        "art-34": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-36": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          }
+        ],
+        "art-42": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-27-d",
+            "texto": "artículo 27 d"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-27",
+            "texto": "art. 27"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-28-r",
+            "texto": "artículo 28 r"
+          }
+        ],
+        "art-45": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-29-y",
+            "texto": "artículos 29 y"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-13",
+            "texto": "artículo 13"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-15",
+            "texto": "artículo 15"
+          }
+        ],
+        "art-52": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-41-d",
+            "texto": "artículo 41 d"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-42-y",
+            "texto": "artículos 42 y"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-45-p",
+            "texto": "artículo 45 p"
+          }
+        ],
+        "art-54": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          }
+        ],
+        "art-57": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-16",
+            "texto": "artículos 16"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-65-d",
+            "texto": "artículo 65 d"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-127-y",
+            "texto": "artículos 127 y"
+          }
+        ],
+        "art-76": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-134-y",
+            "texto": "artículos 134 y"
+          }
+        ],
+        "art-84": [
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-79",
+            "texto": "artículo 79"
+          },
+          {
+            "idBoe": "BOE-A-1997-21911",
+            "articulo": "art-80-d",
+            "texto": "artículo 80 d"
+          }
+        ]
+      }
+    },
+    "BOE-A-1991-4003": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-13": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          }
+        ],
+        "art-16": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-6",
+            "texto": "artículo 6"
+          }
+        ],
+        "art-21": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-21-d",
+            "texto": "artículo 21 d"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-1991-4003",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          }
+        ]
+      }
+    },
+    "BOE-A-1992-22500": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-11": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-8",
+            "texto": "artículo 8"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-17-d",
+            "texto": "artículo 17 d"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-1",
+            "texto": "artículo 1"
+          }
+        ],
+        "art-48": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-15-d",
+            "texto": "artículo 15 d"
+          },
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          },
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-20-d",
+            "texto": "artículo 20 d"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-48",
+            "texto": "artículo 48"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-21",
+            "texto": "artículo 21"
+          }
+        ],
+        "art-53": [
+          {
+            "idBoe": "BOE-A-1992-22500",
+            "articulo": "art-49",
+            "texto": "artículo 49"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5656
+  "totalNormasIndexadas": 5659
 };

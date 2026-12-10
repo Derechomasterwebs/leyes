@@ -21431,6 +21431,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. De la conservación del patrimonio cinegétic"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "puro": [
@@ -33717,6 +33729,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-68",
       "Artículo 68. Zonas de prevención."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "publicaciones": [
@@ -59297,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "putos": [
@@ -59493,6 +59517,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "puya": [

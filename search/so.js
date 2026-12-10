@@ -70631,6 +70631,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-16",
       "Artículo 16. Autorización de vertido."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "sobrevaloracion": [
@@ -88295,6 +88301,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "solicitare": [
@@ -92947,6 +92959,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones jurídicas."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "soberana": [
@@ -99693,6 +99711,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-343-ter",
       "Artículo 343 ter. Tasa por fotografías, filmaciones y p"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "solemnidades": [
@@ -119915,6 +119939,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "sobrevivir": [
@@ -120145,6 +120175,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-64",
       "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "solipedos": [

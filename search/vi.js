@@ -15421,6 +15421,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Calidad de las aguas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "visualizacion": [
@@ -117897,6 +117903,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "viviere": [

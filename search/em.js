@@ -71679,6 +71679,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23",
       "Artículo 23. Protección de los intereses de los cliente"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "emanada": [
@@ -78803,6 +78809,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-47",
       "Artículo 47. Cédula parcelaria y referencia identificad"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "emplazara": [
@@ -92463,6 +92475,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Declaración de utilidad pública del aprove"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "embrionaria": [
@@ -94093,6 +94111,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "emulsibilidad": [

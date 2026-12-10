@@ -101801,6 +101801,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-27",
       "Artículo 27. De las especies y útiles de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "anclaje": [
@@ -102609,6 +102615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-106",
       "Artículo 106. Sistema de registro de solicitantes de ad"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-9-2",
+      "Artículo 9.bis."
     ]
   ],
   "anverso": [
@@ -115905,6 +115917,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-70",
       "Artículo 70. De los requisitos para pescar."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "anemias": [

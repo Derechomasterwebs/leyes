@@ -8486,5 +8486,13 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "art-2",
       "Artículo 2. Ámbito territorial."
     ]
+  ],
+  "zootecnicosanitarias": [
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
+    ]
   ]
 };

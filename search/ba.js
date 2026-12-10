@@ -8685,6 +8685,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-343-5",
       "Artículo 343 septdecies."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "balizadas": [
@@ -43429,6 +43435,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "barcas": [
@@ -45741,6 +45753,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-33",
       "Artículo 33. Limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title4",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "barracas": [
@@ -51733,6 +51769,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-89",
       "Artículo 89. Hecho imponible."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "bastare": [
@@ -59669,6 +59711,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-59",
       "Artículo 59. Hotel Balneario."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "balleneros": [
@@ -62099,6 +62147,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bastaren": [
@@ -62641,6 +62695,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-343-5",
       "Artículo 343 septdecies."
+    ]
+  ],
+  "balneoterapicas": [
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

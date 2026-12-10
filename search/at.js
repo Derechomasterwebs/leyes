@@ -18135,6 +18135,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-72",
       "Artículo 72. Composición y nombramiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "atribuiran": [
@@ -48645,6 +48651,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-34",
       "Artículo 34. Adscripción a otras administraciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "ataque": [
@@ -54511,6 +54523,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "atenderle": [
@@ -58763,6 +58787,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "atracan": [

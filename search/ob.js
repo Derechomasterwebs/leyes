@@ -46909,6 +46909,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-48",
       "Artículo 48. Constitución."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "observado": [
@@ -65221,6 +65227,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-113",
       "Artículo 113. Junta de portavoces."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "obstaculicen": [
@@ -80855,6 +80867,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-48",
       "Artículo 48. De las prohibiciones en beneficio de la pe"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "obstaculizare": [

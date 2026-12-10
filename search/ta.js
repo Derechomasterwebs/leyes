@@ -38633,6 +38633,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "tallas": [
@@ -38821,6 +38833,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-69",
       "Artículo 69. Normas de comercialización en destino."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "tacos": [

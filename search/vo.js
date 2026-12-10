@@ -27199,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-81",
       "Artículo 81. Responsables."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "voladuras": [

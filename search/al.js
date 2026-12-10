@@ -88539,6 +88539,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-51",
       "Artículo 51. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "alveo": [
@@ -88911,6 +88917,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-154",
       "Artículo 154. Devengo."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "alegare": [
@@ -97811,6 +97823,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Aguas para la pesca en Aragón."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "alimentarias": [
@@ -114445,6 +114463,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-32",
       "Artículo 32. Repoblaciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "alfanumericas": [
@@ -124203,6 +124227,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "alumbradas": [
@@ -124235,6 +124265,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "alumbro": [
@@ -131193,6 +131229,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "alineandose": [

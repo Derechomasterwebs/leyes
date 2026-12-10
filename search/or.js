@@ -43305,6 +43305,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-48",
       "Artículo 48. Funcionamiento."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "ordenarle": [
@@ -65525,6 +65531,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Autorización previa."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "ornamentacion": [
@@ -90565,6 +90577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "orotava": [
@@ -90735,6 +90753,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-43",
       "Artículo 43. Autorización."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "orece": [
@@ -91995,6 +92025,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39. Cotos de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ordenarte": [

@@ -64215,6 +64215,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "television": [
@@ -122613,6 +122667,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Tope máximo."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "terciaria": [
@@ -132389,6 +132449,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-23",
       "Artículo 23. Diversificación de la oferta turística."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "termicamente": [
@@ -140271,6 +140361,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-44",
       "Artículo 44. Uso de la caña y del retel."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "termonuclear": [

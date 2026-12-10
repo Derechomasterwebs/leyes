@@ -60871,6 +60871,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-55",
       "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "juzgar": [

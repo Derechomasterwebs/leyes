@@ -20647,6 +20647,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-66",
       "Artículo 66. Director general."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "ratificar": [

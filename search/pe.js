@@ -93663,6 +93663,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-86",
       "Artículo 86. Responsabilidad, infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "perteneciere": [
@@ -142429,6 +142435,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-322",
       "Artículo 322. Depósito."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "pesada": [
@@ -171951,6 +171963,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-19",
       "Artículo 19. Efectos de la incoación."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "perturbadoras": [
@@ -199341,6 +199359,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-76",
       "Artículo 76. Prescripción."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "perfecciono": [
@@ -204427,6 +204451,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-22",
       "Artículo 22. Distancia entre pescadores."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "perpendicular": [
@@ -209779,6 +209809,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-54",
       "Artículo 54. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "personero": [
@@ -213491,6 +213539,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-45",
       "Artículo 45. Pesca con red."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "peaton": [
@@ -227785,6 +227839,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title12",
       "art-83",
       "Artículo 83. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "pescable": [
@@ -227967,6 +228027,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "perjudicarla": [
@@ -229545,6 +229617,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "periuniversitaria": [

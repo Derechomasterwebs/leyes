@@ -126931,6 +126931,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-10",
       "Artículo 10. Adjudicación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "advertirse": [

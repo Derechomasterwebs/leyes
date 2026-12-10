@@ -29953,6 +29953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-22",
       "Artículo 22. Promoción de la actividad deportiva de alt"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "cubierto": [
@@ -91013,6 +91019,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "cualitativas": [
@@ -104891,6 +104903,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-44",
       "Artículo 44. Vacantes."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "cubre": [
@@ -131797,6 +131815,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title6",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "cultivan": [

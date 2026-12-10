@@ -307325,6 +307325,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-87-bis",
       "Artículo 87 bis. El Presidente del Servicio Riojano de "
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "realmente": [
@@ -371521,6 +371527,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-49",
       "Artículo 49. Delegación de facultades."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "recusacion": [
@@ -462015,6 +462027,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-36",
       "Artículo 36. Asambleas extraordinarias."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "recaen": [
@@ -463919,6 +463937,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "rebase": [
@@ -490353,6 +490377,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "regulatorio": [
@@ -525287,6 +525317,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-212",
       "Artículo 212. Base imponible."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "revelara": [
@@ -601475,6 +601511,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "requisitoria": [
@@ -609253,6 +609295,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-108",
       "Artículo 108. Desestimiento y rectificación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "repondran": [
@@ -617185,6 +617239,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-295",
       "Artículo 295. Cómputo del almacenaje."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "restaurativa": [
@@ -643759,6 +643819,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-65",
       "Artículo 65. Período de mandato y renovación."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "respiracion": [
@@ -650391,6 +650469,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-27",
       "Artículo 27. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "recomiende": [
@@ -653205,6 +653289,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title6",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "remitirle": [
@@ -653477,6 +653567,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-70",
       "Artículo 70. Formulación y aprobación de cuentas."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "reflejan": [
@@ -678999,6 +679095,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-36",
       "Artículo 36. Número de miembros, grupos y porcentajes d"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "reavales": [
@@ -680565,6 +680667,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-38",
       "Artículo 38. Contenido del plan técnico."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "repercutible": [
@@ -702879,6 +702993,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-28",
       "Artículo 28. Acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-52",
+      "Artículo 52."
     ]
   ],
   "reteniendo": [
@@ -711663,6 +711783,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-22",
       "Artículo 22. Titularidad, dirección y gestión de los ce"
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "responsabilizan": [
@@ -728677,6 +728803,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "reformando": [
@@ -780171,6 +780303,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-347",
       "Artículo 347. Cuantía."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "resaltando": [
@@ -784273,6 +784423,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "retrospectivo": [
@@ -791131,6 +791293,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "reenvase": [
@@ -810751,6 +810919,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-45",
       "Artículo 45. Rejillas."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "revaluaciones": [
@@ -832389,6 +832563,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-64",
       "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title5",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "remangas": [
@@ -832421,6 +832613,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-51",
       "Artículo 51. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "refianzamiento": [

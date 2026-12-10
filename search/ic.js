@@ -3205,6 +3205,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "icap": [

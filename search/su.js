@@ -92683,6 +92683,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "suprimir": [
@@ -100771,6 +100777,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-10",
       "Artículo 10. Del Ente Público de Servicios Tributarios "
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "sueldo": [
@@ -116315,6 +116327,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-23",
       "Artículo 23. Protección de los intereses de los cliente"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "supone": [
@@ -174875,6 +174893,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Autorización administrativa."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "supervisan": [
@@ -193187,6 +193211,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-30",
       "Artículo 30. Planes Especiales de Protección."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "subcontratado": [
@@ -236637,6 +236667,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "sustitutoria": [
@@ -244301,6 +244337,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-16",
       "Artículo 16. De la atención a los drogodependientes."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "sumariales": [
@@ -248089,6 +248131,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-68",
       "Artículo 68. Asociacionismo temporal."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "subgobernador": [
@@ -301205,6 +301253,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "subalternos": [
@@ -303945,6 +304005,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-39",
       "Artículo 39. Cotos de pesca."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "sucia": [
@@ -312261,6 +312327,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1991-4003",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sureste": [
@@ -313937,6 +314009,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-195",
       "Artículo 195. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "subcriticidad": [

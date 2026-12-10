@@ -48681,6 +48681,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-49",
       "Artículo 49. Infracciones leves."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "autobuses": [
@@ -71669,6 +71681,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "autorizan": [
@@ -81795,6 +81813,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-55",
       "Artículo 55. Requisitos, causas de inelegibilidad y de "
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "autoproductores": [
@@ -101789,6 +101819,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Encomienda de gestión u otras fórmulas de c"
+    ],
+    [
+      "BOE-A-1992-22500",
+      "title7",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "autentificados": [

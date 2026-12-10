@@ -19135,6 +19135,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-38",
       "Artículo 38. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-1997-21911",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "optara": [
