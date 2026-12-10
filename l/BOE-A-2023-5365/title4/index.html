@@ -7,9 +7,10 @@
   <title>TÍTULO IV — Servicios garantizados, compromisos y cartera de servicios — Ley 3/2023, de 28 de febrero, de Empleo.</title>
   <meta name="description" content="Ley 3/2023, de 28 de febrero, de Empleo.. TÍTULO IV — Servicios garantizados, compromisos y cartera de servicios (BOE-A-2023-5365). Texto consolidado vigente, r">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="/l/BOE-A-2023-5365/title4">
+  <link rel="canonical" href="https://bcloud.es.eu.org/l/BOE-A-2023-5365/title4">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/icons/ios/180.png">
+  <link rel="manifest" href="/manifest.json">
   <link rel="alternate" type="text/plain" title="LLM Agent Guide" href="/llms.txt">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
@@ -24,7 +25,7 @@
   <script src="app-pwa.js" defer></script>
   <script src="app-personalizer.js" defer></script>
   <script src="app.js" defer></script>
-  <script id="seo-jsonld" type="application/ld+json">{"@context": "https://schema.org", "@type": "Legislation", "name": "Ley 3/2023, de 28 de febrero, de Empleo.", "legislationIdentifier": "BOE-A-2023-5365", "legislationPart": "TÍTULO IV — Servicios garantizados, compromisos y cartera de servicios", "url": "/l/BOE-A-2023-5365/title4", "dateModified": "2026-12-04", "inLanguage": "es"}</script>
+  <script id="seo-jsonld" type="application/ld+json">{"@context": "https://schema.org", "@type": "Legislation", "name": "Ley 3/2023, de 28 de febrero, de Empleo.", "legislationIdentifier": "BOE-A-2023-5365", "legislationPart": "TÍTULO IV — Servicios garantizados, compromisos y cartera de servicios", "url": "https://bcloud.es.eu.org/l/BOE-A-2023-5365/title4", "dateModified": "2026-12-10", "inLanguage": "es"}</script>
 </head>
 <body>
   <div id="app-shell">
@@ -64,10 +65,65 @@
 
     <!-- Contenedor principal -->
     <div id="workspace">
+      <div id="ui-backdrop" aria-hidden="true"></div>
       <aside id="sidebar" aria-label="Estructura de la norma"></aside>
       <main id="reader" tabindex="-1"></main>
       <aside id="drawer" aria-label="Concordancias e historial" hidden></aside>
     </div>
+    <button id="btn-scroll-top" type="button" title="Volver arriba" aria-label="Volver arriba">↑</button>
   </div>
+  <script>
+    (function () {
+      const sidebar = document.getElementById("sidebar");
+      const drawer = document.getElementById("drawer");
+      const backdrop = document.getElementById("ui-backdrop");
+      const btnTop = document.getElementById("btn-scroll-top");
+      if (!sidebar || !drawer || !backdrop) return;
+
+      const isMobile = () => window.innerWidth <= 768;
+      const isTabletOrMobile = () => window.innerWidth <= 1024;
+
+      if (isMobile()) {
+        sidebar.classList.add("collapsed");
+      }
+
+      function syncBackdrop() {
+        const sidebarOpenMobile = isMobile() && !sidebar.classList.contains("collapsed");
+        const drawerOpenOverlay = isTabletOrMobile() && !drawer.hidden;
+        backdrop.classList.toggle("visible", sidebarOpenMobile || drawerOpenOverlay);
+      }
+
+      backdrop.addEventListener("click", () => {
+        if (isMobile() && !sidebar.classList.contains("collapsed")) {
+          sidebar.classList.add("collapsed");
+        }
+        if (isTabletOrMobile() && !drawer.hidden) {
+          drawer.hidden = true;
+        }
+        syncBackdrop();
+      });
+
+      sidebar.addEventListener("click", (e) => {
+        if (isMobile() && e.target.closest("a.toc-link, a.toc-art-chip")) {
+          sidebar.classList.add("collapsed");
+          syncBackdrop();
+        }
+      });
+
+      const obs = new MutationObserver(syncBackdrop);
+      obs.observe(sidebar, { attributes: true, attributeFilter: ["class"] });
+      obs.observe(drawer, { attributes: true, attributeFilter: ["hidden"] });
+      window.addEventListener("resize", syncBackdrop, { passive: true });
+
+      if (btnTop) {
+        window.addEventListener("scroll", () => {
+          btnTop.classList.toggle("visible", window.scrollY > 380);
+        }, { passive: true });
+        btnTop.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

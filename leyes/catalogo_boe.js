@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T12:06:18.896484+00:00",
+  "actualizado": "2026-12-10T12:34:12.511603+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -35240,7 +35240,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230228",
       "fechaPublicacion": "20230301",
-      "fechaActualizacionBoe": "20261118T114820Z",
+      "fechaActualizacionBoe": "20261210T114751Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -35248,171 +35248,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230302",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2023/02/28/3",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-5365/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 70,
       "totalBloques": 6,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 70,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad de la Ley.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definición de la política de empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Otros conceptos básicos.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Objetivos de la política de empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Principios rectores de la política de empleo.",
-          "nota": "Se añade la letra g) por el art. 3.1 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Planificación de la política de empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Dimensión autonómica y local de la política de empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Sistema Nacional de Empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Conferencia Sectorial de Empleo y Asuntos Laborales.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Consejo General del Sistema Nacional de Empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Estrategia e instrumentos de planificación de la política de empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. La Estrategia Española de Apoyo Activo al Empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. El Plan Anual para el Fomento del Empleo Digno.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. El Sistema Público Integrado de Información de los Servicios de Empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Criterios orientadores del Sistema Público Integrado de Información.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Tratamiento de datos.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Toma de decisiones fundamentada en el análisis de datos, las evidencias estadísticas y el análisis del mercado de trabajo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Autorización para la creación de la Agencia Española de Empleo.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Concepto y misión.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Naturaleza y régimen jurídico.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Estructura organizativa.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Competencias.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Definición y competencias.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Estructura organizativa.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Entidades públicas colaboradoras.",
-          "nota": "Ref. BOE-A-2023-5365 (vigencia 2023-03-02)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "3/2023"
@@ -99819,7 +99668,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20150909",
       "fechaPublicacion": "20150910",
-      "fechaActualizacionBoe": "20260707T115530Z",
+      "fechaActualizacionBoe": "20261210T115207Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -99827,171 +99676,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20150911",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2015/09/09/30",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-9734/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 26,
       "totalBloques": 6,
       "articulosConHistorial": 3,
-      "modificadosUltimaPasada": 26,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Fines del sistema.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios del sistema.",
-          "nota": "Se modifica la letra e) por la disposición final 3.1 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Prospección y detección de necesidades formativas.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Escenario plurianual.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Financiación.",
-          "nota": "Se modifica por la disposición final 3.2 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Módulos económicos.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Iniciativas de formación profesional para el empleo.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Formación programada por las empresas.",
-          "nota": "Se añade el apartado 7, por el art. 4 del Real Decreto-ley 32/2021, de 28 de diciembre. Ref. BOE-A-2021-21788#ac",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Oferta formativa para trabajadores ocupados.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Oferta formativa para trabajadores desempleados.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Organización de la formación programada por las empresas para sus trabajadores.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Programación y gestión de las ofertas formativas.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Impartición de la formación.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Acreditación y registro de las entidades de formación.",
-          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad de los incisos destacados del apartado 2 por Sentencia del TC 81/2017, de 22 de junio. Ref. BOE-A-2017-8466",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Obligaciones de las entidades de formación.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Seguimiento y control.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Refuerzo del control y la capacidad sancionadora.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Infracciones y sanciones.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Sistema integrado de información.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Evaluación de la formación: Impacto y eficiencia.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Calidad de la formación.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Órgano de participación de las Administraciones Públicas y los Interlocutores Sociales.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Administraciones públicas competentes y coordinación del sistema.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Fundación Estatal para la Formación en el Empleo.",
-          "nota": "Ref. BOE-A-2015-9734 (vigencia 2015-09-11)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "30/2015"
@@ -263392,7 +263090,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20120928",
       "fechaPublicacion": "20120929",
-      "fechaActualizacionBoe": "20251219T133031Z",
+      "fechaActualizacionBoe": "20261210T115406Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -263400,27 +263098,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20120930",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2012/09/28/4",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2012-12192/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 1,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 1,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-modificacion-de-la-ley-organica-2-2012-de-27-",
-          "titulo": "Artículo único. Modificación de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.",
-          "nota": "Ref. BOE-A-2012-12192 (vigencia 2012-09-30)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 1,
       "alias": [
         "4/2012",
