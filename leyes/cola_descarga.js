@@ -1,9 +1,78 @@
 // Cola priorizada de normas pendientes generada por 00_radar_catalogo.py.
 window.BOE_COLA_DESCARGA = {
-  "actualizado": "2026-12-10T08:02:01.576070+00:00",
+  "actualizado": "2026-12-10T08:31:45.527907+00:00",
   "totalRemoto": 10000,
   "excluidasRango": 3184,
   "excluidasDerogadas": 0,
   "saltadasDescartadas": 1069,
-  "pendientes": []
+  "pendientes": [
+    {
+      "idBoe": "BOE-A-2015-10566",
+      "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20151001",
+      "fechaPublicacion": "20151002",
+      "fechaActualizacionBoe": "20261210T075010Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20161002",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
+      "metadatosAuditados": false
+    },
+    {
+      "idBoe": "BOE-A-2008-20802",
+      "titulo": "Ley 4/2008, de 23 de diciembre, por la que se suprime el gravamen del Impuesto sobre el Patrimonio, se generaliza el sistema de devolución mensual en el Impuesto sobre el Valor Añadido, y se introducen otras modificaciones en la normativa tributaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20081223",
+      "fechaPublicacion": "20081225",
+      "fechaActualizacionBoe": "20261210T074830Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081226",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2008/12/23/4",
+      "metadatosAuditados": false
+    },
+    {
+      "idBoe": "BOE-A-2008-14805",
+      "titulo": "Real Decreto 1317/2008, de 24 de julio, por el que se aprueba el Plan de contabilidad de las entidades aseguradoras.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20080724",
+      "fechaPublicacion": "20080911",
+      "fechaActualizacionBoe": "20261210T074701Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20081231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2008/07/24/1317",
+      "metadatosAuditados": false
+    },
+    {
+      "idBoe": "BOE-A-2007-13023",
+      "titulo": "Ley 16/2007, de 4 de julio, de reforma y adaptación de la legislación mercantil en materia contable para su armonización internacional con base en la normativa de la Unión Europea.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20070704",
+      "fechaPublicacion": "20070705",
+      "fechaActualizacionBoe": "20261210T073721Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20080101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2007/07/04/16",
+      "metadatosAuditados": false
+    }
+  ]
 };

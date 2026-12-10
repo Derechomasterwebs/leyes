@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T08:04:06.018140+00:00",
+  "actualizado": "2026-12-10T08:34:53.875172+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261209T114507Z",
+      "fechaActualizacionBoe": "20261210T075010Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -770,7 +770,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-10566/indice.js",
-      "actualizadoLocal": "2026-12-09",
+      "actualizadoLocal": "2026-12-10",
       "esNuevaAlta": false,
       "totalArticulos": 166,
       "totalBloques": 4,
@@ -119232,7 +119232,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20070704",
       "fechaPublicacion": "20070705",
-      "fechaActualizacionBoe": "20260529T090013Z",
+      "fechaActualizacionBoe": "20261210T073721Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -119240,39 +119240,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20080101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2007/07/04/16",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-13023/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 3,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 3,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-primero-modificacion-del-codigo-de-comercio",
-          "titulo": "Artículo primero. Modificación del Código de Comercio.",
-          "nota": "Ref. BOE-A-2007-13023 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
-          "titulo": "Artículo segundo. Modificación del Texto Refundido de la Ley de Sociedades Anónimas aprobado por Real Decreto Legislativo 1564/1989, de 22 de diciembre.",
-          "nota": "Ref. BOE-A-2007-13023 (vigencia 2008-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-tercero-modificacion-de-la-ley-2-1995-de-23-de-marz",
-          "titulo": "Artículo tercero. Modificación de la Ley 2/1995, de 23 de marzo, de Sociedades de Responsabilidad Limitada.",
-          "nota": "Ref. BOE-A-2007-13023 (vigencia 2008-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "16/2007"
@@ -301883,7 +301864,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20081223",
       "fechaPublicacion": "20081225",
-      "fechaActualizacionBoe": "20251219T114649Z",
+      "fechaActualizacionBoe": "20261210T074830Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -301891,81 +301872,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20081226",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2008/12/23/4",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2008-20802/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 10,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 10,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
-          "titulo": "Artículo primero. Modificación del Texto Refundido de la Ley del Impuesto sobre Sociedades, aprobado por el Real Decreto Legislativo 4/2004, de 5 de marzo.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
-          "titulo": "Artículo segundo. Modificación del Texto Refundido de la Ley del Impuesto sobre la Renta de no Residentes, aprobado por el Real Decreto Legislativo 5/2004, de 5 de marzo.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-tercero-modificacion-de-la-ley-19-1991-de-6-de-juni",
-          "titulo": "Artículo tercero. Modificación de la Ley 19/1991, de 6 de junio, del Impuesto sobre el Patrimonio.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-cuarto-bonificacion-en-el-impuesto-sobre-actividade",
-          "titulo": "Artículo cuarto. Bonificación en el Impuesto sobre Actividades Económicas para el transporte por carretera para el año 2008.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
-          "titulo": "Artículo quinto. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
-          "nota": "Los apartados 4 y 5 entran en vigor el 1 de diciembre de 2008, según establece la disposición final 5.",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
-          "titulo": "Artículo sexto. Modificación de la Ley 20/1991, de 7 de junio, de modificación de los aspectos fiscales del Régimen Económico Fiscal de Canarias.",
-          "nota": "Los apartados 5 y 6 entran en vigor el 1 de diciembre de 2008, según establece la disposición final 5.",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
-          "titulo": "Artículo séptimo. Modificación del Texto Refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto Legislativo 1/1993, de 24 de septiembre.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-octavo-modificacion-de-la-ley-38-1992-de-28-de-dici",
-          "titulo": "Artículo octavo. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
-          "nota": "Redactado el apartado 5 conforme a la corrección de erratas publicada en BOE núm. 62, de 13 de marzo de 2009. Ref. BOE-A-2009-4207.",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-noveno-bonificacion-en-el-impuesto-sobre-las-primas",
-          "titulo": "Artículo noveno. Bonificación en el Impuesto sobre las Primas de Seguros de las operaciones de seguro de transporte público urbano y por carretera.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-decimo-modificacion-de-la-ley-58-2003-de-17-de-dici",
-          "titulo": "Artículo décimo. Modificación de la Ley 58/2003, de 17 de diciembre, General Tributaria.",
-          "nota": "Ref. BOE-A-2008-20802 (vigencia 2008-12-26)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "4/2008"
@@ -305508,7 +305428,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20080724",
       "fechaPublicacion": "20080911",
-      "fechaActualizacionBoe": "20251219T114608Z",
+      "fechaActualizacionBoe": "20261210T074701Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -305516,51 +305436,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20081231",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2008/07/24/1317",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2008-14805/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 5,
       "totalBloques": 1,
       "articulosConHistorial": 3,
-      "modificadosUltimaPasada": 5,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Aprobación del Plan de contabilidad de las entidades aseguradoras.",
-          "nota": "Ref. BOE-A-2008-14805 (vigencia 2008-12-31)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito y obligatoriedad del Plan.",
-          "nota": "Se modifica por la disposición final 5.2 del Real Decreto 1060/2015, de 20 de noviembre. Ref. BOE-A-2015-13057#dfquinta.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Memoria abreviada.",
-          "nota": "Se suprime por el art. 1 del Real Decreto 583/2017, de 12 de junio, con efectos desde el 1 de enero de 2016 en los términos establecidos en su disposición adicional única. Ref. BOE-A-2017-7167",
-          "derogado": true
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Contabilidad separada para el ramo de vida y los ramos distintos del de vida.",
-          "nota": "Se modifica el segundo párrafo por la disposición final 5.3 del Real Decreto 1060/2015, de 20 de noviembre. Ref. BOE-A-2015-13057#dfquinta.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Aplicación supletoria.",
-          "nota": "Ref. BOE-A-2008-14805 (vigencia 2008-12-31)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1317/2008"
