@@ -1761,7 +1761,7 @@ window.BOE_DESCARTADAS = {
     "motivo": "sin fecha informada"
   },
   "BOE-A-2011-12107": {
-    "fechaAct": "20251219T130639Z",
+    "fechaAct": "20261210T101415Z",
     "motivo": "sin fecha informada"
   },
   "BOE-A-2011-11827": {
@@ -1925,7 +1925,7 @@ window.BOE_DESCARTADAS = {
     "motivo": "sin fecha informada"
   },
   "BOE-A-2010-5296": {
-    "fechaAct": "20251219T123656Z",
+    "fechaAct": "20261210T100904Z",
     "motivo": "sin fecha informada"
   },
   "BOE-A-2010-5298": {

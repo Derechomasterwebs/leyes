@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T10:34:09.359487+00:00",
+  "actualizado": "2026-12-10T11:05:42.732986+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -62423,7 +62423,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20130830",
       "fechaPublicacion": "20130831",
-      "fechaActualizacionBoe": "20261210T084004Z",
+      "fechaActualizacionBoe": "20261210T102105Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -107842,7 +107842,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110408",
       "fechaPublicacion": "20110512",
-      "fechaActualizacionBoe": "20260622T065057Z",
+      "fechaActualizacionBoe": "20261210T102452Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -107850,111 +107850,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20110513",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2011/04/08/504",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-8282/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 15,
       "totalBloques": 3,
       "articulosConHistorial": 4,
-      "modificadosUltimaPasada": 15,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Naturaleza y atribuciones.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Competencias y funciones del Instituto Social de la Marina.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Órganos directivos centrales.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. El Consejo General.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. La Comisión ejecutiva del Consejo General.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. La Dirección.",
-          "nota": "Se modifica el apartado 2 por el art. 3.1 del Real Decreto 1152/2021, de 28 de diciembre. Ref. BOE-A-2021-21657",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. La Subdirección General de Seguridad Social de los Trabajadores del Mar.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. La Subdirección General de Acción Social Marítima",
-          "nota": "Se modifica por el art. único.3 del Real Decreto 450/2012, de 5 de marzo. Ref. BOE-A-2012-3159.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. La División de Administración y Análisis Presupuestario.",
-          "nota": "Se modifica por el art. único.4 del Real Decreto 450/2012, de 5 de marzo. Ref. BOE-A-2012-3159.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Órganos periféricos.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Las comisiones ejecutivas provinciales.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Las direcciones provinciales.",
-          "nota": "Se modifica el apartado 3 por el art. 3.2 del Real Decreto 1152/2021, de 28 de diciembre. Ref. BOE-A-2021-21657",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Las direcciones locales.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Servicios periféricos del Instituto Social de la Marina en el exterior.",
-          "nota": "Ref. BOE-A-2011-8282 (vigencia 2011-05-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "504/2011"
@@ -269771,7 +269680,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20111118",
       "fechaPublicacion": "20111202",
-      "fechaActualizacionBoe": "20251219T130737Z",
+      "fechaActualizacionBoe": "20261210T101622Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -269779,171 +269688,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20120602",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2011/11/18/1716",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-18919/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 39,
       "totalBloques": 4,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 39,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Autorización para la constitución y funcionamiento de los biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Requisitos mínimos para la concesión de la autorización para la constitución y funcionamiento de biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Solicitud de autorización para la constitución y funcionamiento de biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Duración de la autorización para la constitución y funcionamiento de biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Modificaciones de las condiciones y requisitos que motivaron la concesión de la autorización.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Inspecciones.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Revocación de la autorización para la constitución y funcionamiento de biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Cierre del biobanco a solicitud de su titular.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Titular del biobanco.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Titular de la dirección científica del biobanco.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Responsable del fichero.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Comités externos del biobanco.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Reglamento interno de funcionamiento del biobanco.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Biobanco en red y redes de biobancos.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Creación, ámbito de actuación y regulación de los biobancos nacionales.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Titularidad.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Normativa aplicable.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Requisitos para la obtención de muestras biológicas de origen humano con fines de investigación biomédica que conlleve algún riesgo para la salud.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Almacenamiento y conservación de muestras biológicas de origen humano.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Consentimiento para la obtención, el almacenamiento o la conservación y la utilización de muestras biológicas de origen humano.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Tratamiento excepcional de muestras biológicas de origen humano con fines de investigación biomédica en ausencia de consentimiento expreso del sujeto fuente.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Prioridad de los intereses asistenciales del sujeto fuente.",
-          "nota": "Ref. BOE-A-2011-18919 (vigencia 2012-06-02)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1716/2011"
@@ -290879,7 +290637,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20100315",
       "fechaPublicacion": "20100409",
-      "fechaActualizacionBoe": "20251219T123700Z",
+      "fechaActualizacionBoe": "20261210T100959Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -290887,171 +290645,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20100410",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2010/03/15/303",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2010-5662/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 34,
       "totalBloques": 3,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 34,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Centros docentes públicos y privados.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Requisitos generales de instalaciones de los centros docentes de enseñanzas artísticas.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Número de puestos escolares.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Denominación de los centros docentes de enseñanzas artísticas profesionales de música.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Requisitos mínimos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de música.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Relaciones numéricas profesor-alumnado en los centros de enseñanzas artísticas profesionales de música.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Denominación de los centros docentes de enseñanzas artísticas profesionales de danza.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Requisitos mínimos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de danza.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Relación numérica profesor-alumnado en los centros de enseñanzas artísticas profesionales de danza.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Denominación de los centros de enseñanzas artísticas profesionales de Artes Plásticas y Diseño.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Requisitos relativos a las instalaciones de los centros de enseñanzas artísticas profesionales de Artes Plásticas y Diseño.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Relación numérica profesorado-alumnado.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Enseñanzas en los Centros docentes integrados.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Requisitos para ejercer la docencia en las enseñanzas artísticas profesionales.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Formación pedagógica y didáctica del profesorado de enseñanzas artísticas profesionales.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Denominación de los centros de enseñanzas artísticas superiores.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Centros privados superiores de enseñanzas artísticas.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Requisitos relativos a las instalaciones de los centros superiores de enseñanzas artísticas.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Requisitos para ejercer la docencia en las enseñanzas artísticas superiores.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Requisitos de los centros de enseñanzas artísticas superiores de música.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Relación numérica profesor-alumnado.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Requisitos de los centros de enseñanzas artísticas superiores de danza.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Relación numérica profesor-alumnado.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Requisitos de los centros de enseñanzas artísticas superiores de arte dramático.",
-          "nota": "Ref. BOE-A-2010-5662 (vigencia 2010-04-10)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "303/2010",
@@ -291065,7 +290672,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20100331",
       "fechaPublicacion": "20100401",
-      "fechaActualizacionBoe": "20251219T123656Z",
+      "fechaActualizacionBoe": "20261210T100815Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -291073,111 +290680,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20100402",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2010/03/31/8",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2010-5293/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 15,
       "totalBloques": 2,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 15,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Competencias administrativas.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Intercambio de información con las comunidades autónomas.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Sujetos responsables de las infracciones.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Infracciones derivadas del Reglamento (CE) n.º 1907/2006.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Infracciones derivadas del Reglamento (CE) n.º 1272/2008.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Clasificación de las sanciones.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Graduación de las sanciones.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Competencias sancionadoras.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Procedimiento.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Prescripción de las infracciones y sanciones.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Concurrencia de sanciones.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Medidas de carácter provisional.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Reparación del daño e indemnización.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Multas coercitivas y ejecución subsidiaria.",
-          "nota": "Ref. BOE-A-2010-5293 (vigencia 2010-04-02)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "8/2010",
@@ -624639,7 +624155,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20111027",
       "fechaPublicacion": "20111203",
-      "fechaActualizacionBoe": "20251219T130738Z",
+      "fechaActualizacionBoe": "20261210T102000Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -624647,171 +624163,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20111211",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ga/l/2011/10/27/7",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-19058/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 127,
       "totalBloques": 10,
       "articulosConHistorial": 13,
-      "modificadosUltimaPasada": 127,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y fines.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Administraciones públicas competentes en materia de turismo.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Competencias de la Administración general de la Comunidad Autónoma de Galicia.",
-          "nota": "Se modifica la letra k) por el art. 33.1 de la Ley 7/2019, de 23 de diciembre. Ref. BOE-A-2020-1849.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias municipales.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Competencias de las entidades locales supramunicipales.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Consejo del Turismo de Galicia.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Red Gallega de Oficinas de Turismo.",
-          "nota": "Se modifica el apartado 3 por el art. 40.5 de la Ley 3/2018, de 26 de diciembre. Ref. BOE-A-2019-3997#a4",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Comunidades gallegas en el exterior.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Concepto de usuaria o usuario turísticos.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Derechos de las usuarias y usuarios turísticos.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Derecho de información.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Derecho a la calidad de los bienes y servicios adquiridos.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Derecho a la seguridad.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Derecho a la tranquilidad e intimidad.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Derecho a formular quejas y reclamaciones.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derecho de no discriminación.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Derechos de las usuarias y usuarios turísticos ante la administración.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Obligaciones de las usuarias y usuarios turísticos.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Objetivos generales.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Recursos y productos turísticos.",
-          "nota": "Se modifica por el art. 40.6 de la Ley 3/2018, de 26 de diciembre. Ref. BOE-A-2019-3997#a4",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Plan de organización turística de Galicia.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Geodestinos turísticos.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Territorios de preferente actuación turística.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Procedimiento de declaración de territorio de preferente actuación turística.",
-          "nota": "Ref. BOE-A-2011-19058 (vigencia 2011-12-11)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "7/2011"
