@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T19:04:57.421776+00:00",
+  "actualizado": "2026-12-10T19:37:36.278841+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -5564,7 +5564,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "39/2022"
+        "39/2022",
+        "lde"
       ]
     },
     "BOE-A-1991-30862": {
@@ -6205,7 +6206,8 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "relevancia": 3,
       "alias": [
-        "2/2023"
+        "2/2023",
+        "losu"
       ]
     },
     "BOE-A-2001-14276": {
@@ -10770,7 +10772,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "7/2022"
+        "7/2022",
+        "lrsc"
       ]
     },
     "BOE-A-2017-6586": {
@@ -13912,7 +13915,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "3/2022"
+        "3/2022",
+        "lofp"
       ]
     },
     "BOE-A-1985-12534": {
@@ -17737,7 +17741,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "7/2021"
+        "7/2021",
+        "lccyte"
       ]
     },
     "BOE-A-2025-8159": {
@@ -20496,7 +20501,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "5/2019"
+        "5/2019",
+        "lcci"
       ]
     },
     "BOE-A-2026-24809": {
@@ -21849,7 +21855,8 @@ window.BOE_CATALOGO = {
         "trlc",
         "ley concursal",
         "concursal",
-        "1/2020"
+        "1/2020",
+        "lc"
       ]
     },
     "BOE-A-2022-22127": {
@@ -25688,7 +25695,8 @@ window.BOE_CATALOGO = {
       "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
-        "9/2025"
+        "9/2025",
+        "lms"
       ]
     },
     "BOE-A-2011-16467": {
@@ -34150,7 +34158,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "11/2022"
+        "11/2022",
+        "lgt"
       ]
     },
     "BOE-A-2026-3815": {
@@ -36621,7 +36630,8 @@ window.BOE_CATALOGO = {
       "busquedaIndexada": true,
       "relevancia": 3,
       "alias": [
-        "1/2025"
+        "1/2025",
+        "lo"
       ]
     },
     "BOE-A-1982-837": {
@@ -39704,7 +39714,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "13/2022"
+        "13/2022",
+        "lgca"
       ]
     },
     "BOE-A-1994-26003": {
@@ -40263,7 +40274,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "7/2023"
+        "7/2023",
+        "lpa"
       ]
     },
     "BOE-A-2005-19153": {
@@ -45907,7 +45919,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2023"
+        "6/2023",
+        "lmvsi"
       ]
     },
     "BOE-A-1982-634": {
@@ -49380,7 +49393,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "20/2022"
+        "20/2022",
+        "lmd"
       ]
     },
     "BOE-A-2024-5481": {
@@ -72300,7 +72314,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "19/2021"
+        "19/2021",
+        "imv"
       ]
     },
     "BOE-A-2022-5140": {
@@ -142553,7 +142568,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "2/2023"
+        "2/2023",
+        "lpd"
       ]
     },
     "BOE-A-2026-2725": {
@@ -156358,7 +156374,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "22/2021"
+        "22/2021",
+        "lpg"
       ]
     },
     "BOE-A-1994-28967": {
@@ -159765,7 +159782,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "11/2020"
+        "11/2020",
+        "lpge"
       ]
     },
     "BOE-A-2025-26026": {
@@ -183747,7 +183765,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "25/2022"
+        "25/2022",
+        "lpe"
       ]
     },
     "BOE-A-2022-19912": {
@@ -191199,7 +191218,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "3/2022"
+        "3/2022",
+        "lcu"
       ]
     },
     "BOE-A-2022-2465": {
@@ -192997,7 +193017,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "21/2021"
+        "21/2021",
+        "lgpp"
       ]
     },
     "BOE-A-2021-21311": {
@@ -197821,7 +197842,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "10/2021"
+        "10/2021",
+        "ltad"
       ]
     },
     "BOE-A-2021-11233": {
@@ -198551,7 +198573,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "8/2021"
+        "8/2021",
+        "lapc"
       ]
     },
     "BOE-A-2021-9495": {
@@ -205200,7 +205223,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "6/2020"
+        "6/2020",
+        "lsece"
       ]
     },
     "BOE-A-2020-13025": {
@@ -205611,7 +205635,8 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "4/2020"
+        "4/2020",
+        "lisd"
       ]
     },
     "BOE-A-2020-12356": {
@@ -205700,7 +205725,9 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
-        "5/2020"
+        "5/2020",
+        "litsf",
+        "itf"
       ]
     },
     "BOE-A-2020-12767": {
