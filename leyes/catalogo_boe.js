@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T12:34:12.511603+00:00",
+  "actualizado": "2026-12-10T13:04:35.447435+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -99668,7 +99668,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20150909",
       "fechaPublicacion": "20150910",
-      "fechaActualizacionBoe": "20261210T115207Z",
+      "fechaActualizacionBoe": "20261210T120323Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -260218,7 +260218,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20121228",
       "fechaPublicacion": "20121231",
-      "fechaActualizacionBoe": "20251219T133053Z",
+      "fechaActualizacionBoe": "20261210T120156Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -260226,75 +260226,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20130101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rdl/2012/12/28/29",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2012-15764/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 9,
       "totalBloques": 3,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 9,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Modificación de la Ley 27/2011, de 1 de agosto, sobre actualización, adecuación y modernización del sistema de Seguridad Social.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Modificación del Reglamento General sobre inscripción de empresas y afiliación, altas, bajas y variaciones de datos de trabajadores en la Seguridad Social, aprobado por el Real Decreto 84/1996, de 26 de enero.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Modificación del Reglamento General sobre cotización y liquidación de otros derechos de la Seguridad Social, aprobado por el Real Decreto 2064/1995, de 22 de diciembre.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Modificación del Reglamento General de Recaudación de la Seguridad Social, aprobado por el Real Decreto 1415/2004, de 11 de junio.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Determinación e incremento de las pensiones y otras prestaciones públicas.",
-          "nota": "Redactados los apartados 1 y 4 conforme a la corrección de errores publicada en BOE núm. 25, de 29 de enero de 2013. Ref. BOE-A-2013-832.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Complementos por mínimos en las pensiones de la Seguridad Social. Límite de ingresos y otros requisitos.",
-          "nota": "Se declara inconstitucional y nulo el apartado 2, en la redacción dada por el Real Decreto-ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874#dfsegunda, con los efectos indicados en el fundamento jurídico 11, por Sentencia del TC 61/2018, de 7 de junio. Ref. BOE-A-2018-9537",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Complementos por mínimos en las pensiones de la Seguridad Social en función de las diferentes modalidades de convivencia y dependencia económica.",
-          "nota": "Se declara inconstitucional y nulo el apartado 1.a), en la redacción dada por el Real Decreto-ley 5/2013, de 15 de marzo. Ref. BOE-A-2013-2874#dfsegunda, con los efectos indicados en el fundamento jurídico 11, por Sentencia del TC 61/2018, de 7 de junio. Ref. BOE-A-2018-9537",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Inaplicación del régimen económico primado para las instalaciones de generación de régimen especial no finalizadas con anterioridad al plazo límite o con equipos no previstos en el proyecto de ejecución.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Precios máximos de venta, antes de impuestos, de los gases licuados del petróleo envasados, en envases de capacidad igual o superior a 8 kg, e inferior a 20 kg, excluidos los envases de mezcla para usos de los gases licuados del petróleo como carburante.",
-          "nota": "Ref. BOE-A-2012-15764 (vigencia 2013-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "29/2012"
@@ -261576,7 +261521,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20121114",
       "fechaPublicacion": "20121115",
-      "fechaActualizacionBoe": "20251219T133043Z",
+      "fechaActualizacionBoe": "20261210T115708Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -261584,171 +261529,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20121115",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2012/11/14/9",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2012-14062/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 74,
       "totalBloques": 9,
       "articulosConHistorial": 4,
-      "modificadosUltimaPasada": 74,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Objetivos de la reestructuración y resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios de la reestructuración y resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Valoración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Condiciones para la actuación temprana.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Plan de actuación.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Contenido del plan de actuación.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Medidas de actuación temprana.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Sustitución provisional del órgano de administración como medida de actuación temprana.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Seguimiento del plan de actuación e información al Fondo de Reestructuración Ordenada Bancaria.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Finalización de la situación de actuación temprana.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Condiciones para la reestructuración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Plan de reestructuración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Instrumentos de reestructuración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Contenido del plan de reestructuración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Seguimiento del plan de reestructuración e información al Fondo de Reestructuración Ordenada Bancaria.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Finalización del proceso de reestructuración.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Condiciones para la resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20 Concepto de entidad inviable.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Apertura del proceso de resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Sustitución del órgano de administración como medida de resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Plan de resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Medidas preliminares.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Instrumentos de resolución.",
-          "nota": "Ref. BOE-A-2012-14062 (vigencia 2012-11-15)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "9/2012"

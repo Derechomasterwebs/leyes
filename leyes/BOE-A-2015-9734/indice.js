@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2015-9734"] = {
   "fechaDisposicion": "20150909",
   "fechaPublicacion": "20150910",
   "fechaVigencia": "20150911",
-  "fechaActualizacionBoe": "20261210T115207Z",
+  "fechaActualizacionBoe": "20261210T120323Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
