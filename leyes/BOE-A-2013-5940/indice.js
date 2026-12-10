@@ -8,12 +8,14 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
   "fechaDisposicion": "20130604",
   "fechaPublicacion": "20130605",
   "fechaVigencia": "20130606",
-  "fechaActualizacionBoe": "20261125T122959Z",
+  "fechaActualizacionBoe": "20261210T083402Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2013/06/04/3",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-10",
   "proximaVigenciaBoe": "",
   "totalBloques": 5,
   "articulos": [
@@ -27,7 +29,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Naturaleza y régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -39,7 +42,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Naturaleza y régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -51,7 +55,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Naturaleza y régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -63,7 +68,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Naturaleza y régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -75,7 +81,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
@@ -87,7 +94,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
@@ -99,7 +107,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -111,7 +120,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
@@ -123,7 +133,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9-bis",
@@ -135,7 +146,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
@@ -147,7 +159,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
@@ -159,7 +172,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
@@ -171,7 +185,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Funciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
@@ -183,7 +198,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
@@ -195,7 +211,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
@@ -207,7 +224,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
@@ -219,7 +237,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
@@ -231,7 +250,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
@@ -243,7 +263,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
@@ -255,7 +276,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
@@ -267,7 +289,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
@@ -279,7 +302,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
@@ -291,7 +315,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
@@ -303,7 +328,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
@@ -315,7 +341,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
@@ -327,7 +354,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
@@ -339,7 +367,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Organización y funcionamiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
@@ -351,7 +380,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
@@ -363,7 +393,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
@@ -375,7 +406,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
@@ -387,7 +419,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
@@ -399,7 +432,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
@@ -411,7 +445,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
@@ -423,7 +458,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
@@ -435,7 +471,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
@@ -447,7 +484,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
@@ -459,7 +497,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Régimen de actuación y potestades",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
@@ -471,7 +510,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Transparencia y responsabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
@@ -483,7 +523,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Transparencia y responsabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
@@ -495,7 +536,8 @@ window.BOE_INDICES["BOE-A-2013-5940"] = {
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Transparencia y responsabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T09:04:38.266271+00:00",
+  "actualizado": "2026-12-10T09:34:20.357081+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261210T081804Z",
+      "fechaActualizacionBoe": "20261210T085511Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261210T075010Z",
+      "fechaActualizacionBoe": "20261210T083403Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -6181,7 +6181,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261209T094717Z",
+      "fechaActualizacionBoe": "20261210T085511Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -6191,7 +6191,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-09",
+      "actualizadoLocal": "2026-12-10",
       "esNuevaAlta": false,
       "totalArticulos": 100,
       "totalBloques": 11,
@@ -22231,178 +22231,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20130604",
       "fechaPublicacion": "20130605",
-      "fechaActualizacionBoe": "20261125T122959Z",
+      "fechaActualizacionBoe": "20261210T083402Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
       "fechaVigencia": "20130606",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2013/06/04/3",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2013-5940/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 40,
       "totalBloques": 5,
       "articulosConHistorial": 10,
-      "modificadosUltimaPasada": 40,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. La Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Independencia funcional y relación con las entidades públicas y privadas.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Coordinación y cooperación institucional.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Funciones de la Comisión Nacional de los Mercados y la Competencia de carácter general y para preservar y promover la competencia efectiva en todos los mercados y sectores productivos.",
-          "nota": "Se modifica la letra g) del apartado 1 por el art. 2.1 del Real Decreto-ley 7/2021, de 27 de abril. Ref. BOE-A-2021-6872#as",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Supervisión y control del mercado de comunicaciones electrónicas.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Supervisión y control en el sector eléctrico y en el sector del gas natural.",
-          "nota": "Se modifica por el art. 3.1 a 5 del Real Decreto-ley 1/2019, de 11 de enero. Ref. BOE-A-2019-315#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Supervisión y control del mercado postal.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Supervisión y control en materia de mercado de comunicación audiovisual.",
-          "nota": "Se modifica por la disposición final 5.1 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-5",
-          "derogado": false
-        },
-        {
-          "slug": "art-9-bis",
-          "titulo": "Artículo 9 bis. Supervisión y control en materia de servicios digitales intermediarios.",
-          "nota": "Se deja sin efecto este artículo por Resolución de 22 de enero de 2025, que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 9/2024, de 23 de diciembre, que lo añadía. Ref. BOE-A-2025-1136",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Supervisión y control en materia de tarifas aeroportuarias.",
-          "nota": "Se modifica por el art. 55.1 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Supervisión y control en el sector ferroviario.",
-          "nota": "Se añade la letra i) al apartado 1 por el art. 4 de la Ley 26/2022, de 19 de diciembre. Ref. BOE-A-2022-21574#ac",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Resolución de conflictos.",
-          "nota": "Se modifica el apartado 1.e) por la disposición final 5.2 de la Ley 13/2022, de 7 de julio. Ref. BOE-A-2022-11311#df-5",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Órganos de gobierno.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. El Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Nombramiento y mandato de los miembros del Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Funcionamiento del Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. El pleno del Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Las salas del Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Funciones del Presidente.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Funciones del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Competencias de pleno y salas.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Funciones e incompatibilidades de los miembros del Consejo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Causas de cese en el ejercicio del cargo.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Obligación de informar y garantías para la actuación imparcial.",
-          "nota": "Ref. BOE-A-2013-5940 (vigencia 2013-06-06)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "3/2013"
@@ -62573,7 +62423,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20130830",
       "fechaPublicacion": "20130831",
-      "fechaActualizacionBoe": "20261015T092118Z",
+      "fechaActualizacionBoe": "20261210T084004Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -62581,171 +62431,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20130901",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2013/08/30/657",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2013-9212/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 49,
       "totalBloques": 6,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 49,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-estatuto-organico-de-la-comisi",
-          "titulo": "Artículo único. Aprobación del Estatuto Orgánico de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Naturaleza y régimen jurídico.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Autonomía e independencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Objeto.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Coordinación y cooperación institucional.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Funciones.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. El Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Composición del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Funciones del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. El Secretario del Consejo.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Funciones de la Secretaría del Consejo.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Estructura de la Secretaría del Consejo.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Funciones del Pleno.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Composición de las Salas del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Funciones e Informes de las Salas del Consejo de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. El Presidente de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. El Vicepresidente de la Comisión Nacional de los Mercados y la Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. De las Direcciones de Instrucción.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. De los Directores de Instrucción.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Funciones de la Dirección de Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Estructura de la Dirección de Competencia.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Funciones de la Dirección de Telecomunicaciones y del Sector Audiovisual.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Estructura de la Dirección de Telecomunicaciones y del Sector Audiovisual.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Funciones de la Dirección de Energía.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Estructura de la Dirección de Energía.",
-          "nota": "Ref. BOE-A-2013-9212 (vigencia 2013-09-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "657/2013"
@@ -409210,7 +408909,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20120221",
       "fechaPublicacion": "20120813",
-      "fechaActualizacionBoe": "20261110T113016Z",
+      "fechaActualizacionBoe": "20261210T085416Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -409218,171 +408917,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20120301",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-cm/l/2012/02/21/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2012-10756/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 34,
       "totalBloques": 2,
       "articulosConHistorial": 12,
-      "modificadosUltimaPasada": 34,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Jornada de trabajo.",
-          "nota": "Se suprimen los apartados 2 y 3 por el art. 4 de la Ley 1/2023, de 27 de enero. Ref. BOE-A-2023-5959",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Horario de trabajo.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Exceso de horas.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Horario de las oficinas.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Retribuciones.",
-          "nota": "Se derogan los apartados 1 a 3 por la disposición derogatoria única a) de la Ley 7/2017, de 21 de diciembre. Ref. BOE-A-2018-989",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Retribuciones de los Altos Cargos.",
-          "nota": "Se deroga el apartado 1 por la disposición derogatoria única a) de la Ley 7/2017, de 21 de diciembre. Ref. BOE-A-2018-989",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Oferta de Empleo Público.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Distribución de la jornada semanal.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Ámbito de aplicación.",
-          "nota": "Se deroga el apartado 3 por la disposición derogatoria única a) de la Ley 7/2017, de 21 de diciembre. Ref. BOE-A-2018-989",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Jornada.",
-          "nota": "Se suprime por el art. único.2 de la Ley 6/2018, de 21 de diciembre. Ref. BOE-A-2019-1696",
-          "derogado": true
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Ordenación de turnos a los efectos de la presente ley.",
-          "nota": "Se deroga por la disposición derogatoria única a) de la Ley 7/2015, de 2 de diciembre. Ref. BOE-A-2016-6721",
-          "derogado": true
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Programación funcional del centro.",
-          "nota": "Se deroga por la disposición derogatoria única a) de la Ley 7/2015, de 2 de diciembre. Ref. BOE-A-2016-6721",
-          "derogado": true
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Productividad Variable Anual.",
-          "nota": "Se deroga el apartado 2 por la disposición derogatoria única.2 de la Ley 10/2014, de 18 de diciembre. Ref. BOE-A-2015-1629",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Complemento de Atención Continuada en jornada complementaria.",
-          "nota": "Se deroga el apartado 1 por la disposición derogatoria única a) de la Ley 7/2017, de 21 de diciembre. Ref. BOE-A-2018-989",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Exención de guardias para mayores de 55 años.",
-          "nota": "Se modifica la letra a) del apartado 1 por la disposición final 4 de la Ley 2/2026, de 9 de abril. Ref. BOE-A-2026-23388",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Índices de dispersión geográfica de los Equipos de Atención Primaria.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Retribución aplicable a las sustituciones del personal de atención primaria.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Personal no afectado por las medidas previas del presente capítulo.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Oferta de empleo Público del personal estatutario.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Complemento por incapacidad temporal.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Modificación de Ley 6/1985, de 13 de noviembre, del Patrimonio de la Comunidad Autónoma de Castilla-La Mancha.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Nombramiento de personal docente, personal de instituciones sanitarias y contratación de personal laboral en empresas públicas dependientes de la Administración de la Junta de Comunidades de Castilla-La Mancha.",
-          "nota": "Se modifica el apartado 4 por el art. 3 de la Ley 1/2026, de 26 de marzo. Ref. BOE-A-2026-23387",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Contratos de alta dirección.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Gastos del sector público.",
-          "nota": "Se deroga por la disposición derogatoria única de la Ley 10/2019, de 20 de diciembre. Ref. BOE-A-2020-2113",
-          "derogado": true
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Modificación de la Ley 7/2010, de 20 de julio, de Educación de Castilla-La Mancha.",
-          "nota": "Ref. BOE-A-2012-10756 (vigencia 2012-03-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1/2012"
