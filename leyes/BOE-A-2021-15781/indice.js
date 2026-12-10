@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2021-15781"] = {
   "fechaDisposicion": "20210928",
   "fechaPublicacion": "20210929",
   "fechaVigencia": "20211019",
-  "fechaActualizacionBoe": "20261210T085511Z",
+  "fechaActualizacionBoe": "20261210T092321Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

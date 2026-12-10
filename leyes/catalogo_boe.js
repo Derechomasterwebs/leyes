@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T09:34:20.357081+00:00",
+  "actualizado": "2026-12-10T10:04:44.505078+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261210T085511Z",
+      "fechaActualizacionBoe": "20261210T092321Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -6181,7 +6181,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261210T085511Z",
+      "fechaActualizacionBoe": "20261210T092320Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -159392,7 +159392,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071130",
       "fechaPublicacion": "20071201",
-      "fechaActualizacionBoe": "20260120T081810Z",
+      "fechaActualizacionBoe": "20261210T090838Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -159400,171 +159400,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20071201",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2007/11/30/14",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-20635/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 92,
       "totalBloques": 9,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 92,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Disposiciones generales.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito territorial.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sede.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Valores esenciales.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. La lengua castellana y el resto del patrimonio lingüístico de la Comunidad.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Símbolos de la Comunidad y fiesta oficial.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Ámbito personal.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Derechos y deberes de los ciudadanos de Castilla y León.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Castellanos y leoneses en el exterior.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Derechos de los extranjeros.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Derechos de participación en los asuntos públicos.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Derecho a una buena Administración.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Derechos sociales.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Derecho a la no discriminación por razón de género.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Deberes.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Principios rectores de las políticas públicas.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Garantías normativas y judiciales.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. El Procurador del Común.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Instituciones autonómicas.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Carácter.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Composición, elección y mandato.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Estatuto de los Procuradores.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Organización y funcionamiento.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Atribuciones.",
-          "nota": "Ref. BOE-A-2007-20635 (vigencia 2007-12-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 1,
       "alias": [
         "14/2007"
@@ -408909,7 +408758,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20120221",
       "fechaPublicacion": "20120813",
-      "fechaActualizacionBoe": "20261210T085416Z",
+      "fechaActualizacionBoe": "20261210T091419Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
