@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2012-10756"] = {
   "fechaDisposicion": "20120221",
   "fechaPublicacion": "20120813",
   "fechaVigencia": "20120301",
-  "fechaActualizacionBoe": "20261210T091419Z",
+  "fechaActualizacionBoe": "20261210T123511Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

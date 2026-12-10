@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2020-4474"] = {
   "fechaDisposicion": "20200207",
   "fechaPublicacion": "20200416",
   "fechaVigencia": "20200304",
-  "fechaActualizacionBoe": "20261210T110246Z",
+  "fechaActualizacionBoe": "20261210T125403Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

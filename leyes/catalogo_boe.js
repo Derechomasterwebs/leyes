@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T13:04:35.447435+00:00",
+  "actualizado": "2026-12-10T13:35:12.722999+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -30633,7 +30633,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261210T110534Z",
+      "fechaActualizacionBoe": "20261210T123835Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -382852,7 +382852,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20200207",
       "fechaPublicacion": "20200416",
-      "fechaActualizacionBoe": "20261210T110246Z",
+      "fechaActualizacionBoe": "20261210T125403Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -404144,7 +404144,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20121129",
       "fechaPublicacion": "20130308",
-      "fechaActualizacionBoe": "20261210T110249Z",
+      "fechaActualizacionBoe": "20261210T125403Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -404159,159 +404159,8 @@ window.BOE_CATALOGO = {
       "totalArticulos": 448,
       "totalBloques": 4,
       "articulosConHistorial": 164,
-      "modificadosUltimaPasada": 97,
-      "ultimosCambios": [
-        {
-          "slug": "art-37",
-          "titulo": "Artículo 37.",
-          "nota": "Se deroga por el art. 1.1 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-38",
-          "titulo": "Artículo 38.",
-          "nota": "Se deroga por el art. 1.1 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-39",
-          "titulo": "Artículo 39.",
-          "nota": "Se deroga por el art. 1.1 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-40",
-          "titulo": "Artículo 40.",
-          "nota": "Se deroga por el art. 1.1 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-71",
-          "titulo": "Artículo 71.",
-          "nota": "Se deroga por el art. 1.4 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-72",
-          "titulo": "Artículo 72.",
-          "nota": "Se deroga por el art. 1.4 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-73",
-          "titulo": "Artículo 73.",
-          "nota": "Se deroga por el art. 1.4 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-74",
-          "titulo": "Artículo 74.",
-          "nota": "Se deroga por el art. 1.4 de la Ley 1/2022, de 14 de enero de 2022. Ref. BOE-A-2022-4919#a1",
-          "derogado": true
-        },
-        {
-          "slug": "art-131",
-          "titulo": "Artículo 131.",
-          "nota": "Se suprimen por el art. 12.7 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-132",
-          "titulo": "Artículo 132.",
-          "nota": "Se suprimen por el art. 12.7 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-133",
-          "titulo": "Artículo 133.",
-          "nota": "Se suprimen por el art. 12.7 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-134",
-          "titulo": "Artículo 134.",
-          "nota": "Se suprimen por el art. 12.7 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-155",
-          "titulo": "Artículo 155.",
-          "nota": "Se suprimen por el art. 12.12 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-156",
-          "titulo": "Artículo 156.",
-          "nota": "Se suprimen por el art. 12.12 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-157",
-          "titulo": "Artículo 157.",
-          "nota": "Se suprimen por el art. 12.12 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-158",
-          "titulo": "Artículo 158.",
-          "nota": "Se suprimen por el art. 12.12 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-200",
-          "titulo": "Artículo 200.",
-          "nota": "Se suprimen por el art. 12.21 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-201",
-          "titulo": "Artículo 201.",
-          "nota": "Se suprimen por el art. 12.21 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-202",
-          "titulo": "Artículo 202.",
-          "nota": "Se suprimen por el art. 12.21 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-203",
-          "titulo": "Artículo 203.",
-          "nota": "Se suprimen por el art. 12.21 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-212",
-          "titulo": "Artículo 212.",
-          "nota": "Se suprimen por el art. 12.24 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-213",
-          "titulo": "Artículo 213.",
-          "nota": "Se suprimen por el art. 12.24 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-214",
-          "titulo": "Artículo 214.",
-          "nota": "Se suprimen por el art. 12.24 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-215",
-          "titulo": "Artículo 215.",
-          "nota": "Se suprimen por el art. 12.24 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        },
-        {
-          "slug": "art-220",
-          "titulo": "Artículo 220.",
-          "nota": "Se suprimen por el art. 12.26 de la Ley 3/2016, de 5 de mayo. Ref. BOE-A-2016-6725",
-          "derogado": true
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
@@ -406720,7 +406569,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20120221",
       "fechaPublicacion": "20120813",
-      "fechaActualizacionBoe": "20261210T091419Z",
+      "fechaActualizacionBoe": "20261210T123511Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",

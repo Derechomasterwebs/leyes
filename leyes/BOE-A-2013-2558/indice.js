@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2013-2558"] = {
   "fechaDisposicion": "20121129",
   "fechaPublicacion": "20130308",
   "fechaVigencia": "20121202",
-  "fechaActualizacionBoe": "20261210T110249Z",
+  "fechaActualizacionBoe": "20261210T125403Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
