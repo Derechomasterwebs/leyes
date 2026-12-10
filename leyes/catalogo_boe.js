@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-10T10:04:44.505078+00:00",
+  "actualizado": "2026-12-10T10:34:09.359487+00:00",
   "totalNormas": 5663,
   "meta": {},
   "normas": {
@@ -310521,7 +310521,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20071221",
       "fechaPublicacion": "20080112",
-      "fechaActualizacionBoe": "20251219T114436Z",
+      "fechaActualizacionBoe": "20261210T094338Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -310529,57 +310529,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20080113",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2007/12/21/1729",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2008-517/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-10",
+      "esNuevaAlta": false,
       "totalArticulos": 6,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 6,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Competencia.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Funciones.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Periodicidad.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Contenido.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Procedimiento.",
-          "nota": "Ref. BOE-A-2008-517 (vigencia 2008-01-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1729/2007"
