@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2023-16889.
+// Índice de artículos de BOE-A-2023-16889 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2023-16889"] = {
   "idBoe": "BOE-A-2023-16889",
@@ -7,2554 +7,3020 @@ window.BOE_INDICES["BOE-A-2023-16889"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20230718",
   "fechaPublicacion": "20230722",
-  "fechaActualizacionBoe": "20261127T135939Z",
+  "fechaVigencia": "20230723",
+  "fechaActualizacionBoe": "20261211T134648Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/659",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-11",
   "proximaVigenciaBoe": "20270102",
+  "totalBloques": 11,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-16889/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Finalidades del Sistema de Formación Profesional.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-16889/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Función y objetivos generales del Sistema de Formación Profesional.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-16889/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Grados.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 1.ª Grados y su organización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Establecimiento, actualización y supresión de ofertas formativas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 1.ª Grados y su organización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Currículos, módulos y bloques formativos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 1.ª Grados y su organización",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Competencias en materia de currículo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 2.ª Currículos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Currículo: Función, actualización y publicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 2.ª Currículos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Currículo y fase de formación en empresa u organismo equiparado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 2.ª Currículos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Autonomía de los centros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 2.ª Currículos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Características del módulo profesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 3.ª Módulos profesionales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Tipos y estructura de los módulos profesionales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO I — Organización de ofertas formativas de Formación Profesional",
       "seccion": "Sección 3.ª Módulos profesionales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Principios pedagógicos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Tutoría y orientación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Atención a las diferencias individuales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Derecho a una evaluación objetiva.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Derecho a la información sobre el proceso de formación personal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Aspectos comunes sobre evaluación y calificación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Documentos de evaluación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Autenticidad, seguridad y confidencialidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO II — Aspectos comunes de las ofertas formativas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Competencias de planificación y programación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO III — Planificación, programación y coordinación de la oferta de formación profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Programación de la oferta.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO III — Planificación, programación y coordinación de la oferta de formación profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Coordinación de la oferta.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO III — Planificación, programación y coordinación de la oferta de formación profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Reglas generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 1.ª Formación presencial, semipresencial y virtual",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Condiciones y requisitos básicos para el desarrollo de las modalidades presencial, semipresencial y virtual de la formación profesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 1.ª Formación presencial, semipresencial y virtual",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Promoción de la modalidades semipresencial y virtual de formación profesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 1.ª Formación presencial, semipresencial y virtual",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Aspectos específicos de la evaluación en las modalidades semipresencial y virtual.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 1.ª Formación presencial, semipresencial y virtual",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Modalidad de oferta modular.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 2.ª Formación modular",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Promoción de la modalidad modular de formación profesional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 2.ª Formación modular",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Destinatarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 2.ª Formación modular",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Formato de las ofertas en modalidad modular.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 2.ª Formación modular",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Finalidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 3.ª Modalidad dirigida a personas con necesidades educativas o formativas especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Destinatarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 3.ª Modalidad dirigida a personas con necesidades educativas o formativas especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Objetivos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 3.ª Modalidad dirigida a personas con necesidades educativas o formativas especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Carácter y autorización de las ofertas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 3.ª Modalidad dirigida a personas con necesidades educativas o formativas especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Evaluación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 3.ª Modalidad dirigida a personas con necesidades educativas o formativas especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Ofertas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 4.ª Modalidad dirigida a personas con especiales dificultades formativas o de inserción laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Participación de la administración local y otras administraciones y organizaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 4.ª Modalidad dirigida a personas con especiales dificultades formativas o de inserción laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Formación vinculada a la autorización de residencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 4.ª Modalidad dirigida a personas con especiales dificultades formativas o de inserción laboral",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Objetivo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 5.ª Modalidad destinada al personal militar",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Carácter de la modalidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 5.ª Modalidad destinada al personal militar",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Financiación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 5.ª Modalidad destinada al personal militar",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Objetivo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 6.ª Modalidad destinada a personas en situación de privación de libertad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Articulación de la modalidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 6.ª Modalidad destinada a personas en situación de privación de libertad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Financiación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 6.ª Modalidad destinada a personas en situación de privación de libertad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Objetivo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 7.ª Otros programas formativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Carácter e identificación de la modalidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 7.ª Otros programas formativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Articulación de la modalidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 7.ª Otros programas formativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Efectos de los programas formativos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 7.ª Otros programas formativos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Objetivo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 8.ª Programas formativos en empresa u organismo equiparado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Requisitos y articulación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 8.ª Programas formativos en empresa u organismo equiparado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Financiación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-16889/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Organización, modalidades y planificación de la Formación Profesional",
       "capitulo": "CAPÍTULO IV — Modalidades de la oferta de formación profesional",
       "seccion": "Sección 8.ª Programas formativos en empresa u organismo equiparado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO I — Grado A. Acreditación parcial de competencia o microacreditaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Currículo, duración y acceso.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO I — Grado A. Acreditación parcial de competencia o microacreditaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Flexibilidad de la oferta de Grado A.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO I — Grado A. Acreditación parcial de competencia o microacreditaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Planificación y programación de ofertas de Grado A.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO I — Grado A. Acreditación parcial de competencia o microacreditaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Evaluación y titulación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO I — Grado A. Acreditación parcial de competencia o microacreditaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Programación del centro.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Acceso.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Planificación y programación de la oferta.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Evaluación de la formación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Titulación y efectos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Vías de obtención del Grado B de formación profesional.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Expedición de los Certificados de competencia.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO II — Grado B. Certificado de competencia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Flexibilidad de la oferta de Grado C.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Formación en empresa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Formación en empresa u organismo equiparado en régimen general.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Estancia en empresa u organismo equiparado en régimen intensivo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Exención de la estancia en empresa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Repetición de la formación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Acceso.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Pruebas de acceso.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Planificación y programación de la oferta.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Evaluación de la formación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Titulación y efectos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Vías de obtención del Grado C de formación profesional.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Expedición de los certificados profesionales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO III — Grado C. Certificado profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 1.ª Aspectos comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Aspectos básicos del currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 1.ª Aspectos comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Dobles titulaciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 1.ª Aspectos comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Organización.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Duración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Formación en empresa u organismo equiparado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Perfil de destinatarios.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Acceso.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Ofertas específicas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Criterios pedagógicos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Evaluación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Titulación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 2.ª Ciclos formativos de Grado Básico",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Estructura.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Módulos profesionales de la parte troncal del currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Módulos de Itinerario personal para la empleabilidad I y II.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Módulo de Digitalización aplicada al sistema productivo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Módulo de Sostenibilidad aplicada al sistema productivo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Módulo de Inglés profesional.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Optatividad del currículo de los ciclos formativos de grado medio y superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Duración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Concreción del currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Desarrollo e impartición del currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Formación en empresa u organismo equiparado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Evaluación y permanencia.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Acceso a ciclos formativos de grado medio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Curso de formación preparatorio para acceder a ciclos formativos de grado medio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Pruebas de acceso a ciclos formativos de grado medio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Admisión en ciclos formativos de grado medio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Acceso a ciclos formativos de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Curso de formación preparatorio para acceder a un ciclo formativo de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Pruebas de acceso a ciclos formativos de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Admisión a ciclos formativos de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO IV — Grado D. Ciclos formativos",
       "seccion": "Sección 3.ª Ciclos formativos de grado medio y superior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Aspectos básicos del currículo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Concreción del currículo de cursos de especialización.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Oferta de cursos de especialización.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Organización y duración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Acceso y admisión a cursos de especialización de grado medio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Acceso a cursos de especialización de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Admisión en cursos de especialización de grado superior.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Evaluación de los cursos de especialización.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Calificación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Convocatorias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO V — Grado E. Cursos de especialización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Elementos formativos convalidables.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Convalidación de módulos profesionales entre formaciones del Sistema de Formación Profesional y formaciones propias de regulaciones previas del mismo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Convalidación de estándares de competencia acreditados por un procedimiento de acreditación de competencias profesionales adquiridas a través de la experiencia laboral u otras vías formales o informales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Convalidación entre estudios extranjeros de formación profesional y acciones formativas del sistema español de formación profesional.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Reconocimiento entre el Sistema de Formación Profesional y sistema universitario.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Exención del periodo de formación en empresa u organismo equiparado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 1.ª Convalidaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Marco de equivalencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 3.ª Equivalencias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Efectos de las equivalencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 3.ª Equivalencias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Procedimiento y resolución de equivalencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 3.ª Equivalencias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Supuestos de homologación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 4.ª Homologaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Procedimiento y criterios de resolución.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-16889/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Grados del Sistema de Formación Profesional",
       "capitulo": "CAPÍTULO VI — Convalidaciones, exenciones, equivalencias y homologaciones",
       "seccion": "Sección 4.ª Homologaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Acreditaciones, certificados y titulaciones de formación profesional.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO I — Aspectos generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Certificaciones académicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO I — Aspectos generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Forma y contenido de las certificaciones académicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO I — Aspectos generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. Vías para la obtención de los títulos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO II — Vías de obtención",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Pruebas libres para la superación de módulos profesionales incluidos en títulos de Técnico y Técnico Superior.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO II — Vías de obtención",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Requisitos para participar en las pruebas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO II — Vías de obtención",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. Efectos generales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. Acreditación parcial de competencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Certificado de competencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Certificado profesional.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Títulos de Técnico Básico, Técnico y Técnico Superior.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Acceso a enseñanzas universitarias oficiales de grado para personas tituladas en Formación Profesional de grado superior.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO III — Validez y efectos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Registro.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO IV — Registro y expedición",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. Expedición.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-16889/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Acreditaciones, certificaciones y títulos de formación profesional",
       "capitulo": "CAPÍTULO IV — Registro y expedición",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. Reglas generales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Identificación de empresas y organismos equiparados.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Finalidades de la fase de formación en la empresa u organismo equiparado y compromisos y derechos de los implicados.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Organización de las estancias de formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Asignación del alumnado para la formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Formalización de los periodos de formación en empresa.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Plan de formación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Requisitos para el periodo de formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159. Duración de la formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160. Periodo de realización.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161. Exención de la formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162. Tutor o tutora de empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163. Seguimiento y evaluación de la formación en empresa u organismo equiparado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164. Permanencia.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2023-16889/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Formación en empresa u organismo equiparado",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165. Requisitos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO I — Profesorado de formación profesional perteneciente a los cuerpos docentes del sistema educativo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166. Funciones, perfiles o equipos docentes en los centros del Sistema de Formación Profesional.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO I — Profesorado de formación profesional perteneciente a los cuerpos docentes del sistema educativo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167. Condiciones específicas del profesorado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO I — Profesorado de formación profesional perteneciente a los cuerpos docentes del sistema educativo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168. Condiciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO II — Personal formador de centros del Sistema de Formación Profesional no incorporados al sistema educativo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169. Profesorado de formación profesional en la modalidad destinada al personal militar en los centros militares.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO III — Profesorado de formación profesional en la modalidad destinada al personal militar en los centros militares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170. Personas expertas de sector productivo.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO IV — Otros perfiles colaboradores",
       "seccion": "Sección 1.ª Personas expertas del sector productivo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171. Experto o experta senior de empresa.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO IV — Otros perfiles colaboradores",
       "seccion": "Sección 2.ª Experto o experta senior de empresa",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172. Personas prospectoras de empresas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO IV — Otros perfiles colaboradores",
       "seccion": "Sección 3.ª Personas prospectoras de empresas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173. Personal de apoyo especializado a personas con discapacidad.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO IV — Otros perfiles colaboradores",
       "seccion": "Sección 4.ª Personal de apoyo especializado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174. Formación permanente.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2023-16889/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Profesorado, personal formador y expertos",
       "capitulo": "CAPÍTULO V — Formación permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175. Finalidad.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO I — Finalidad y características",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176. Efectos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO I — Finalidad y características",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177. Destinatarios y requisitos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO I — Finalidad y características",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178. Promoción y difusión del procedimiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO II — Organización y gestión del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179. Organización del procedimiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO II — Organización y gestión del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180. Gestión del procedimiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO II — Organización y gestión del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181. Información y orientación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO III — Fases previas a la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182. Inscripción.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO III — Fases previas a la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
       "titulo": "Artículo 183. Fases.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
       "titulo": "Artículo 184. Fase de asesoramiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
       "titulo": "Artículo 185. Fase de evaluación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
       "titulo": "Artículo 186. Fase de acreditación y registro.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
       "titulo": "Artículo 187. Requisitos y funciones de personas asesoras y evaluadoras.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
       "titulo": "Artículo 188. Lugares de desarrollo del procedimiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2023-16889/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Procedimiento de acreditación de competencias adquiridas a través de la experiencia laboral u otras vías no formales e informales",
       "capitulo": "CAPÍTULO IV — Fases de la instrucción del procedimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
       "titulo": "Artículo 189. Cometido de la orientación profesional.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
       "titulo": "Artículo 190. Contenido y momentos de la orientación profesional.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
       "titulo": "Artículo 191. Agentes proveedores de orientación profesional.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
       "titulo": "Artículo 192. Estructuras y protocolos de actuación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
       "titulo": "Artículo 193. Individualización de la prestación de orientación profesional.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
       "titulo": "Artículo 194. Estrategia de orientación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
       "titulo": "Artículo 195. Seguimiento y evaluación del servicio de orientación profesional.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2023-16889/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Orientación profesional en el Sistema de Formación Profesional",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
       "titulo": "Artículo 196. Modelo de centro del Sistema de Formación Profesional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-197",
       "titulo": "Artículo 197. Centros del Sistema de Formación Profesional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 1.ª Centros que imparten ofertas de Sistema de Formación Profesional español en el territorio español",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
       "titulo": "Artículo 198. Autorización de centros.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 1.ª Centros que imparten ofertas de Sistema de Formación Profesional español en el territorio español",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-199",
       "titulo": "Artículo 199. Obligaciones de los centros del Sistema de Formación Profesional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 1.ª Centros que imparten ofertas de Sistema de Formación Profesional español en el territorio español",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-200",
       "titulo": "Artículo 200. Centros del Sistema de Formación Profesional fuera del territorio español.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 2.ª Centros que imparten ofertas de Sistema de Formación Profesional español en el exterior",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
       "titulo": "Artículo 201. Régimen de centros extranjeros de Formación Profesional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 3.ª Centros extranjeros de Formación Profesional",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
       "titulo": "Artículo 202. Régimen de centros de modalidad virtual.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO I — Centros del Sistema de Formación Profesional y autorización administrativa",
       "seccion": "Sección 4.ª Centros destinados a la modalidad virtual",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-203",
       "titulo": "Artículo 203. Régimen de funcionamiento.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
       "titulo": "Artículo 204. Centros privados sostenidos con fondos públicos o que ejecutan la oferta con financiación pública.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
       "titulo": "Artículo 205. Centros privados no sostenidos con fondos públicos.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-206",
       "titulo": "Artículo 206. Centros de segunda oportunidad en el Sistema de Formación Profesional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
       "titulo": "Artículo 207. Administraciones locales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
       "titulo": "Artículo 208. Empresas públicas o privadas.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO II — Aspectos básicos del régimen de funcionamiento de los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
       "titulo": "Artículo 209. Desarrollo de ofertas formativas en los centros.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO III — Desarrollo de ofertas formativas en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
       "titulo": "Artículo 210. Centros asociados de formación profesional para impartir Grados A, B y C.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO III — Desarrollo de ofertas formativas en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
       "titulo": "Artículo 211. Desarrollo de la innovación e investigación aplicadas y el emprendimiento.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO IV — Desarrollo de la innovación, investigación aplicada y el emprendimiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
       "titulo": "Artículo 212. Acuerdos internacionales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO V — Desarrollo de la dimensión internacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
       "titulo": "Artículo 213. Participación en programas internacionales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO V — Desarrollo de la dimensión internacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
       "titulo": "Artículo 214. Conocimiento de lenguas extranjeras.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO V — Desarrollo de la dimensión internacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
       "titulo": "Artículo 215. Ofertas bilingües.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2023-16889/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Centros",
       "capitulo": "CAPÍTULO V — Desarrollo de la dimensión internacional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
       "titulo": "Artículo 216. Evaluación, seguimiento y control de la calidad del sistema.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO I — Calidad y evaluación del sistema a nivel estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
       "titulo": "Artículo 217. Comité Técnico de Calidad y Evaluación de Formación Profesional.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO I — Calidad y evaluación del sistema a nivel estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
       "titulo": "Artículo 218. Marco de Evaluación y Garantía de Calidad.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO I — Calidad y evaluación del sistema a nivel estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
       "titulo": "Artículo 219. Promoción de la interconexión del sistema.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO I — Calidad y evaluación del sistema a nivel estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
       "titulo": "Artículo 220. Sistemas de calidad en los centros.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO II — Calidad y evaluación en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270102"
     },
     {
       "id": "art-221",
       "titulo": "Artículo 221. Planes de calidad en los centros.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO II — Calidad y evaluación en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
       "titulo": "Artículo 222. Formación del profesorado y personas formadoras.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO II — Calidad y evaluación en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
       "titulo": "Artículo 223. Red de centros de excelencia.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO II — Calidad y evaluación en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-224",
       "titulo": "Artículo 224. Otros centros de excelencia.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2023-16889/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Calidad y evaluación del sistema",
       "capitulo": "CAPÍTULO II — Calidad y evaluación en los centros",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-225",
       "titulo": "Artículo 225. Naturaleza.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO I — Consejo General de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-226",
       "titulo": "Artículo 226. Funciones.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO I — Consejo General de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-227",
       "titulo": "Artículo 227. Composición.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO I — Consejo General de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-228",
       "titulo": "Artículo 228. Comisión Estatal Estratégica de la Formación Profesional.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO I — Consejo General de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-229",
       "titulo": "Artículo 229. Constitución y composición.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO II — Comisión Estatal Estratégica de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-230",
       "titulo": "Artículo 230. Funciones.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO II — Comisión Estatal Estratégica de la Formación Profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-231",
       "titulo": "Artículo 231. Órganos de cooperación entre administraciones.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2023-16889/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Gobernanza",
       "capitulo": "CAPÍTULO III — Concertación de políticas de formación profesional",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

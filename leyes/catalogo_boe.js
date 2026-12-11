@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-11T14:04:08.983493+00:00",
+  "actualizado": "2026-12-11T14:34:07.945161+00:00",
   "totalNormas": 5664,
   "meta": {},
   "normas": {
@@ -11974,177 +11974,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230722",
-      "fechaActualizacionBoe": "20261127T135939Z",
+      "fechaActualizacionBoe": "20261211T134648Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230723",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/659",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16889/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-11",
+      "esNuevaAlta": false,
       "totalArticulos": 231,
+      "totalBloques": 11,
       "articulosConHistorial": 19,
-      "modificadosUltimaPasada": 231,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Finalidades del Sistema de Formación Profesional.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Función y objetivos generales del Sistema de Formación Profesional.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Grados.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Establecimiento, actualización y supresión de ofertas formativas.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Currículos, módulos y bloques formativos.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Competencias en materia de currículo.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Currículo: Función, actualización y publicación.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Currículo y fase de formación en empresa u organismo equiparado.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Autonomía de los centros.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Características del módulo profesional.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Tipos y estructura de los módulos profesionales.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Principios pedagógicos.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Tutoría y orientación.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Atención a las diferencias individuales.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Derecho a una evaluación objetiva.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derecho a la información sobre el proceso de formación personal.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Aspectos comunes sobre evaluación y calificación.",
-          "nota": "Se modifica el apartado 13 por el art. 2.1 del Real Decreto 658/2024, de 9 de julio. Ref. BOE-A-2024-14079",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Documentos de evaluación.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Autenticidad, seguridad y confidencialidad.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Competencias de planificación y programación.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Programación de la oferta.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Coordinación de la oferta.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Reglas generales.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Condiciones y requisitos básicos para el desarrollo de las modalidades presencial, semipresencial y virtual de la formación profesional.",
-          "nota": "Ref. BOE-A-2023-16889 (vigencia 2023-07-23)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "20270102",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20230723",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "659/2023"
