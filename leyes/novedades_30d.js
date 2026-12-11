@@ -1,10 +1,22 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-10T23:32:18.005106+00:00",
-  "desde": "2026-11-10",
-  "hasta": "2026-12-10",
-  "total": 104,
+  "generado": "2026-12-11T00:02:24.015139+00:00",
+  "desde": "2026-11-11",
+  "hasta": "2026-12-11",
+  "total": 105,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-18283",
+      "titulo": "Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-10",
+      "totalArticulos": 4,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-18283/indice.js"
+    },
     {
       "idBoe": "BOE-A-2026-25579",
       "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
