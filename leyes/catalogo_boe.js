@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-11T09:34:59.201506+00:00",
+  "actualizado": "2026-12-11T10:04:26.858511+00:00",
   "totalNormas": 5664,
   "meta": {},
   "normas": {
@@ -340673,7 +340673,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031230",
       "fechaPublicacion": "20031231",
-      "fechaActualizacionBoe": "20251218T200440Z",
+      "fechaActualizacionBoe": "20261211T091743Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -340681,171 +340681,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20040101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2003/12/30/62",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-23936/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-11",
+      "esNuevaAlta": false,
       "totalArticulos": 136,
       "totalBloques": 5,
       "articulosConHistorial": 12,
-      "modificadosUltimaPasada": 136,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Modificación de la Ley 40/1998, de 9 de diciembre, del Impuesto sobre la Renta de las Personas Físicas y otras Normas Tributarias.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Modificación de la Ley 43/1995, de 27 de diciembre, del Impuesto sobre Sociedades.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Modificación de la Ley 41/1998, de 9 de diciembre, del Impuesto sobre la Renta de no Residentes y Normas Tributarias.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Modificación de la Ley 19/1991, de 6 de junio, del Impuesto sobre el Patrimonio.",
-          "nota": "Redactado conforme a la corrección de errores y errata publicada en BOE núm. 79, de 1 de abril de 2004. Ref. BOE-A-2004-5818.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Modificación de la Ley 29/1987, de 18 de diciembre, del Impuesto sobre Sucesiones y Donaciones.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Modificación de la Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Modificación de la Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Modificación del texto refundido de la Ley del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, aprobado por el Real Decreto legislativo 1/1993, de 24 de septiembre.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Modificación de la Ley 38/1992, de 28 de diciembre, de Impuestos Especiales.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Modificación del Impuesto sobre las Ventas Minoristas de Determinados Hidrocarburos.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Modificación de la Ley 13/1996, de 30 de diciembre, de medidas fiscales, administrativas y del orden social.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Impuesto General Indirecto Canario y Arbitrio sobre Importaciones y Entregas de Mercancías en las islas Canarias.",
-          "nota": "Redactado el apartado 20 conforme a la corrección de errores y errata publicado en BOE núm. 79, de 1 de abril de 2004. Ref. BOE-A-2004-5818.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Modificación de la Ley 19/1994, de 6 de julio, de modificación del Régimen Económico y Fiscal de Canarias.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Modificación de la Ley 8/1991, de 25 de marzo, del Impuesto sobre la Producción, los Servicios y la Importación para las Ciudades de Ceuta y Melilla.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Modificación de la Ley 39/1988, de 28 de diciembre, reguladora de las Haciendas Locales.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Recursos propios de la Mancomunidad de los Canales del Taibilla.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Modificación de la Ley de Sanidad Vegetal.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Exención de tasas fitosanitarias por pruebas y controles oficiales previos a la exportación en la apertura de nuevos mercados.",
-          "nota": "Se deroga por la disposición derogatoria.c) de la Ley 4/2004, de 29 de diciembre. Ref. BOE-A-2004-21831.",
-          "derogado": true
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Tasa exigible por especialidades farmacéuticas veterinarias.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Modificación de la Tasa por Inspecciones y controles veterinarios de productos de origen animal no destinados a consumo humano, que se introduzcan en territorio nacional procedentes de países no comunitarios.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Tasas relativas al Registro de Variedades Comerciales.",
-          "nota": "Se deroga por la disposición derogatoria única.2 de la Ley 30/2006, de 26 de julio. Ref. BOE-A-2006-13555.",
-          "derogado": true
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Tasas por servicios prestados por el Registro de la Propiedad Intelectual.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Canon de superficie de Minas-Hidrocarburos.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Modificación del Real Decreto Legislativo 1/1995, de 24 de marzo, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Modificación del texto refundido de la Ley General de la Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de junio.",
-          "nota": "Ref. BOE-A-2003-23936 (vigencia 2004-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "62/2003"
