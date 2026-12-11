@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-11T08:04:18.682226+00:00",
+  "actualizado": "2026-12-11T08:35:02.545543+00:00",
   "totalNormas": 5664,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261210T092321Z",
+      "fechaActualizacionBoe": "20261211T073315Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -665,7 +665,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2021-15781/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-11",
       "esNuevaAlta": false,
       "totalArticulos": 37,
       "totalBloques": 8,
@@ -21560,112 +21560,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20240423",
       "fechaPublicacion": "20240424",
-      "fechaActualizacionBoe": "20261126T080732Z",
+      "fechaActualizacionBoe": "20261211T075443Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
       "fechaVigencia": "20240425",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2024/04/23/410",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2024-8194/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-11",
+      "esNuevaAlta": false,
       "totalArticulos": 14,
       "totalBloques": 1,
       "articulosConHistorial": 5,
-      "modificadosUltimaPasada": 14,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Organización general del departamento.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Secretaría de Estado de Economía y Apoyo a la Empresa.",
-          "nota": "Se modifica el apartado 7 por el art. 2.1 del Real Decreto 867/2025, de 30 de septiembre. Ref. BOE-A-2025-19422",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Secretaría General del Tesoro y Financiación Internacional.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Dirección General del Tesoro y Política Financiera.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Dirección General de Financiación Internacional.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Dirección General de Política Económica.",
-          "nota": "Se suprime el apartado 3 por la disposición final 1 del Real Decreto 65/2026, de 3 de febrero. Ref. BOE-A-2026-2553#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Dirección General de Análisis Económico.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Dirección General de Seguros y Fondos de Pensiones.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Secretaría de Estado de Comercio.",
-          "nota": "Se modifica por el art. 2.3 del Real Decreto 867/2025, de 30 de septiembre. Ref. BOE-A-2025-19422",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Dirección General de Inteligencia Económica y Comercial.",
-          "nota": "Se modifica por el art. 2.4 del Real Decreto 867/2025, de 30 de septiembre. Ref. BOE-A-2025-19422",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. La Dirección General de Política Comercial y Seguridad Económica.",
-          "nota": "Se modifica por el art. 2.5 del Real Decreto 867/2025, de 30 de septiembre. Ref. BOE-A-2025-19422",
-          "derogado": false
-        },
-        {
-          "slug": "art-11-bis",
-          "titulo": "Artículo 11 bis. Oficina española para la Reconstrucción de Ucrania.",
-          "nota": "Se añade por el art. 2.6 del Real Decreto 867/2025, de 30 de septiembre. Ref. BOE-A-2025-19422",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Subsecretaría de Economía, Comercio y Empresa.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Secretaría General Técnica.",
-          "nota": "Ref. BOE-A-2024-8194 (vigencia 2024-04-25)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "410/2024"
@@ -60372,7 +60288,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19941230",
       "fechaPublicacion": "19941231",
-      "fechaActualizacionBoe": "20261019T081842Z",
+      "fechaActualizacionBoe": "20261211T075443Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -60380,163 +60296,32 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19950101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1994/12/30/42",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1994-28968/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-11",
+      "esNuevaAlta": false,
       "totalArticulos": 81,
       "totalBloques": 4,
-      "articulosConHistorial": 20,
-      "modificadosUltimaPasada": 81,
+      "articulosConHistorial": 23,
+      "modificadosUltimaPasada": 3,
       "ultimosCambios": [
         {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Reducción del rendimiento neto en estimación objetiva por signos, índices o módulos.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Inclusión en la base imponible del Impuesto sobre la Renta de las Personas Físicas de determinadas rentas positivas obtenidas por entidades no residentes.",
-          "nota": "Se deroga por la disposición derogatoria única.1.6 de la Ley 40/1998, de 9 de diciembre. Ref. BOE-A-1998-28472",
+          "slug": "art-46",
+          "titulo": "Artículo 46.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto Legislativo 2/1995, de 7 de abril. Ref. BOE-A-1995-8758",
           "derogado": true
         },
         {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Gastos deducibles e incrementos y disminuciones de patrimonio.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Integración de los Impuestos sobre Sociedades y sobre la Renta de las Personas Físicas.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Rentas irregulares.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Comprobación de la situación patrimonial.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Bienes y derechos exentos.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Supuestos especiales de aplazamiento y fraccionamiento.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Deducción por doble imposición internacional en el Impuesto sobre Sociedades.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Inclusión en la base imponible del Impuesto sobre Sociedades de determinadas rentas positivas obtenidas por entidades no residentes.",
-          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
+          "slug": "art-47",
+          "titulo": "Artículo 47.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto Legislativo 2/1995, de 7 de abril. Ref. BOE-A-1995-8758",
           "derogado": true
         },
         {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Deducción de gastos derivados de operaciones realizadas con personas o entidades residentes en paraísos fiscales.",
-          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
+          "slug": "art-48",
+          "titulo": "Artículo 48.",
+          "nota": "Se derogan por la disposición derogatoria única del Real Decreto Legislativo 2/1995, de 7 de abril. Ref. BOE-A-1995-8758",
           "derogado": true
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Valoración de las operaciones realizadas con personas o entidades residentes en paraísos fiscales.",
-          "nota": "Se deroga por la disposición derogatoria única.1.31 de la Ley 43/1995, de 27 de diciembre. Ref. BOE-A-1995-27752",
-          "derogado": true
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Exenciones.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Lugar de realización de las prestaciones de servicios. Reglas especiales.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Deducciones.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Agencias de viaje.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Devoluciones en los Impuestos especiales sobre el Alcohol y las Bebidas Alcohólicas.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Exenciones, devoluciones y tipos reducidos del Impuesto sobre Hidrocarburos.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Impuesto especial sobre Determinados Medios de Transporte.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Impuesto sobre Vehículos de Tracción Mecánica.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Impuesto sobre Actividades Económicas.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Tasas por expedición de permisos de trabajo a ciudadanos extranjeros.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Tasas exigibles por los servicios y actividades realizados por la Dirección General de la Policía y por el Organismo autónomo Jefatura Central de Tráfico, dependientes del Ministerio de Justicia e Interior.",
-          "nota": "Ref. BOE-A-1994-28968 (vigencia 1995-01-01)",
-          "derogado": false
         }
       ],
       "proximaVigenciaBoe": "",
@@ -60544,7 +60329,6 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "42/1994"
@@ -80397,7 +80181,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031121",
       "fechaPublicacion": "20031122",
-      "fechaActualizacionBoe": "20260924T081602Z",
+      "fechaActualizacionBoe": "20261211T073315Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -80405,171 +80189,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20031123",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2003/11/21/44",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-21340/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-11",
+      "esNuevaAlta": false,
       "totalArticulos": 50,
       "totalBloques": 6,
       "articulosConHistorial": 14,
-      "modificadosUltimaPasada": 50,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Profesiones sanitarias tituladas.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Profesionales del área sanitaria de formación profesional.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios generales.",
-          "nota": "Se añaden los apartados 8, 9 y 10 por la disposición final 6.1, 6.2 y 6.3 de la Ley 3/2014, de 27 de marzo. Ref. BOE-A-2014-3329.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Principios generales de la relación entre los profesionales sanitarios y las personas atendidas por ellos.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Licenciados sanitarios.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Diplomados sanitarios.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Ejercicio profesional en las organizaciones sanitarias.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Relaciones interprofesionales y trabajo en equipo.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Gestión clínica en las organizaciones sanitarias.",
-          "nota": "Se añade el apartado 5 por la disposición final 6.2 de la Ley 10/2013, de 24 de julio. Ref. BOE-A-2013-8083.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Investigación y docencia.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Principios rectores.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. De la formación universitaria.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Conciertos entre las universidades y los servicios de salud, instituciones y centros sanitarios.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Carácter y objeto de la formación especializada.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Títulos de Especialistas en Ciencias de la Salud.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Expedición del título de especialista.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Reconocimiento profesional de títulos de especialista obtenidos en Estados extranjeros.",
-          "nota": "Se deroga el apartado 2 por el art. 45 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Estructura general de las especialidades.",
-          "nota": "Se modifica el apartado 2 por la disposición final 6.1 de la Ley 10/2013, de 24 de julio. Ref. BOE-A-2013-8083.",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Sistema de formación de especialistas.",
-          "nota": "Se modifica el apartado 3.a) por la disposición final 2 de la Ley Orgánica 4/2007, de 12 de abril. Ref. BOE-A-2007-7786",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Programas de formación.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Acceso a la formación especializada.",
-          "nota": "Se modifica el apartado 1 por la disposición final 1 del Real Decreto-ley 29/2020, de 29 de septiembre. Ref. BOE-A-2020-11415#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Formación para una nueva especialización.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Áreas de Capacitación Específica.",
-          "nota": "Ref. BOE-A-2003-21340 (vigencia 2003-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Formación en Áreas de Capacitación Específica.",
-          "nota": "Se modifica por el art. 8.1 del Real Decreto-ley 16/2012, de 20 de abril. Ref. BOE-A-2012-5403.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "44/2003",

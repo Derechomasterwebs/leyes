@@ -1002,15 +1002,51 @@ Se añade un nuevo párrafo al final del número 5 de la disposición adicional 
 
 (Derogados)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1995-05-01 — en vigor desde 1995-01-01 | redacción BOE-A-1994-28968)
+
+# Artículo 46. Reclamación previa a la vía judicial.
+
+El número 4 del artículo 71 del texto articulado de la Ley de Procedimiento Laboral, aprobado por Real Decreto Legislativo 521/1990, de. 27 de abril, queda modificado de la forma siguiente:
+
+«4. En los dos supuestos anteriores, la entidad deberá contestar expresamente en los plazos reglamentariamente establecidos. En caso contrario, se entenderá denegada la petición por silencio administrativo.»
+
 <!-- ART:art-47 -->
 # Artículo 47.
 
 (Derogados)
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1995-05-01 — en vigor desde 1995-01-01 | redacción BOE-A-1994-28968)
+
+# Artículo 47. Efectos de las sentencias que declaren la nulidad de la decisión empresarial en los casos de modificación de las condiciones de trabajo.
+
+Se añade un apartado 7 al artículo 137 bis del texto articulado de la Ley de Procedimiento Laboral, aprobado por el Real Decreto legislativo 581/1990, de 27 de abril, con la siguiente redacción:
+
+«7. Si la sentencia declarara la nulidad de la medida empresarial, su ejecución se efectuará en sus propios términos, salvo que el trabajador inste la ejecución prevista en el número anterior. En todo caso serán de aplicación los plazos establecidos en el mismo.»
+
 <!-- ART:art-48 -->
 # Artículo 48.
 
 (Derogados)
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 1995-05-01 — en vigor desde 1995-01-01 | redacción BOE-A-1994-28968)
+
+# Artículo 48. Legitimación.
+
+La letra b) del artículo 145 del texto articulado de la Ley de Procedimiento Laboral, aprobado por el Real Decreto legislativo 521/1990, de 27 de abril, queda redactada de la siguiente forma:
+
+«b) De los acuerdos de la autoridad laboral competente, cuando ésta apreciara dolo, coacción o abuso de derecho en la conclusión de los acuerdos de suspensión o extinción a que se refieren los artículos 47 y 51.5 del Estatuto de los Trabajadores.»
 
 <!-- ART:art-49 -->
 # Artículo 49. Cómputo de servicios en pensiones de Clases Pasivas.

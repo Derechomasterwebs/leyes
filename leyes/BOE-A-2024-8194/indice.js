@@ -8,12 +8,14 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
   "fechaDisposicion": "20240423",
   "fechaPublicacion": "20240424",
   "fechaVigencia": "20240425",
-  "fechaActualizacionBoe": "20261126T080732Z",
+  "fechaActualizacionBoe": "20261211T075443Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2024/04/23/410",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-11",
   "proximaVigenciaBoe": "",
   "totalBloques": 1,
   "articulos": [
@@ -27,7 +29,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -39,7 +42,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -51,7 +55,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -63,7 +68,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -75,7 +81,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
@@ -87,7 +94,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
@@ -99,7 +107,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -111,7 +120,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
@@ -123,7 +133,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
@@ -135,7 +146,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
@@ -147,7 +159,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11-bis",
@@ -159,7 +172,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
@@ -171,7 +185,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
@@ -183,7 +198,8 @@ window.BOE_INDICES["BOE-A-2024-8194"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

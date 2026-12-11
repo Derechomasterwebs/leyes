@@ -1,6 +1,6 @@
-// Grafo de remisiones y concordancias entre normas y artículos.
+// Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-10T14:04:41.519600+00:00",
+  "actualizado": "2026-12-11T08:34:53.111272+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813286,5 +813286,5 @@ window.BOE_REMISIONES = {
       }
     }
   },
-  "totalNormasIndexadas": 5659
+  "totalNormasIndexadas": 5657
 };
