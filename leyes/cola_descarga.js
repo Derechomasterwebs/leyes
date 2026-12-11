@@ -1,78 +1,9 @@
 // Cola priorizada de normas pendientes generada por 00_radar_catalogo.py.
 window.BOE_COLA_DESCARGA = {
-  "actualizado": "2026-12-11T08:31:53.034863+00:00",
+  "actualizado": "2026-12-11T09:02:06.748041+00:00",
   "totalRemoto": 10000,
   "excluidasRango": 3182,
   "excluidasDerogadas": 0,
   "saltadasDescartadas": 1071,
-  "pendientes": [
-    {
-      "idBoe": "BOE-A-1994-28968",
-      "titulo": "Ley 42/1994, de 30 de diciembre, de medidas fiscales, administrativas y de orden social.",
-      "rango": "Ley",
-      "ambito": "Estatal",
-      "fechaDisposicion": "19941230",
-      "fechaPublicacion": "19941231",
-      "fechaActualizacionBoe": "20261211T075443Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "19950101",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/l/1994/12/30/42",
-      "metadatosAuditados": false
-    },
-    {
-      "idBoe": "BOE-A-2024-8194",
-      "titulo": "Real Decreto 410/2024, de 23 de abril, por el que se desarrolla la estructura orgánica básica del Ministerio de Economía, Comercio y Empresa.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "fechaDisposicion": "20240423",
-      "fechaPublicacion": "20240424",
-      "fechaActualizacionBoe": "20261211T075443Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "20240425",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/rd/2024/04/23/410",
-      "metadatosAuditados": false
-    },
-    {
-      "idBoe": "BOE-A-2003-21340",
-      "titulo": "Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias.",
-      "rango": "Ley",
-      "ambito": "Estatal",
-      "fechaDisposicion": "20031121",
-      "fechaPublicacion": "20031122",
-      "fechaActualizacionBoe": "20261211T073315Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "20031123",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/l/2003/11/21/44",
-      "metadatosAuditados": false
-    },
-    {
-      "idBoe": "BOE-A-2021-15781",
-      "titulo": "Real Decreto 822/2021, de 28 de septiembre, por el que se establece la organización de las enseñanzas universitarias y del procedimiento de aseguramiento de su calidad.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "fechaDisposicion": "20210928",
-      "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261211T073315Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "20211019",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
-      "metadatosAuditados": false
-    }
-  ]
+  "pendientes": []
 };
