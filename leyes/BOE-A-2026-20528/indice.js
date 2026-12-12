@@ -8,12 +8,14 @@ window.BOE_INDICES["BOE-A-2026-20528"] = {
   "fechaDisposicion": "20261001",
   "fechaPublicacion": "20261003",
   "fechaVigencia": "20261023",
-  "fechaActualizacionBoe": "20261124T091401Z",
+  "fechaActualizacionBoe": "20261212T061523Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2026/10/01/4",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-12",
   "proximaVigenciaBoe": "",
   "totalBloques": 1,
   "articulos": [
@@ -27,7 +29,8 @@ window.BOE_INDICES["BOE-A-2026-20528"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "articulo-segundo-modificacion-de-la-ley-39-2006-de-14-de-dic",
@@ -39,7 +42,8 @@ window.BOE_INDICES["BOE-A-2026-20528"] = {
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -1,6 +1,6 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-12T07:02:18.689411+00:00",
+  "generado": "2026-12-12T08:02:18.425747+00:00",
   "total": 95,
   "entradas": [
     {
@@ -5761,20 +5761,7 @@ window.BOE_TABLON_CAMBIOS = {
       "ambito": "Estatal",
       "estado": "Nueva",
       "proximaVigencia": "",
-      "articulosAfectados": [
-        {
-          "slug": "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
-          "titulo": "Artículo primero. Modificación del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.",
-          "nota": "«m) Ajustes razonables: son las modificaciones y adaptaciones necesarias y adecuadas del entorno físico, cognitivo, comunicativo, social y actitudinal a las realidades o situaciones concretas de una persona con discapacidad y que no impongan una carga desproporcionada o indebida para los derechos de las personas, cuando se requieran en un caso particular de manera eficaz y práctica, para facilitar la accesibilidad y la participación, garantizando a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos sus derechos. La no realización de un ajuste razonable supone una discriminación por razón de discapacidad y la violación del derecho a la no discriminación. En este sentido, en la denegación de los ajustes entran en juego las disposiciones en materia de no discriminación y, también, las relativas a la protección de los derechos.»",
-          "derogado": false
-        },
-        {
-          "slug": "articulo-segundo-modificacion-de-la-ley-39-2006-de-14-de-dic",
-          "titulo": "Artículo segundo. Modificación de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.",
-          "nota": "p) A que sea respetada la confidencialidad en la recogida y el tratamiento de sus datos, de acuerdo con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE, y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de derechos digitales.",
-          "derogado": false
-        }
-      ],
+      "articulosAfectados": [],
       "indiceScript": "leyes/BOE-A-2026-20528/indice.js"
     },
     {
