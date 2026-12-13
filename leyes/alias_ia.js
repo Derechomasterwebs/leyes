@@ -1,6 +1,6 @@
 // Diccionario incremental de siglas/alias jurídicos (0 = sin sigla consolidada).
 window.BOE_ALIAS_IA = {
-  "ultimaEjecucionUtc": "2026-12-12T21:03:57.183625+00:00",
+  "ultimaEjecucionUtc": "2026-12-13T22:05:06.320422+00:00",
   "modelo": "openai/gpt-oss-120b",
   "normas": {
     "BOE-A-1862-4073": 0,
