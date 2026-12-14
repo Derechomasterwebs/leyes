@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-14T12:05:11.403015+00:00",
+  "actualizado": "2026-12-14T13:04:22.653323+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -5919,7 +5919,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20010720",
       "fechaPublicacion": "20010724",
-      "fechaActualizacionBoe": "20261214T092216Z",
+      "fechaActualizacionBoe": "20261214T121508Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -29751,7 +29751,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820810",
       "fechaPublicacion": "19820816",
-      "fechaActualizacionBoe": "20261210T123835Z",
+      "fechaActualizacionBoe": "20261214T115935Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -29761,7 +29761,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/1982/08/10/9",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1982-20820/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 54,
       "totalBloques": 7,
@@ -34764,7 +34764,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20201215",
       "fechaPublicacion": "20201217",
-      "fechaActualizacionBoe": "20261118T103006Z",
+      "fechaActualizacionBoe": "20261214T115130Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -34772,54 +34772,19 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20201218",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2020/12/15/1106",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2020-16350/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 48,
       "totalBloques": 4,
       "articulosConHistorial": 29,
-      "modificadosUltimaPasada": 48,
+      "modificadosUltimaPasada": 4,
       "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2020-16350 (vigencia 2020-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Se modifica por el art. 1.1 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Requisitos para poder optar a la categoría de consumidor electrointensivo.",
-          "nota": "Se modifica por el art. 1.2 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Procedimiento electrónico.",
-          "nota": "Ref. BOE-A-2020-16350 (vigencia 2020-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Inicio del procedimiento de certificación.",
-          "nota": "Se modifica por el art. 1.3 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
         {
           "slug": "art-6",
           "titulo": "Artículo 6. Instrucción y finalización del procedimiento de certificación.",
           "nota": "Se modifica por el art. 1.4 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Modificación de los requisitos exigidos para obtener la condición de consumidor electrointensivo y mantenimiento de la certificación.",
-          "nota": "Ref. BOE-A-2020-16350 (vigencia 2020-12-18)",
           "derogado": false
         },
         {
@@ -34829,105 +34794,15 @@ window.BOE_CATALOGO = {
           "derogado": false
         },
         {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Inadmisión, caducidad y pérdida de la certificación.",
-          "nota": "Se modifica por el art. 1.6 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
           "slug": "art-10",
           "titulo": "Artículo 10. Obligaciones en el ámbito del consumo.",
           "nota": "Se modifica por el art. 1.7 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
           "derogado": false
         },
         {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Obligaciones en el ámbito de la gestión de la energía, la eficiencia energética y la descarbonización.",
-          "nota": "Se modifica por el art. 1.8 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Obligaciones en el ámbito de la contratación.",
-          "nota": "Se suprime por el art. 1.9 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": true
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Obligaciones en el ámbito del empleo y la actividad productiva.",
-          "nota": "Se modifica el apartado 2 por el art. 1.10 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Evaluación.",
-          "nota": "Se modifica por el art. 1.11 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
           "slug": "art-15",
           "titulo": "Artículo 15. Objeto y finalidad.",
           "nota": "Se modifica por el art. 1.13 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Régimen jurídico.",
-          "nota": "Ref. BOE-A-2020-16350 (vigencia 2020-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Ámbito de aplicación temporal.",
-          "nota": "Se modifica por el art. único.8 del Real Decreto 444/2023, de 13 de junio. Ref. BOE-A-2023-14046",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Beneficiarios.",
-          "nota": "Se modifica por el art. 1.14 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Procedimiento de concesión y criterios de acumulación de las ayudas.",
-          "nota": "Se modifica el apartado 4 por el art. 1.15 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Costes subvencionables e importe máximo de la ayuda.",
-          "nota": "Se modifica por el art. 1.16 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Determinación de las ayudas concedidas.",
-          "nota": "Se modifica por el art. 1.17 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Órganos competentes para convocar, instruir y resolver el procedimiento de concesión y órgano responsable del seguimiento de las ayudas.",
-          "nota": "Se modifica por el art. 1.18 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Convocatorias de ayudas e inicio del procedimiento.",
-          "nota": "Se modifica el apartado 1 por el art. 1.19 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Tramitación electrónica.",
-          "nota": "Ref. BOE-A-2020-16350 (vigencia 2020-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Representación.",
-          "nota": "Se modifica el apartado 2 por el art. 1.20 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
           "derogado": false
         }
       ],
@@ -34936,7 +34811,6 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1106/2020"
@@ -37634,7 +37508,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20220503",
       "fechaPublicacion": "20220504",
-      "fechaActualizacionBoe": "20261113T113833Z",
+      "fechaActualizacionBoe": "20261214T115130Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -37642,159 +37516,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20220505",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2022/05/03/309",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2022-7190/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 23,
       "totalBloques": 2,
       "articulosConHistorial": 4,
-      "modificadosUltimaPasada": 23,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Finalidad y forma.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito temporal.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Beneficiarios.",
-          "nota": "Se modifica la letra d) del apartado 3 por el art. 2.1 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Obligaciones de los beneficiarios.",
-          "nota": "Se modifica el apartado 2 por el art. 2.2 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Características, régimen de concesión y criterios de evaluación.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Criterios de acumulación de las ayudas.",
-          "nota": "Se añaden los apartados 4 y 5 por el art. 2.3 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Determinación de los costes subvencionables e intensidad máxima de la ayuda.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Órganos competentes para convocar, instruir y resolver el procedimiento de concesión y órgano responsable del seguimiento de las ayudas.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Convocatorias de ayudas e inicio del procedimiento.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Tramitación electrónica.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Representación.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Plazo de presentación de solicitudes.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Formalización y presentación de solicitudes.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Comisión de evaluación.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Instrucción del procedimiento.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Resolución.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Recursos.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Garantías y pago.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Publicidad.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Comprobación y control.",
-          "nota": "Se modifica por el art. 2.4 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Reintegros e incumplimientos.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Infracciones y sanciones.",
-          "nota": "Ref. BOE-A-2022-7190 (vigencia 2022-05-05)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "309/2022"

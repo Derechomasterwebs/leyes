@@ -1,9 +1,9 @@
 <!-- ART:art-15 -->
 # Artículo 15. Objeto y finalidad.
 
-Constituye el objeto de este título la regulación del mecanismo de compensación a los consumidores electrointensivos y el establecimiento de las bases reguladoras por la financiación de apoyo para la electricidad procedente de fuentes renovables, cogeneración de alta eficiencia o compensación del extracoste en los territorios no peninsulares incluidos en los cargos de estos consumidores y por su contribución al Sistema Nacional de Obligaciones de Eficiencia Energética (en adelante, SNOEE), conforme con lo establecido en la normativa de la Unión Europea.
+1. Constituye el objeto de este título la regulación del mecanismo de compensación a los consumidores electrointensivos y el establecimiento de las bases reguladoras por la financiación de apoyo para la electricidad procedente de fuentes renovables, cogeneración de alta eficiencia o compensación del extracoste en los territorios no peninsulares incluidos en los cargos de estos consumidores y por su contribución al Sistema Nacional de Obligaciones de Eficiencia Energética (en adelante, SNOEE), conforme con lo establecido en la normativa de la Unión Europea.
 
-Este mecanismo de compensación tiene como finalidad compensar a los consumidores electrointensivos pertenecientes a sectores del anexo en razón de la intensidad de su uso de electricidad y su exposición al comercio internacional hasta un máximo del 85 por ciento de los costes imputables en los cargos de la retribución específica a energías renovables y cogeneración de alta eficiencia y de la retribución específica en los territorios no peninsulares repercutidos en los precios del suministro de electricidad así como establecer una metodología para compensar, con la misma intensidad de ayuda, las aportaciones que realizan al SNOEE bien de manera indirecta al ser repercutidas por los comercializadores de electricidad en su factura eléctrica o bien de manera directa como consumidores directos en mercado.
+2. Este mecanismo de compensación tiene como finalidad compensar a los consumidores electrointensivos pertenecientes a sectores del anexo en razón de la intensidad de su uso de electricidad y su exposición al comercio internacional hasta un máximo del 85 por ciento de los costes imputables en los cargos de la retribución específica a energías renovables y cogeneración de alta eficiencia y de la retribución específica en los territorios no peninsulares repercutidos en los precios del suministro de electricidad así como establecer una metodología para compensar, con la misma intensidad de ayuda, las aportaciones que realizan al SNOEE bien de manera indirecta al ser repercutidas por los comercializadores de electricidad en su factura eléctrica o bien de manera directa como consumidores directos en mercado.
 
 De acuerdo con lo anterior, los sectores económicos a los que se destinen estas ayudas serán los establecidos en el anexo de este real decreto, que se relacionan con su correspondiente código CNAE.
 
@@ -12,6 +12,20 @@ En todo caso, estas ayudas requerirán la notificación a la Comisión Europea y
 <!-- HISTORIAL_BOE -->
 
 ## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-14 — Nota BOE: Se modifica por el art. 1.13 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757)
+
+# Artículo 15. Objeto y finalidad.
+
+Constituye el objeto de este título la regulación del mecanismo de compensación a los consumidores electrointensivos y el establecimiento de las bases reguladoras por la financiación de apoyo para la electricidad procedente de fuentes renovables, cogeneración de alta eficiencia o compensación del extracoste en los territorios no peninsulares incluidos en los cargos de estos consumidores y por su contribución al Sistema Nacional de Obligaciones de Eficiencia Energética (en adelante, SNOEE), conforme con lo establecido en la normativa de la Unión Europea.
+
+Este mecanismo de compensación tiene como finalidad compensar a los consumidores electrointensivos pertenecientes a sectores del anexo en razón de la intensidad de su uso de electricidad y su exposición al comercio internacional hasta un máximo del 85 por ciento de los costes imputables en los cargos de la retribución específica a energías renovables y cogeneración de alta eficiencia y de la retribución específica en los territorios no peninsulares repercutidos en los precios del suministro de electricidad así como establecer una metodología para compensar, con la misma intensidad de ayuda, las aportaciones que realizan al SNOEE bien de manera indirecta al ser repercutidas por los comercializadores de electricidad en su factura eléctrica o bien de manera directa como consumidores directos en mercado.
+
+De acuerdo con lo anterior, los sectores económicos a los que se destinen estas ayudas serán los establecidos en el anexo de este real decreto, que se relacionan con su correspondiente código CNAE.
+
+En todo caso, estas ayudas requerirán la notificación a la Comisión Europea y su aprobación. A este respecto, se estará a lo dispuesto en el artículo 9.1 de la Ley 38/2003, de 17 de noviembre.
+
+---
 
 ### Anterior (vigente hasta el 2026-11-14 — en vigor desde 2023-06-15 | redacción BOE-A-2023-14046 | Se modifica el segundo párrafo del apartado 2 por el art. único.7 del Real Decreto 444/2023, de 13 de junio. Ref. BOE-A-2023-14046)
 

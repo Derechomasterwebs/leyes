@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2001-14276"] = {
   "fechaDisposicion": "20010720",
   "fechaPublicacion": "20010724",
   "fechaVigencia": "20010725",
-  "fechaActualizacionBoe": "20261214T092216Z",
+  "fechaActualizacionBoe": "20261214T121508Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

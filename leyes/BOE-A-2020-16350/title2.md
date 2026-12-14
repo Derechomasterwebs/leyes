@@ -276,6 +276,34 @@ Aquellas empresas que lleven entre 1 y 2 años en funcionamiento a la entrada en
 <!-- ART:art-6 -->
 # Artículo 6. Instrucción y finalización del procedimiento de certificación.
 
+1. La Subdirección General para el Impulso de los Proyectos Industriales es el órgano competente para instruir el procedimiento. La Dirección General de Programas Industriales es el órgano competente para resolver el procedimiento.
+
+2. Recibida la solicitud, el órgano instructor procederá de la forma siguiente:
+
+a) Si a la solicitud no se acompaña la documentación establecida en el artículo 5, se requerirá al interesado para que, en el plazo de diez días hábiles, acompañe los documentos preceptivos, con indicación de que, si así no lo hiciere, se le tendrá por desistido de su petición.
+
+b) Realizadas, en su caso, las subsanaciones que se soliciten al interesado, el órgano instructor dará traslado de la misma al Operador del Sistema, quien, a partir de los mejores valores disponibles en el Concentrador Principal de Medidas, facilitará, en el plazo de quince días hábiles, un informe que remitirá al órgano instructor en un fichero de datos firmado electrónicamente con los datos de consumo correspondientes a los puntos de suministro que se deseen certificar de los tres últimos años. En el caso de instalaciones con autoconsumo, se aportará, de forma desglosada, la electricidad consumida de la red y la electricidad autoconsumida. En el caso de instalaciones o puntos de suministro con menos de tres años de existencia que declaran responsablemente proyecciones de consumo, el Operador del Sistema incluirá en su informe los datos de consumo conforme a su disponibilidad.
+
+c) La verificación de los requisitos de consumo se realizará a partir de las medidas disponibles del concentrador principal de medidas, regulado en el Reglamento unificado de puntos de medida del sistema eléctrico, aprobado por Real Decreto 1110/2007, de 24 de agosto.
+
+d) Una vez recibido el informe del Operador del Sistema, el órgano instructor comprobará el cumplimiento de los requisitos establecidos en el artículo 3, incluyendo, en su caso, los datos de energía autoconsumida declarados responsablemente por el solicitante para el periodo indicado en el artículo 10 y dará traslado de su valoración de la solicitud al órgano competente para resolver.
+
+e) Vista la valoración del órgano instructor, el órgano competente para resolver concederá la certificación que otorgue la condición de consumidor electrointensivo o denegará de forma motivada la solicitud.
+
+3. El plazo máximo para resolver y notificar la resolución que ponga fin al procedimiento será de seis meses a contar desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración competente para su tramitación, transcurrido el cual se podrá entender estimada la solicitud por silencio administrativo, sin perjuicio de la obligación de la Administración de resolver la solicitud de forma expresa, de acuerdo con lo establecido en el artículo 21 de la Ley 39/2015, de 1 de octubre. Esta resolución no pone fin a la vía administrativa de acuerdo con lo establecido en la Ley 39/2015, de 1 de octubre. Contra la resolución que se dicte cabrá la interposición del recurso de alzada ante la persona titular de la Secretaría de Estado de Industria en el plazo de un mes desde que se hubiere dictado la resolución. La interposición del recurso de alzada se realizará de forma electrónica en la sede electrónica asociada del Ministerio de Industria y Turismo.
+
+4. La Dirección General de Programas Industriales deberá facilitar al Ministerio para la Transición Ecológica y el Reto Demográfico y al Operador del Sistema, cuando así se lo soliciten, toda la información presentada por los consumidores electrointensivos que sea necesaria para la aplicación de los mecanismos regulados en el presente real decreto.
+
+5. El procedimiento se tramitará por medios electrónicos de acuerdo con el artículo 14.2 de la Ley 39/2015, de 1 de octubre. De acuerdo con lo previsto en el artículo 43.1 de la Ley 39/2015, de 1 de octubre, las notificaciones relacionadas con su solicitud se practicarán a través de la Dirección Electrónica Habilitada única, así como en la sede electrónica asociada del Ministerio de Industria y Turismo.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-14 — Nota BOE: Se modifica por el art. 1.4 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757)
+
+# Artículo 6. Instrucción y finalización del procedimiento de certificación.
+
 La Subdirección General para el Impulso de los Proyectos Industriales es el órgano competente para instruir el procedimiento. La Dirección General de Programas Industriales es el órgano competente para resolver el procedimiento.
 
 Recibida la solicitud, el órgano instructor procederá de la forma siguiente:
@@ -296,9 +324,7 @@ La Dirección General de Programas Industriales deberá facilitar al Ministerio 
 
 El procedimiento se tramitará por medios electrónicos de acuerdo con el artículo 14.2 de la Ley 39/2015, de 1 de octubre. De acuerdo con lo previsto en el artículo 43.1 de la Ley 39/2015, de 1 de octubre, las notificaciones relacionadas con su solicitud se practicarán a través de la Dirección Electrónica Habilitada única, así como en la sede electrónica asociada del Ministerio de Industria y Turismo.
 
-<!-- HISTORIAL_BOE -->
-
-## 📜 Historial de redacciones anteriores
+---
 
 ### Anterior (vigente hasta el 2026-11-14 — en vigor desde 2023-06-15 | redacción BOE-A-2023-14046 | Se modifican los apartados 2, 3 y 4 por el art. único.3 del Real Decreto 444/2023, de 13 de junio. Ref. BOE-A-2023-14046)
 
@@ -394,6 +420,24 @@ En esta misma sede electrónica, los interesados, debidamente identificados, pod
 <!-- ART:art-8 -->
 # Artículo 8. Validez y renovación de la certificación de consumidor electrointensivo.
 
+1. La certificación de la instalación como consumidor electrointensivo será válida desde la resolución de concesión del certificado y hasta el 30 de abril del año siguiente, momento en el que deberá ser renovada de acuerdo con lo establecido en el siguiente apartado.
+
+2. Una vez se publique el umbral al que se refiere el artículo 3.1.e) y antes del 30 de abril de cada año, los titulares de las instalaciones que tengan la certificación de consumidores electrointensivos y deseen mantener su validez, deberán presentar una solicitud de renovación del certificado al órgano instructor junto con la documentación correspondiente indicada en el artículo 5 y una declaración responsable de que se cumplen las obligaciones asociadas a la posesión del certificado del consumidor electrointensivo, cuyo cumplimiento se verificará en todo caso por el órgano competente para la renovación del certificado.
+
+3. Una vez presentada la solicitud de renovación, se extenderá la validez del certificado hasta la resolución del expediente. Si la tramitación concluye con la renovación del certificado, su validez se prolongará hasta el 30 de abril del año siguiente. En caso de que la tramitación concluya sin renovación del certificado, su validez se tomará hasta la fecha de resolución del expediente.
+
+4. La Subdirección General para el Impulso de los Proyectos Industriales es el órgano competente para instruir el procedimiento de renovación de la certificación de consumidor electrointensivo. La Dirección General de Programas Industriales es el órgano competente para resolver el procedimiento renovación de la certificación de consumidor electrointensivo.
+
+5. La instrucción y finalización del procedimiento de renovación del certificado será idéntica a la descrita en el artículo 6.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-14 — Nota BOE: Se modifica por el art. 1.5 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757)
+
+# Artículo 8. Validez y renovación de la certificación de consumidor electrointensivo.
+
 La certificación de la instalación como consumidor electrointensivo será válida desde la resolución de concesión del certificado y hasta el 30 de abril del año siguiente, momento en el que deberá ser renovada de acuerdo con lo establecido en el siguiente apartado.
 
 Una vez se publique el umbral al que se refiere el artículo 3.1.e) y antes del 30 de abril de cada año, los titulares de las instalaciones que tengan la certificación de consumidores electrointensivos y deseen mantener su validez, deberán presentar una solicitud de renovación del certificado al órgano instructor junto con la documentación correspondiente indicada en el artículo 5 y una declaración responsable de que se cumplen las obligaciones asociadas a la posesión del certificado del consumidor electrointensivo, cuyo cumplimiento se verificará en todo caso por el órgano competente para la renovación del certificado.
@@ -404,9 +448,7 @@ La Subdirección General para el Impulso de los Proyectos Industriales es el ór
 
 La instrucción y finalización del procedimiento de renovación del certificado será idéntica a la descrita en el artículo 6.
 
-<!-- HISTORIAL_BOE -->
-
-## 📜 Historial de redacciones anteriores
+---
 
 ### Anterior (vigente hasta el 2026-11-14 — en vigor desde 2020-12-18 | redacción BOE-A-2020-16350)
 
@@ -494,6 +536,24 @@ h) El incumplimiento de la obligación de reembolso de los importes garantizados
 <!-- ART:art-10 -->
 # Artículo 10. Obligaciones en el ámbito del consumo.
 
+1. Los consumidores electrointensivos acogidos a alguna modalidad de autoconsumo deberán disponer de los equipos de medida adicionales que permiten obtener la medida de autoconsumo, en aplicación del capítulo IV del Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones administrativas, técnicas y económicas del autoconsumo de energía eléctrica. La responsabilidad de la instalación de los equipos de medida corresponde al titular de la instalación.
+
+2. En caso de que el Encargado de Lectura de la generación asociada al autoconsumo sea el Operador del Sistema, el titular de la instalación de generación deberá gestionar la modificación del punto frontera de acuerdo con el procedimiento de operación que establezca el Operador del Sistema.
+
+3. Cuando el Encargado de Lectura de la generación asociada al autoconsumo sea el distribuidor, el titular de la instalación de generación deberá gestionar con el distribuidor el alta del equipo de medida de la generación neta. El distribuidor deberá remitir la información sobre la generación neta del autoconsumo al concentrador principal de medidas, gestionado por el Operador del Sistema, a través de los canales de intercambio habilitados para ello.
+
+4. Los consumidores electrointensivos deberán disponer de estos equipos, sistemas y comunicaciones de forma que el Operador del Sistema disponga de los datos relativos a la generación neta del autoconsumo en el plazo máximo de seis meses contado desde la fecha de obtención de su primera certificación como consumidor electrointensivo o, cuando la puesta en funcionamiento del autoconsumo de la instalación sea posterior a dicha fecha, desde la fecha en que dicho autoconsumo inicie su funcionamiento efectivo.
+
+5. Como regla general, la certificación de consumidor electrointensivo se concederá de acuerdo con los datos facilitados por el Operador del Sistema, disponibles en el concentrador principal de medidas. No obstante, el órgano instructor tendrá en cuenta los datos de electricidad autoconsumida declarados responsablemente por el solicitante anteriores a la fecha en que se cumple el plazo de seis meses indicado en el apartado anterior o cuando la falta de remisión de datos sobre la energía autoconsumida no fuese imputable al solicitante.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-14 — Nota BOE: Se modifica por el art. 1.7 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757)
+
+# Artículo 10. Obligaciones en el ámbito del consumo.
+
 Los consumidores electrointensivos acogidos a alguna modalidad de autoconsumo deberán disponer de los equipos de medida adicionales que permiten obtener la medida de autoconsumo, en aplicación del capítulo IV del Real Decreto 244/2019, de 5 de abril, por el que se regulan las condiciones administrativas, técnicas y económicas del autoconsumo de energía eléctrica. La responsabilidad de la instalación de los equipos de medida corresponde al titular de la instalación.
 
 En caso de que el Encargado de Lectura de la generación asociada al autoconsumo sea el Operador del Sistema, el titular de la instalación de generación deberá gestionar la modificación del punto frontera de acuerdo con el procedimiento de operación que establezca el Operador del Sistema.
@@ -504,9 +564,7 @@ Los consumidores electrointensivos deberán disponer de estos equipos, sistemas 
 
 Como regla general, la certificación de consumidor electrointensivo se concederá de acuerdo con los datos facilitados por el Operador del Sistema, disponibles en el concentrador principal de medidas. No obstante, el órgano instructor tendrá en cuenta los datos de electricidad autoconsumida declarados responsablemente por el solicitante anteriores a la fecha en que se cumple el plazo de seis meses indicado en el apartado anterior o cuando la falta de remisión de datos sobre la energía autoconsumida no fuese imputable al solicitante.
 
-<!-- HISTORIAL_BOE -->
-
-## 📜 Historial de redacciones anteriores
+---
 
 ### Anterior (vigente hasta el 2026-11-14 — en vigor desde 2023-06-15 | redacción BOE-A-2023-14046 | Se modifica el apartado 1 y el segundo párrafo del apartado 2 por el art. único.4 del Real Decreto 444/2023, de 13 de junio. Ref. BOE-A-2023-14046)
 
