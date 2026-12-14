@@ -83,6 +83,30 @@ e) Aquellos beneficiarios que no puedan acreditar el cumplimiento de las condici
 
 2. Aquellos beneficiarios que estén obligados a realizar una auditoría energética según el Real Decreto 56/2016, de 12 de febrero, por el que se transpone la Directiva 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, relativa a la eficiencia energética, en lo referente a auditorías energéticas, acreditación de proveedores de servicios y auditores energéticos y promoción de la eficiencia del suministro de energía, deberán realizar, en cada instalación beneficiaria, al menos una de las siguientes actuaciones en un periodo no superior a tres años desde la concesión de la ayuda:
 
+a) Implementar las actuaciones para la mejora del desempeño energético identificadas en la auditoría energética en vigor en el momento de la concesión, siempre que se consideren económicamente rentables y que los costes de inversión sean proporcionados, conforme a las definiciones establecidas en el anexo III.
+
+La auditoría energética deberá detallar los parámetros que se han tomado como referencia para calcular el periodo de recuperación simple de la inversión. Si el informe de auditoría no los recogiere, los titulares de la instalación deberán detallar los parámetros utilizados para calcular el periodo de recuperación simple.
+
+b) Invertir, al menos, el 50 por ciento de la ayuda recibida en proyectos que den lugar a reducciones sustanciales de las emisiones de gases de efecto invernadero de la instalación. La inversión debería dar lugar a reducciones muy por debajo del valor de referencia pertinente utilizado para la asignación gratuita en el Régimen de Comercio de Derechos de Emisión (RCDE) de la Unión Europea.
+
+c) Reducir la huella de carbono de su consumo eléctrico, de forma que al menos el 30 por ciento del consumo de electricidad de la instalación proceda de fuentes de energía renovables. Para justificar este porcentaje, se considerará tanto el autoconsumo renovable como el consumo de red de origen renovable, acreditado de acuerdo con la normativa sobre el sistema de etiquetado de la electricidad.
+
+Los beneficiarios que se acojan a esta opción deberán acreditar su cumplimiento tantos años distintos como número de convocatorias en que hayan resultado beneficiarios.
+
+3. Cuando las subvenciones reguladas en este real decreto procedan en parte, o en su totalidad, de mecanismos de ayuda europeos, los beneficiarios deberán cumplir los requisitos adicionales que en ellos se impongan para su uso.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-14 — Nota BOE: Se modifica el apartado 2 por el art. 2.2 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757)
+
+# Artículo 5. Obligaciones de los beneficiarios.
+
+1. Los beneficiarios de las subvenciones reguladas en este real decreto deberán cumplir las obligaciones establecidas en el artículo 5 del Real Decreto-ley 20/2018, de 7 de diciembre, de medidas urgentes para el impulso de la competitividad económica en el sector de la industria y el comercio en España.
+
+2. Aquellos beneficiarios que estén obligados a realizar una auditoría energética según el Real Decreto 56/2016, de 12 de febrero, por el que se transpone la Directiva 2012/27/UE del Parlamento Europeo y del Consejo, de 25 de octubre de 2012, relativa a la eficiencia energética, en lo referente a auditorías energéticas, acreditación de proveedores de servicios y auditores energéticos y promoción de la eficiencia del suministro de energía, deberán realizar, en cada instalación beneficiaria, al menos una de las siguientes actuaciones en un periodo no superior a tres años desde la concesión de la ayuda:
+
 Implementar las actuaciones para la mejora del desempeño energético identificadas en la auditoría energética en vigor en el momento de la concesión, siempre que se consideren económicamente rentables y que los costes de inversión sean proporcionados, conforme a las definiciones establecidas en el anexo III.
 
 La auditoría energética deberá detallar los parámetros que se han tomado como referencia para calcular el periodo de recuperación simple de la inversión. Si el informe de auditoría no los recogiere, los titulares de la instalación deberán detallar los parámetros utilizados para calcular el periodo de recuperación simple.
@@ -95,9 +119,7 @@ Los beneficiarios que se acojan a esta opción deberán acreditar su cumplimient
 
 3. Cuando las subvenciones reguladas en este real decreto procedan en parte, o en su totalidad, de mecanismos de ayuda europeos, los beneficiarios deberán cumplir los requisitos adicionales que en ellos se impongan para su uso.
 
-<!-- HISTORIAL_BOE -->
-
-## 📜 Historial de redacciones anteriores
+---
 
 ### Anterior (vigente hasta el 2026-11-14 — en vigor desde 2022-05-05 | redacción BOE-A-2022-7190)
 

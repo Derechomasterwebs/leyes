@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-14T13:04:22.653323+00:00",
+  "actualizado": "2026-12-14T14:04:27.027385+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -34764,7 +34764,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20201215",
       "fechaPublicacion": "20201217",
-      "fechaActualizacionBoe": "20261214T115130Z",
+      "fechaActualizacionBoe": "20261214T122608Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -34779,33 +34779,8 @@ window.BOE_CATALOGO = {
       "totalArticulos": 48,
       "totalBloques": 4,
       "articulosConHistorial": 29,
-      "modificadosUltimaPasada": 4,
-      "ultimosCambios": [
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Instrucción y finalización del procedimiento de certificación.",
-          "nota": "Se modifica por el art. 1.4 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Validez y renovación de la certificación de consumidor electrointensivo.",
-          "nota": "Se modifica por el art. 1.5 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Obligaciones en el ámbito del consumo.",
-          "nota": "Se modifica por el art. 1.7 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Objeto y finalidad.",
-          "nota": "Se modifica por el art. 1.13 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
@@ -37508,7 +37483,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20220503",
       "fechaPublicacion": "20220504",
-      "fechaActualizacionBoe": "20261214T115130Z",
+      "fechaActualizacionBoe": "20261214T131331Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -37523,8 +37498,15 @@ window.BOE_CATALOGO = {
       "totalArticulos": 23,
       "totalBloques": 2,
       "articulosConHistorial": 4,
-      "modificadosUltimaPasada": 0,
-      "ultimosCambios": [],
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Obligaciones de los beneficiarios.",
+          "nota": "Se modifica el apartado 2 por el art. 2.2 del Real Decreto 978/2026, de 11 de noviembre. Ref. BOE-A-2026-23757",
+          "derogado": false
+        }
+      ],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,

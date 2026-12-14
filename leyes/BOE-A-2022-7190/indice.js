@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2022-7190"] = {
   "fechaDisposicion": "20220503",
   "fechaPublicacion": "20220504",
   "fechaVigencia": "20220505",
-  "fechaActualizacionBoe": "20261214T115130Z",
+  "fechaActualizacionBoe": "20261214T131331Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
