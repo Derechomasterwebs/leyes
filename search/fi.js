@@ -83571,6 +83571,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicidad, patrocinio y promoción de las "
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "figuraban": [

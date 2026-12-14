@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-14T10:05:47.947600+00:00",
-  "totalNormas": 5665,
+  "actualizado": "2026-12-14T11:05:27.934200+00:00",
+  "totalNormas": 5666,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261214T085913Z",
+      "fechaActualizacionBoe": "20261214T102351Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -5884,7 +5884,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261214T073854Z",
+      "fechaActualizacionBoe": "20261214T102351Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -17891,7 +17891,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19981007",
       "fechaPublicacion": "19981008",
-      "fechaActualizacionBoe": "20261214T091419Z",
+      "fechaActualizacionBoe": "20261214T102540Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -25255,7 +25255,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261001",
       "fechaPublicacion": "20261003",
-      "fechaActualizacionBoe": "20261212T061523Z",
+      "fechaActualizacionBoe": "20261214T095526Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -25265,7 +25265,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2026/10/01/4",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-20528/indice.js",
-      "actualizadoLocal": "2026-12-12",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 2,
       "totalBloques": 1,
@@ -36739,7 +36739,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20051118",
       "fechaPublicacion": "20051119",
-      "fechaActualizacionBoe": "20261214T091419Z",
+      "fechaActualizacionBoe": "20261214T102540Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -39651,7 +39651,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19951228",
       "fechaPublicacion": "19960206",
-      "fechaActualizacionBoe": "20261214T074021Z",
+      "fechaActualizacionBoe": "20261214T092836Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -552099,7 +552099,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20190208",
       "fechaPublicacion": "20190319",
-      "fechaActualizacionBoe": "20261214T083148Z",
+      "fechaActualizacionBoe": "20261214T103625Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -742177,7 +742177,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19891117",
       "fechaPublicacion": "19891128",
-      "fechaActualizacionBoe": "20261214T080246Z",
+      "fechaActualizacionBoe": "20261214T092618Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -742185,24 +742185,95 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19891129",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1989/11/17/1427",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1989-28112/indice.js",
       "actualizadoLocal": "2026-12-14",
-      "esNuevaAlta": true,
+      "esNuevaAlta": false,
       "totalArticulos": 2,
       "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.º Comisión de seguimiento.",
+          "nota": "Ref. BOE-A-1989-28112 (vigencia 1989-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "relevancia": 2,
+      "alias": [
+        "1427/1989"
+      ]
+    },
+    "BOE-A-2026-26113": {
+      "idBoe": "BOE-A-2026-26113",
+      "titulo": "Real Decreto 1094/2026, de 10 de diciembre, por el que se regula el Comité de Cuidados en Salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20261210",
+      "fechaPublicacion": "20261212",
+      "fechaActualizacionBoe": "20261214T100819Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261213",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/2026/12/10/1094",
+      "indiceScript": "leyes/BOE-A-2026-26113/indice.js",
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": true,
+      "totalArticulos": 7,
+      "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 2,
+      "modificadosUltimaPasada": 7,
       "ultimosCambios": [
         {
           "slug": "art-1",
-          "titulo": "Artículo 1.º Aprobación de los Aranceles.",
-          "nota": "Ref. BOE-A-1989-28112 (vigencia 1989-11-29)",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
           "derogado": false
         },
         {
           "slug": "art-2",
-          "titulo": "Art. 2.º Comisión de seguimiento.",
-          "nota": "Ref. BOE-A-1989-28112 (vigencia 1989-11-29)",
+          "titulo": "Artículo 2. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
           "derogado": false
         }
       ],
@@ -742214,7 +742285,7 @@ window.BOE_CATALOGO = {
       "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
-        "1427/1989"
+        "1094/2026"
       ]
     }
   }

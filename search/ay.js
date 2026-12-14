@@ -6345,6 +6345,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-6",
       "Artículo 6. Programas formativos."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "ayude": [

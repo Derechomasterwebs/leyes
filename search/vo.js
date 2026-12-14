@@ -24905,6 +24905,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-9",
       "Artículo 9. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "voluminosos": [

@@ -322055,6 +322055,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title3",
       "art-11",
       "Artículo 11. Entidades u órganos con representación en "
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
     ]
   ],
   "contabilizacion": [

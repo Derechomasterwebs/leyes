@@ -267427,6 +267427,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-54",
       "Artículo 54. Autorizaciones."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "suscitare": [

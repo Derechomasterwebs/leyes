@@ -220697,6 +220697,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-20",
       "Artículo 20. Escuela Oficial de Tiempo Libre."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
     ]
   ],
   "categorizadas": [

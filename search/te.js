@@ -106687,6 +106687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-23",
       "Artículo 23. Depósitos."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "tenian": [

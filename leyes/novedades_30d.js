@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-14T10:02:49.533397+00:00",
+  "generado": "2026-12-14T11:03:06.850169+00:00",
   "desde": "2026-11-14",
   "hasta": "2026-12-14",
-  "total": 99,
+  "total": 100,
   "items": [
     {
       "idBoe": "BOE-A-2026-18283",
@@ -808,6 +808,61 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2005-19154/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-26113",
+      "titulo": "Real Decreto 1094/2026, de 10 de diciembre, por el que se regula el Comité de Cuidados en Salud.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "nueva_norma",
+      "fecha": "2026-12-12",
+      "totalArticulos": 7,
+      "modificados": 7,
+      "cambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y adscripción.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición del Pleno.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Comisión Permanente.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Grupos de trabajo.",
+          "nota": "Ref. BOE-A-2026-26113 (vigencia 2026-12-13)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-26113/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-25579",

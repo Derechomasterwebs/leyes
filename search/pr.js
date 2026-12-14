@@ -256653,6 +256653,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-10",
       "Artículo 10. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-6",
+      "Artículo 6. Comisión Permanente."
     ]
   ],
   "progenitor": [

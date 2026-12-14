@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1998-23284"] = {
   "fechaDisposicion": "19981007",
   "fechaPublicacion": "19981008",
   "fechaVigencia": "19981009",
-  "fechaActualizacionBoe": "20261214T091419Z",
+  "fechaActualizacionBoe": "20261214T102540Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1996-2468"] = {
   "fechaDisposicion": "19951228",
   "fechaPublicacion": "19960206",
   "fechaVigencia": "19960207",
-  "fechaActualizacionBoe": "20261214T074021Z",
+  "fechaActualizacionBoe": "20261214T092836Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

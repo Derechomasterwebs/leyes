@@ -618313,6 +618313,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-48-bis",
       "Artículo 48 bis. Mujeres gitanas."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "incluyente": [

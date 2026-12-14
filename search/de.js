@@ -139075,6 +139075,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Memoria anual."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "devolucion": [
@@ -463395,6 +463401,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-104",
       "Artículo 104. Clases de personal."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "declararla": [

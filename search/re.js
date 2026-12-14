@@ -605155,6 +605155,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-71",
       "Artículo 71. Presidente, Vicepresidentes, Secretario y "
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "repartiendo": [
@@ -672321,6 +672327,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "reasegurar": [

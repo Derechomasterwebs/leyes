@@ -40393,6 +40393,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de funcionamiento."
     ]
   ],
   "fundacional": [

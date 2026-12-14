@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2019-3915"] = {
   "fechaDisposicion": "20190208",
   "fechaPublicacion": "20190319",
   "fechaVigencia": "20190217",
-  "fechaActualizacionBoe": "20261214T083148Z",
+  "fechaActualizacionBoe": "20261214T103625Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

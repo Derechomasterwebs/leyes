@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-14T10:05:37.932427+00:00",
+  "actualizado": "2026-12-14T11:05:16.696948+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813289,7 +813289,51 @@ window.BOE_REMISIONES = {
       "citasSalientes": [],
       "citadaPor": [],
       "articulos": {}
+    },
+    "BOE-A-2026-26113": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-22",
+            "texto": "artículo 22"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-17",
+            "texto": "artículo 17"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-16-d",
+            "texto": "artículo 16 d"
+          },
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-54-d",
+            "texto": "artículo 54 d"
+          }
+        ],
+        "art-6": [
+          {
+            "idBoe": "BOE-A-2026-26113",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5658
+  "totalNormasIndexadas": 5659
 };

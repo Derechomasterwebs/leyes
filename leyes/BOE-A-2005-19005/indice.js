@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2005-19005"] = {
   "fechaDisposicion": "20051118",
   "fechaPublicacion": "20051119",
   "fechaVigencia": "20051120",
-  "fechaActualizacionBoe": "20261214T091419Z",
+  "fechaActualizacionBoe": "20261214T102540Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

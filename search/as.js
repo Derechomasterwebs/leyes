@@ -108569,6 +108569,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2026-26113",
+      "title1",
+      "art-5",
+      "Artículo 5. Composición del Pleno."
     ]
   ],
   "asentarse": [
