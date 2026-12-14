@@ -9843,6 +9843,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-9",
       "Artículo 9. Concesión a título póstumo."
+    ],
+    [
+      "BOE-A-1989-28112",
+      "title1",
+      "art-2",
+      "Art. 2.º Comisión de seguimiento."
     ]
   ],
   "ilustrativa": [

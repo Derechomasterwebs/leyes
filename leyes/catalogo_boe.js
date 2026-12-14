@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-14T08:04:47.313919+00:00",
-  "totalNormas": 5664,
+  "actualizado": "2026-12-14T09:05:38.638371+00:00",
+  "totalNormas": 5665,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261214T072544Z",
+      "fechaActualizacionBoe": "20261214T074356Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -4706,177 +4706,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20060721",
       "fechaPublicacion": "20060725",
-      "fechaActualizacionBoe": "20261203T081032Z",
+      "fechaActualizacionBoe": "20261214T075238Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20061025",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2006/07/21/887",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2006-13371/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 98,
+      "totalBloques": 6,
       "articulosConHistorial": 7,
-      "modificadosUltimaPasada": 98,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-ley-general-d",
-          "titulo": "Artículo único. Aprobación del Reglamento de la Ley General de Subvenciones.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y régimen jurídico.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ayudas en especie.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Régimen jurídico de las subvenciones a intereses u otras contraprestaciones de operaciones de crédito subvencionadas por la Administración General del Estado.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Entregas dinerarias sin contraprestación otorgadas por fundaciones del sector público y entes de derecho público dependientes de la Administración General del Estado que se rijan por el derecho privado.",
-          "nota": "Se modifica la letra c) del apartado 1 por la disposición final 1.1 del Real Decreto 130/2019, de 8 de marzo. Ref. BOE-A-2019-4671#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Subvenciones y entregas dinerarias sin contraprestación otorgadas por consorcios, mancomunidades u otras personificaciones públicas y subvenciones derivadas de convenios.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Régimen jurídico de las subvenciones financiadas con cargo a fondos de la Unión Europea.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Objeto y naturaleza jurídica.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Composición, funcionamiento y competencias.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Principios directores.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Ámbito de los planes estratégicos.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Contenido del plan estratégico.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Competencia para su aprobación.",
-          "nota": "Se añade el segundo párrafo por la disposición final 1.2 del Real Decreto 130/2019, de 8 de marzo. Ref. BOE-A-2019-4671#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Seguimiento de planes estratégicos de subvenciones.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Efectos del incumplimiento del plan estratégico de subvenciones.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Comunicación a la Unión Europea de proyectos de establecimiento, concesión o modificación de una subvención.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Delegación y desconcentración de competencias.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Cumplimiento de obligaciones tributarias.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Cumplimiento de obligaciones con la Seguridad Social.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Residencia fiscal.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Obligaciones por reintegro de subvenciones.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Acreditación del cumplimiento de las obligaciones tributarias, con la Seguridad Social y la residencia fiscal.",
-          "nota": "Ref. BOE-A-2006-13371 (vigencia 2006-10-25)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22-bis",
-          "titulo": "Artículo 22 bis. Informe de Procedimientos Acordados.",
-          "nota": "Se añade por el art. 215.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-27",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Efectos de las certificaciones.",
-          "nota": "Se modifica por el art. 215.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-27",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20061025",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "887/2006",
@@ -4890,7 +4741,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031117",
       "fechaPublicacion": "20031118",
-      "fechaActualizacionBoe": "20261209T100255Z",
+      "fechaActualizacionBoe": "20261214T075238Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -4900,7 +4751,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2003/11/17/38",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-20977/indice.js",
-      "actualizadoLocal": "2026-12-09",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 69,
       "totalBloques": 5,
@@ -6182,7 +6033,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261210T092320Z",
+      "fechaActualizacionBoe": "20261214T073854Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -6192,7 +6043,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 100,
       "totalBloques": 11,
@@ -22005,7 +21856,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20130604",
       "fechaPublicacion": "20130605",
-      "fechaActualizacionBoe": "20261210T083402Z",
+      "fechaActualizacionBoe": "20261214T072930Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -22015,7 +21866,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2013/06/04/3",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2013-5940/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 40,
       "totalBloques": 5,
@@ -40447,7 +40298,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19951228",
       "fechaPublicacion": "19960206",
-      "fechaActualizacionBoe": "20261112T104350Z",
+      "fechaActualizacionBoe": "20261214T074021Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -40455,171 +40306,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19960207",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1995/12/28/2200",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1996-2468/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 53,
       "totalBloques": 5,
       "articulosConHistorial": 29,
-      "modificadosUltimaPasada": 53,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Agentes sujetos a acreditación.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Infraestructura común para la calidad y seguridad industrial.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Infraestructura acreditable para la calidad.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Infraestructura acreditable para la seguridad industrial.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Agentes que realicen actividades múltiples.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Naturaleza y finalidad.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Reconocimiento del Organismo y comunicación de datos al Registro Integrado Industrial.",
-          "nota": "Se modifica el título y el apartado 5 por el art. único.1 del Real Decreto 338/2010, de 19 de marzo. Ref. BOE-A-2010-5547.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Condiciones y requisitos de organización y funcionamiento.",
-          "nota": "Se añaden las letras l) y m) por el art. 2.1 del Real Decreto 1072/2015, de 27 de noviembre. Ref. BOE-A-2015-13530.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Obligaciones.",
-          "nota": "Se modifican las letras d), e), f), i) y j) por el art. 2.2 del Real Decreto 1072/2015, de 27 de noviembre. Ref. BOE-A-2015-13530.",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Subvenciones.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Control de actuación.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Naturaleza y finalidad.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Designación e inscripción en el Registro de Establecimientos Industriales.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Condiciones y requisitos de organización y funcionamiento.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Obligaciones.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Subvenciones.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Control de actuación.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto 1715/2010 de 17 de diciembre. Ref. BOE-A-2011-398.",
-          "derogado": true
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Naturaleza y finalidad.",
-          "nota": "Se modifica por el art. único.3 del Real Decreto 338/2010, de 19 de marzo. Ref. BOE-A-2010-5547.",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Fomento de la certificación.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Acreditación.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Comunicación para la inclusión en el Registro Integrado Industrial.",
-          "nota": "Se modifica por el art. único.4 del Real Decreto 338/2010, de 19 de marzo. Ref. BOE-A-2010-5547.",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Obligaciones.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Incompatibilidades.",
-          "nota": "Ref. BOE-A-1996-2468 (vigencia 1996-02-07)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2200/1995"
@@ -58446,7 +58146,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19890413",
       "fechaPublicacion": "19890415",
-      "fechaActualizacionBoe": "20261021T114252Z",
+      "fechaActualizacionBoe": "20261214T080246Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -58454,171 +58154,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19890416",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1989/04/13/8",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1989-8508/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 27,
       "totalBloques": 3,
       "articulosConHistorial": 13,
-      "modificadosUltimaPasada": 27,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Delimitación del ámbito de aplicación de la Ley.",
-          "nota": "Se añade una letra c) [Sic], con efectos de 9 de marzo de 2018, por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Medidas Presupuestarias.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Responsabilidades.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Servicios públicos esenciales.",
-          "nota": "Se deroga por la disposición derogatoria única.b) de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": true
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Concepto.",
-          "nota": "Se modifica por la disposición final 1 de la Ley 58/2003, de 17 de diciembre. Ref. BOE-A-2003-23186",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Principio de equivalencia.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Principio de capacidad económica.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Fuentes normativas de las tasas.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Establecimiento y regulación.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Previsión presupuestaria.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Devolución.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Hecho imponible.",
-          "nota": "Se modifica la letra m) por la disposición final 1 de la Ley 10/2012, de 20 de noviembre. Ref. BOE-A-2012-14301.",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Aplicación territorial.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Devengo.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Sujeto pasivo.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Responsables.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Exenciones y bonificaciones.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Elementos cuantitativos de la tasa.",
-          "nota": "Se añade el apartado 5 por el art. 14 de la Ley 4/2004, de 29 de diciembre. Ref. BOE-A-2004-21831",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Memoria económico-financiera.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Pago.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Gestión.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Autoliquidación.",
-          "nota": "Ref. BOE-A-1989-8508 (vigencia 1989-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Concepto.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Cuantía.",
-          "nota": "Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "8/1989"
@@ -99260,7 +98809,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20260603",
       "fechaPublicacion": "20260605",
-      "fechaActualizacionBoe": "20260707T103538Z",
+      "fechaActualizacionBoe": "20261214T072823Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -99268,171 +98817,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20260606",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/06/03/451",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-12036/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 35,
       "totalBloques": 8,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 35,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-estatuto-del-organismo-autonom",
-          "titulo": "Artículo único. Aprobación del Estatuto del Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Naturaleza, régimen jurídico y adscripción.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Independencia funcional.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Fines.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Potestades administrativas.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Funciones.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Ejercicio de las funciones.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Principios de actuación.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Órganos de gobierno y ejecutivos.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Órganos de asesoramiento y evaluación.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. La Presidencia.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. El Consejo Rector.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Composición del Consejo Rector.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. La Secretaría del Consejo Rector.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Funciones del Consejo Rector.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Régimen de funcionamiento del Consejo Rector.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. La Dirección.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Nombramiento, separación y suplencia.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Funciones de la Dirección.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Organización administrativa de ANECA, O.A.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Comisiones de Asesoramiento.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Comisiones de Evaluación.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Funciones y organización de la CNEAI.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Funciones y organización de la CNEAT.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Otras comisiones.",
-          "nota": "Ref. BOE-A-2026-12036 (vigencia 2026-06-06)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "451/2026"
@@ -318795,7 +318193,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19890828",
       "fechaPublicacion": "19890909",
-      "fechaActualizacionBoe": "20251219T073655Z",
+      "fechaActualizacionBoe": "20261214T072822Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -318803,69 +318201,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19890910",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1989/08/28/1086",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1989-21967/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 8,
       "totalBloques": 1,
       "articulosConHistorial": 4,
-      "modificadosUltimaPasada": 8,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-1989-21967 (vigencia 1989-09-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Funcionarios de carrera de Cuerpos docentes universitarios en régimen de dedicación a tiempo completo.",
-          "nota": "Se modifican los apartados 4 y 5 y se suprime el 7 por la disposición final 1 del Real Decreto 1112/2015, de 11 de diciembre. Ref. BOE-A-2015-13780#dfprimera.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Maestros de Taller y asimilados, en régimen de dedicación a tiempo completo.",
-          "nota": "Ref. BOE-A-1989-21967 (vigencia 1989-09-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Funcionarios de empleo interinos en régimen de dedicación a tiempo completo.",
-          "nota": "Ref. BOE-A-1989-21967 (vigencia 1989-09-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Personal en régimen de dedicación a tiempo parcial.",
-          "nota": "Se modifica el apartado 2 por el art único.3 del Real Decreto 1325/2002, de 13 de diciembre. Ref. BOE-A-2002-24909.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Profesores eméritos.",
-          "nota": "Se modifica por el art. único.8 del Real Decreto 74/2000, de 21 de enero. Ref. BOE-A-2000-1353.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Profesores asociados y visitantes.",
-          "nota": "Se modifica la letra a) por el art. único.9 del Real Decreto 74/2000, de 21 de enero. Ref. BOE-A-2000-1353.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Ayudantes de Universidad.",
-          "nota": "Véase sobre actualización del complemento de destino el art. 2 del Real Decreto 1949/1995, de 1 de diciembre. Ref. BOE-A-1996-1227.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1086/1989"
@@ -744270,6 +743619,53 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "1/1992"
+      ]
+    },
+    "BOE-A-1989-28112": {
+      "idBoe": "BOE-A-1989-28112",
+      "titulo": "Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19891117",
+      "fechaPublicacion": "19891128",
+      "fechaActualizacionBoe": "20261214T080246Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19891129",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1989/11/17/1427",
+      "indiceScript": "leyes/BOE-A-1989-28112/indice.js",
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": true,
+      "totalArticulos": 2,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 2,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.º Aprobación de los Aranceles.",
+          "nota": "Ref. BOE-A-1989-28112 (vigencia 1989-11-29)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Art. 2.º Comisión de seguimiento.",
+          "nota": "Ref. BOE-A-1989-28112 (vigencia 1989-11-29)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1427/1989"
       ]
     }
   }

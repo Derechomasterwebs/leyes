@@ -144145,6 +144145,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Titularidad."
+    ],
+    [
+      "BOE-A-1989-28112",
+      "title1",
+      "art-1",
+      "Artículo 1.º Aprobación de los Aranceles."
+    ],
+    [
+      "BOE-A-1989-28112",
+      "title1",
+      "art-2",
+      "Art. 2.º Comisión de seguimiento."
     ]
   ],
   "aducidos": [

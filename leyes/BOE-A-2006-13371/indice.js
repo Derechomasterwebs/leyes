@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2006-13371.
+// Índice de artículos de BOE-A-2006-13371 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2006-13371"] = {
   "idBoe": "BOE-A-2006-13371",
@@ -7,1091 +7,1291 @@ window.BOE_INDICES["BOE-A-2006-13371"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20060721",
   "fechaPublicacion": "20060725",
-  "fechaActualizacionBoe": "20261203T081032Z",
+  "fechaVigencia": "20061025",
+  "fechaActualizacionBoe": "20261214T075238Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2006/07/21/887",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-14",
   "proximaVigenciaBoe": "",
+  "totalBloques": 6,
   "articulos": [
     {
       "id": "articulo-unico-aprobacion-del-reglamento-de-la-ley-general-d",
       "titulo": "Artículo único. Aprobación del Reglamento de la Ley General de Subvenciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13371/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto y régimen jurídico.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Ayudas en especie.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Régimen jurídico de las subvenciones a intereses u otras contraprestaciones de operaciones de crédito subvencionadas por la Administración General del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Entregas dinerarias sin contraprestación otorgadas por fundaciones del sector público y entes de derecho público dependientes de la Administración General del Estado que se rijan por el derecho privado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Subvenciones y entregas dinerarias sin contraprestación otorgadas por consorcios, mancomunidades u otras personificaciones públicas y subvenciones derivadas de convenios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Régimen jurídico de las subvenciones financiadas con cargo a fondos de la Unión Europea.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO I — Del ámbito de aplicación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Objeto y naturaleza jurídica.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Junta Consultiva de Subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Composición, funcionamiento y competencias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO II — Junta Consultiva de Subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Principios directores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Ámbito de los planes estratégicos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Contenido del plan estratégico.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Competencia para su aprobación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Seguimiento de planes estratégicos de subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Efectos del incumplimiento del plan estratégico de subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 1.ª Planes estratégicos de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Comunicación a la Unión Europea de proyectos de establecimiento, concesión o modificación de una subvención.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 2.ª Disposiciones relativas a los órganos competentes para la concesión de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Delegación y desconcentración de competencias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 2.ª Disposiciones relativas a los órganos competentes para la concesión de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Cumplimiento de obligaciones tributarias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Cumplimiento de obligaciones con la Seguridad Social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Residencia fiscal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Obligaciones por reintegro de subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Acreditación del cumplimiento de las obligaciones tributarias, con la Seguridad Social y la residencia fiscal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22-bis",
       "titulo": "Artículo 22 bis. Informe de Procedimientos Acordados.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Efectos de las certificaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Simplificación de la acreditación del cumplimiento de obligaciones tributarias y con la Seguridad Social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Acreditación del cumplimiento de obligaciones por reintegro de subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Acreditación del cumplimiento de otras obligaciones establecidas en el artículo 13 de la Ley.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Apreciación de la prohibición de obtener la condición de beneficiario o de entidad colaboradora.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Alcance y duración de la prohibición cuando derive de la resolución de contratos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Registros de solicitantes de subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades colaboradoras",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Publicidad de las subvenciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 4.ª Publicidad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Publicidad de la subvención por parte del beneficiario.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 4.ª Publicidad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Aportación de financiación propia en las actividades subvencionadas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 5.ª Financiación de las actividades",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Comunicación de subvenciones concurrentes.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 5.ª Financiación de las actividades",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Exceso de financiación sobre el coste de la actividad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 5.ª Financiación de las actividades",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Régimen general de garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Supuestos en los que se podrán exigir garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Garantías en los procedimientos de selección de entidades colaboradoras.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Exigencia de garantías en pagos a cuenta o anticipados.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Importe de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Extensión de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Formas de constitución de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Garantías prestadas por terceros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Constitución de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Ejecución de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Cancelación de las garantías.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Garantías en cumplimiento de compromisos asumidos por entidades colaboradoras.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Garantías y otras medidas cautelares en cumplimiento de compromisos asumidos por beneficiarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13371/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
       "capitulo": "CAPÍTULO III — Disposiciones Comunes a las Subvenciones",
       "seccion": "Sección 7.ª Garantías",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Procedimientos de concesión de subvenciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Tramitación anticipada.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Subvenciones plurianuales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Aprobación del gasto por una cuantía máxima y distribución entre créditos presupuestarios.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Convocatoria abierta.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Criterios de valoración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Determinación de la actividad a realizar por el beneficiario.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Contenido de la resolución.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Resolución.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Modificación de la resolución.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO II — Procedimiento de concesión en régimen de concurrencia competitiva",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Procedimiento de concesión de las subvenciones previstas nominativamente en los presupuestos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO III — Procedimiento de concesión directa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Subvenciones de concesión directa impuesta a la Administración por una norma de rango legal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO III — Procedimiento de concesión directa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Subvenciones de concesión directa en que se acrediten razones de interés público, social, económico o humanitario, u otras debidamente justificadas que dificulten su convocatoria pública.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13371/title3.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO I — Procedimiento de Concesión",
       "capitulo": "CAPÍTULO III — Procedimiento de concesión directa",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Subcontratación de las actividades subvencionadas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO I — Subcontratación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Modalidades de justificación de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Ampliación del plazo de justificación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Forma de justificación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Contenido de la cuenta justificativa.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 2.ª De la cuenta justificativa",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Validación y estampillado de justificantes de gasto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 2.ª De la cuenta justificativa",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Cuenta justificativa con aportación de informe de auditor.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 2.ª De la cuenta justificativa",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Cuenta justificativa simplificada.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 2.ª De la cuenta justificativa",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Ámbito de aplicación de los módulos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 3.ª De los módulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Actualización y revisión de módulos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 3.ª De los módulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Justificación a través de módulos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 3.ª De los módulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Obligaciones formales de los beneficiarios en régimen de módulos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 3.ª De los módulos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Supuestos de justificación a través de estados contables.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 4.ª De la presentación de estados contables",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Empleo de medios electrónicos en la justificación de las subvenciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 5.ª De la justificación telemática de subvenciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Justificación de subvenciones percibidas por entidades públicas estatales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO II — Justificación de subvenciones",
       "seccion": "Sección 6.ª De la justificación de las subvenciones percibidas por entidades públicas estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Gastos subvencionables.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO III — Gastos subvencionables",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Comprobación de la adecuada justificación de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO IV — Comprobación de subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Comprobación de la realización de la actividad y del cumplimiento de la finalidad que determinen la concesión y disfrute de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO IV — Comprobación de subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Efectos de las alteraciones de las condiciones de la subvención en la comprobación de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO IV — Comprobación de subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Tasación pericial contradictoria.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO IV — Comprobación de subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Pago de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO V — Procedimiento de gestión presupuestaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Pérdida del derecho al cobro de la subvención.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO V — Procedimiento de gestión presupuestaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Devolución a iniciativa del perceptor.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13371/title4.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO II — Procedimiento de gestión y justificación de subvenciones",
       "capitulo": "CAPÍTULO V — Procedimiento de gestión presupuestaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Reintegro por incumplimiento de las obligaciones establecidas con motivo de la concesión de la subvención.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Reintegro por incumplimiento de la obligación de justificación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Reintegro por incumplimiento de la obligación de adoptar las medidas de difusión de la financiación pública recibida.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Reglas generales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Cantidades a reintegrar por fundaciones del sector público estatal, organismos o entidades de derecho público vinculadas o dependientes de la Administración General del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Inicio del procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Trámite de alegaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Valoración de alegaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Informe de reintegro.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Propuesta de resolución de procedimiento de reintegro.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Resolución del procedimiento de reintegro.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13371/title5.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO III — Del reintegro",
       "capitulo": "CAPÍTULO II — Procedimiento de reintegro",
       "seccion": "Sección 2.ª Procedimiento de reintegro a propuesta de la Intervención General de la Administración del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Procedimiento sancionador.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13371/title6.md",
       "historial": true,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO IV — Procedimiento sancionador",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Tramitación del procedimiento sancionador a propuesta de la Intervención General de la Administración del Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13371/title6.md",
       "historial": false,
       "libro": "REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE SUBVENCIONES",
       "tituloNorma": "TÍTULO IV — Procedimiento sancionador",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

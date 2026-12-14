@@ -40057,6 +40057,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-138",
       "Artículo 138. Medidas de fomento."
+    ],
+    [
+      "BOE-A-1989-28112",
+      "title1",
+      "art-1",
+      "Artículo 1.º Aprobación de los Aranceles."
+    ],
+    [
+      "BOE-A-1989-28112",
+      "title1",
+      "art-2",
+      "Art. 2.º Comisión de seguimiento."
     ]
   ],
   "arbitrarse": [
