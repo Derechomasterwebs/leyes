@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-14T07:05:06.372806+00:00",
+  "actualizado": "2026-12-14T08:04:47.313919+00:00",
   "totalNormas": 5664,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261211T073315Z",
+      "fechaActualizacionBoe": "20261214T072544Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -665,7 +665,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2021-15781/indice.js",
-      "actualizadoLocal": "2026-12-11",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 37,
       "totalBloques": 8,
@@ -9933,7 +9933,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19980504",
       "fechaPublicacion": "19980505",
-      "fechaActualizacionBoe": "20261209T074607Z",
+      "fechaActualizacionBoe": "20261214T071547Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -9943,7 +9943,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/1998/05/04/13",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1998-10407/indice.js",
-      "actualizadoLocal": "2026-12-09",
+      "actualizadoLocal": "2026-12-14",
       "esNuevaAlta": false,
       "totalArticulos": 7,
       "totalBloques": 1,
@@ -139074,7 +139074,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20030328",
       "fechaPublicacion": "20030411",
-      "fechaActualizacionBoe": "20260320T092919Z",
+      "fechaActualizacionBoe": "20261214T072133Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -139082,171 +139082,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20030412",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2003/03/28/375",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-7527/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-14",
+      "esNuevaAlta": false,
       "totalArticulos": 164,
       "totalBloques": 2,
       "articulosConHistorial": 14,
-      "modificadosUltimaPasada": 164,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-general-del-mutuali",
-          "titulo": "Artículo único. Aprobación del Reglamento General del Mutualismo Administrativo.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Régimen jurídico del Mutualismo administrativo.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Campo de aplicación del mutualismo administrativo.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Naturaleza de la Mutualidad General de Funcionarios Civiles del Estado.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Gobierno y organización de la mutualidad.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Mutualistas.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Incorporación a la Mutualidad: afiliación.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Documento de afiliación.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Altas.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Baja, mantenimiento facultativo y suspensión en la situación de alta.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Pensionistas de jubilación del sistema de derechos pasivos.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Cambio de cuerpo y afiliación a más de un régimen de la Seguridad Social.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Funcionarios en prácticas.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Tramitación de la afiliación, altas y bajas.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Beneficiarios de los mutualistas.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Beneficiarios en caso de fallecimiento, separación, divorcio o nulidad de matrimonio del mutualista.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Reconocimiento y mantenimiento del derecho de los beneficiarios.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Acreditación de los beneficiarios.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Incompatibilidades.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Suministro de información.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Obligaciones y derechos referentes a la información.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. La obligación de cotizar: objeto.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Sujetos obligados al cumplimiento de la obligación de cotizar.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Nacimiento, duración y extinción de la obligación de cotizar.",
-          "nota": "Ref. BOE-A-2003-7527 (vigencia 2003-04-12)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "375/2003"
