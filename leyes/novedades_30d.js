@@ -1,6 +1,6 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-14T09:02:46.469953+00:00",
+  "generado": "2026-12-14T10:02:49.533397+00:00",
   "desde": "2026-11-14",
   "hasta": "2026-12-14",
   "total": 99,
@@ -914,69 +914,8 @@ window.BOE_NOVEDADES_30D = {
       "tipo": "nueva_norma",
       "fecha": "2026-11-28",
       "totalArticulos": 72,
-      "modificados": 72,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la Ley.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Finalidades de las cámaras.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Funciones de las cámaras.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Participación en otras entidades.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Relaciones entre cámaras y con otras entidades o instituciones.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Planes camerales.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Ámbito territorial.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Delegaciones, oficinas y puntos de servicio.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Modificaciones del ámbito territorial.",
-          "nota": "Ref. BOE-A-2026-25030 (vigencia 2026-11-12)",
-          "derogado": false
-        }
-      ],
+      "modificados": 0,
+      "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-25030/indice.js"
     },
     {
@@ -987,69 +926,8 @@ window.BOE_NOVEDADES_30D = {
       "tipo": "nueva_norma",
       "fecha": "2026-11-28",
       "totalArticulos": 22,
-      "modificados": 22,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Efectos de la homologación, de la declaración de equivalencia y de la convalidación de períodos de estudios universitarios.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Requisitos generales de los títulos universitarios oficiales extranjeros.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Requisitos específicos para la resolución de los procedimientos de homologación y de declaración de equivalencia.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Órganos competentes en los procedimientos de homologación y de declaración de equivalencia de títulos universitarios extranjeros a Grado o a Máster Universitario (niveles MECES 2 y 3).",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Entidades competentes en el procedimiento de declaración de equivalencia de un título universitario extranjero de Doctor o Doctora al nivel académico de Doctor o Doctora español (nivel MECES 4).",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Obligatoriedad de relacionarse electrónicamente con la Administración.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Obligatoriedad del pago de la tasa establecida para la solicitud de la homologación o de la declaración de equivalencia.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Iniciación del procedimiento. Trámite habilitado y representación.",
-          "nota": "Ref. BOE-A-2026-25029 (vigencia 2027-01-17)",
-          "derogado": false
-        }
-      ],
+      "modificados": 0,
+      "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-25029/indice.js"
     },
     {

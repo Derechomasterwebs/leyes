@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2007-4233.
+// Índice de artículos de BOE-A-2007-4233 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2007-4233"] = {
   "idBoe": "BOE-A-2007-4233",
@@ -7,1553 +7,1837 @@ window.BOE_INDICES["BOE-A-2007-4233"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20070228",
   "fechaPublicacion": "20070301",
-  "fechaActualizacionBoe": "20261203T083715Z",
+  "fechaVigencia": "20070302",
+  "fechaActualizacionBoe": "20261214T091422Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/2007/02/28/1",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-14",
   "proximaVigenciaBoe": "",
+  "totalBloques": 10,
   "articulos": [
     {
       "id": "articulo-unico",
       "titulo": "Artículo único.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-4233/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Illes Balears.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. El territorio.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Insularidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. La lengua propia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Los territorios con vínculos lingüísticos y culturales con las Illes Balears.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Los símbolos de las Illes Balears.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Capital de las Illes Balears.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. La organización territorial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. La condición política de los isleños.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Las disposiciones de los poderes públicos de las Illes Balears.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Comunidades isleñas fuera del territorio.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Principios rectores de la actividad pública.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-4233/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Derechos, deberes y libertades reconocidos a los ciudadanos de las Illes Balears.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Derechos en relación con las Administraciones públicas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Derechos de participación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Derechos sociales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. No discriminación por razón de sexo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Derechos en el ámbito cultural y en relación con la identidad del pueblo de las Illes Balears y con la creatividad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Derechos en relación con las personas dependientes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Catástrofes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Pobreza e inserción social.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Derecho de acceso a una vivienda digna.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Medio ambiente.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Actividad turística y sector primario.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Salud.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Educación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Derechos relativos a la ocupación y al trabajo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Datos personales y ficheros.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Nuevas tecnologías y sociedad de la información.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-4233/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos, los deberes y las libertades de los ciudadanos de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Competencias exclusivas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Competencias de desarrollo legislativo y ejecución.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Competencias ejecutivas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Policía de las Illes Balears.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Protección y fomento de la cultura.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Enseñanza de la lengua propia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Enseñanza.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Ejercicio de las competencias de la Comunidad Autónoma.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Competencias inherentes al pleno ejercicio.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-4233/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las competencias de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Las instituciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Funciones y sede del Parlamento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Composición y régimen electoral.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Elegibles.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Electores.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Estatuto de los Diputados.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Organización y funcionamiento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Diputación Permanente.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Iniciativa de la potestad legislativa.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Potestad legislativa.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Decretos leyes.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Funciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Sindicatura de Greuges.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Causas de finalización de la legislatura.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Comisión General de Consejos Insulares.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Elección del Presidente de las Illes Balears.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Disolución del Parlamento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Funciones del Presidente o de la Presidenta.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. El Gobierno y su sede.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO III — Del Gobierno de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Competencias del Gobierno.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO III — Del Gobierno de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Presentación de recursos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO III — Del Gobierno de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Publicación de los actos del Gobierno.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO III — Del Gobierno de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Los Consejos Insulares.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Organización.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Órganos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Composición y régimen electoral.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. El Pleno.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. El Presidente.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. El Consejo Ejecutivo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Funcionamiento y régimen jurídico.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Cláusula de cierre.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Competencias propias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Función ejecutiva de competencias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Potestad reglamentaria.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Actividad de fomento y fijación de políticas propias de los Consejos Insulares.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Conferencia de Presidentes.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IV — De los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Los municipios.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO V — De los municipios y demás entidades locales de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. El Consejo Consultivo de las Illes Balears.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VI — Órganos de consulta y asesoramiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Consejo Audiovisual de las Illes Balears.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VI — Órganos de consulta y asesoramiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Consejo Económico y Social.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VI — Órganos de consulta y asesoramiento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. La administración propia.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VII — De la Administración Pública de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Ejecución de las funciones administrativas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VII — De la Administración Pública de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Control jurisdiccional.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VIII — Del control de los poderes de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Sindicatura de Cuentas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO VIII — Del control de los poderes de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Ámbito territorial.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IX — Del régimen jurídico de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Potestad legislativa y función ejecutiva de las competencias exclusivas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IX — Del régimen jurídico de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Desarrollo legislativo y función ejecutiva.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IX — Del régimen jurídico de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Actividad de fomento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IX — Del régimen jurídico de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Derecho propio.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-4233/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las instituciones de la Comunidad Autónoma de las Illes Balears",
       "capitulo": "CAPÍTULO IX — Del régimen jurídico de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Derecho a la información.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-4233/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Publicidad institucional.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-4233/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. De los medios públicos de comunicación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-4233/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Del control parlamentario.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-4233/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Protección de los derechos en los medios audiovisuales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-4233/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. El Tribunal Superior de Justicia de las Illes Balears.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Competencias.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. El Presidente o la Presidenta del Tribunal Superior de Justicia de las Illes Balears.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. El Consejo de Justicia de las Illes Balears.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Puestos vacantes y resolución de concursos y oposiciones.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Administración de Justicia.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Notarías y registros.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Nombramiento de magistrados del Tribunal Superior de Justicia de las Illes Balears.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-4233/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — El Poder Judicial en las Illes Balears",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Proyección en el exterior.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO I — La acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Convenios internacionales y participación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO I — La acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Cooperación con regiones de otros Estados.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO I — La acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Participación en organizaciones internacionales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO I — La acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Poblaciones estructuralmente menos desarrolladas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO I — La acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Unión Europea.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Delegaciones u Oficinas ante la Unión Europea.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Información y participación en tratados.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Derecho comunitario.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Participación, negociación con la Unión Europea.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Participación en la delegación española de la Unión Europea.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Control del principio de subsidiariedad.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Tribunal de Justicia de la Unión Europea.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO II — Relaciones con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Relaciones con el Estado y con otras Comunidades Autónomas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO III — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Gestión de fondos europeos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO III — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Principios de las relaciones Comunidad Autónoma de las Illes Balears y Estado.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO III — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Instrumento de colaboración y de relación con el Estado.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO III — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Convenios con otras comunidades autónomas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO IV — Relaciones con las comunidades autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Protocolos de carácter cultural.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-4233/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Relaciones Institucionales",
       "capitulo": "CAPÍTULO IV — Relaciones con las comunidades autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Principios.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Autonomía y suficiencia.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Lealtad institucional y modificación del sistema tributario español.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Solidaridad y suficiencia financiera.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Responsabilidad fiscal.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Comisión Mixta de Economía y Hacienda.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Funciones de la Comisión Mixta.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO I — Principios generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Competencia y patrimonio.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Recursos.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Competencias en materia tributaria.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Criterios y principios.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Actualización de la financiación.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Endeudamiento y deuda pública.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Agencia Tributaria.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Revisión de reclamaciones.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO II — Recursos de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. El presupuesto.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO III — Presupuestos generales de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Estabilidad presupuestaria.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO III — Presupuestos generales de la Comunidad Autónoma de las Illes Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Principios rectores.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO IV — De la financiación y las haciendas de los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Recursos de los Consejos Insulares.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-4233/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Financiación y Hacienda",
       "capitulo": "CAPÍTULO IV — De la financiación y las haciendas de los Consejos Insulares",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Iniciativa.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-4233/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — De la reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

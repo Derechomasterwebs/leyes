@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1998-23284.
+// Índice de artículos de BOE-A-1998-23284 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1998-23284"] = {
   "idBoe": "BOE-A-1998-23284",
@@ -7,1454 +7,1720 @@ window.BOE_INDICES["BOE-A-1998-23284"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19981007",
   "fechaPublicacion": "19981008",
-  "fechaActualizacionBoe": "20261127T092252Z",
+  "fechaVigencia": "19981009",
+  "fechaActualizacionBoe": "20261214T091419Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/1998/10/07/34",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-14",
   "proximaVigenciaBoe": "",
+  "totalBloques": 6,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto y ámbito de la Ley.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Régimen de actividades.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Competencias de las autoridades reguladoras.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Planificación en materia de hidrocarburos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Coordinación con planes urbanísticos y de infraestructuras viarias.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Otras autorizaciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1998-23284/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Actividades objeto de regulación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Titulares.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Régimen jurídico de las actividades.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Inversión por no nacionales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Transmisibilidad de permisos de investigación y concesiones de explotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Obligación de información.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Actividades libres.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Autorizaciones de exploración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Permisos de investigación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Solicitud y registro.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Ofertas en competencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Procedimiento de adjudicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Concurrencia de solicitudes.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Concurso para áreas no concedidas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Garantía.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Desarrollo de labores y trabajos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Concurrencia de derechos mineros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO II — De la exploración e investigación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Derechos de los titulares de las concesiones de explotación de yacimientos de hidrocarburos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24-bis",
       "titulo": "Artículo 24 bis. Derechos de los titulares de las concesiones de explotación de almacenamiento subterráneo de hidrocarburos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Solicitud de una concesión de explotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Superficie afecta y no afecta a una concesión de explotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Condiciones y garantía.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Prórroga de las concesiones de explotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Reversión de instalaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29-bis",
       "titulo": "Artículo 29 bis. Adaptación de concesiones de explotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO III — De la explotación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Jurisdicción.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO IV — De la autoridad y jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Inspección administrativa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO IV — De la autoridad y jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Actividades en el subsuelo marino.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO IV — De la autoridad y jurisdicción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Anulabilidad de autorizaciones, permisos y concesiones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO V — De la anulabilidad, caducidad y extinción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Extinción.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO V — De la anulabilidad, caducidad y extinción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Paralización del expediente.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO V — De la anulabilidad, caducidad y extinción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35-bis",
       "titulo": "Artículo 35 bis. Régimen del silencio administrativo y de las notificaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO V — De la anulabilidad, caducidad y extinción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Normativa general.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1998-23284/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — Exploración, investigación y explotación de hidrocarburos",
       "capitulo": "CAPITULO V — De la anulabilidad, caducidad y extinción",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Régimen de las actividades.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Precios.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Refino.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Transporte y almacenamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Acceso de terceros a las instalaciones fijas de transporte y almacenamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Operadores al por mayor.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Distribución al por menor de productos petrolíferos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43-bis",
       "titulo": "Artículo 43 bis. Limitaciones a los vínculos contractuales de suministro en exclusiva.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Registro de instalaciones de distribución al por menor.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44-bis",
       "titulo": "Artículo 44 bis. Actividades relacionadas con el suministro de gases licuados del petróleo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPÍTULO II — Hidrocarburos líquidos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Operadores al por mayor de GLP.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO III — Gases licuados del petróleo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Comercializadores al por menor de gases licuados del petróleo a granel.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO III — Gases licuados del petróleo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46-bis",
       "titulo": "Artículo 46 bis. Instalaciones de GLP a granel.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO III — Gases licuados del petróleo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Comercializadores al por menor de gases licuados del petróleo envasados.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO III — Gases licuados del petróleo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Registros administrativos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO III — Gases licuados del petróleo",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Garantía de suministro.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO IV — Garantía de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Existencias mínimas de seguridad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO IV — Garantía de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Sujetos obligados al mantenimiento de existencias mínimas de seguridad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO IV — Garantía de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Entidad Central de Almacenamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO IV — Garantía de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Obligaciones generales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1998-23284/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO III — Ordenación del mercado de productos derivados del petróleo",
       "capitulo": "CAPITULO IV — Garantía de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Régimen de actividades.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Régimen de autorización de instalaciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Fabricación de gases combustibles.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Suministro.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57-bis",
       "titulo": "Artículo 57 bis. Derechos de los consumidores en relación con el suministro.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Sujetos que actúan en el sistema.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Sistema gasista y red básica de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Funcionamiento del sistema.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Incorporación de gas natural al sistema.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Contabilidad e información.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Separación de actividades.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63-bis",
       "titulo": "Artículo 63 bis. Certificación de los gestores de red de transporte.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63-ter",
       "titulo": "Artículo 63 ter. Certificación en relación con países no pertenecientes a la Unión Europea.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63-quater",
       "titulo": "Artículo 63 quáter. Gestor de red independiente.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO II — Sistema de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. El Gestor Técnico del Sistema.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO III — Gestión técnica del sistema de gas natural y mercado organizado de gas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Normas de gestión técnica del sistema.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO III — Gestión técnica del sistema de gas natural y mercado organizado de gas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65-bis",
       "titulo": "Artículo 65 bis. Mercado organizado de gas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO III — Gestión técnica del sistema de gas natural y mercado organizado de gas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65-ter",
       "titulo": "Artículo 65 ter. Operador del mercado organizado de gas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO III — Gestión técnica del sistema de gas natural y mercado organizado de gas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. La red de transporte de combustibles gaseosos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Autorizaciones administrativas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Obligaciones de los titulares de autorizaciones para la regasificación, transporte y almacenamiento de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Derechos de los titulares de instalaciones de regasificación, transporte y almacenamiento de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Acceso a las instalaciones de transporte.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Exención de obligación de acceso de terceros.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71-bis",
       "titulo": "Artículo 71 bis. Exenciones relativas a los gasoductos de transporte con destino u origen en países no pertenecientes a la Unión Europea.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO IV — Regasificación, transporte y almacenamiento de gas natural",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Regulación de la distribución.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Autorización de instalaciones de distribución de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Obligaciones de los distribuidores de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Derechos de los distribuidores.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Acceso a las redes de distribución de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Distribución de otros combustibles gaseosos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Líneas directas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO V — Distribución de combustibles gaseosos por canalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Comercialización.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Comercializadores de gas natural.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Derechos y Obligaciones de los comercializadores.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Suministradores de último recurso.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Registro Administrativo de Distribuidores.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83-bis",
       "titulo": "Artículo 83 bis. Oficina de Cambios de Suministrador.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Programas de gestión de la demanda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Planes de ahorro y eficiencia energética.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Calidad del suministro de combustibles gaseosos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Potestad inspectora.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Suspensión del suministro.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Normas técnicas y de seguridad de las instalaciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Cobertura de riesgos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VI — Comercialización de combustibles gaseosos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Régimen económico de las actividades incluidas en la Ley.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Criterios para determinación de peajes, cánones y cargos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Tarifa de último recurso.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Tarifas de los gases licuados del petróleo por canalización.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Impuestos y tributos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Cobro y liquidación de peajes y cánones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Liberalización de precios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VII — Régimen económico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Seguridad de suministro.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VIII — Seguridad de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Diversificación de los abastecimientos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VIII — Seguridad de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Control por la Administración.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VIII — Seguridad de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Situaciones de emergencia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VIII — Seguridad de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Ocupación del dominio público, patrimonial y de las zonas de servidumbre pública.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1998-23284/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO IV — Ordenación del suministro de gases combustibles por canalización",
       "capitulo": "CAPITULO VIII — Seguridad de suministro",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Declaración de utilidad pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1998-23284/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Derechos de ocupación del dominio público, expropiación forzosa, servidumbres y limitaciones a la propiedad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Solicitud de reconocimiento de utilidad pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1998-23284/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Derechos de ocupación del dominio público, expropiación forzosa, servidumbres y limitaciones a la propiedad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Efectos de la declaración de utilidad pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1998-23284/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Derechos de ocupación del dominio público, expropiación forzosa, servidumbres y limitaciones a la propiedad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Derecho supletorio.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1998-23284/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Derechos de ocupación del dominio público, expropiación forzosa, servidumbres y limitaciones a la propiedad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Servidumbres y autorizaciones de paso.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1998-23284/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Derechos de ocupación del dominio público, expropiación forzosa, servidumbres y limitaciones a la propiedad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Infracciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Infracciones muy graves.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Infracciones graves.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Infracciones leves.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Graduación de sanciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Sanciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Multas coercitivas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Procedimiento sancionador.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Competencias para imponer sanciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Prescripción.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1998-23284/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Infracciones y sanciones",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2026-25029.
+// Índice de artículos de BOE-A-2026-25029 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2026-25029"] = {
   "idBoe": "BOE-A-2026-25029",
@@ -7,255 +7,303 @@ window.BOE_INDICES["BOE-A-2026-25029"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20261126",
   "fechaPublicacion": "20261128",
-  "fechaActualizacionBoe": "20261130T121216Z",
+  "fechaVigencia": "20270117",
+  "fechaActualizacionBoe": "20261214T091619Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
-  "urlEli": "",
-  "actualizadoLocal": "2026-12-04",
+  "urlEli": "https://www.boe.es/eli/es/rd/2026/11/26/1074",
+  "actualizadoLocal": "2026-12-14",
   "proximaVigenciaBoe": "20270117",
+  "totalBloques": 3,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2026-25029/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2026-25029/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Efectos de la homologación, de la declaración de equivalencia y de la convalidación de períodos de estudios universitarios.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2026-25029/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Requisitos generales de los títulos universitarios oficiales extranjeros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Requisitos específicos para la resolución de los procedimientos de homologación y de declaración de equivalencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Órganos competentes en los procedimientos de homologación y de declaración de equivalencia de títulos universitarios extranjeros a Grado o a Máster Universitario (niveles MECES 2 y 3).",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Entidades competentes en el procedimiento de declaración de equivalencia de un título universitario extranjero de Doctor o Doctora al nivel académico de Doctor o Doctora español (nivel MECES 4).",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Obligatoriedad de relacionarse electrónicamente con la Administración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Obligatoriedad del pago de la tasa establecida para la solicitud de la homologación o de la declaración de equivalencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 1.ª Disposiciones generales aplicables a los procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Iniciación del procedimiento. Trámite habilitado y representación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Contenido preceptivo de la solicitud.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Instrucción del procedimiento.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Resolución del procedimiento y notificación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Requisitos formativos complementarios en procedimientos de homologación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Credenciales de homologación y certificado de declaración de equivalencia de un título universitario extranjero.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Recursos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 2.ª Procedimiento de homologación y de declaración de equivalencia de un título universitario extranjero (niveles de Grado y de Máster Universitario)",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Documentación e información que debe acompañar a la solicitud.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 3.ª Procedimiento de declaración de equivalencia de un título universitario extranjero a nivel académico de Doctor o Doctora",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Procedimiento de declaración de equivalencia al Título de Doctor o Doctora.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 3.ª Procedimiento de declaración de equivalencia de un título universitario extranjero a nivel académico de Doctor o Doctora",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Recursos en el procedimiento de declaración de equivalencia al Título de Doctor o Doctora.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2026-25029/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Procedimientos de homologación y de declaración de equivalencia de títulos universitarios oficiales extranjeros",
       "seccion": "Sección 3.ª Procedimiento de declaración de equivalencia de un título universitario extranjero a nivel académico de Doctor o Doctora",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Objeto y competencias en la convalidación de períodos de estudios universitarios.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2026-25029/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Convalidación de estudios universitarios extranjeros o períodos de estos por estudios universitarios oficiales españoles",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Criterios y condiciones de la convalidación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2026-25029/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Convalidación de estudios universitarios extranjeros o períodos de estos por estudios universitarios oficiales españoles",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Estudios universitarios extranjeros objeto del procedimiento de convalidación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2026-25029/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Convalidación de estudios universitarios extranjeros o períodos de estos por estudios universitarios oficiales españoles",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": "20270117"
     }
   ]
 };
