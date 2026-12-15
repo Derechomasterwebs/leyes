@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-15T08:05:11.884328+00:00",
+  "actualizado": "2026-12-15T09:05:08.067390+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261214T102351Z",
+      "fechaActualizacionBoe": "20261215T085107Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -665,7 +665,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2021/09/28/822",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2021-15781/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-15",
       "esNuevaAlta": false,
       "totalArticulos": 37,
       "totalBloques": 8,
@@ -3533,177 +3533,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19810406",
       "fechaPublicacion": "19810428",
-      "fechaActualizacionBoe": "20261203T105452Z",
+      "fechaActualizacionBoe": "20261215T084316Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19810518",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1981/04/06/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1981-9564/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 57,
+      "totalBloques": 7,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 57,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Téngase en cuenta que las provincias de La Coruña y Orense se denominan oficialmente A Coruña y Ourense, según establecen los arts. 1 y 2 de la Ley 2/1998, de 3 de marzo. Ref. BOE-A-1998-5184",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25.",
-          "nota": "Ref. BOE-A-1981-9564 (vigencia 1981-05-18)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19810518",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "1/1981",
@@ -4557,7 +4408,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20060721",
       "fechaPublicacion": "20060725",
-      "fechaActualizacionBoe": "20261214T075238Z",
+      "fechaActualizacionBoe": "20261215T081833Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -4567,7 +4418,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2006/07/21/887",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2006-13371/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-15",
       "esNuevaAlta": false,
       "totalArticulos": 98,
       "totalBloques": 6,
@@ -4592,7 +4443,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031117",
       "fechaPublicacion": "20031118",
-      "fechaActualizacionBoe": "20261214T075238Z",
+      "fechaActualizacionBoe": "20261215T081833Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -4602,7 +4453,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2003/11/17/38",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-20977/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-15",
       "esNuevaAlta": false,
       "totalArticulos": 69,
       "totalBloques": 5,
@@ -5884,7 +5735,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261214T102351Z",
+      "fechaActualizacionBoe": "20261215T085107Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -5894,7 +5745,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-15",
       "esNuevaAlta": false,
       "totalArticulos": 100,
       "totalBloques": 11,
@@ -9504,7 +9355,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19980504",
       "fechaPublicacion": "19980505",
-      "fechaActualizacionBoe": "20261214T071547Z",
+      "fechaActualizacionBoe": "20261215T084535Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -9514,7 +9365,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/1998/05/04/13",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1998-10407/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-15",
       "esNuevaAlta": false,
       "totalArticulos": 7,
       "totalBloques": 1,
@@ -15579,177 +15430,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20070319",
       "fechaPublicacion": "20070320",
-      "fechaActualizacionBoe": "20261127T112245Z",
+      "fechaActualizacionBoe": "20261215T082541Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20070320",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2007/03/19/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-5825/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 250,
+      "totalBloques": 11,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 250,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Andalucía.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Territorio.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Símbolos.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Capitalidad y sedes.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Condición de andaluz o andaluza.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Andaluces y andaluzas en el exterior.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Eficacia territorial de las normas autonómicas.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Derecho propio de Andalucía.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Derechos.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Objetivos básicos de la Comunidad Autónoma.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Promoción de los valores democráticos y ciudadanos.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Titulares.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Alcance e interpretación de los derechos y principios.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Prohibición de discriminación.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Igualdad de género.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Protección contra la violencia de género.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Protección de la familia.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Menores.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Mayores.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Testamento vital y dignidad ante el proceso de la muerte.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Educación.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Salud.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Prestaciones sociales.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Personas con discapacidad o dependencia.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Vivienda.",
-          "nota": "Ref. BOE-A-2007-5825 (vigencia 2007-03-20)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20070320",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 1,
       "alias": [
         "2/2007"
@@ -438725,7 +438427,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "19830222",
       "fechaPublicacion": "19830905",
-      "fechaActualizacionBoe": "20260626T074733Z",
+      "fechaActualizacionBoe": "20261215T084315Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -438733,171 +438435,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19830321",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ga/l/1983/02/22/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1983-23788/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 57,
       "totalBloques": 5,
       "articulosConHistorial": 30,
-      "modificadosUltimaPasada": 57,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Se modifica por el art. 1 de la Ley 11/1988, de 20 de octubre. Ref. BOE-A-1988-27172.",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se añade el párrafo 4 por la disposición adicional 8.2 de la Ley 2/2007, de 28 de marzo. Ref. BOE-A-2007-10021.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Se modifican los apartados 13 y 19 y se añade el apartado 20 por la disposición adicional 8.3 a 5 de la Ley 2/2007, de 28 de marzo. Ref. BOE-A-2007-10021.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Se modifica por el art. 3 de la Ley 11/1988, de 20 de octubre. Ref. BOE-A-1988-27172.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica por el art. 4 de la Ley 11/1988, de 20 de octubre. Ref. BOE-A-1988-27172.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Se modifica el apartado 7 por el art. 2 de la Ley 12/2007, de 27 de julio. Ref. BOE-A-2007-16612.",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Se modifica por el art. 6 de la Ley 11/1988, de 20 de octubre. Ref. BOE-A-1988-27172.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Se modifica por el art. 7 de la Ley 11/1988, de 20 de octubre. Ref. BOE-A-1988-27172.",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25.",
-          "nota": "Ref. BOE-A-1983-23788 (vigencia 1983-03-21)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1/1983"
@@ -595489,7 +595040,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20140414",
       "fechaPublicacion": "20140526",
-      "fechaActualizacionBoe": "20251219T181213Z",
+      "fechaActualizacionBoe": "20261215T084507Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -595497,171 +595048,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20140426",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ga/l/2014/04/14/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2014-5488/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 33,
       "totalBloques": 2,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 33,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la ley.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Concepto de discriminación.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Protección contra represalias.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Medidas de acción positiva.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Divulgación de la información.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Asociaciones, organizaciones y colectivos LGTBI.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Servicio de apoyo y mediación LGTBI.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Acceso y promoción en los cuerpos y fuerzas de seguridad.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Formación de los cuerpos y fuerzas de seguridad.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Medidas de asistencia.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Medidas de promoción de igualdad de trato y no discriminación por parte de la Administración autonómica gallega.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Organizaciones sindicales y empresariales. Negociación colectiva.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Derecho a la igualdad de trato y no discriminación en el trabajo por cuenta propia.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Concepto de familia.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Adopción.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Medidas de prevención y a favor de la visibilidad.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Apoyo a víctimas de discriminación.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Medidas de información y formación del personal sanitario.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Transexualidad.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Campañas de educación sexual.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Inclusión de la realidad LGTBI en los planes de estudios.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Actitudes.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Formación del personal docente.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Divulgación de la realidad LGTBI entre las ANPA.",
-          "nota": "Ref. BOE-A-2014-5488 (vigencia 2014-04-26)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2/2014"
@@ -623035,7 +622435,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20110630",
       "fechaPublicacion": "20110730",
-      "fechaActualizacionBoe": "20251219T130646Z",
+      "fechaActualizacionBoe": "20261215T084315Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -623043,171 +622443,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20110913",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ga/l/2011/06/30/3",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-13120/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 119,
       "totalBloques": 4,
       "articulosConHistorial": 5,
-      "modificadosUltimaPasada": 119,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Transversalidad.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Órganos asesores y de participación.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Planificación estratégica de ayuda a las familias.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Principios rectores.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Protección de la familia.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Competencias.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Grupos de familias de especial consideración.",
-          "nota": "Se añaden las letras g) y h) por la disposición final 3.1 de la Ley 5/2021, de 2 de febrero. Ref. BOE-A-2021-5136#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Concepto y condiciones.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Categorías de familias numerosas.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Acreditación de la condición de familia numerosa.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Concepto.",
-          "nota": "Se modifica por la disposición final 3.2 de la Ley 5/2021, de 2 de febrero. Ref. BOE-A-2021-5136#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Concepto.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Concepto.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Concepto.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Concepto.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17-bis",
-          "titulo": "Artículo 17 bis. Concepto.",
-          "nota": "Se añade por la disposición final 3.3 de la Ley 5/2021, de 2 de febrero. Ref. BOE-A-2021-5136#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-17-ter",
-          "titulo": "Artículo 17 ter. Concepto.",
-          "nota": "Se añade por la disposición final 3.3 de la Ley 5/2021, de 2 de febrero. Ref. BOE-A-2021-5136#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Trato preferente de los miembros de las familias de especial consideración.",
-          "nota": "Se modifica la letra f) por la disposición final 3.4 de la Ley 5/2021, de 2 de febrero. Ref. BOE-A-2021-5136#df-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Principios rectores.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Potenciación de políticas públicas por la administración pública.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. De la atención sociosanitaria.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. De la educación y la formación.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. De la participación.",
-          "nota": "Ref. BOE-A-2011-13120 (vigencia 2011-09-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "3/2011"

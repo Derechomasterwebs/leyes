@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2007-5825.
+// Índice de artículos de BOE-A-2007-5825 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2007-5825"] = {
   "idBoe": "BOE-A-2007-5825",
@@ -7,2763 +7,3267 @@ window.BOE_INDICES["BOE-A-2007-5825"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20070319",
   "fechaPublicacion": "20070320",
-  "fechaActualizacionBoe": "20261127T112245Z",
+  "fechaVigencia": "20070320",
+  "fechaActualizacionBoe": "20261215T082541Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/2007/03/19/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-15",
   "proximaVigenciaBoe": "",
+  "totalBloques": 11,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Andalucía.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Territorio.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Símbolos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Capitalidad y sedes.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Condición de andaluz o andaluza.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Andaluces y andaluzas en el exterior.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Eficacia territorial de las normas autonómicas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Derecho propio de Andalucía.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Derechos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Objetivos básicos de la Comunidad Autónoma.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Promoción de los valores democráticos y ciudadanos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2007-5825/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Titulares.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Alcance e interpretación de los derechos y principios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Prohibición de discriminación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Igualdad de género.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Protección contra la violencia de género.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Protección de la familia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Menores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Mayores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Testamento vital y dignidad ante el proceso de la muerte.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Educación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Salud.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Prestaciones sociales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Personas con discapacidad o dependencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Vivienda.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Trabajo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Consumidores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Medio ambiente.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Acceso a la justicia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Participación política.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Buena administración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Protección de datos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Cultura.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Acceso a las tecnologías de la información y de la comunicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Orientación sexual.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Deberes.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO II — Derechos y deberes",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Principios rectores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO III — Principios rectores de las políticas públicas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Vinculación de los poderes públicos y de los particulares.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO IV — Garantías",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Protección jurisdiccional.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO IV — Garantías",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Efectividad de los principios rectores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO IV — Garantías",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Defensa de los derechos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2007-5825/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos sociales, deberes y políticas públicas",
       "capitulo": "CAPÍTULO IV — Garantías",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Clasificación de las competencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Clasificación y principios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Alcance territorial y efectos de las competencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Clasificación y principios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Principios de eficacia, proximidad y coordinación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Clasificación y principios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Fomento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Clasificación y principios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Instituciones de autogobierno.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Administraciones Públicas andaluzas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Agricultura, ganadería, pesca, aprovechamientos agroforestales, desarrollo rural y denominaciones de calidad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Energía y minas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Agua.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Cuenca Hidrográfica del Guadalquivir.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Educación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Universidades.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Investigación, desarrollo e innovación tecnológica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Salud, sanidad y farmacia.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Vivienda, urbanismo, ordenación del territorio y obras públicas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Medio ambiente, espacios protegidos y sostenibilidad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Actividad económica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Organización territorial.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Régimen local.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Servicios sociales, voluntariado, menores y familias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Inmigración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Empleo, relaciones laborales y seguridad social.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Transportes y comunicaciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Policía autonómica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Protección civil y emergencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Seguridad y competencias en materia penitenciaria.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Cultura y patrimonio.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Medios de comunicación social y servicios de contenido audiovisual.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Publicidad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Turismo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Deportes, espectáculos y actividades recreativas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Políticas de género.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Políticas de juventud.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Cajas de ahorro, entidades de crédito, bancos, seguros y mutualidades no integradas en el sistema de Seguridad Social.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Función pública y estadística.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Notariado y registros públicos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Consultas populares.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Asociaciones, fundaciones y corporaciones de derecho público.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Administración de Justicia.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Juego.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Protección de datos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Denominaciones de origen y otras menciones de calidad.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Organización de servicios básicos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Ejercicio de las funciones y servicios inherentes a las competencias de la Comunidad Autónoma.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Participación en la ordenación general de la actividad económica.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Procesos de designación de los miembros de los organismos económicos y sociales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Coordinación con el Estado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2007-5825/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Competencias de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Estructura territorial.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Principios de la organización territorial.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. El municipio.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Competencias propias de los municipios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Transferencia y delegación de competencias en los Ayuntamientos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Agrupación de municipios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Órgano de relación de la Junta de Andalucía y los Ayuntamientos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. La provincia.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Comarcas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Ley de régimen local.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2007-5825/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Organización territorial de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. La Junta de Andalucía.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Representación e inviolabilidad.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Composición, elección y mandato.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Autonomía parlamentaria.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Organización y funcionamiento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Régimen electoral.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Ley electoral.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Funciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Presencia equilibrada de hombres y mujeres en los nombramientos y designaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — El Parlamento de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Potestad legislativa.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Decretos legislativos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Decretos-leyes.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Iniciativa legislativa.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Potestad reglamentaria.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Participación ciudadana en el procedimiento legislativo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Impacto de género.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Control de constitucionalidad.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Promulgación y publicación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Elaboración de las normas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Funciones y responsabilidad ante el Parlamento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — El Presidente de la Junta",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Elección y responsabilidad ante los tribunales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — El Presidente de la Junta",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Composición y funciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — El Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Cese.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — El Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Estatuto y régimen jurídico.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — El Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Responsabilidad ante los tribunales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — El Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Potestad expropiatoria y responsabilidad patrimonial.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — El Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Responsabilidad solidaria del Consejo de Gobierno.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — De las relaciones entre el Parlamento y el Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Cuestión de confianza.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — De las relaciones entre el Parlamento y el Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Moción de censura.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — De las relaciones entre el Parlamento y el Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Disolución del Parlamento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — De las relaciones entre el Parlamento y el Consejo de Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Defensor del Pueblo Andaluz.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VI — Otras instituciones de autogobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Consejo Consultivo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VI — Otras instituciones de autogobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Cámara de Cuentas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VI — Otras instituciones de autogobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Consejo Audiovisual de Andalucía.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VI — Otras instituciones de autogobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Consejo Económico y Social.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VI — Otras instituciones de autogobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Principios de actuación y gestión de competencias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Participación ciudadana.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Principio de representación equilibrada de hombres y mujeres.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Función y empleos públicos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Prestación de servicios y cartas de derechos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Evaluación de políticas públicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. La Comunidad Autónoma como Administración Pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2007-5825/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Organización institucional de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO VII — La Administración de la Junta de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. El Tribunal Superior de Justicia de Andalucía.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Competencia de los órganos jurisdiccionales en Andalucía.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Competencias del Tribunal Superior de Justicia.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. El Presidente del Tribunal Superior de Justicia y el Fiscal Superior de Andalucía.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. El Consejo de Justicia de Andalucía.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO II — El Consejo de Justicia de Andalucía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Asunción competencial.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Oposiciones y concursos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Medios personales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Medios materiales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Oficina judicial e instituciones y servicios de apoyo.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. Justicia gratuita. Procedimientos de mediación y conciliación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. Demarcación, planta y capitalidad judiciales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Justicia de paz y de proximidad.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Cláusula subrogatoria.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Participación en la Administración de Justicia.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Relaciones de la Administración de Justicia con la ciudadanía.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2007-5825/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — El Poder Judicial en Andalucía",
       "capitulo": "CAPÍTULO III — Competencias de la Junta de Andalucía en materia de administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Subordinación al interés general.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Principios y objetivos básicos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Entes instrumentales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159. Diálogo y concertación social.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160. Función consultiva en materia económica y social.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161. Cohesión social y territorial.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162. Sector financiero.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163. Modernización económica. Acceso a los medios de producción.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164. Defensa de la competencia.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165. Participación en la ordenación general de la economía.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO I — Economía",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166. Protección de los derechos laborales y sindicales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167. Igualdad de la mujer en el empleo.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168. Conciliación de la vida laboral, familiar y personal.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169. Políticas de empleo.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170. Participación de los trabajadores en las empresas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171. Seguridad y salud laboral.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172. Trabajadores autónomos y cooperativas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173. Relaciones laborales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174. Contratación y subvención pública.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO II — Empleo y relaciones laborales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175. Principios generales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176. Recursos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177. Actualización de la financiación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178. Tributos cedidos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179. Principios rectores de la potestad tributaria.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180. Competencias en materia tributaria.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181. Organización en materia tributaria.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182. Órganos económico-administrativos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
       "titulo": "Artículo 183. Relaciones de la Comunidad Autónoma con la Administración financiera del Estado.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
       "titulo": "Artículo 184. Comisión Mixta de Asuntos Económicos y Fiscales Estado-Comunidad Autónoma.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
       "titulo": "Artículo 185. Gestión de los fondos europeos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
       "titulo": "Artículo 186. Tratamiento fiscal.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
       "titulo": "Artículo 187. Deuda pública y operaciones de crédito.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
       "titulo": "Artículo 188. Patrimonio.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección primera. Recursos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
       "titulo": "Artículo 189. Asignación del gasto público.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección segunda. Gasto público y presupuesto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
       "titulo": "Artículo 190. Ley del presupuesto.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección segunda. Gasto público y presupuesto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
       "titulo": "Artículo 191. Autonomía y competencias financieras.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección tercera. Haciendas locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
       "titulo": "Artículo 192. Colaboración de la Comunidad Autónoma.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección tercera. Haciendas locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
       "titulo": "Artículo 193. El Catastro.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección tercera. Haciendas locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
       "titulo": "Artículo 194. Órgano de fiscalización.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2007-5825/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Economía, empleo y hacienda",
       "capitulo": "CAPÍTULO III — Hacienda de la Comunidad Autónoma",
       "seccion": "Sección cuarta. Fiscalización externa del sector público andaluz",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
       "titulo": "Artículo 195. Conservación de la biodiversidad.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
       "titulo": "Artículo 196. Uso sostenible de los recursos naturales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-197",
       "titulo": "Artículo 197. Producción y desarrollo sostenible.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
       "titulo": "Artículo 198. Residuos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-199",
       "titulo": "Artículo 199. Desarrollo tecnológico y biotecnológico.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-200",
       "titulo": "Artículo 200. Prevención de incendios forestales y lucha contra la desertificación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
       "titulo": "Artículo 201. Protección ante la contaminación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
       "titulo": "Artículo 202. Desarrollo rural.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-203",
       "titulo": "Artículo 203. Uso eficiente del suelo y sistemas integrales de transporte.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
       "titulo": "Artículo 204. Utilización racional de los recursos energéticos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
       "titulo": "Artículo 205. Protección de los animales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-206",
       "titulo": "Artículo 206. Incentivos y medidas fiscales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2007-5825/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Medio ambiente",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
       "titulo": "Artículo 207. Derecho a la información.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
       "titulo": "Artículo 208. Medios audiovisuales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
       "titulo": "Artículo 209. Publicidad institucional.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
       "titulo": "Artículo 210. Servicio público de radiotelevisión.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
       "titulo": "Artículo 211. Medios de comunicación públicos.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
       "titulo": "Artículo 212. La cultura andaluza.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
       "titulo": "Artículo 213. Reconocimiento y uso de la modalidad lingüística andaluza.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
       "titulo": "Artículo 214. Control parlamentario.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
       "titulo": "Artículo 215. Nuevos canales audiovisuales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
       "titulo": "Artículo 216. Espacio radioeléctrico.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
       "titulo": "Artículo 217. Protección de los derechos en los medios audiovisuales.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-2007-5825/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Medios de comunicación social",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
       "titulo": "Artículo 218.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
       "titulo": "Artículo 219. Principios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
       "titulo": "Artículo 220. Comisión Bilateral de Cooperación Junta de Andalucía-Estado.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-221",
       "titulo": "Artículo 221. Instrumentos de colaboración.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
       "titulo": "Artículo 222. Participación en la planificación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
       "titulo": "Artículo 223. Senadores por Andalucía.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-224",
       "titulo": "Artículo 224. Participación en los procesos de designación en los órganos constitucionales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-225",
       "titulo": "Artículo 225. Representación de la Comunidad Autónoma.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO I — Relaciones con el Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-226",
       "titulo": "Artículo 226. Convenios y acuerdos de cooperación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Relaciones con otras Comunidades y Ciudades Autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-227",
       "titulo": "Artículo 227. Convenios de carácter cultural.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Relaciones con otras Comunidades y Ciudades Autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-228",
       "titulo": "Artículo 228. Relaciones con Ceuta y Melilla.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Relaciones con otras Comunidades y Ciudades Autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-229",
       "titulo": "Artículo 229. Representación de la Comunidad Autónoma de Andalucía.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO II — Relaciones con otras Comunidades y Ciudades Autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-230",
       "titulo": "Artículo 230. Marco de relación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-231",
       "titulo": "Artículo 231. Participación en la voluntad del Estado.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-232",
       "titulo": "Artículo 232. Participación en las decisiones de la Unión Europea.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-233",
       "titulo": "Artículo 233. Información del Estado.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-234",
       "titulo": "Artículo 234. Participación y representación en las instituciones y organismos de la Unión Europea.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-235",
       "titulo": "Artículo 235. Desarrollo y aplicación del derecho de la Unión Europea.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-236",
       "titulo": "Artículo 236. Delegación Permanente de la Junta de Andalucía.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-237",
       "titulo": "Artículo 237. Consulta al Parlamento de Andalucía.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-238",
       "titulo": "Artículo 238. Acciones ante el Tribunal de Justicia.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-239",
       "titulo": "Artículo 239. Relaciones con las regiones europeas.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO III — Relaciones con las instituciones de la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-240",
       "titulo": "Artículo 240. Tratados y convenios.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — Acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-241",
       "titulo": "Artículo 241. Acuerdos de colaboración.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — Acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-242",
       "titulo": "Artículo 242. Participación en organismos internacionales.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — Acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-243",
       "titulo": "Artículo 243. Relaciones culturales con otros Estados.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — Acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-244",
       "titulo": "Artículo 244. Participación en foros y encuentros.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO IV — Acción exterior",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-245",
       "titulo": "Artículo 245. Principio de solidaridad.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — Cooperación al desarrollo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-246",
       "titulo": "Artículo 246. Cooperación interregional y transfronteriza.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — Cooperación al desarrollo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-247",
       "titulo": "Artículo 247. Coordinación de la acción exterior en materia de cooperación.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-2007-5825/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Relaciones institucionales de la Comunidad Autónoma",
       "capitulo": "CAPÍTULO V — Cooperación al desarrollo",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-248",
       "titulo": "Artículo 248. Iniciativa y procedimiento ordinario.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2007-5825/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-249",
       "titulo": "Artículo 249. Procedimiento simplificado.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2007-5825/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-250",
       "titulo": "Artículo 250. Retirada de la propuesta de reforma.",
+      "bloque": "title11",
       "archivo": "leyes/BOE-A-2007-5825/title11.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1981-9564.
+// Índice de artículos de BOE-A-1981-9564 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1981-9564"] = {
   "idBoe": "BOE-A-1981-9564",
@@ -7,640 +7,758 @@ window.BOE_INDICES["BOE-A-1981-9564"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19810406",
   "fechaPublicacion": "19810428",
-  "fechaActualizacionBoe": "20261203T105452Z",
+  "fechaVigencia": "19810518",
+  "fechaActualizacionBoe": "20261215T084316Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/1981/04/06/1",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-15",
   "proximaVigenciaBoe": "",
+  "totalBloques": 7,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1981-9564/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1981-9564/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del poder gallego",
       "capitulo": "CAPÍTULO I — Del Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO II",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO II",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO II",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO II",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO II",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1981-9564/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "De la Junta y de su Presidente",
       "capitulo": "CAPÍTULO III — De la Administración de Justicia en Galicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO I — De las competencias en general",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO II — Del régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1981-9564/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las competencias de Galicia",
       "capitulo": "CAPÍTULO II — Del régimen jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1981-9564/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración Pública Gallega",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1981-9564/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración Pública Gallega",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1981-9564/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De la Administración Pública Gallega",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1981-9564/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De la economía y la hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1981-9564/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la reforma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1981-9564/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De la reforma",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
