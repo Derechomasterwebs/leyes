@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2014-5488"] = {
   "fechaDisposicion": "20140414",
   "fechaPublicacion": "20140526",
   "fechaVigencia": "20140426",
-  "fechaActualizacionBoe": "20261215T084507Z",
+  "fechaActualizacionBoe": "20261215T091245Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

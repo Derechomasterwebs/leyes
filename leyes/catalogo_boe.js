@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-15T09:05:08.067390+00:00",
+  "actualizado": "2026-12-15T10:06:17.610556+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -655,7 +655,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20210928",
       "fechaPublicacion": "20210929",
-      "fechaActualizacionBoe": "20261215T085107Z",
+      "fechaActualizacionBoe": "20261215T092017Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -1469,165 +1469,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230124",
       "fechaPublicacion": "20230125",
-      "fechaActualizacionBoe": "20261204T084628Z",
+      "fechaActualizacionBoe": "20261215T095234Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20230126",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/36",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-2027/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 23,
+      "totalBloques": 4,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 23,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Creación de un Sistema de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Cálculo de las obligaciones y de las necesidades de ahorro energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Cumplimiento de las obligaciones de ahorro energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Acreditación de las necesidades de ahorro energético adjudicadas mediante un mecanismo de subasta.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Certificados de ahorro energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Sujeto delegado.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Contrato de delegación.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Registro Nacional de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Verificación de los ahorros de energía.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Emisión de los Certificados de Ahorro Energético e inscripción en el Registro Nacional.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Liquidación de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Transmisión de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Coordinador Nacional del Sistema de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Gestor Autonómico del Sistema de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Catálogo de medidas estandarizadas de eficiencia energética.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Subastas de necesidades de ahorro energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Plataforma electrónica.",
-          "nota": "Se añade el apartado 4 por la disposición final 16.1 del Real Decreto-ley 7/2026, de 20 de marzo. Ref. BOE-A-2026-6544#df-16",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Comisión de Coordinación del Sistema de Certificados de Ahorro Energético.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Inspección y control.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Procedimiento sancionador.",
-          "nota": "Ref. BOE-A-2023-2027 (vigencia 2023-01-26)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20230126",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "36/2023"
@@ -5735,7 +5598,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261215T085107Z",
+      "fechaActualizacionBoe": "20261215T092018Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -25546,7 +25409,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20141015",
       "fechaPublicacion": "20141017",
-      "fechaActualizacionBoe": "20261123T140118Z",
+      "fechaActualizacionBoe": "20261215T095234Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -25554,171 +25417,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20141017",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2014/10/15/18",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2014-10517/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 127,
       "totalBloques": 5,
       "articulosConHistorial": 45,
-      "modificadosUltimaPasada": 127,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Modificación de la Ley 66/1997, de 30 de diciembre, de Medidas Fiscales, Administrativas y del Orden Social, para adaptar el Fondo para Operaciones de Inversión en el Exterior de la Pequeña y Mediana Empresa (FONPYME).",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Programa de garantías del Instituto de Crédito Oficial para favorecer la financiación y la internacionalización de la empresa española.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Cancelación de las operaciones de préstamo formalizadas por las entidades locales con el Fondo para la Financiación de los Pagos a Proveedores.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Declaración de zonas de gran afluencia turística en los municipios que reuniesen en 2013 los requisitos del artículo 5.5 de la Ley 1/2004, de 21 de diciembre, de Horarios Comerciales, en la redacción dada por el artículo 7.2 de esta Ley.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Declaración de zonas de gran afluencia turística de la Disposición adicional undécima del Real Decreto-ley 20/2012, de 13 de julio, de medidas para garantizar la estabilidad presupuestaria y de fomento de la competitividad.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Modificación de la Ley 7/1996, de 15 de enero, de Ordenación del Comercio Minorista.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Modificación de la Ley 1/2004, de 21 de diciembre, de Horarios Comerciales.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Modificación de la Ley 55/2007, de 28 de diciembre, del Cine.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Objeto y ámbito de aplicación.",
-          "nota": "Se modifica el apartado 1 por la disposición final 3.1 de la Ley 22/2014, de 12 de noviembre. Ref. BOE-A-2014-11714#dftercera.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Definiciones.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Límites máximos a las tasas de intercambio.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Prohibición de la repercusión de gastos al ordenante.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Obligaciones de información al Banco de España.",
-          "nota": "Se añade el apartado 4 por la disposición final 3.2 de la Ley 22/2014, de 12 de noviembre. Ref. BOE-A-2014-11714#dftercera.",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Seguimiento.",
-          "nota": "Se modifica por la disposición final 3.3 de la Ley 22/2014, de 12 de noviembre. Ref. BOE-A-2014-11714#dftercera.",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Régimen sancionador.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Finalidad y objeto.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Gestión directa de los aeropuertos de interés general.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Cambio de denominación.",
-          "nota": "Se modifica el apartado 2 por la disposición final 3 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Definiciones en el ámbito aeroportuario.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Competencias, deber de colaboración y financiación.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Servicio de interés económico general.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Garantías para el mantenimiento de la red de aeropuertos de interés general.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Documento de Regulación Aeroportuaria.",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Propuesta de Aena, S.M.E., S.A., de Documento de Regulación Aeroportuaria (DORA) y consultas.",
-          "nota": "Se modifica por la disposición final 3 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Elaboración y propuesta de aprobación del Documento de Regulación Aeroportuaria (DORA).",
-          "nota": "Ref. BOE-A-2014-10517 (vigencia 2014-10-17)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "18/2014"
@@ -595040,7 +594752,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20140414",
       "fechaPublicacion": "20140526",
-      "fechaActualizacionBoe": "20261215T084507Z",
+      "fechaActualizacionBoe": "20261215T091245Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -622435,7 +622147,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20110630",
       "fechaPublicacion": "20110730",
-      "fechaActualizacionBoe": "20261215T084315Z",
+      "fechaActualizacionBoe": "20261215T091245Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",

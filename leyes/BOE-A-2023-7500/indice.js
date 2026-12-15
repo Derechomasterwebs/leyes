@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2023-7500"] = {
   "fechaDisposicion": "20230322",
   "fechaPublicacion": "20230323",
   "fechaVigencia": "20230412",
-  "fechaActualizacionBoe": "20261215T085107Z",
+  "fechaActualizacionBoe": "20261215T092018Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

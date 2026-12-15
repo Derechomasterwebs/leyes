@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2023-2027.
+// Índice de artículos de BOE-A-2023-2027 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2023-2027"] = {
   "idBoe": "BOE-A-2023-2027",
@@ -7,266 +7,316 @@ window.BOE_INDICES["BOE-A-2023-2027"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20230124",
   "fechaPublicacion": "20230125",
-  "fechaActualizacionBoe": "20261204T084628Z",
+  "fechaVigencia": "20230126",
+  "fechaActualizacionBoe": "20261215T095234Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2023/01/24/36",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-15",
   "proximaVigenciaBoe": "",
+  "totalBloques": 4,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto y finalidad.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-2027/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Definiciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-2027/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Ámbito de aplicación.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2023-2027/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Creación de un Sistema de Certificados de Ahorro Energético.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-2027/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Cálculo de las obligaciones y de las necesidades de ahorro energético.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-2027/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Cumplimiento de las obligaciones de ahorro energético.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-2027/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Acreditación de las necesidades de ahorro energético adjudicadas mediante un mecanismo de subasta.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-2027/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Certificados de ahorro energético.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-2027/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Sujeto delegado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-2027/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Sujetos delegados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Contrato de delegación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2023-2027/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Sujetos delegados",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Registro Nacional de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Verificación de los ahorros de energía.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Emisión de los Certificados de Ahorro Energético e inscripción en el Registro Nacional.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Liquidación de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Transmisión de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Coordinador Nacional del Sistema de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Gestor Autonómico del Sistema de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Catálogo de medidas estandarizadas de eficiencia energética.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Subastas de necesidades de ahorro energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Plataforma electrónica.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Comisión de Coordinación del Sistema de Certificados de Ahorro Energético.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Inspección y control.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Procedimiento sancionador.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2023-2027/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Gestión del Sistema de Certificados de Ahorro Energético",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
