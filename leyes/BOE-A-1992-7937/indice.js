@@ -2,20 +2,20 @@
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1992-7937"] = {
   "idBoe": "BOE-A-1992-7937",
-  "titulo": "Real Decreto 332/1992, de 3 de abril, sobre autorizaciones de Centros docentes privados, para impartir enseñanzas de régimen general no universitarias.",
+  "titulo": "Real Decreto 332/1992, de 3 de abril, sobre autorizaciones de centros docentes privados, para impartir enseñanzas de régimen general no universitarias.",
   "rango": "Real Decreto",
   "ambito": "Estatal",
   "fechaDisposicion": "19920403",
   "fechaPublicacion": "19920409",
   "fechaVigencia": "19920410",
-  "fechaActualizacionBoe": "20260306T083031Z",
+  "fechaActualizacionBoe": "20261215T112026Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/1992/04/03/332",
-  "actualizadoLocal": "2026-12-05",
+  "actualizadoLocal": "2026-12-15",
   "proximaVigenciaBoe": "",
   "totalBloques": 5,
   "articulos": [

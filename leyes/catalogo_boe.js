@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-15T11:04:48.338135+00:00",
+  "actualizado": "2026-12-15T12:05:29.708403+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -3212,177 +3212,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19820701",
       "fechaPublicacion": "19820710",
-      "fechaActualizacionBoe": "20261203T115808Z",
+      "fechaActualizacionBoe": "20261215T105046Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19820710",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1982/07/01/5",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1982-17235/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 81,
+      "totalBloques": 10,
       "articulosConHistorial": 61,
-      "modificadosUltimaPasada": 81,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Se modifica por el art. 2 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se modifica por el art. 3 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Se modifica por el art. 4 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Se modifica por el art. 5 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Se modifica por el art. 6 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Se modifica por el art. 7 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica por el art. 8 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Se modifica por el art. 11 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Se modifica por el art. 12 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Se modifica por el art. 13 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Se modifica por el art. 14 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Se modifica por el art. 15 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Se modifica por el art. 16 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Se modifica por el art. 17 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Se modifica por el art. 18 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Se modifica por el art. 19 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Se modifica por el art. 20 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Se modifica por el art. 21 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Se modifica por el art. 22 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Se modifica por el art. 24 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se modifica por el art. 25 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Se modifica por el art. 26 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Se modifica por el art. 27 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Se modifica por el art. 28 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25.",
-          "nota": "Se modifica por el art. 29 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19820710",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "5/1982",
@@ -25409,7 +25260,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20141015",
       "fechaPublicacion": "20141017",
-      "fechaActualizacionBoe": "20261215T095234Z",
+      "fechaActualizacionBoe": "20261215T104916Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -142091,12 +141942,12 @@ window.BOE_CATALOGO = {
     },
     "BOE-A-1992-7937": {
       "idBoe": "BOE-A-1992-7937",
-      "titulo": "Real Decreto 332/1992, de 3 de abril, sobre autorizaciones de Centros docentes privados, para impartir enseñanzas de régimen general no universitarias.",
+      "titulo": "Real Decreto 332/1992, de 3 de abril, sobre autorizaciones de centros docentes privados, para impartir enseñanzas de régimen general no universitarias.",
       "rango": "Real Decreto",
       "ambito": "Estatal",
       "fechaDisposicion": "19920403",
       "fechaPublicacion": "19920409",
-      "fechaActualizacionBoe": "20260306T083031Z",
+      "fechaActualizacionBoe": "20261215T112026Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -142104,141 +141955,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19920410",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1992/04/03/332",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1992-7937/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 20,
       "totalBloques": 5,
       "articulosConHistorial": 3,
-      "modificadosUltimaPasada": 20,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis.",
-          "nota": "Se añade por el art. 2.1 del Real Decreto 131/2010, de 12 de febrero. Ref. BOE-A-2010-4131.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Se modifica por el art. 2.2 del Real Decreto 131/2010, de 12 de febrero. Ref. BOE-A-2010-4131.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Se modifica por el art. 2.3 del Real Decreto 131/2010, de 12 de febrero. Ref. BOE-A-2010-4131.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica por el art. 2.4 del Real Decreto 131/2010, de 12 de febrero. Ref. BOE-A-2010-4131.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1992-7937 (vigencia 1992-04-10)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "332/1992"

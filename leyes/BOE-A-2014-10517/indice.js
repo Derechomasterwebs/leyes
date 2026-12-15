@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2014-10517"] = {
   "fechaDisposicion": "20141015",
   "fechaPublicacion": "20141017",
   "fechaVigencia": "20141017",
-  "fechaActualizacionBoe": "20261215T095234Z",
+  "fechaActualizacionBoe": "20261215T104916Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

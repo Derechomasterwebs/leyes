@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1982-17235.
+// Índice de artículos de BOE-A-1982-17235 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1982-17235"] = {
   "idBoe": "BOE-A-1982-17235",
@@ -7,904 +7,1070 @@ window.BOE_INDICES["BOE-A-1982-17235"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19820701",
   "fechaPublicacion": "19820710",
-  "fechaActualizacionBoe": "20261203T115808Z",
+  "fechaVigencia": "19820710",
+  "fechaActualizacionBoe": "20261215T105046Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/1982/07/01/5",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-15",
   "proximaVigenciaBoe": "",
+  "totalBloques": 10,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1982-17235/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — La Comunitat Valenciana",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1982-17235/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los derechos de los valencianos y valencianas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO I — Se modifica por el art. 24 de la Ley Orgánica 1/2006, de 10 de abril. Ref. BOE-A-2006-6472.",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO II — Les Corts Valencianes o Les Corts",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO III — El President de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO III — El President de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO IV — El Consell",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO IV — El Consell",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO IV — El Consell",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO IV — El Consell",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO V — La Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO V — La Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO V — La Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO V — La Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO V — La Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. El Síndic de Greuges.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección primera. De las instituciones comisionadas por les Corts",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. La Sindicatura de Comptes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección primera. De las instituciones comisionadas por les Corts",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. El Consell Valenciá de Cultura.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección segunda. De las instituciones consultivas y normativas de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. L'Acadèmia Valenciana de la Llengua.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección segunda. De las instituciones consultivas y normativas de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. El Comité Econòmic i Social.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección segunda. De las instituciones consultivas y normativas de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. El Consell Jurídic Consultiu.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VI — De las otras Instituciones de la Generalitat",
       "seccion": "Sección segunda. De las instituciones consultivas y normativas de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VII — Régimen Jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VII — Régimen Jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VII — Régimen Jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VII — Régimen Jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1982-17235/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — La Generalitat",
       "capitulo": "CAPÍTULO VII — Régimen Jurídico",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. El Real Monasterio de Santa María de la Valldigna.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1982-17235/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Las Competencias",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1982-17235/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Relaciones con el Estado y otras Comunidades Autónomas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1982-17235/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Relaciones con el Estado y otras Comunidades Autónomas",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1982-17235/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Relaciones con la Unión Europea",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1982-17235/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — Acción Exterior",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1982-17235/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Administración Local",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1982-17235/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Administración Local",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1982-17235/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Administración Local",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-1982-17235/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VIII — Administración Local",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80.",
+      "bloque": "title9",
       "archivo": "leyes/BOE-A-1982-17235/title9.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IX — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81.",
+      "bloque": "title10",
       "archivo": "leyes/BOE-A-1982-17235/title10.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO X — Reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
