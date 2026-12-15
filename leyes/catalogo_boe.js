@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-15T10:06:17.610556+00:00",
+  "actualizado": "2026-12-15T11:04:48.338135+00:00",
   "totalNormas": 5666,
   "meta": {},
   "normas": {
@@ -416982,7 +416982,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20250415",
       "fechaPublicacion": "20250517",
-      "fechaActualizacionBoe": "20260917T073356Z",
+      "fechaActualizacionBoe": "20261215T095736Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -416990,57 +416990,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20250416",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-vc/l/2025/04/15/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2025-9743/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-15",
+      "esNuevaAlta": false,
       "totalArticulos": 6,
       "totalBloques": 1,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 6,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Se modifica el apartado 2 por el art. 102.único de la Ley 3/2026, de 29 de junio. Ref. BOE-A-2026-15683",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Plan especial urbanístico de reconstrucción.",
-          "nota": "Se modifican los apartados 1 y 6.a) por el art. 69 de la Ley 5/2026, de 31 de julio. Ref. BOE-A-2026-19331",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Modificaciones de planeamiento municipal en suelos en situación básica urbanizado.",
-          "nota": "Ref. BOE-A-2025-9743 (vigencia 2025-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Proyectos de reconstrucción local.",
-          "nota": "Ref. BOE-A-2025-9743 (vigencia 2025-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Reglas especiales de compatibilidad urbanística.",
-          "nota": "Ref. BOE-A-2025-9743 (vigencia 2025-04-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Reglas especiales en relación con la reparación, restitución o reconstrucción de edificaciones.",
-          "nota": "Ref. BOE-A-2025-9743 (vigencia 2025-04-16)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "2/2025"
