@@ -1,6 +1,6 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-16T14:02:32.612165+00:00",
+  "generado": "2026-12-16T15:02:20.846870+00:00",
   "total": 97,
   "entradas": [
     {
