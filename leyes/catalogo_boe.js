@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-16T19:04:48.040253+00:00",
+  "actualizado": "2026-12-16T21:04:28.867119+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -40823,7 +40823,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261104",
       "fechaPublicacion": "20261109",
-      "fechaActualizacionBoe": "20261110T120142Z",
+      "fechaActualizacionBoe": "20261216T194341Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -40831,171 +40831,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20261129",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/11/04/954",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-23384/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": false,
       "totalArticulos": 106,
       "totalBloques": 6,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 106,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-desarrollo-de-la",
-          "titulo": "Artículo único. Aprobación del Reglamento de desarrollo de la Ley 40/2006, de 14 de diciembre, del Estatuto de la ciudadanía española en el exterior.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito subjetivo.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Igualdad de género y respeto a la diversidad.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Actuaciones a favor de las víctimas españolas de violencia contra las mujeres residentes en el exterior y en el retorno.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Concepto de retorno.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Definición de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Acreditación de la condición de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Contenido del certificado de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Procedimiento para la expedición del certificado de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Competencia para el reconocimiento de la condición de persona española retornada.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Apoyo a las asociaciones y centros.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Censo de Asociaciones y Centros en el Exterior.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Participación en los órganos consultivos.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Naturaleza y finalidad.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Atribuciones.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Composición.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Presidencia del Consejo General.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Atribuciones de la Presidencia.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Vicepresidencia del Consejo General.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Secretaría del Consejo General.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Comisión Permanente.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Atribuciones de la Comisión Permanente.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Miembros del Consejo General.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Mandato.",
-          "nota": "Ref. BOE-A-2026-23384 (vigencia 2026-11-29)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "954/2026",
