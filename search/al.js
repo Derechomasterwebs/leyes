@@ -76989,6 +76989,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-44",
       "Artículo 44. Condiciones básicas."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "alegasen": [
@@ -90059,6 +90065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Concentración parcelaria."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "aludidos": [

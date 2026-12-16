@@ -3295,6 +3295,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-138",
       "Artículo 138. Sanciones, reincidencia y descalificación"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y mínimo de l"
     ]
   ],
   "toxicas": [

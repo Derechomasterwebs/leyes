@@ -521551,6 +521551,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Retorno."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "definiendose": [
@@ -525633,6 +525639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-45",
       "Artículo 45. Criterios para la determinación de la comp"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "devolviendo": [
@@ -604055,6 +604067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Cómputo de los períodos reconocidos como co"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "degradas": [

@@ -53217,6 +53217,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y mínimo de l"
     ]
   ],
   "platano": [

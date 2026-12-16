@@ -125081,6 +125081,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Suspensión de la revalorización de pensione"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "solidum": [

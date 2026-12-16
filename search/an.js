@@ -83655,6 +83655,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-67",
       "Artículo 67. Seguros."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "anatomica": [

@@ -21679,6 +21679,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-62",
       "Artículo 62. Fondo de Garantía del Pago de Alimentos."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "quedo": [

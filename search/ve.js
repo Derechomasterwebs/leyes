@@ -86081,6 +86081,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-54",
       "Artículo 54. Formación en los centros de atención a las"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "vejez": [
@@ -86713,6 +86719,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-42",
       "Artículo 42. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "veda": [

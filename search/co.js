@@ -671793,6 +671793,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title7",
       "art-159",
       "Artículo 159. Procedimiento para la enajenación de títu"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-3",
+      "Artículo 3. Actualización del tope máximo y mínimo de l"
     ]
   ],
   "comprometerse": [
@@ -912225,6 +912231,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title6",
       "art-69",
       "Artículo 69. Reforma de las estructuras comer­ciales."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "cobrarlos": [
@@ -1002411,6 +1002423,12 @@ window.BOE_SEARCH_SHARDS["co"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de otros vertidos."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "corridos": [

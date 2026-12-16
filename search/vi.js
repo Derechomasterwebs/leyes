@@ -84813,6 +84813,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-388-septies",
       "Artículo 388 septies. Cuantía."
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "visibilidad": [
@@ -102547,6 +102553,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-24",
       "Artículo 24. De los criterios de actuación en el ámbito"
+    ],
+    [
+      "BOE-A-2026-26373",
+      "title1",
+      "art-2",
+      "Artículo 2. Revalorización de las pensiones y de otras "
     ]
   ],
   "visor": [

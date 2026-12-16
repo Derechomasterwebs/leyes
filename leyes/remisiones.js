@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-15T12:05:21.299518+00:00",
+  "actualizado": "2026-12-16T10:04:23.935232+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -91831,7 +91831,7 @@ window.BOE_REMISIONES = {
         ],
         "art-13": [
           {
-            "idBoe": "BOE-A-2006-7899",
+            "idBoe": "BOE-A-2006-624",
             "articulo": "art-117-y",
             "texto": "artículo 117 y de la disposición adicional vigesimoséptima de la Ley Orgánica 2/2006"
           },
@@ -813333,7 +813333,67 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-2026-26373": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-2": [
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-58-y",
+            "texto": "artículos 58 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-27-y",
+            "texto": "artículo 27 y"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-224",
+            "texto": "artículo 224"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-42",
+            "texto": "artículo 42"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-353",
+            "texto": "artículo 353"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-358",
+            "texto": "artículo 358"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-357",
+            "texto": "artículo 357"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-19",
+            "texto": "artículo 19"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-19-bis-y",
+            "texto": "artículo 19 bis y"
+          },
+          {
+            "idBoe": "BOE-A-2026-26373",
+            "articulo": "art-38-ter-d",
+            "texto": "artículo 38 ter d"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5659
+  "totalNormasIndexadas": 5660
 };

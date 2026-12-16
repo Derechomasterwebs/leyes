@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-16T09:04:37.959675+00:00",
-  "totalNormas": 5666,
+  "actualizado": "2026-12-16T10:04:34.936774+00:00",
+  "totalNormas": 5667,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261214T083830Z",
+      "fechaActualizacionBoe": "20261216T091938Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -770,7 +770,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-10566/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-16",
       "esNuevaAlta": false,
       "totalArticulos": 166,
       "totalBloques": 4,
@@ -32936,7 +32936,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20221223",
       "fechaPublicacion": "20221224",
-      "fechaActualizacionBoe": "20261118T134223Z",
+      "fechaActualizacionBoe": "20261216T090411Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -32944,171 +32944,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2022/12/23/31",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2022-22128/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": false,
       "totalArticulos": 124,
       "totalBloques": 8,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 124,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de los Presupuestos Generales del Estado.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. De la aprobación de los estados de gastos e ingresos de las entidades referidas en la letra a) del artículo 1 de la presente ley con presupuesto limitativo.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. De los beneficios fiscales.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. De la financiación de los créditos aprobados en el artículo 2 de la presente ley.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. De los presupuestos de las entidades referidas en la letra b) del artículo 1 de esta ley, con presupuesto estimativo.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Presupuesto del Banco de España.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Principios generales.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Créditos vinculantes.",
-          "nota": "Redactado el apartado Dos.3 conforme a la corrección de errores publicada en BOE núm. 52, de 2 de marzo de 2023. Ref. BOE-A-2023-5478",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Competencias específicas en materia de modificaciones presupuestarias.",
-          "nota": "Redactado el apartado Cuatro conforme a la corrección de errores publicada en BOE núm. 52, de 2 de marzo de 2023. Ref. BOE-A-2023-5478",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. De las limitaciones presupuestarias.",
-          "nota": "Se añade un apartado 4 y los actuales 4, 5 y 6 se renumeran como 5, 6 y 7 por la disposición final 12.1 del Real Decreto-ley 7/2026, de 20 de marzo. Ref. BOE-A-2026-6544#df-12",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. De las ampliaciones e incorporaciones de crédito.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. De la Seguridad Social.",
-          "nota": "Redactado el apartado Cinco conforme a la corrección de errores publicada en BOE núm. 52, de 2 de marzo de 2023. Ref. BOE-A-2023-5478",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Módulo económico de distribución de fondos públicos para sostenimiento de centros concertados.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Autorización de los costes de personal docente y de administración y servicios de la Universidad Nacional de Educación a Distancia (UNED) para el año 2023.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de la Seguridad Social, de la Tesorería General de la Seguridad Social, del Instituto Social de la Marina y de la Gerencia de Informática de la Seguridad Social.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Competencias específicas en materia de modificaciones presupuestarias del Instituto Nacional de Gestión Sanitaria y del Instituto de Mayores y Servicios Sociales.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Aplicación de remanentes de tesorería en el Presupuesto del Instituto de Mayores y Servicios Sociales.",
-          "nota": "Redactado conforme a la corrección de errores publicada en BOE núm. 52, de 2 de marzo de 2023. Ref. BOE-A-2023-5478",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Agencia Estatal de Administración Tributaria.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Bases y coordinación de la planificación general de la actividad económica en materia de gastos de personal al servicio del sector público.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Oferta de Empleo Público, contratos y nombramientos temporales del personal del sector público.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Retribuciones de los Altos Cargos del Gobierno de la Nación, de sus Órganos consultivos, de la Administración General del Estado y otro personal directivo.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Retribuciones de los miembros del Consejo General del Poder Judicial, del Tribunal Constitucional y del Tribunal de Cuentas.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Retribuciones de los funcionarios del Estado incluidos en el ámbito de la aplicación de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en los términos de la disposición final cuarta del EBEP.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Personal laboral del sector público estatal.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Retribuciones del personal de las Fuerzas Armadas.",
-          "nota": "Ref. BOE-A-2022-22128 (vigencia 2023-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "20270101",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "31/2022"
@@ -740657,6 +740506,59 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "1094/2026"
+      ]
+    },
+    "BOE-A-2026-26373": {
+      "idBoe": "BOE-A-2026-26373",
+      "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+      "rango": "Real Decreto-ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20261215",
+      "fechaPublicacion": "20261216",
+      "fechaActualizacionBoe": "20261216T085042Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261216",
+      "vigenciaAgotada": "N",
+      "urlEli": "",
+      "indiceScript": "leyes/BOE-A-2026-26373/indice.js",
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Límite de la cuantía inicial de las pensiones públicas.",
+          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Revalorización de las pensiones y de otras prestaciones públicas.",
+          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actualización del tope máximo y mínimo de las bases de cotización y de otros aspectos en materia de cotización en el sistema de la Seguridad Social.",
+          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "46/2026"
       ]
     }
   }
