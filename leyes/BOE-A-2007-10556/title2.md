@@ -241,10 +241,46 @@ Además de lo anterior, el titular deberá presentar un procedimiento de medida 
 
 (Derogados).
 
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2010-03-14 — en vigor desde 2007-06-01 | redacción BOE-A-2007-10556)
+
+# Artículo 7. Presentación de la solicitud.
+
+En el caso de las instalaciones para cuya autorización sea competente la Administración General del Estado, la solicitud de inclusión en el régimen especial deberá ser presentada por el titular de la instalación o por quien le represente, entendiendo por tales al propietario, arrendatario, concesionario hidráulico o titular de cualquier otro derecho que le vincule con la explotación de una instalación. Esta solicitud deberá acompañarse de la documentación acreditativa de los requisitos a que se refiere el artículo anterior, así como de una memoria-resumen de la entidad peticionaria que deberá contener:
+
+a) Nombre o razón social y domicilio del peticionario.
+
+b) Capital social y accionistas con participación superior al cinco por ciento, en su caso, y participación de éstos. Relación de empresas filiales en las que el titular tenga participación mayoritaria.
+
+c) Las condiciones de eficiencia energética, técnicas y de seguridad de la instalación para la que se solicita la inclusión en el régimen especial.
+
+d) Relación de otras instalaciones acogidas al régimen especial de las que sea titular.
+
+e) Copia del balance y cuenta de resultados correspondiente al último ejercicio fiscal.
+
 <!-- ART:art-8 -->
 # Artículo 8.
 
 (Derogados).
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2010-03-14 — en vigor desde 2007-06-01 | redacción BOE-A-2007-10556)
+
+# Artículo 8. Tramitación y resolución.
+
+1. Cuando los documentos exigidos a los interesados ya estuvieran en poder de cualquier órgano de la Administración actuante, el solicitante podrá acogerse a lo establecido en el artículo 35.f) de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, siempre que haga constar la fecha y el órgano o dependencia en que fueron presentados o, en su caso, emitidos.
+
+En los supuestos de imposibilidad material de obtener el documento, debidamente justificada en el expediente, el órgano competente podrá requerir al solicitante su presentación o, en su defecto, la acreditación por otros medios de los requisitos a que se refiere el documento, con anterioridad a la formulación de la propuesta de resolución.
+
+2. El procedimiento de tramitación de la solicitud se ajustará a lo previsto en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y en sus normas de desarrollo.
+
+3. La Dirección General de Política Energética y Minas notificará la resolución expresa sobre la solicitud en el plazo de tres meses. La falta de notificación de la resolución expresa en plazo tendrá efectos desestimatorios, de acuerdo al artículo 28.3 de la Ley 54/1997, de 27 de noviembre. No obstante, podrá interponerse recurso de alzada ante la autoridad administrativa correspondiente
 
 <!-- ART:art-9 -->
 # Artículo 9. Registro administrativo de instalaciones de producción en régimen especial.

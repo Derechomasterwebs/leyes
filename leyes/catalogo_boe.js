@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-16T11:05:47.088658+00:00",
+  "actualizado": "2026-12-16T12:04:45.248685+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -313545,7 +313545,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20070525",
       "fechaPublicacion": "20070526",
-      "fechaActualizacionBoe": "20251219T112001Z",
+      "fechaActualizacionBoe": "20261216T111134Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -313553,56 +313553,15 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20070601",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2007/05/25/661",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-10556/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": false,
       "totalArticulos": 52,
       "totalBloques": 4,
-      "articulosConHistorial": 30,
-      "modificadosUltimaPasada": 52,
+      "articulosConHistorial": 32,
+      "modificadosUltimaPasada": 2,
       "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Redactado el apartado 1.a).2º conforme a la corrección de errores publicada en BOE núm. 177, de 25 de julio. Ref. BOE-A-2007-14234",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Potencia de las instalaciones.",
-          "nota": "Se añade el apartado 4 por el art. 1.1 del Real Decreto 1565/2010, de 19 de noviembre. Ref. BOE-A-2010-17976.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Competencias administrativas.",
-          "nota": "Se deroga el apartado 4 por la disposición derogatoria única del Real Decreto-ley 1/2012, de 27 de enero. Ref. BOE-A-2012-1310.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis. Modificación sustancial de una instalación preexistente a efectos de su régimen económico.",
-          "nota": "Se deroga por la disposición derogatoria única del Real Decreto-ley 1/2012, de 27 de enero. Ref. BOE-A-2012-1310.",
-          "derogado": true
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Autorización de instalaciones.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Requisitos para la inclusión de una instalación en el régimen especial.",
-          "nota": "Se modifica el apartado 1 por el art. 4.1 del Real Decreto 198/2010, de 26 de febrero. Ref. BOE-A-2010-4172",
-          "derogado": false
-        },
         {
           "slug": "art-7",
           "titulo": "Artículo 7.",
@@ -313614,102 +313573,6 @@ window.BOE_CATALOGO = {
           "titulo": "Artículo 8.",
           "nota": "Se derogan por la disposición derogatoria única.3 del Real Decreto 198/2010, de 26 de febrero. Ref. BOE-A-2010-4172",
           "derogado": true
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Registro administrativo de instalaciones de producción en régimen especial.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Coordinación con las comunidades autónomas y con otros organismos.",
-          "nota": "Se modifica el apartado 3 por la disposición final 2.5 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Inscripción previa.",
-          "nota": "Se modifican los apartados 3 y 4 por la disposición final 2.6 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Inscripción definitiva.",
-          "nota": "Se modifican los apartados 2 y 3 por la disposición final 2.7 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Caducidad y cancelación de la inscripción previa.",
-          "nota": "Se modifica por la disposición final 2.8 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Efectos de la inscripción.",
-          "nota": "Se modifica el apartado 2 por el art. 1.12 del Real Decreto 1565/2010, de 19 de noviembre. Ref. BOE-A-2010-17976.",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Cancelación y revocación de la inscripción definitiva.",
-          "nota": "Se modifica por la disposición final 2.9 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Contratos con las empresas de red.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derechos de los productores en régimen especial.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Obligaciones de los productores en régimen especial.",
-          "nota": "Se modifica el tercer párrafo de la letra d) por la disposición final 2.10 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Remisión de documentación.",
-          "nota": "Se modifican los apartados 2 y 4 por la disposición final 2.11 y 12 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Cesión de la energía eléctrica generada en régimen especial.",
-          "nota": "Se modifica el primer párrafo del apartado 3 por el art. 1.7 del Real Decreto 1565/2010 de 19 de noviembre. Ref. BOE-A-2010-17976.",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Sistema de información del cumplimiento del objetivo de potencia para cada tecnología.",
-          "nota": "Ref. BOE-A-2007-10556 (vigencia 2007-06-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Plazo de mantenimiento de las tarifas y primas reguladas.",
-          "nota": "Se modifica el apartado 2 por el art. 1.12 del Real Decreto 1565/2010, de 19 de noviembre. Ref. BOE-A-2010-17976.",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Instalaciones híbridas.",
-          "nota": "Se modifica el apartado 6 por el art. 1.12 del Real Decreto 1565/2010, de 19 de noviembre. Ref. BOE-A-2010-17976.",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Mecanismos de retribución de la energía eléctrica producida en régimen especial.",
-          "nota": "Se modifican los apartados 4 y 5 por la disposición final 2.13 del Real Decreto 1699/2011, de 18 de noviembre. Ref. BOE-A-2011-19242.",
-          "derogado": false
         }
       ],
       "proximaVigenciaBoe": "",
@@ -313717,7 +313580,6 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "661/2007"

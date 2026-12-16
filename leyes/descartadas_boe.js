@@ -2189,7 +2189,7 @@ window.BOE_DESCARTADAS = {
     "motivo": "sin fecha informada"
   },
   "BOE-A-2008-2824": {
-    "fechaAct": "20251219T114500Z",
+    "fechaAct": "20261216T110815Z",
     "motivo": "sin fecha informada"
   },
   "BOE-A-2008-2596": {
