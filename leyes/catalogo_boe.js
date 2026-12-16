@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-16T10:04:34.936774+00:00",
+  "actualizado": "2026-12-16T11:05:47.088658+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -17849,177 +17849,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20031126",
       "fechaPublicacion": "20031127",
-      "fechaActualizacionBoe": "20261127T081531Z",
+      "fechaActualizacionBoe": "20261216T101620Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2003/11/26/47",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-21614/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": false,
       "totalArticulos": 186,
+      "totalBloques": 7,
       "articulosConHistorial": 80,
-      "modificadosUltimaPasada": 186,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Sector público estatal.",
-          "nota": "Se añade el ordinal 3º a la letra a) del apartado 2 por la disposición final 17.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sector público administrativo, empresarial y fundacional.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Régimen jurídico aplicable.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Concepto y derechos integrantes de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Normas comunes a los derechos de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Límites a que están sujetos los derechos de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Ejercicio de acciones judiciales por la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Normas generales.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Prerrogativas correspondientes a los derechos de naturaleza pública de la Hacienda Pública estatal.",
-          "nota": "Se renumera el apartado 2 como 3 y se añade un apartado 2 por el art. 2 de la Ley 7/2012, de 29 de octubre. Ref. BOE-A-2012-13416.",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Providencia de apremio y suspensión del procedimiento de apremio.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Aplazamiento o fraccionamiento de las cantidades adeudadas a la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Compensación de deudas.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Prescripción de los derechos de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Derechos económicos de baja cuantía.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Intereses de demora.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Gestión de derechos de naturaleza pública de la Seguridad Social y de las entidades del sector público estatal no integrantes de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Derechos de naturaleza privada de la Hacienda Pública estatal.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Fuentes de las obligaciones.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Exigibilidad de las obligaciones.",
-          "nota": "Se modifica por la disposición final 14 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Extinción de las obligaciones.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Prerrogativas.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Intereses de demora.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Prescripción de las obligaciones.",
-          "nota": "Ref. BOE-A-2003-21614 (vigencia 2005-01-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20050101",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "47/2003",
@@ -62287,7 +62138,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19971127",
       "fechaPublicacion": "19971128",
-      "fechaActualizacionBoe": "20261014T075533Z",
+      "fechaActualizacionBoe": "20261216T101621Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -62295,171 +62146,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19971218",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1997/11/27/50",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1997-25336/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-16",
+      "esNuevaAlta": false,
       "totalArticulos": 29,
       "totalBloques": 6,
       "articulosConHistorial": 16,
-      "modificadosUltimaPasada": 29,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Del Gobierno.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Del Presidente del Gobierno.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Del Vicepresidente o Vicepresidentes del Gobierno.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. De los Ministros.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Del Consejo de Ministros.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. De las Comisiones Delegadas del Gobierno.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. De los Secretarios de Estado.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. De la Comisión General de Secretarios de Estado y Subsecretarios.",
-          "nota": "Se añade el apartado 6 por el art. 221.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-33",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Del Secretariado del Gobierno.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. De los Gabinetes.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. De los requisitos de acceso al cargo.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Del nombramiento y cese.",
-          "nota": "Se añade el apartado 2 bis por el art. 7 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#as-3",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. De la suplencia.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Del régimen de incompatibilidades de los miembros del Gobierno.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Del nombramiento, cese, suplencia e incompatibilidades de los Secretarios de Estado.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Del nombramiento y cese de los Directores de los Gabinetes.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. De las normas aplicables al funcionamiento del Gobierno.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Del funcionamiento del Consejo de Ministros.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. De las actas de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Delegación y avocación de competencias.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Del Gobierno en funciones.",
-          "nota": "Ref. BOE-A-1997-25336 (vigencia 1997-12-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Del ejercicio de la iniciativa legislativa y la potestad reglamentaria del Gobierno.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Disposiciones de entrada en vigor.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Plan Anual Normativo.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "50/1997"
@@ -740515,47 +740215,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261215",
       "fechaPublicacion": "20261216",
-      "fechaActualizacionBoe": "20261216T085042Z",
+      "fechaActualizacionBoe": "20261216T101621Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
       "fechaAnulacion": "",
       "fechaVigencia": "20261216",
       "vigenciaAgotada": "N",
-      "urlEli": "",
+      "urlEli": "https://www.boe.es/eli/es/rdl/2026/12/15/46",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-26373/indice.js",
       "actualizadoLocal": "2026-12-16",
-      "esNuevaAlta": true,
+      "esNuevaAlta": false,
       "totalArticulos": 3,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 3,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Límite de la cuantía inicial de las pensiones públicas.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Revalorización de las pensiones y de otras prestaciones públicas.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Actualización del tope máximo y mínimo de las bases de cotización y de otros aspectos en materia de cotización en el sistema de la Seguridad Social.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "46/2026"

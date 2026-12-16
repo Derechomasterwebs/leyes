@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2003-21614.
+// Índice de artículos de BOE-A-2003-21614 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2003-21614"] = {
   "idBoe": "BOE-A-2003-21614",
@@ -7,2059 +7,2435 @@ window.BOE_INDICES["BOE-A-2003-21614"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20031126",
   "fechaPublicacion": "20031127",
-  "fechaActualizacionBoe": "20261127T081531Z",
+  "fechaVigencia": "20050101",
+  "fechaActualizacionBoe": "20261216T101620Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2003/11/26/47",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-16",
   "proximaVigenciaBoe": "",
+  "totalBloques": 7,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO I — Ámbito de aplicación y organización del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Sector público estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO I — Ámbito de aplicación y organización del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Sector público administrativo, empresarial y fundacional.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO I — Ámbito de aplicación y organización del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Régimen jurídico aplicable.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO I — Ámbito de aplicación y organización del sector público estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Concepto y derechos integrantes de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 1.ª Derechos de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Normas comunes a los derechos de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 1.ª Derechos de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Límites a que están sujetos los derechos de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 1.ª Derechos de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Ejercicio de acciones judiciales por la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 1.ª Derechos de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Normas generales.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Prerrogativas correspondientes a los derechos de naturaleza pública de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Providencia de apremio y suspensión del procedimiento de apremio.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Aplazamiento o fraccionamiento de las cantidades adeudadas a la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Compensación de deudas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Prescripción de los derechos de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Derechos económicos de baja cuantía.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Intereses de demora.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Gestión de derechos de naturaleza pública de la Seguridad Social y de las entidades del sector público estatal no integrantes de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 2.ª Régimen jurídico de los derechos de naturaleza pública de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Derechos de naturaleza privada de la Hacienda Pública estatal.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 3.ª Derechos de naturaleza privada de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Fuentes de las obligaciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Exigibilidad de las obligaciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Extinción de las obligaciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Prerrogativas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Intereses de demora.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Prescripción de las obligaciones.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2003-21614/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Del ámbito de aplicación y de la Hacienda Pública estatal",
       "capitulo": "CAPÍTULO II — Del régimen de la Hacienda Pública estatal",
       "seccion": "Sección 4.ª Obligaciones de la Hacienda Pública estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Principios y reglas de programación presupuestaria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO I — Principios y reglas de programación y de gestión presupuestaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Principios y reglas de gestión presupuestaria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO I — Principios y reglas de programación y de gestión presupuestaria",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO II — Programación presupuestaria y objetivo de estabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Programas plurianuales ministeriales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO II — Programación presupuestaria y objetivo de estabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Programas plurianuales de los centros gestores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO II — Programación presupuestaria y objetivo de estabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Asignación presupuestaria y objetivos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO II — Programación presupuestaria y objetivo de estabilidad",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Definición.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 1.ª Contenido y principios de ordenación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Alcance subjetivo y contenido.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 1.ª Contenido y principios de ordenación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Ámbito temporal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 1.ª Contenido y principios de ordenación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Los créditos y programas presupuestarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 1.ª Contenido y principios de ordenación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Procedimiento de elaboración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 2.ª Elaboración del presupuesto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Remisión a las Cortes Generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 2.ª Elaboración del presupuesto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Prórroga de los Presupuestos Generales del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 2.ª Elaboración del presupuesto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Estructura de los presupuestos del sector público estatal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 3.ª Estructuras presupuestarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Estructura de los estados de gastos de los Presupuesto Generales del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 3.ª Estructuras presupuestarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Estructura de los estados de ingresos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO III — Contenido, elaboración y estructura",
       "seccion": "Sección 3.ª Estructuras presupuestarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Especialidad de los créditos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Especificación de los presupuestos del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Especificación del presupuesto de los organismos autónomos y de la Seguridad Social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Disponibilidades líquidas de los organismos autónomos y otras entidades integrantes del sector público estatal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Limitación de los compromisos de gasto.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Compromisos de gasto de carácter plurianual.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47-bis",
       "titulo": "Artículo 47 bis. Modificación y resolución de compromisos de gasto plurianuales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Adquisiciones, obras con pago aplazado y otros compromisos de carácter plurianual.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Temporalidad de los créditos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Fondo de Contingencia de ejecución presupuestaria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Modificación de los créditos iniciales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Transferencias de crédito.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Generaciones de crédito.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Créditos ampliables.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Créditos extraordinarios y suplementos de crédito del Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Reglas para los créditos extraordinarios y suplementarios de los organismos autónomos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Créditos extraordinarios y suplementos de crédito de la Seguridad Social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Incorporaciones de crédito.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Exclusión de la aplicación de determinadas modificaciones al Fondo de Contingencia.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Anticipos de Tesorería.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 2.ª De las modificaciones de créditos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Competencias del Gobierno.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 3.ª De las competencias en materia de modificaciones de crédito",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Competencias del Ministro de Hacienda.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 3.ª De las competencias en materia de modificaciones de crédito",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Competencias de los ministros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO IV — De los créditos y sus modificaciones",
       "seccion": "Sección 3.ª De las competencias en materia de modificaciones de crédito",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Presupuesto.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO V — De las Entidades Públicas Empresariales, Sociedades Mercantiles Estatales y Fundaciones del sector público Estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Programa de actuación plurianual.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO V — De las Entidades Públicas Empresariales, Sociedades Mercantiles Estatales y Fundaciones del sector público Estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Tramitación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO V — De las Entidades Públicas Empresariales, Sociedades Mercantiles Estatales y Fundaciones del sector público Estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Modificaciones Presupuestarias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO V — De las Entidades Públicas Empresariales, Sociedades Mercantiles Estatales y Fundaciones del sector público Estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Contratos-Programa con el Estado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO V — De las Entidades Públicas Empresariales, Sociedades Mercantiles Estatales y Fundaciones del sector público Estatal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Principios de funcionamiento de la gestión económico-financiera.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 1.ª Principios generales de la gestión presupuestaria",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Sistema de objetivos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 2.ª Gestión por objetivos del sector público administrativo estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Balance de resultados e informe de gestión.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 2.ª Gestión por objetivos del sector público administrativo estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Evaluación de políticas de gasto.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 2.ª Gestión por objetivos del sector público administrativo estatal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Fases del procedimiento de la gestión de los gastos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Competencias en materia de gestión de gastos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Ordenación de pagos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Embargo de derechos de cobro.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Pagos indebidos y demás reintegros.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Anticipos de caja fija y fondos de maniobra.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Pagos a justificar.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Gestión de Presupuestos de ingresos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Devoluciones de ingresos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2003-21614/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De los Presupuestos Generales del Estado",
       "capitulo": "CAPÍTULO VI — De la Gestión presupuestaria",
       "seccion": "Sección 3.ª Gestión de los presupuestos generales del estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Operaciones de tesorería con la Unión Europea.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO I — Operaciones financieras con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Actuaciones cofinanciadas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO I — Operaciones financieras con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Reintegro de ayudas y responsabilidad financiera derivados de la gestión de los fondos procedentes de la Unión Europea.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO I — Operaciones financieras con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Principios generales de las relaciones financieras derivadas de la aplicación del sistema de financiación de las comunidades autónomas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO II — Operaciones financieras con las comunidades autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Créditos gestionados por las comunidades autónomas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO II — Operaciones financieras con las comunidades autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Participación en tributos del Estado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO III — Operaciones financieras con las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Liquidaciones definitivas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO III — Operaciones financieras con las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Compensación de beneficios fiscales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2003-21614/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — De las relaciones financieras con otras administraciones",
       "capitulo": "CAPÍTULO III — Operaciones financieras con las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Tesoro Público.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO I — Normas Generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Funciones del Tesoro Público.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO I — Normas Generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Deuda del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO I — Normas Generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Información a las Cortes Generales sobre las operaciones financieras del Tesoro Público.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO I — Normas Generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Habilitación legal para la creación de Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Cobertura presupuestaria de los gastos derivados de la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Aplicación íntegra de los ingresos y gastos provenientes de la Deuda y excepciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Operaciones relativas a la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Competencia para la formalización de las operaciones relativas a la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Emisiones de valores.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Instrumentos financieros vinculados a la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Otras operaciones relativas a la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 2.ª Operaciones relativas a la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Régimen de los valores representativos de la Deuda del Estado.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 3.ª Régimen jurídico de la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Régimen de transmisión de la Deuda.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 3.ª Régimen jurídico de la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Prescripción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO II — De la Deuda del Estado",
       "seccion": "Sección 3.ª Régimen jurídico de la Deuda del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Obligaciones de información y retención de propuestas de pago.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO III — De la Gestión de la Tesorería del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Criterios de ordenación de pagos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO III — De la Gestión de la Tesorería del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Cuentas del Tesoro Público y operaciones de gestión tesorera.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO III — De la Gestión de la Tesorería del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Relación con entidades de crédito.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO III — De la Gestión de la Tesorería del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Medios de pago.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO III — De la Gestión de la Tesorería del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Emisiones de deuda y operaciones de endeudamiento de los organismos y entidades integrantes del sector público institucional estatal.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO IV — Del endeudamiento de los organismos y entidades integrantes del sector público institucional y de la gestión de tesorería de los organismos autónomos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Gestión de la tesorería de los organismos autónomos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO IV — Del endeudamiento de los organismos y entidades integrantes del sector público institucional y de la gestión de tesorería de los organismos autónomos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Objeto de los avales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Competencias en el otorgamiento de avales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Avales otorgados por el Consejo de Ministros.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Formalización de los avales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116-bis",
       "titulo": "Artículo 116 bis. Cobranza de cantidades.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Devengo de comisión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Limitación de riesgos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2003-21614/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Del Tesoro Público, de la Deuda del Estado y de las Operaciones Financieras",
       "capitulo": "CAPÍTULO V — De los avales del Estado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Principios generales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Fines de la contabilidad del sector público estatal.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Aplicación de los principios contables.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Principios contables públicos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Destinatarios de la información contable.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Competencias del Ministro de Hacienda y Administraciones Públicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO II — Competencias en materia contable",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Competencias de la Intervención General de la Administración del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO II — Competencias en materia contable",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Sistemas adicionales de control de objetivos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO II — Competencias en materia contable",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Formulación de las cuentas anuales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 1.ª Cuentas anuales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Contenido de las cuentas anuales de las entidades que deben aplicar los principios contables públicos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 1.ª Cuentas anuales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Contenido de las cuentas anuales del resto de entidades del sector público estatal.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 1.ª Cuentas anuales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Contenido de la Cuenta General del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 2.ª Cuenta General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Formación y remisión de la Cuenta General del Estado al Tribunal de Cuentas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 2.ª Cuenta General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Examen y comprobación de la Cuenta General del Estado.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 2.ª Cuenta General del Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Las cuentas económicas del sector público.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 3.ª Información sobre el objetivo de estabilidad y equilibrio financiero",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Seguimiento de la situación de desequilibrio financiero.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 3.ª Información sobre el objetivo de estabilidad y equilibrio financiero",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Información a remitir a las Cortes Generales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 4.ª Información periódica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Información a publicar por las entidades del sector público estatal.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO III — Información contable",
       "seccion": "Sección 4.ª Información periódica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Obligación de rendir cuentas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO IV — Rendición de cuentas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Cuentadantes.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO IV — Rendición de cuentas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Procedimiento de rendición de cuentas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO IV — Rendición de cuentas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139-bis",
       "titulo": "Artículo 139 bis. Rendición de cuentas por los fondos carentes de personalidad jurídica.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2003-21614/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Contabilidad del sector público estatal",
       "capitulo": "CAPÍTULO IV — Rendición de cuentas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. Del control de la gestión económico-financiera del sector público estatal.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Control de subvenciones y ayudas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Objetivos del control.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. Ámbito y ejercicio de control.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. Principios de actuación y prerrogativas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Deberes y facultades del personal controlador, deber de colaboración y asistencia jurídica.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Informes generales de control.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Control de las entidades que integran el sistema de la Seguridad Social.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO I — Normas generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Definición.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Ámbito de aplicación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. Modalidades de ejercicio.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150-bis",
       "titulo": "Artículo 150 bis. Competencias.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. No sujeción a fiscalización previa.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Fiscalización e intervención previa de requisitos básicos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Fiscalización previa e Intervención de pagos a justificar y anticipos de caja fija.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Reparos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Discrepancias.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Omisión de fiscalización.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO II — De la función interventora",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Definición.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO III — Del Control Financiero Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Ámbito de aplicación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO III — Del Control Financiero Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159. Contenido del control financiero permanente.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO III — Del Control Financiero Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160. Informes de control financiero permanente.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO III — Del Control Financiero Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161. Planes de acción y seguimiento de medidas correctoras.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO III — Del Control Financiero Permanente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162. Definición.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163. Ámbito.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164. Formas de ejercicio.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165. Plan anual de auditorías.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166. Informes de auditoría.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167. Definición.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 2.ª Auditoría de las cuentas anuales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168. Ámbito de la auditoría de cuentas anuales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 2.ª Auditoría de las cuentas anuales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169. Auditoría de cumplimiento.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170. Auditoría operativa.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171. Auditoría de contratos-programas y de seguimiento de planes de equilibrio financiero.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172. Auditoría de los Planes iniciales de actuación.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173. Auditoría de la cuenta de los tributos estatales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174. Auditoría de las empresas colaboradoras de la Seguridad Social.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175. Auditoría de privatizaciones.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2003-21614/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Del control de la gestión económico-financiera efectuado por la Intervención General de la Administración del Estado",
       "capitulo": "CAPÍTULO IV — De la auditoría pública",
       "seccion": "Sección 3.ª Auditorías públicas específicas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176. Principio general.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177. Hechos que pueden generar responsabilidad patrimonial.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178. Tipos de responsabilidad.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179. Responsabilidad de los interventores y ordenadores de los pagos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180. Órgano competente y Procedimiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181. Régimen jurídico del importe de los perjuicios irrogados.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182. Diligencias previas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2003-21614/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De las responsabilidades",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

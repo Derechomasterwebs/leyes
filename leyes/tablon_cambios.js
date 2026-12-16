@@ -1,6 +1,6 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-16T10:02:48.292874+00:00",
+  "generado": "2026-12-16T11:02:40.554766+00:00",
   "total": 97,
   "entradas": [
     {
@@ -11,26 +11,7 @@ window.BOE_TABLON_CAMBIOS = {
       "ambito": "Estatal",
       "estado": "Nueva",
       "proximaVigencia": "",
-      "articulosAfectados": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Límite de la cuantía inicial de las pensiones públicas.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Revalorización de las pensiones y de otras prestaciones públicas.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Actualización del tope máximo y mínimo de las bases de cotización y de otros aspectos en materia de cotización en el sistema de la Seguridad Social.",
-          "nota": "Ref. BOE-A-2026-26373 (vigencia 2026-12-16)",
-          "derogado": false
-        }
-      ],
+      "articulosAfectados": [],
       "indiceScript": "leyes/BOE-A-2026-26373/indice.js"
     },
     {

@@ -1,43 +1,26 @@
 // Cola priorizada de normas pendientes generada por 00_radar_catalogo.py.
 window.BOE_COLA_DESCARGA = {
-  "actualizado": "2026-12-16T10:02:19.055030+00:00",
+  "actualizado": "2026-12-16T11:02:11.277544+00:00",
   "totalRemoto": 10000,
   "excluidasRango": 3185,
   "excluidasDerogadas": 0,
   "saltadasDescartadas": 1069,
   "pendientes": [
     {
-      "idBoe": "BOE-A-2015-10566",
-      "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+      "idBoe": "BOE-A-1997-25336",
+      "titulo": "Ley 50/1997, de 27 de noviembre, del Gobierno.",
       "rango": "Ley",
       "ambito": "Estatal",
-      "fechaDisposicion": "20151001",
-      "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261216T091938Z",
+      "fechaDisposicion": "19971127",
+      "fechaPublicacion": "19971128",
+      "fechaActualizacionBoe": "20261216T101621Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
       "fechaAnulacion": "",
-      "fechaVigencia": "20161002",
+      "fechaVigencia": "19971218",
       "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
-      "metadatosAuditados": false
-    },
-    {
-      "idBoe": "BOE-A-2022-22128",
-      "titulo": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023.",
-      "rango": "Ley",
-      "ambito": "Estatal",
-      "fechaDisposicion": "20221223",
-      "fechaPublicacion": "20221224",
-      "fechaActualizacionBoe": "20261216T090411Z",
-      "estatusDerogacion": "",
-      "fechaDerogacion": "",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
-      "fechaVigencia": "20230101",
-      "vigenciaAgotada": "N",
-      "urlEli": "https://www.boe.es/eli/es/l/2022/12/23/31",
+      "urlEli": "https://www.boe.es/eli/es/l/1997/11/27/50",
       "metadatosAuditados": false
     },
     {
@@ -47,14 +30,32 @@ window.BOE_COLA_DESCARGA = {
       "ambito": "Estatal",
       "fechaDisposicion": "20261215",
       "fechaPublicacion": "20261216",
-      "fechaActualizacionBoe": "20261216T085042Z",
+      "fechaActualizacionBoe": "20261216T101621Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
       "fechaAnulacion": "",
       "fechaVigencia": "20261216",
       "vigenciaAgotada": "N",
-      "urlEli": ""
+      "urlEli": "https://www.boe.es/eli/es/rdl/2026/12/15/46",
+      "metadatosAuditados": false
+    },
+    {
+      "idBoe": "BOE-A-2003-21614",
+      "titulo": "Ley 47/2003, de 26 de noviembre, General Presupuestaria.",
+      "rango": "Ley",
+      "ambito": "Estatal",
+      "fechaDisposicion": "20031126",
+      "fechaPublicacion": "20031127",
+      "fechaActualizacionBoe": "20261216T101620Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20050101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/l/2003/11/26/47",
+      "metadatosAuditados": false
     }
   ]
 };
