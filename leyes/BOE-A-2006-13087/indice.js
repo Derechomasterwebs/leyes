@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2006-13087.
+// Índice de artículos de BOE-A-2006-13087 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2006-13087"] = {
   "idBoe": "BOE-A-2006-13087",
@@ -7,2466 +7,2916 @@ window.BOE_INDICES["BOE-A-2006-13087"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20060719",
   "fechaPublicacion": "20060720",
-  "fechaActualizacionBoe": "20261204T085203Z",
+  "fechaVigencia": "20060809",
+  "fechaActualizacionBoe": "20261217T074706Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/2006/07/19/6",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-17",
   "proximaVigenciaBoe": "",
+  "totalBloques": 8,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1. Cataluña.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. La Generalitat.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Marco político.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Derechos y principios rectores.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Los derechos históricos.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. La lengua propia y las lenguas oficiales.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. La condición política de catalanes.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Símbolos de Cataluña.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. El territorio.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. La capital.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Arán.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Los territorios con vínculos históricos, lingüísticos y culturales con Cataluña.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Las comunidades catalanas en el exterior.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Eficacia territorial de las normas.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2006-13087/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Derechos de las personas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Derechos en el ámbito de las familias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Derechos de los menores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Derechos de las personas mayores.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Derechos de las mujeres.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Derecho a vivir con dignidad el proceso de la muerte.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Derechos y deberes en el ámbito de la educación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Derechos y deberes en el ámbito cultural.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Derechos en el ámbito de la salud.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Derechos en el ámbito de los servicios sociales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Derechos en el ámbito laboral.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Derechos en el ámbito de la vivienda.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Derechos y deberes con relación al medio ambiente.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Derechos de los consumidores y usuarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO I — Derechos y deberes del ámbito civil y social",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Derecho de participación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO II — De los derechos en el ámbito político y de la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Derechos de acceso a los servicios públicos y a una buena Administración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO II — De los derechos en el ámbito político y de la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Derecho a la protección de los datos personales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO II — De los derechos en el ámbito político y de la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Derechos y deberes de conocimiento y uso de las lenguas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO III — Derechos y deberes lingüísticos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Derechos lingüísticos ante las Administraciones públicas y las instituciones estatales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO III — Derechos y deberes lingüísticos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Derechos lingüísticos de los consumidores y usuarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO III — Derechos y deberes lingüísticos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Derechos lingüísticos en el ámbito de la enseñanza.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO III — Derechos y deberes lingüísticos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Derechos con relación al aranés.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO III — Derechos y deberes lingüísticos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Disposiciones generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO IV — Garantías de los derechos estatutarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Tutela.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO IV — Garantías de los derechos estatutarios",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Disposiciones generales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Protección de las personas y de las familias.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Perspectiva de género.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. La cohesión y el bienestar sociales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Fomento de la participación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Educación, investigación y cultura.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Ámbito socioeconómico.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Medio ambiente, desarrollo sostenible y equilibrio territorial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Vivienda.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Movilidad y seguridad vial.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Protección de los consumidores y usuarios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Fomento y difusión del catalán.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Cooperación al fomento de la paz y cooperación al desarrollo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Medios de comunicación social.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Acceso a las tecnologías de la información y de la comunicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Memoria histórica.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2006-13087/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Derechos, deberes y principios rectores",
       "capitulo": "CAPÍTULO V — Principios rectores",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Disposiciones generales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Composición y régimen electoral.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Estatuto de los Diputados.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Autonomía parlamentaria.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Organización y funcionamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Régimen de las reuniones y las sesiones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Funciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Iniciativa legislativa y ejercicio de la función legislativa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Delegación en el Gobierno de la potestad legislativa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Decretos-leyes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Promulgación y publicación de las leyes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Causas de finalización de la legislatura.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO I — El Parlamento",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Elección, nombramiento, estatuto personal, cese y competencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO II — El Presidente o Presidenta de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Funciones, composición, organización y cese.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO III — El Gobierno y la Administración de la Generalitat",
       "seccion": "Sección primera. El Gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. El Consejero Primero o Consejera Primera.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO III — El Gobierno y la Administración de la Generalitat",
       "seccion": "Sección primera. El Gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Estatuto personal de los miembros del Gobierno.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO III — El Gobierno y la Administración de la Generalitat",
       "seccion": "Sección primera. El Gobierno",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Disposiciones generales y principios de organización y funcionamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO III — El Gobierno y la Administración de la Generalitat",
       "seccion": "Sección segunda. La Administración de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Órganos consultivos del Gobierno.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO III — El Gobierno y la Administración de la Generalitat",
       "seccion": "Sección segunda. La Administración de la Generalitat",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Derechos y obligaciones de los miembros del Gobierno respecto del Parlamento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO IV — Las relaciones entre el Parlamento y el Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Responsabilidad política del Gobierno y de sus miembros.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO IV — Las relaciones entre el Parlamento y el Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Disolución anticipada del Parlamento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO IV — Las relaciones entre el Parlamento y el Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Funciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección primera. El Consejo de Garantías Estatutarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Composición y funcionamiento.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección primera. El Consejo de Garantías Estatutarias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Funciones y relaciones con otras instituciones análogas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección segunda. El Síndic de Greuges",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Designación y Estatuto del Síndic de Greuges.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección segunda. El Síndic de Greuges",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Funciones y relaciones con el Tribunal de Cuentas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección tercera. La Sindicatura de Cuentas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Composición, funcionamiento y estatuto personal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección tercera. La Sindicatura de Cuentas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. El Consejo Audiovisual de Cataluña.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO V — Otras instituciones de la Generalitat",
       "seccion": "Sección Cuarta. Regulación del Consejo Audiovisual de Cataluña",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Organización del gobierno local de Cataluña.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección primera. Organización Territorial Local",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Competencias locales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección primera. Organización Territorial Local",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. El Consejo de Gobiernos Locales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección primera. Organización Territorial Local",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. El municipio y la autonomía municipal.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Segunda. El Municipio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Principios de organización y funcionamiento y potestad normativa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Segunda. El Municipio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Principio de diferenciación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Segunda. El Municipio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Régimen especial del municipio de Barcelona.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Segunda. El Municipio",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. La veguería.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección tercera. La veguería",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. El Consejo de veguería.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección tercera. La veguería",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. La comarca.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Cuarta. La comarca y los demás entes locales supramunicipales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Los demás entes locales supramunicipales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VI — El Gobierno local",
       "seccion": "Sección Cuarta. La comarca y los demás entes locales supramunicipales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2006-13087/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — De las instituciones",
       "capitulo": "CAPÍTULO VII — Organización institucional propia de Arán",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. El Tribunal Superior de Justicia de Cataluña.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia y el Fiscal o la Fiscal Superior de Cataluña",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. El Fiscal o la Fiscal Superior de Cataluña.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO I — El Tribunal Superior de Justicia y el Fiscal o la Fiscal Superior de Cataluña",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. El Consejo de Justicia de Cataluña.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO II — El Consejo de Justicia de Cataluña",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Atribuciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO II — El Consejo de Justicia de Cataluña",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Composición, organización y funcionamiento.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO II — El Consejo de Justicia de Cataluña",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Control de los actos del Consejo de Justicia de Cataluña.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO II — El Consejo de Justicia de Cataluña",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Oposiciones y concursos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Del personal judicial y del resto del personal al servicio de la Administración de Justicia en Cataluña.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Medios personales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Medios materiales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Oficina judicial e instituciones y servicios de apoyo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Justicia gratuita. Procedimientos de mediación y conciliación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Demarcación, planta y capitalidad judiciales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Justicia de paz y de proximidad.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Cláusula subrogatoria.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2006-13087/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Del Poder Judicial en Cataluña",
       "capitulo": "CAPÍTULO III — Competencias de la Generalitat sobre la Administración de Justicia",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Competencias exclusivas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Competencias compartidas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Competencias ejecutivas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Competencias de la Generalitat y normativa de la Unión Europea.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Actividad de fomento.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Alcance territorial y efectos de las competencias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO I — Tipología de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Agricultura, ganadería y aprovechamientos forestales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Agua y obras hidráulicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Asociaciones y fundaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Caza, pesca, actividades marítimas y ordenación del sector pesquero.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Cajas de ahorros.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Comercio y ferias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Consultas populares.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Consumo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Cooperativas y economía social.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Corporaciones de derecho público y profesiones tituladas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Crédito, banca, seguros y mutualidades no integradas en el sistema de seguridad social.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Cultura.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Denominaciones e indicaciones geográficas y de calidad.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Derecho civil.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Derecho procesal.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Educación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Emergencias y protección civil.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Energía y minas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Deporte y tiempo libre.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Estadística.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. La función pública y el personal al servicio de las Administraciones públicas catalanas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Vivienda.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Inmigración.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Industria, artesanía, control metrológico y contraste de metales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. Infraestructuras del transporte y las comunicaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Juego y espectáculos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Juventud.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. Lengua propia.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. Medio ambiente, espacios naturales y meteorología.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Mercados de valores y centros de contratación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Medios de comunicación social y servicios de contenido audiovisual.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Notariado y registros públicos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Obras públicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Ordenación del territorio y del paisaje, del litoral y urbanismo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. La organización de la Administración de la Generalitat.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. Organización territorial.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Planificación, ordenación y promoción de la actividad económica.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Políticas de género.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Promoción y defensa de la competencia.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Propiedad intelectual e industrial.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Protección de datos de carácter personal.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Publicidad.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Investigación, desarrollo e innovación tecnológica.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159. Régimen jurídico, procedimiento, contratación, expropiación y responsabilidad en las Administraciones públicas catalanas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160. Régimen local.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161. Relaciones con las entidades religiosas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162. Sanidad, salud pública, ordenación farmacéutica y productos farmacéuticos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163. Seguridad privada.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164. Seguridad pública.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165. Seguridad social.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166. Servicios sociales, voluntariado, menores y promoción de las familias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167. Símbolos de Cataluña.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168. Sistema penitenciario.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169. Transportes.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170. Trabajo y relaciones laborales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171. Turismo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172. Universidades.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173. Videovigilancia y control de sonido y grabaciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2006-13087/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — De las competencias",
       "capitulo": "CAPÍTULO II — Las materias de las competencias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174. Disposiciones generales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175. Instrumentos de colaboración entre la Generalitat y el Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Primera. Colaboración con el Estado y con otras Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176. Efectos de la colaboración entre la Generalitat y el Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Primera. Colaboración con el Estado y con otras Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177. Régimen de los convenios entre la Generalitat y el Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Primera. Colaboración con el Estado y con otras Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178. Convenios y acuerdos con otras Comunidades Autónomas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Primera. Colaboración con el Estado y con otras Comunidades Autónomas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179. Comparecencia de Senadores ante el Parlamento.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Segunda. Participación en Instituciones y en procedimientos de toma de decisiones estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180. Designación de miembros del Tribunal Constitucional y del Consejo General del Poder Judicial.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Segunda. Participación en Instituciones y en procedimientos de toma de decisiones estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181. Participación en la ordenación general de la actividad económica.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Segunda. Participación en Instituciones y en procedimientos de toma de decisiones estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182. Designación de representantes en los organismos económicos y sociales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Segunda. Participación en Instituciones y en procedimientos de toma de decisiones estatales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
       "titulo": "Artículo 183. Funciones y composición de la Comisión Bilateral Generalitat-Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO I — Relaciones de la Generalitat con el Estado y con otras Comunidades Autónomas",
       "seccion": "Sección Tercera. La Comisión Bilateral Generalitat-Estado",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
       "titulo": "Artículo 184. Disposición general.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
       "titulo": "Artículo 185. Participación en los tratados de la Unión Europea.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
       "titulo": "Artículo 186. Participación en la formación de las posiciones del Estado.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
       "titulo": "Artículo 187. Participación en instituciones y organismos europeos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
       "titulo": "Artículo 188. Participación en el control de los principios de subsidiariedad y de proporcionalidad.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
       "titulo": "Artículo 189. Desarrollo y aplicación del derecho de la Unión Europea.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
       "titulo": "Artículo 190. Gestión de fondos europeos.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
       "titulo": "Artículo 191. Acciones ante el Tribunal de Justicia.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
       "titulo": "Artículo 192. Delegación de la Generalitat ante la Unión Europea.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO II — Relaciones de la Generalitat con la Unión Europea",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
       "titulo": "Artículo 193. Disposiciones generales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
       "titulo": "Artículo 194. Oficinas en el exterior.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
       "titulo": "Artículo 195. Acuerdos de colaboración.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
       "titulo": "Artículo 196. Tratados y convenios internacionales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-197",
       "titulo": "Artículo 197. Cooperación transfronteriza, interregional y al desarrollo.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
       "titulo": "Artículo 198. Participación en organismos internacionales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-199",
       "titulo": "Artículo 199. Coordinación de las acciones exteriores.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-200",
       "titulo": "Artículo 200. Proyección internacional de las organizaciones de Cataluña.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2006-13087/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — De las relaciones institucionales de la Generalitat",
       "capitulo": "CAPÍTULO III — Acción exterior de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
       "titulo": "Artículo 201. Principios.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
       "titulo": "Artículo 202. Los recursos de la Generalitat.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-203",
       "titulo": "Artículo 203. Competencias financieras.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
       "titulo": "Artículo 204. La Agencia Tributaria de Cataluña.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
       "titulo": "Artículo 205. Órganos económico-administrativos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-206",
       "titulo": "Artículo 206. Participación en el rendimiento de los tributos estatales y mecanismos de nivelación y solidaridad.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
       "titulo": "Artículo 207. El tratamiento fiscal.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
       "titulo": "Artículo 208. Actualización de la financiación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
       "titulo": "Artículo 209. Lealtad institucional.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
       "titulo": "Artículo 210. La Comisión Mixta de Asuntos Económicos y Fiscales Estado-Generalitat.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO I — La hacienda de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
       "titulo": "Artículo 211. Competencias de la Generalitat.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
       "titulo": "Artículo 212. El presupuesto de la Generalitat.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
       "titulo": "Artículo 213. Recurso al endeudamiento.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
       "titulo": "Artículo 214. Estabilidad presupuestaria.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
       "titulo": "Artículo 215. El patrimonio de la Generalitat.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
       "titulo": "Artículo 216. Empresas públicas.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO II — El presupuesto de la Generalitat",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
       "titulo": "Artículo 217. Principios rectores.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO III — Las haciendas de los gobiernos locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
       "titulo": "Artículo 218. Autonomía y competencias financieras.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO III — Las haciendas de los gobiernos locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
       "titulo": "Artículo 219. Suficiencia de recursos.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO III — Las haciendas de los gobiernos locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
       "titulo": "Artículo 220. Ley de haciendas locales.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO III — Las haciendas de los gobiernos locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-221",
       "titulo": "Artículo 221. El catastro.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2006-13087/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — De la financiación de la Generalitat",
       "capitulo": "CAPÍTULO III — Las haciendas de los gobiernos locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
       "titulo": "Artículo 222. La reforma de los Títulos que no afectan a las relaciones con el Estado.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2006-13087/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De la reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
       "titulo": "Artículo 223. La reforma del resto de los Títulos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2006-13087/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VII — De la reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

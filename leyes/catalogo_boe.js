@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-17T08:04:54.722476+00:00",
+  "actualizado": "2026-12-17T10:04:19.513410+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -760,7 +760,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151001",
       "fechaPublicacion": "20151002",
-      "fechaActualizacionBoe": "20261216T091938Z",
+      "fechaActualizacionBoe": "20261217T081933Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -770,7 +770,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/2015/10/01/40",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-10566/indice.js",
-      "actualizadoLocal": "2026-12-16",
+      "actualizadoLocal": "2026-12-17",
       "esNuevaAlta": false,
       "totalArticulos": 166,
       "totalBloques": 4,
@@ -1286,177 +1286,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20060719",
       "fechaPublicacion": "20060720",
-      "fechaActualizacionBoe": "20261204T085203Z",
+      "fechaActualizacionBoe": "20261217T074706Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20060809",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2006/07/19/6",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2006-13087/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 223,
+      "totalBloques": 8,
       "articulosConHistorial": 5,
-      "modificadosUltimaPasada": 223,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Cataluña.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. La Generalitat.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Marco político.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Derechos y principios rectores.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Los derechos históricos.",
-          "nota": "Se declara que este artículo no es inconstitucional, siempre que se interprete en los términos establecidos en el fundamento jurídico 10, por Sentencia del TC 31/2010, de 28 de junio. Ref. BOE-A-2010-11409",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. La lengua propia y las lenguas oficiales.",
-          "nota": "Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado del apartado 1 por Sentencia del TC 31/2010, de 28 de junio. Ref. BOE-A-2010-11409.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. La condición política de catalanes.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Símbolos de Cataluña.",
-          "nota": "Se declara que el apartado 1 no es inconstitucional, siempre que se interprete en los términos establecidos en el fundamento jurídico 12, por Sentencia del TC 31/2010, de 28 de junio. Ref. BOE-A-2010-11409",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. El territorio.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. La capital.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Arán.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Los territorios con vínculos históricos, lingüísticos y culturales con Cataluña.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Las comunidades catalanas en el exterior.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Eficacia territorial de las normas.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Derechos de las personas.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Derechos en el ámbito de las familias.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Derechos de los menores.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Derechos de las personas mayores.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Derechos de las mujeres.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Derecho a vivir con dignidad el proceso de la muerte.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Derechos y deberes en el ámbito de la educación.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Derechos y deberes en el ámbito cultural.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Derechos en el ámbito de la salud.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Derechos en el ámbito de los servicios sociales.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Derechos en el ámbito laboral.",
-          "nota": "Ref. BOE-A-2006-13087 (vigencia 2006-08-09)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20060809",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 1,
       "alias": [
         "6/2006"
@@ -5449,7 +5300,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261215T092018Z",
+      "fechaActualizacionBoe": "20261217T074706Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -5459,7 +5310,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-15",
+      "actualizadoLocal": "2026-12-17",
       "esNuevaAlta": false,
       "totalArticulos": 100,
       "totalBloques": 11,
@@ -5484,7 +5335,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20010720",
       "fechaPublicacion": "20010724",
-      "fechaActualizacionBoe": "20261214T121508Z",
+      "fechaActualizacionBoe": "20261217T075314Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -5494,7 +5345,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rdlg/2001/07/20/1",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2001-14276/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-17",
       "esNuevaAlta": false,
       "totalArticulos": 154,
       "totalBloques": 10,
@@ -171506,7 +171357,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230822",
       "fechaPublicacion": "20230823",
-      "fechaActualizacionBoe": "20251220T164025Z",
+      "fechaActualizacionBoe": "20261217T081310Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -171514,27 +171365,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230824",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/08/22/728",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-18599/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 1,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 1,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-modificacion-del-real-decreto-502-2022-de-27-",
-          "titulo": "Artículo único. Modificación del Real Decreto 502/2022, de 27 de junio, por el que se regula el ejercicio de la pesca en los caladeros nacionales.",
-          "nota": "«5. El Mecanismo de optimización en la gestión de posibilidades de pesca, previsto en el artículo 5 bis, será de aplicación a todos los caladeros, tanto nacionales como internacionales, stocks y modalidades de pesca en que así se haya concretado mediante su correspondiente norma reguladora.»",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 1,
       "alias": [
         "728/2023",
@@ -311302,7 +311146,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20070706",
       "fechaPublicacion": "20070707",
-      "fechaActualizacionBoe": "20251219T112022Z",
+      "fechaActualizacionBoe": "20261217T075314Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -311310,171 +311154,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20070708",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2007/07/06/907",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2007-13182/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 112,
       "totalBloques": 6,
       "articulosConHistorial": 40,
-      "modificadosUltimaPasada": 112,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-la-planificacion",
-          "titulo": "Artículo único. Aprobación del Reglamento de la Planificación Hidrológica.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objetivos y criterios de la planificación hidrológica.",
-          "nota": "Se añade el apartado 4 por el art. 2.1 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito territorial.",
-          "nota": "Se modifica por el art. 2.2 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Definiciones.",
-          "nota": "Se modifica el apartado w) y se añaden los k bis), k ter), k quater), o bis), x bis) y x ter), por el art. 2.3 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Contenido obligatorio de los planes hidrológicos de cuenca.",
-          "nota": "Se añade el apartado 2 y se numera el anterior contenido como apartado 1 por el art. 2.4 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis. Adaptación al cambio climático.",
-          "nota": "Se añade por el art. 2.5 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Identificación y delimitación de masas de agua superficial.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Ecorregiones y tipos de masas de agua superficial.",
-          "nota": "Se añade el apartado 5 por el art. 2.6 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Condiciones de referencia de los tipos de masas de agua superficial.",
-          "nota": "Se añade el apartado 6 por el art. 2.7 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Masas de agua artificiales y muy modificadas.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Identificación y delimitación de masas de agua subterránea.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Caracterización de las masas de agua subterránea.",
-          "nota": "Se añade la letra l) al apartado 4 por el art. 2.8 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Inventario de recursos hídricos naturales.",
-          "nota": "Se añade el apartado 5 por el art. 2.9 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Usos del agua.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Caracterización de las demandas de agua.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Criterios para la estimación de las demandas de agua.",
-          "nota": "Se añade el apartado 4 por el art. 2.10 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Presiones sobre las masas de agua superficial.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Presiones sobre las masas de agua subterránea.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16-bis",
-          "titulo": "Artículo 16 bis. Identificación de impactos y análisis del riesgo.",
-          "nota": "Se añade por el art. 2.11 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Prioridad y compatibilidad de usos.",
-          "nota": "Se modifica por el art. 2.12 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-17-bis",
-          "titulo": "Artículo 17 bis. Declaración de utilidad pública.",
-          "nota": "Se añade por el art. 2.13 del Real Decreto 1159/2021, de 28 de diciembre. Ref. BOE-A-2021-21664",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Caudales ecológicos.",
-          "nota": "Se modifica el apartado 1 por el art. 2.3 del Real Decreto 638/2016, de 9 de diciembre. Ref. BOE-A-2016-12466.",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Sistemas de explotación.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Reserva de recursos.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Balances, asignación y reserva de recursos.",
-          "nota": "Ref. BOE-A-2007-13182 (vigencia 2007-07-08)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "907/2007"
@@ -394271,7 +393964,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20030219",
       "fechaPublicacion": "20030311",
-      "fechaActualizacionBoe": "20261117T081915Z",
+      "fechaActualizacionBoe": "20261217T074706Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -394279,163 +393972,116 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20030312",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-ct/l/2003/02/19/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-4932/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 166,
       "totalBloques": 9,
-      "articulosConHistorial": 8,
-      "modificadosUltimaPasada": 166,
+      "articulosConHistorial": 25,
+      "modificadosUltimaPasada": 17,
       "ultimosCambios": [
         {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-138",
+          "titulo": "Artículo 138.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Sistema universitario de Cataluña.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-139",
+          "titulo": "Artículo 139.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Objetivos del Sistema Universitario de Cataluña.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-140",
+          "titulo": "Artículo 140.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios informadores.",
-          "nota": "Se añade la letra j) por el art. 1 de la Ley 7/2022, de 12 de mayo. Ref. BOE-A-2022-8640",
-          "derogado": false
+          "slug": "art-141",
+          "titulo": "Artículo 141.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis. Derecho a la enseñanza universitaria y a la igualdad de oportunidades.",
-          "nota": "Se añade por el art. 2 de la Ley 7/2022, de 12 de mayo. Ref. BOE-A-2022-8640",
-          "derogado": false
+          "slug": "art-142",
+          "titulo": "Artículo 142.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Educación en valores.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-143",
+          "titulo": "Artículo 143.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Lengua.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-144",
+          "titulo": "Artículo 144.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Misión del estudio.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-145",
+          "titulo": "Artículo 145.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Aprobación y definición.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-146",
+          "titulo": "Artículo 146.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Habilidades y competencias.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-147",
+          "titulo": "Artículo 147.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Titulaciones transversales.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-148",
+          "titulo": "Artículo 148.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Transportabilidad y movilidad.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-149",
+          "titulo": "Artículo 149.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Los estudios de doctorado.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-150",
+          "titulo": "Artículo 150.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Títulos propios.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-151",
+          "titulo": "Artículo 151.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Educación superior a lo largo de la vida.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-152",
+          "titulo": "Artículo 152.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Información y transparencia.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-153",
+          "titulo": "Artículo 153.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         },
         {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Medidas de adaptabilidad.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Coordinación.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Misión.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Formación docente y calidad.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Misión.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Fomento de la investigación.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Tipología.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Los institutos universitarios de investigación.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Los parques científico-tecnológicos.",
-          "nota": "Ref. BOE-A-2003-4932 (vigencia 2003-03-12)",
-          "derogado": false
+          "slug": "art-154",
+          "titulo": "Artículo 154.",
+          "nota": "Se derogan por la disposición derogatoria de la Ley 15/2015, de 21 de julio. Ref. BOE-A-2015-9207.",
+          "derogado": true
         }
       ],
       "proximaVigenciaBoe": "",
@@ -394443,7 +394089,6 @@ window.BOE_CATALOGO = {
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1/2003"
