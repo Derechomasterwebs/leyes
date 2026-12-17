@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-17T07:03:57.464937+00:00",
+  "actualizado": "2026-12-17T08:04:54.722476+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -24713,178 +24713,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20030707",
       "fechaPublicacion": "20030708",
-      "fechaActualizacionBoe": "20261124T084740Z",
+      "fechaActualizacionBoe": "20261217T071534Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
       "fechaVigencia": "20030728",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/2003/07/07/21",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2003-13616/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 115,
       "totalBloques": 6,
       "articulosConHistorial": 70,
-      "modificadosUltimaPasada": 115,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Se modifican los apartados 1 y 2 por el art. 2.1 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Programa Nacional de Seguridad para la Aviación Civil.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Competencias en materia de estructura y gestión del espacio aéreo y de la circulación aérea.",
-          "nota": "Se modifica por el art. 53.1 del Real Decreto-ley 8/2014, de 4 de julio. Ref. BOE-A-2014-7064.",
-          "derogado": false
-        },
-        {
-          "slug": "art-4-bis",
-          "titulo": "Artículo 4 bis. Competencias en materia de infraestructuras militares abiertas al tráfico civil y salvaguarda de los intereses de la defensa en otros ámbitos.",
-          "nota": "Se añade por el art. 53.2 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias del Ministerio de Fomento.",
-          "nota": "Se modifica por el art. 53.3 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Coordinación entre los Ministerios de Defensa y de Fomento.",
-          "nota": "Se modifica por el art. 53.3 de la Ley 18/2014, de 15 de octubre. Ref. BOE-A-2014-10517.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Competencias en materia de servicio meteorológico.",
-          "nota": "Se modifica por el art. 2.2 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Circulares aeronáuticas.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Construcción y planificación de sistemas aeroportuarios.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Consejo Asesor de Aviación Civil.",
-          "nota": "Se deroga por la disposición derogatoria única y anexo del Real Decreto 776/2011, de 3 de junio. Ref. BOE-A-2011-9736.",
-          "derogado": true
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Programa Estatal de Seguridad Operacional para la Aviación Civil.",
-          "nota": "Se modifica el apartado 3 por la disposición final 1.1 de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#df",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Protección de la información del Programa Estatal de Seguridad Operacional para la Aviación Civil.",
-          "nota": "Se modifica por el art. único.3 de la Ley 1/2011, de 4 de marzo. Ref. BOE-A-2011-4116.",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. La Comisión de Investigación de Accidentes e Incidentes de Aviación Civil.",
-          "nota": "Se deroga por la disposición derogatoria única.a).1º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": true
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Composición y funciones.",
-          "nota": "Se deroga por la disposición derogatoria única.a).1º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": true
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Régimen jurídico de la investigación técnica de accidentes e incidentes de aviación civil y del funcionamiento de la Comisión de Investigación de Accidentes e Incidentes de Aviación Civil.",
-          "nota": "Se deroga por la disposición derogatoria única.a).1º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": true
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Publicidad de los informes y recomendaciones y su seguimiento.",
-          "nota": "Se deroga por la disposición derogatoria única.a).1º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": true
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Coste de la búsqueda, recuperación, conservación y destino de los restos.",
-          "nota": "Se deroga por la disposición derogatoria única.a).1º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": true
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Carácter reservado de la información.",
-          "nota": "Se deroga el párrafo segundo del apartado 1, la letra b) del apartado 2 y algunas expresiones por la disposición derogatoria única.a).2º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Cesión o comunicación de la información.",
-          "nota": "Se deroga el párrafo segundo de la letra a) por la disposición derogatoria única.a).3º de la Ley 2/2024, de 1 de agosto. Ref. BOE-A-2024-15937#dd",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Concepto y alcance.",
-          "nota": "Se añade el segundo párrafo al apartado 1 por el art. 2.3 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Adscripción y ejercicio.",
-          "nota": "Se modifica por el art. 2.4 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Contenido de la función de inspección.",
-          "nota": "Se añade el punto 12 al apartado 1.B) por el art. 2.5 de la Ley 8/2025, de 29 de septiembre. Ref. BOE-A-2025-19339",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Transferencia de responsabilidades de inspección.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Actuaciones inspectoras.",
-          "nota": "Ref. BOE-A-2003-13616 (vigencia 2003-07-28)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "21/2003",
@@ -103794,7 +103644,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110408",
       "fechaPublicacion": "20110512",
-      "fechaActualizacionBoe": "20261210T102452Z",
+      "fechaActualizacionBoe": "20261217T071601Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -103804,7 +103654,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2011/04/08/504",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2011-8282/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-17",
       "esNuevaAlta": false,
       "totalArticulos": 15,
       "totalBloques": 3,

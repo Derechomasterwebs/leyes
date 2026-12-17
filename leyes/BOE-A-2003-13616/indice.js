@@ -8,12 +8,14 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
   "fechaDisposicion": "20030707",
   "fechaPublicacion": "20030708",
   "fechaVigencia": "20030728",
-  "fechaActualizacionBoe": "20261124T084740Z",
+  "fechaActualizacionBoe": "20261217T071534Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/l/2003/07/07/21",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-17",
   "proximaVigenciaBoe": "",
   "totalBloques": 6,
   "articulos": [
@@ -27,7 +29,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -39,7 +42,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -51,7 +55,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -63,7 +68,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4-bis",
@@ -75,7 +81,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -87,7 +94,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
@@ -99,7 +107,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
@@ -111,7 +120,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -123,7 +133,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
@@ -135,7 +146,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
@@ -147,7 +159,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO I — Disposiciones generales",
       "capitulo": "",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
@@ -159,7 +172,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
@@ -171,7 +185,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
@@ -183,7 +198,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO II — Investigación técnica de accidentes e incidentes de la aviación civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
@@ -195,7 +211,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO II — Investigación técnica de accidentes e incidentes de la aviación civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
@@ -207,7 +224,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO II — Investigación técnica de accidentes e incidentes de la aviación civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
@@ -219,7 +237,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO II — Investigación técnica de accidentes e incidentes de la aviación civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
@@ -231,7 +250,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO II — Investigación técnica de accidentes e incidentes de la aviación civil",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
@@ -243,7 +263,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO III — Protección de la Información",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
@@ -255,7 +276,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "CAPÍTULO I — Programa Estatal de Seguridad Operacional para la Aviación Civil",
       "capitulo": "CAPÍTULO III — Protección de la Información",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
@@ -267,7 +289,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
@@ -279,7 +302,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
@@ -291,7 +315,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
@@ -303,7 +328,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
@@ -315,7 +341,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
@@ -327,7 +354,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
@@ -339,7 +367,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
@@ -351,7 +380,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
@@ -363,7 +393,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
@@ -375,7 +406,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29-bis",
@@ -387,7 +419,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
@@ -399,7 +432,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
@@ -411,7 +445,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO III — De la inspección aeronáutica",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
@@ -423,7 +458,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
@@ -435,7 +471,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
@@ -447,7 +484,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
@@ -459,7 +497,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
@@ -471,7 +510,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
@@ -483,7 +523,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
@@ -495,7 +536,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
@@ -507,7 +549,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
@@ -519,7 +562,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
@@ -531,7 +575,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
@@ -543,7 +588,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42-bis",
@@ -555,7 +601,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO IV — De las obligaciones por razones de seguridad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
@@ -567,7 +614,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
@@ -579,7 +627,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
@@ -591,7 +640,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45-bis",
@@ -603,7 +653,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45-ter",
@@ -615,7 +666,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
@@ -627,7 +679,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
@@ -639,7 +692,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47-bis",
@@ -651,7 +705,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47-ter",
@@ -663,7 +718,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
@@ -675,7 +731,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48-bis",
@@ -687,7 +744,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48-ter",
@@ -699,7 +757,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
@@ -711,7 +770,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
@@ -723,7 +783,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
@@ -735,7 +796,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
@@ -747,7 +809,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
@@ -759,7 +822,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
@@ -771,7 +835,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO I — De las infracciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
@@ -783,7 +848,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO II — De las sanciones y otras medidas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
@@ -795,7 +861,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO II — De las sanciones y otras medidas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
@@ -807,7 +874,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO II — De las sanciones y otras medidas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
@@ -819,7 +887,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO II — De las sanciones y otras medidas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
@@ -831,7 +900,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO II — De las sanciones y otras medidas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
@@ -843,7 +913,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO III — De las normas comunes a infracciones y sanciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
@@ -855,7 +926,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
@@ -867,7 +939,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62-bis",
@@ -879,7 +952,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
@@ -891,7 +965,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
@@ -903,7 +978,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
@@ -915,7 +991,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
@@ -927,7 +1004,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
@@ -939,7 +1017,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO V — De las infracciones y sanciones",
       "capitulo": "CAPÍTULO IV — Del procedimiento sancionador",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
@@ -951,7 +1030,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO I — Ingresos de los gestores de la red de «Aena Aeropuertos, S.A.»",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
@@ -963,7 +1043,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO I — Ingresos de los gestores de la red de «Aena Aeropuertos, S.A.»",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
@@ -975,7 +1056,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO I — Ingresos de los gestores de la red de «Aena Aeropuertos, S.A.»",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
@@ -987,7 +1069,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO I — Ingresos de los gestores de la red de «Aena Aeropuertos, S.A.»",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
@@ -999,7 +1082,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 1.ª Aspectos generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
@@ -1011,7 +1095,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 1.ª Aspectos generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
@@ -1023,7 +1108,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 2.ª Prestación pública por aterrizaje y servicios de tránsito de aeródromo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
@@ -1035,7 +1121,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 2.ª Prestación pública por aterrizaje y servicios de tránsito de aeródromo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
@@ -1047,7 +1134,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 2.ª Prestación pública por aterrizaje y servicios de tránsito de aeródromo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
@@ -1059,7 +1147,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 3.ª Prestaciones públicas por salida de pasajeros, PMRs y seguridad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
@@ -1071,7 +1160,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 3.ª Prestaciones públicas por salida de pasajeros, PMRs y seguridad",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
@@ -1083,7 +1173,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 4.ª Prestación pública por carga",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
@@ -1095,7 +1186,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 4.ª Prestación pública por carga",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
@@ -1107,7 +1199,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 4.ª Prestación pública por carga",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
@@ -1119,7 +1212,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 5.ª Prestación pública por servicios de estacionamiento",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
@@ -1131,7 +1225,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 5.ª Prestación pública por servicios de estacionamiento",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
@@ -1143,7 +1238,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 6.ª Prestación pública por suministro de combustibles y lubricantes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
@@ -1155,7 +1251,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 6.ª Prestación pública por suministro de combustibles y lubricantes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
@@ -1167,7 +1264,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 7.ª Prestación pública por uso de pasarelas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
@@ -1179,7 +1277,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 7.ª Prestación pública por uso de pasarelas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
@@ -1191,7 +1290,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 8.ª Prestación pública por servicios de asistencia en tierra",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
@@ -1203,7 +1303,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 8.ª Prestación pública por servicios de asistencia en tierra",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
@@ -1215,7 +1316,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO II — Prestaciones patrimoniales de carácter público",
       "seccion": "Sección 9.ª Prestación pública por servicios meteorológicos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
@@ -1227,7 +1329,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO III — Actualización y modificación de las prestaciones patrimoniales de carácter público",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
@@ -1239,7 +1342,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO III — Actualización y modificación de las prestaciones patrimoniales de carácter público",
       "seccion": "",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
@@ -1251,7 +1355,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 1.ª Disposiciones comunes",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
@@ -1263,7 +1368,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 1.ª Disposiciones comunes",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
@@ -1275,7 +1381,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 1.ª Disposiciones comunes",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
@@ -1287,7 +1394,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 1.ª Disposiciones comunes",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
@@ -1299,7 +1407,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 2.ª Transparencia, consulta y supervisión en relación a las prestaciones patrimoniales públicas de «Aena Aeropuertos, S.A.» y sus sociedades filiales",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
@@ -1311,7 +1420,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 2.ª Transparencia, consulta y supervisión en relación a las prestaciones patrimoniales públicas de «Aena Aeropuertos, S.A.» y sus sociedades filiales",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
@@ -1323,7 +1433,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 2.ª Transparencia, consulta y supervisión en relación a las prestaciones patrimoniales públicas de «Aena Aeropuertos, S.A.» y sus sociedades filiales",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
@@ -1335,7 +1446,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 2.ª Transparencia, consulta y supervisión en relación a las prestaciones patrimoniales públicas de «Aena Aeropuertos, S.A.» y sus sociedades filiales",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
@@ -1347,7 +1459,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 2.ª Transparencia, consulta y supervisión en relación a las prestaciones patrimoniales públicas de «Aena Aeropuertos, S.A.» y sus sociedades filiales",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
@@ -1359,7 +1472,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 3.ª Transparencia, consulta y supervisión en relación a las tarifas aeroportuarias de las sociedades concesionarias de servicios aeroportuarios",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
@@ -1371,7 +1485,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 3.ª Transparencia, consulta y supervisión en relación a las tarifas aeroportuarias de las sociedades concesionarias de servicios aeroportuarios",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
@@ -1383,7 +1498,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 3.ª Transparencia, consulta y supervisión en relación a las tarifas aeroportuarias de las sociedades concesionarias de servicios aeroportuarios",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
@@ -1395,7 +1511,8 @@ window.BOE_INDICES["BOE-A-2003-13616"] = {
       "tituloNorma": "TÍTULO VI — Ingresos de los gestores de aeropuertos",
       "capitulo": "CAPÍTULO IV — Procedimiento de transparencia, consulta y supervisión de determinadas tarifas aeroportuarias",
       "seccion": "Sección 4.ª Transparencia, consulta y supervisión en relación a las tarifas aeroportuarias de aeropuertos autonómicos y de titularidad privada",
-      "derogado": true
+      "derogado": true,
+      "proximaVigencia": ""
     }
   ]
 };
