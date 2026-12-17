@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-17T06:03:40.931005+00:00",
+  "actualizado": "2026-12-17T07:03:57.464937+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
