@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-17T11:04:58.016647+00:00",
+  "actualizado": "2026-12-17T12:04:29.345972+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -70325,7 +70325,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230720",
-      "fechaActualizacionBoe": "20261001T091949Z",
+      "fechaActualizacionBoe": "20261217T104251Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -70333,171 +70333,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230721",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/663",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16725/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 31,
       "totalBloques": 6,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 31,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Distribución de competencias.",
-          "nota": "Se suprime el punto 1 de la letra b) por la disposición final 17.1 del Real Decreto 682/2026, de 26 de agosto. Ref. BOE-A-2026-20270#df-17",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Control lechero por parte de las asociaciones u organizaciones de criadores.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Procedimiento de autorización y registro de las entidades de control lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Requisitos para la autorización de las entidades de control lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Funciones.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Bases de datos para el control lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Controladores autorizados.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Responsabilidades de los titulares de las explotaciones.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Requisitos de las lactaciones para el control lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Caracteres de producción lechera a registrar.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Requisitos para la aplicación del método B y C de control lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Comisión Nacional de Control Lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Laboratorio nacional de referencia.",
-          "nota": "Se modifica el apartado 1 por la disposición final 17.2 del Real Decreto 682/2026, de 26 de agosto. Ref. BOE-A-2026-20270#df-17",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Registro de entidades y datos generales de control de rendimiento lechero.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Control oficial.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Sistema de auditorías internas.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Régimen sancionador.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Objeto de las subvenciones y régimen jurídico aplicable.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Beneficiarios.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Actuaciones objeto de subvención.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Procedimiento de concesión y criterios objetivos.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Presentación de solicitudes.",
-          "nota": "Ref. BOE-A-2023-16725 (vigencia 2023-07-21)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "663/2023"
@@ -103495,7 +103344,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20110408",
       "fechaPublicacion": "20110512",
-      "fechaActualizacionBoe": "20261217T071601Z",
+      "fechaActualizacionBoe": "20261217T103904Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -132099,7 +131948,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230719",
-      "fechaActualizacionBoe": "20260407T071747Z",
+      "fechaActualizacionBoe": "20261217T102923Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -132107,171 +131956,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20240102",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/674",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16650/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 28,
       "totalBloques": 5,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 28,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-las-condiciones-",
-          "titulo": "Artículo único. Aprobación del Reglamento de las condiciones de utilización de la lengua de signos española y de los medios de apoyo a la comunicación oral para las personas sordas, con discapacidad auditiva y sordociegas.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Derecho al aprendizaje, conocimiento y uso de la lengua de signos española y de los medios de apoyo a la comunicación oral por parte de las personas sordas, con discapacidad auditiva y sordociegas.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Definiciones.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Principios.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Comisión de seguimiento.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Toma de conciencia y colaboración.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Protección y promoción de la lengua de signos española.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Del aprendizaje en la formación reglada.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Del aprendizaje en la formación no reglada.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Objeto.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Acceso a los bienes y servicios a disposición del público.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Transportes.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Relaciones con las administraciones públicas.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Participación política.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Servicios de comunicación social, telecomunicaciones y sociedad de la información.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Del aprendizaje en la formación reglada.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Del aprendizaje en la formación no reglada.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Objeto.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Acceso a los bienes y servicios a disposición del público.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Transportes.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Relaciones con las administraciones públicas.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Participación política.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Servicios de comunicación social, telecomunicaciones y sociedad de la información.",
-          "nota": "Ref. BOE-A-2023-16650 (vigencia 2024-01-02)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "674/2023"
@@ -171392,7 +171090,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230720",
-      "fechaActualizacionBoe": "20251220T164015Z",
+      "fechaActualizacionBoe": "20261217T104251Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -171400,171 +171098,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230721",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/666",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16727/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 44,
       "totalBloques": 10,
       "articulosConHistorial": 5,
-      "modificadosUltimaPasada": 44,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definiciones.",
-          "nota": "Se modifica la letra a) del apartado 2 por el art. 2.1 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Garantías de independencia.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Actividades prohibidas.",
-          "nota": "Se modifica la letra k) por el art. 2.2 del Real Decreto 767/2025, de 2 de septiembre. Ref. BOE-A-2025-17503",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Medicamentos veterinarios legalmente reconocidos.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Restricciones al uso de antimicrobianos.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Autovacunas de uso veterinario.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Fórmulas magistrales y preparados oficinales destinados a animales.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Estupefacientes y psicótropos.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Suministro de medicamentos veterinarios para incorporación en piensos por parte de establecimientos autorizados.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Transporte de medicamentos.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Principios generales.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Director técnico y personal adicional.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Obligaciones de los distribuidores mayoristas.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Exigencias de funcionamiento de los almacenes por contrato.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Autorización de entidades de distribución.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Inclusión de un almacén por contrato en la autorización de un distribuidor mayorista.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Información relativa a las entidades de distribución de medicamentos.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Principios generales.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Autorización y registro de establecimientos minoristas y otros canales de venta.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Catálogo de establecimientos minoristas autorizados y otros canales de venta.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Requisitos de instalaciones.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Exigencias de funcionamiento.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Farmacéutico responsable.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Entidades o agrupaciones ganaderas.",
-          "nota": "Ref. BOE-A-2023-16727 (vigencia 2023-07-21)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "666/2023"
@@ -171577,7 +171124,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230720",
-      "fechaActualizacionBoe": "20251220T164015Z",
+      "fechaActualizacionBoe": "20261217T104251Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -171585,147 +171132,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230721",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/669",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16729/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 21,
       "totalBloques": 4,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 21,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Denominación, representación, titularidad y difusión del Distintivo.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Uso del Distintivo.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Entidades solicitantes del Distintivo de Igualdad de Género en I+D+I.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Convocatoria.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Requisitos.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Documentación.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Órganos competentes.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Comisión Evaluadora del Distintivo de Igualdad de Género en I+D+I.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Criterios de valoración.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Resolución.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Entrega del distintivo.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Facultades.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Obligaciones.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Seguimiento y evaluación.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Vigencia.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Renovación.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Suspensión.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Renuncia voluntaria.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Revocación.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Registro de entidades con Distintivo de Igualdad de Género en I+D+I.",
-          "nota": "Ref. BOE-A-2023-16729 (vigencia 2023-07-21)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "669/2023"
@@ -171901,7 +171321,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230720",
-      "fechaActualizacionBoe": "20251220T164014Z",
+      "fechaActualizacionBoe": "20261217T104250Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -171909,39 +171329,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230721",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/650",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16721/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 3,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 3,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Datos estadísticos.",
-          "nota": "Ref. BOE-A-2023-16721 (vigencia 2023-07-21)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "650/2023"
@@ -171954,7 +171355,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230718",
       "fechaPublicacion": "20230719",
-      "fechaActualizacionBoe": "20251220T164013Z",
+      "fechaActualizacionBoe": "20261217T102923Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -171962,147 +171363,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230720",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/673",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16649/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 21,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 21,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Programa de garantía de calidad y seguridad en medicina nuclear.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Obligaciones de la persona titular del centro sanitario.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Comisión de garantía de calidad y seguridad en medicina nuclear.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Procedimientos en medicina nuclear.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Administración de radiofármacos.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Administraciones de radiofármacos con fines diagnósticos.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Administración de radiofármacos con fines terapéuticos.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Exposiciones accidentales y no intencionadas.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Historia clínica.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Investigación clínica.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Formación continuada.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Información al paciente.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Especialista en radiofísica hospitalaria.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Pruebas de aceptación del equipamiento.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Control de calidad.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Programa de mantenimiento.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Archivo.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Auditoría.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Vigilancia.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Infracciones y sanciones.",
-          "nota": "Ref. BOE-A-2023-16649 (vigencia 2023-07-20)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "673/2023"
