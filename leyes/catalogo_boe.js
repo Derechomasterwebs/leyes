@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-17T10:04:19.513410+00:00",
+  "actualizado": "2026-12-17T11:04:58.016647+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -172115,7 +172115,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230711",
       "fechaPublicacion": "20230712",
-      "fechaActualizacionBoe": "20251220T164012Z",
+      "fechaActualizacionBoe": "20261217T101551Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -172123,171 +172123,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230713",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/608",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16158/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 30,
       "totalBloques": 4,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 30,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Modalidades y activación del Mecanismo RED.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Medidas aplicables.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Comisión tripartita del Mecanismo RED sectorial.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Comunicación empresarial de inicio.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Comisión representativa de las personas trabajadoras, comisión negociadora y comunicación de apertura del periodo de consultas.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Solicitud de autorización para la aplicación de medidas en el ámbito del Mecanismo RED.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Requisitos de desarrollo del periodo de consultas.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Actuaciones de la autoridad laboral durante la instrucción del procedimiento.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Informe de la Inspección de Trabajo y Seguridad Social.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Contenido mínimo y condiciones esenciales del acuerdo.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Actuaciones de la autoridad laboral en caso de acuerdo tras el periodo de consultas.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Prórroga.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Contenido mínimo y condiciones esenciales de la comunicación empresarial.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Actuaciones de la autoridad laboral de no existir acuerdo durante el periodo de consultas.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Autoridad laboral competente.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Recursos administrativos y acciones ante la jurisdicción social.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Protección de las personas trabajadoras.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Beneficios en la cotización a la Seguridad Social aplicables al Mecanismo RED.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Acciones formativas vinculadas a los beneficios extraordinarios para las empresas.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Compromiso de mantenimiento del empleo.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Límites en materia de horas extraordinarias, contrataciones y externalizaciones.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Acceso a los datos relativos a las reducciones de jornada y suspensiones de contrato autorizadas en el ámbito del Mecanismo RED por la Tesorería General de la Seguridad Social, el Servicio Público de Empleo Estatal, el Instituto Social de la Marina y la Inspección de Trabajo y Seguridad Social.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Régimen jurídico del Fondo RED de Flexibilidad y Estabilización del Empleo, F.C.P.J.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Gestión financiera y administración del Fondo RED de Flexibilidad y Estabilización del Empleo, F.C.P.J.",
-          "nota": "Ref. BOE-A-2023-16158 (vigencia 2023-07-13)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "608/2023"
@@ -172300,7 +172149,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230711",
       "fechaPublicacion": "20230712",
-      "fechaActualizacionBoe": "20251220T164012Z",
+      "fechaActualizacionBoe": "20261217T101551Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -172308,81 +172157,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230919",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/609",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16159/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 10,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 10,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-creacion-del-registro-central-de-titularidade",
-          "titulo": "Artículo único. Creación del Registro Central de Titularidades Reales y aprobación de su reglamento.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Organización y funcionamiento del Registro.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Tratamiento de la información almacenada.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Datos que deben ser facilitados al Registro Central de Titularidades reales.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Personas legitimadas para acceder a la información del Registro Central de Titularidades Reales.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Forma de acceso a la información contenida en el Registro.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Interconexión con la plataforma central europea.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Protección de datos personales.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Tratamiento de la información.",
-          "nota": "Ref. BOE-A-2023-16159 (vigencia 2023-09-19)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "609/2023"
@@ -172395,7 +172183,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230711",
       "fechaPublicacion": "20230713",
-      "fechaActualizacionBoe": "20251220T164012Z",
+      "fechaActualizacionBoe": "20261217T101722Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -172403,171 +172191,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230714",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/11/611",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-16215/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 32,
       "totalBloques": 7,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 32,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-del-registro-de-la-",
-          "titulo": "Artículo único. Aprobación del Reglamento del Registro de la Propiedad Intelectual.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Definición y objeto del Registro.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Organización del Registro.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios rectores.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Funciones de los registros territoriales.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Funciones del registro central.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Composición y funciones de la Comisión de Coordinación de los Registros.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. De la persona titular del registro central.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Del soporte y la conservación de los asientos registrales.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Requisitos, forma y lugar de presentación de las solicitudes.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Formalización de determinados actos y contratos.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Legitimación para solicitar las inscripciones.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Requisitos comunes de las solicitudes de inscripción.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Requisitos de las solicitudes en supuestos especiales.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Requisitos específicos de la solicitud para la identificación y descripción de las obras, actuaciones o producciones objeto de propiedad intelectual.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Registro competente para practicar la inscripción.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Legitimación para solicitar anotaciones preventivas.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Procedimiento y plazos de caducidad.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Admisión de la solicitud.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Subsanación de defectos.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Solicitudes incompatibles.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Calificación.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Tracto sucesivo.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Resolución: Plazo y notificación.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Vías de impugnación.",
-          "nota": "Ref. BOE-A-2023-16215 (vigencia 2023-07-14)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "611/2023"
@@ -172580,7 +172217,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230704",
       "fechaPublicacion": "20230705",
-      "fechaActualizacionBoe": "20251220T164011Z",
+      "fechaActualizacionBoe": "20261217T100033Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -172588,171 +172225,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230901",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/04/571",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-15549/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 26,
       "totalBloques": 5,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 26,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sujetos de la inversión extranjera en España.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Objeto de las inversiones extranjeras en España.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Declaración de las inversiones extranjeras en España al Registro de Inversiones.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Sujetos de inversiones españolas en el exterior.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Objeto de las inversiones españolas en el exterior.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Declaración de las inversiones españolas en el exterior al Registro de Inversiones.",
-          "nota": "Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Consulta voluntaria.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Sujetos de la inversión extranjera sometida a autorización.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Régimen común de las autorizaciones.",
-          "nota": "Redactados los apartados 1 y 2 conforme a la corrección de errores publicada en BOE núm. 18, de 20 de enero de 2024. Ref. BOE-A-2024-1049",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Autorización notarial de inversiones sujetas a autorización previa.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Régimen de autorización previa de inversiones exteriores por acuerdo del Consejo de Ministros.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Cuestiones generales.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Ámbitos de inversión.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Características del inversor.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Exenciones.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Régimen de autorización previa para inversiones exteriores en España en actividades directamente relacionadas con la Defensa Nacional.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Régimen de autorización previa para inversiones exteriores en España en actividades directamente relacionadas con armas, cartuchería, artículos pirotécnicos y explosivos de uso civil u otro material de uso por los Cuerpos y Fuerzas de Seguridad del Estado.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Régimen de autorización previa a las adquisiciones de inmuebles de destino diplomático de Estados no miembros de la Unión Europea.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Junta de Inversiones Exteriores.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Informe anual.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Seguimiento.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Cambio de domicilio social y traslado de residencia.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Incumplimiento de las obligaciones establecidas.",
-          "nota": "Ref. BOE-A-2023-15549 (vigencia 2023-09-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "571/2023"
@@ -172765,7 +172251,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230704",
       "fechaPublicacion": "20230705",
-      "fechaActualizacionBoe": "20251220T164011Z",
+      "fechaActualizacionBoe": "20261217T100033Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -172773,171 +172259,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230706",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/04/573",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-15553/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 30,
       "totalBloques": 7,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 30,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento-de-adopcion-interna",
-          "titulo": "Artículo único. Aprobación del Reglamento de Adopción internacional.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios generales de actuación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Acuerdos bilaterales de carácter administrativo en materia de adopción internacional.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Procedimiento para el inicio de la tramitación de expedientes de adopción con un determinado país.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Procedimiento de suspensión de la tramitación de expedientes de adopción con un determinado país.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Reglas comunes a los procedimientos de inicio y de suspensión de la tramitación de expedientes de adopción con un determinado país.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Criterios para el establecimiento del número máximo de expedientes que se tramitarán anualmente en cada país de origen.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Procedimiento para el establecimiento del número máximo de expedientes que se tramitarán anualmente en cada país de origen.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Distribución del número máximo de expedientes a tramitar entre las entidades públicas y los organismos acreditados.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Ámbito de actuación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Funciones en España de los organismos acreditados para la intermediación en adopción internacional.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Funciones en los países de origen de los organismos acreditados para la intermediación en adopción internacional.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Obligaciones de los organismos acreditados.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Criterios para el establecimiento del número máximo de organismos susceptibles de acreditación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Procedimiento para el establecimiento del número de organismos susceptibles de acreditación en nuevos países de origen.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Traspaso de expedientes entre organismos acreditados.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Requisitos generales para la acreditación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Procedimiento de acreditación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Resolución de acreditación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Retirada y suspensión temporal de la acreditación.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Acuerdos de cooperación y fusión entre organismos acreditados.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Homologación del contrato.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Contenido del modelo del contrato.",
-          "nota": "Ref. BOE-A-2023-15553 (vigencia 2023-07-06)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "573/2023"
