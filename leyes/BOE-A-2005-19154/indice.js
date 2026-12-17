@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2005-19154.
+// Índice de artículos de BOE-A-2005-19154 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2005-19154"] = {
   "idBoe": "BOE-A-2005-19154",
@@ -7,629 +7,745 @@ window.BOE_INDICES["BOE-A-2005-19154"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20051111",
   "fechaPublicacion": "20051122",
+  "fechaVigencia": "20051123",
   "fechaActualizacionBoe": "20261127T122043Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2005/11/11/1337",
-  "actualizadoLocal": "2026-12-04",
-  "proximaVigenciaBoe": "20261217",
+  "actualizadoLocal": "2026-12-17",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 2,
   "articulos": [
     {
       "id": "articulo-unico-aprobacion-del-reglamento",
       "titulo": "Artículo único. Aprobación del Reglamento.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2005-19154/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Objeto del reglamento.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Ámbito de aplicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Denominación de las fundaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Delegaciones en España de fundaciones extranjeras.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Acreditación de las aportaciones a la dotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Constitución de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Valoración de las aportaciones a la dotación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Constitución de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Fundación en proceso de formación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO II — Constitución de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Normas de organización del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Convocatoria y constitución del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Composición del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Adopción de acuerdos por el patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Actas de las sesiones del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Funciones del presidente y vicepresidentes del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Funciones del secretario del patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Otros órganos de la fundación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO III — Gobierno de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Composición del patrimonio.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Régimen de disposición y gravamen de los bienes de la fundación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Contenido de la solicitud de autorización y de la comunicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Procedimiento de autorización administrativa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Autorización anual para la enajenación de valores cotizados.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Efectos de la falta de autorización o de comunicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Reducción grave de los fondos propios.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IV — Patrimonio de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Actividades de la fundación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 1.ª Actividades Fundacionales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Participación de la fundación en sociedades mercantiles.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 1.ª Actividades Fundacionales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Códigos de conducta para la realización de inversiones temporales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 1.ª Actividades Fundacionales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Plan de actuación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Libros de contabilidad.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Cuentas anuales.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
-      "historial": false,
+      "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Cuentas consolidadas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Descripción de las actividades fundacionales en la memoria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Auditoría externa.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 2.ª Plan de actuación, contabilidad y auditoría",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Destino de rentas e ingresos.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 3.ª Gestión económica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Gastos de administración.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 3.ª Gestión económica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Remuneración de patronos y autocontratación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO V — Actividad de la fundación y gestión económica",
       "seccion": "Sección 3.ª Gestión económica",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Intervención temporal.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VI — Intervención temporal",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Procedimiento de modificación estatutaria.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Modificación, fusión y extinción de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Procedimiento de fusión de fundaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Modificación, fusión y extinción de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Procedimiento de extinción de la fundación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Modificación, fusión y extinción de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Procedimiento y criterios de liquidación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VII — Modificación, fusión y extinción de la fundación",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Organización general del protectorado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Atribuciones del protectorado.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Funciones de apoyo, impulso y asesoramiento.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Funciones en relación con el proceso de constitución.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Funciones en relación con el patronato.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Funciones en relación con el patrimonio de la fundación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Funciones relativas al cumplimiento de fines.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Funciones en relación con la modificación, fusión y extinción de las fundaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Funciones en relación con el ejercicio de las acciones legalmente previstas.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO VIII — El protectorado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Naturaleza y estructura.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Funciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": false,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Pleno del Consejo.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Vocales representantes de las fundaciones.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Comisión Permanente.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Comisión de Cooperación e Información Registral.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Funcionamiento.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2005-19154/title2.md",
       "historial": true,
       "libro": "REGLAMENTO DE FUNDACIONES DE COMPETENCIA ESTATAL",
       "tituloNorma": "",
       "capitulo": "CAPÍTULO IX — El Consejo Superior de Fundaciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

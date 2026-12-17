@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-16T23:04:08.001267+00:00",
+  "actualizado": "2026-12-17T00:04:16.434381+00:00",
   "totalNormas": 5667,
   "meta": {},
   "normas": {
@@ -13100,174 +13100,32 @@ window.BOE_CATALOGO = {
       "fechaActualizacionBoe": "20261127T122043Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20051123",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2005/11/11/1337",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2005-19154/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 56,
-      "articulosConHistorial": 7,
-      "modificadosUltimaPasada": 56,
+      "totalBloques": 2,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 1,
       "ultimosCambios": [
         {
-          "slug": "articulo-unico-aprobacion-del-reglamento",
-          "titulo": "Artículo único. Aprobación del Reglamento.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto del reglamento.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Denominación de las fundaciones.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Delegaciones en España de fundaciones extranjeras.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Acreditación de las aportaciones a la dotación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Valoración de las aportaciones a la dotación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Fundación en proceso de formación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Normas de organización del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Convocatoria y constitución del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Composición del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Adopción de acuerdos por el patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Actas de las sesiones del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Funciones del presidente y vicepresidentes del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Funciones del secretario del patronato.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Otros órganos de la fundación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Composición del patrimonio.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Régimen de disposición y gravamen de los bienes de la fundación.",
-          "nota": "Se modifica el apartado 2 por la disposición final 1 del Real Decreto 1611/2007, de 7 de diciembre. Ref. BOE-A-2008-978",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Contenido de la solicitud de autorización y de la comunicación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Procedimiento de autorización administrativa.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Autorización anual para la enajenación de valores cotizados.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Efectos de la falta de autorización o de comunicación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Reducción grave de los fondos propios.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Actividades de la fundación.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Participación de la fundación en sociedades mercantiles.",
-          "nota": "Ref. BOE-A-2005-19154 (vigencia 2005-11-23)",
+          "slug": "art-28",
+          "titulo": "Artículo 28. Cuentas anuales.",
+          "nota": "Se modifica el apartado 4, con efectos de 17 de diciembre de 2026, por la disposición final 1 del Real Decreto 1068/2026, de 26 de noviembre. Ref. BOE-A-2026-24931#df",
           "derogado": false
         }
       ],
-      "proximaVigenciaBoe": "20261217",
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20051123",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "1337/2005"
@@ -13467,96 +13325,25 @@ window.BOE_CATALOGO = {
       "fechaActualizacionBoe": "20261127T122031Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20261217",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/11/26/1068",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-24931/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-17",
+      "esNuevaAlta": false,
       "totalArticulos": 12,
+      "totalBloques": 3,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 12,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Naturaleza.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Régimen jurídico.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Funciones.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Composición y adopción de acuerdos.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Iniciación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Nombramiento del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Funciones del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Retribución del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Criterios de selección del destino de los bienes y derechos resultantes de la liquidación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Entidades beneficiarias de la liquidación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Procedimiento de selección de las entidades destinatarias de los bienes y derechos resultantes de la liquidación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "20261217",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20261217",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 2,
       "alias": [
         "1068/2026",

@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-16T23:02:12.238516+00:00",
-  "desde": "2026-11-16",
-  "hasta": "2026-12-16",
-  "total": 101,
+  "generado": "2026-12-17T00:02:09.676637+00:00",
+  "desde": "2026-11-17",
+  "hasta": "2026-12-17",
+  "total": 99,
   "items": [
     {
       "idBoe": "BOE-A-2026-18283",
@@ -786,30 +786,6 @@ window.BOE_NOVEDADES_30D = {
       "indiceScript": "leyes/BOE-A-2002-19804/indice.js"
     },
     {
-      "idBoe": "BOE-A-2026-24931",
-      "titulo": "Real Decreto 1068/2026, de 26 de noviembre, por el que se regula la Comisión Liquidadora de Fundaciones de competencia estatal, se establece el procedimiento de liquidación a instancias del Protectorado de Fundaciones de competencia estatal, y se modifica el Reglamento de fundaciones de competencia estatal, aprobado por el Real Decreto 1337/2005, de 11 de noviembre.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-17",
-      "totalArticulos": 12,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-2026-24931/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2005-19154",
-      "titulo": "Real Decreto 1337/2005, de 11 de noviembre, por el que se aprueba el Reglamento de fundaciones de competencia estatal.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-17",
-      "totalArticulos": 56,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-2005-19154/indice.js"
-    },
-    {
       "idBoe": "BOE-A-2026-26373",
       "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
       "rango": "Real Decreto-ley",
@@ -1078,69 +1054,8 @@ window.BOE_NOVEDADES_30D = {
       "tipo": "nueva_norma",
       "fecha": "2026-11-27",
       "totalArticulos": 12,
-      "modificados": 12,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Naturaleza.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Régimen jurídico.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Funciones.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Composición y adopción de acuerdos.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Iniciación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Nombramiento del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Funciones del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Retribución del liquidador judicial.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Criterios de selección del destino de los bienes y derechos resultantes de la liquidación.",
-          "nota": "Ref. BOE-A-2026-24931 (vigencia 2026-12-17)",
-          "derogado": false
-        }
-      ],
+      "modificados": 0,
+      "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-24931/indice.js"
     },
     {
