@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2010-9274"] = {
   "fechaDisposicion": "20100528",
   "fechaPublicacion": "20100612",
   "fechaVigencia": "20101001",
-  "fechaActualizacionBoe": "20261218T073609Z",
+  "fechaActualizacionBoe": "20261218T093940Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

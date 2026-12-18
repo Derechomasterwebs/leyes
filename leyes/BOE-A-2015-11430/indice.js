@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2015-11430"] = {
   "fechaDisposicion": "20151023",
   "fechaPublicacion": "20151024",
   "fechaVigencia": "20151113",
-  "fechaActualizacionBoe": "20261218T073610Z",
+  "fechaActualizacionBoe": "20261218T093940Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

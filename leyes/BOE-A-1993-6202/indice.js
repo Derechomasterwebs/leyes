@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
   "fechaDisposicion": "19930129",
   "fechaPublicacion": "19930305",
   "fechaVigencia": "19930505",
-  "fechaActualizacionBoe": "20261218T081905Z",
+  "fechaActualizacionBoe": "20261218T102240Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

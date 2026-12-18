@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T10:03:55.523636+00:00",
+  "actualizado": "2026-12-18T11:04:08.287813+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -689,7 +689,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20100528",
       "fechaPublicacion": "20100612",
-      "fechaActualizacionBoe": "20261218T073609Z",
+      "fechaActualizacionBoe": "20261218T093940Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -723,7 +723,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151023",
       "fechaPublicacion": "20151024",
-      "fechaActualizacionBoe": "20261218T073610Z",
+      "fechaActualizacionBoe": "20261218T093940Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -143881,7 +143881,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20250430",
       "fechaPublicacion": "20250517",
-      "fechaActualizacionBoe": "20260227T105951Z",
+      "fechaActualizacionBoe": "20261218T102254Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -143889,69 +143889,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20250518",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2025/04/30/351",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2025-9738/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 8,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 8,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Definiciones.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Aceites vegetales comestibles.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Obligaciones generales.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Obligaciones específicas en relación con el envasado y el etiquetado.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Prácticas prohibidas.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Control oficial y régimen sancionador.",
-          "nota": "Ref. BOE-A-2025-9738 (vigencia 2025-05-18)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "351/2025"
@@ -590927,7 +590878,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "20140414",
       "fechaPublicacion": "20140526",
-      "fechaActualizacionBoe": "20261215T091245Z",
+      "fechaActualizacionBoe": "20261218T101601Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -590937,7 +590888,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es-ga/l/2014/04/14/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2014-5488/indice.js",
-      "actualizadoLocal": "2026-12-15",
+      "actualizadoLocal": "2026-12-18",
       "esNuevaAlta": false,
       "totalArticulos": 33,
       "totalBloques": 2,
@@ -737182,7 +737133,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19930129",
       "fechaPublicacion": "19930305",
-      "fechaActualizacionBoe": "20261218T081905Z",
+      "fechaActualizacionBoe": "20261218T102240Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
