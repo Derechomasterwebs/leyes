@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T12:04:04.472097+00:00",
+  "actualizado": "2026-12-18T13:05:23.350682+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -428254,7 +428254,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "19970404",
       "fechaPublicacion": "19970605",
-      "fechaActualizacionBoe": "20260717T105349Z",
+      "fechaActualizacionBoe": "20261218T113659Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -428262,159 +428262,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19970724",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-as/l/1997/04/04/1",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1997-12054/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 23,
       "totalBloques": 3,
       "articulosConHistorial": 2,
-      "modificadosUltimaPasada": 23,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la Ley.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Industrias extractivas.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sujetos responsables.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Definiciones.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Actas de Inspección.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Actas de Constancia de Hechos.",
-          "nota": "Redactados los apartados a) y b) conforme a la corrección de errores publicada en BOPA núm. 257, de 6 de noviembre de 1997 y en BOE núm. 282, de 25 de noviembre de 1997. Ref. BOE-A-1997-25023.",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Actas de Infracción.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Presunción de certeza.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Clasificación.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Infracciones leves.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Infracciones graves.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Infracciones muy graves.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Prescripción de las infracciones.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Sanciones.",
-          "nota": "Se modifica por el art. único.1 de la Ley 5/2026, de 24 de junio. Ref. BOE-A-2026-15578",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Suspensión temporal de la actividad de la empresa.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Criterios de graduación de las sanciones.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Graduación de las multas.",
-          "nota": "Se modifica por el art. único.2 de la Ley 5/2026, de 24 de junio. Ref. BOE-A-2026-15578",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Prescripción de las sanciones.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Normas aplicables.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Atribución de competencias sancionadoras.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Principios de tramitación.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Concurrencia de sanciones.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Prejudicialidad penal.",
-          "nota": "Ref. BOE-A-1997-12054 (vigencia 1997-07-24)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1/1997"
