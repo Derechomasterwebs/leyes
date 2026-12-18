@@ -17713,6 +17713,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-93",
       "Artículo 93. Operaciones a largo plazo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "timbre": [
@@ -32869,6 +32875,156 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-50",
       "Artículo 50. Instalaciones deportivas de uso público."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-138",
+      "Artículo 138."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-142",
+      "Artículo 142."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "titeres": [
@@ -34707,6 +34863,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "tirador": [
@@ -34715,6 +34877,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "timon": [
@@ -36609,6 +36801,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ]
+  ],
+  "tiragomas": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "tif": [
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ]
 };

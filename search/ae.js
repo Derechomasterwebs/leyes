@@ -14369,6 +14369,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-15",
       "Artículo 15. Recogida selectiva de residuos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "aeepp": [

@@ -30671,6 +30671,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-17",
       "Artículo 17. Rechazo de las quejas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "credenciales": [
@@ -36297,6 +36303,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Prohibiciones de la actividad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "criar": [
@@ -44449,6 +44461,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-80",
       "Artículo 80. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "creyese": [

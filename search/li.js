@@ -68851,6 +68851,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-27",
       "Artículo 27. Funcionamiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "litigar": [
@@ -93461,6 +93467,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Libramiento de fondos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "libretas": [
@@ -95499,6 +95511,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "liofilizado": [
@@ -99647,6 +99665,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "limon": [

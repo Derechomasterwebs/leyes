@@ -21179,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-69",
       "Artículo 69. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "feder": [
@@ -23271,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-90",
       "Artículo 90. Competencias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "fes": [
@@ -27091,6 +27103,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-73",
       "Artículo 73. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "federatario": [
@@ -35719,6 +35737,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-39",
       "Artículo 39. Constancia documental del proceso sanitari"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "fermentados": [

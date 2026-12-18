@@ -799,6 +799,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title4",
       "art-26",
       "Artículo 26. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "rcxg": [

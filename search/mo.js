@@ -89341,6 +89341,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "moridor": [
@@ -101459,6 +101465,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Del uso y aprovechamiento especial recreat"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "mortero": [
@@ -107345,6 +107357,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-73",
       "Artículo 73. Patrimonio etnográfico."
+    ]
+  ],
+  "modalidd": [
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
     ]
   ]
 };

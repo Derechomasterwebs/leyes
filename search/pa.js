@@ -32705,6 +32705,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-44",
       "Artículo 44. Obligaciones de los titulares de concesion"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "parcelas": [
@@ -152307,6 +152313,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones a la publicidad y promoción de"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "paralelos": [
@@ -185293,6 +185305,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "patubes": [
@@ -192021,6 +192045,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-296",
       "Artículo 296. Medición de los espacios ocupados."
+    ]
+  ],
+  "pavon": [
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ]
 };

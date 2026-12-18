@@ -16557,6 +16557,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Gestión de residuos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "dacion": [

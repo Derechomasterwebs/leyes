@@ -35612,5 +35612,19 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "art-2",
       "Artículo 2. Ámbito territorial."
     ]
+  ],
+  "navajas": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ]
   ]
 };

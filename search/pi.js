@@ -22599,6 +22599,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "piloso": [
@@ -24017,6 +24023,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "pignorantes": [

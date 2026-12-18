@@ -44747,6 +44747,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-47",
       "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "salvaguardando": [
@@ -67517,6 +67523,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-335",
       "Artículo 335. Eslora y manga máxima o total."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "sabor": [
@@ -75257,6 +75269,66 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-72",
+      "Artículo 72."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "saldadas": [
@@ -75421,6 +75493,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-211",
       "Artículo 211."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "samples": [

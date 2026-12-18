@@ -5557,6 +5557,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-106",
       "Artículo 106. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "ilicitos": [
@@ -10233,6 +10239,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-323-ter",
       "Artículo 323 ter. Uso de rampas de lanzamiento de embar"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "iluminadores": [

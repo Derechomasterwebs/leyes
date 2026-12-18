@@ -35831,6 +35831,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "plasticos": [
@@ -63477,6 +63483,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "planea": [
@@ -65029,6 +65041,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "plpif": [

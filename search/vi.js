@@ -68707,6 +68707,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-79",
       "Artículo 79. Agencias de Viajes."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "vinos": [
@@ -75313,6 +75319,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-12",
       "Artículo 12. Reserva de admisión."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "vienen": [
@@ -94599,6 +94617,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "viernes": [
@@ -104705,6 +104735,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "visitara": [
@@ -114083,6 +114119,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Vehículos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-58",
+      "Artículo 58."
     ]
   ],
   "viveres": [
@@ -124885,6 +124933,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-31",
       "Artículo 31. Suministro y venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "videosensor": [
@@ -125445,6 +125499,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "vitaminicos": [
@@ -130343,6 +130403,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ]
+  ],
+  "viajante": [
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ]
+  ],
+  "videograficas": [
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-154",
+      "Artículo 154."
     ]
   ]
 };

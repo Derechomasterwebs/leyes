@@ -11575,6 +11575,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "negarse": [
@@ -12683,6 +12689,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "negro": [
@@ -14967,6 +14979,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "negociados": [
@@ -25685,6 +25709,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "negociadores": [
@@ -37093,6 +37123,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-102",
       "Artículo 102. Alteración de fondos y márgenes."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "negros": [

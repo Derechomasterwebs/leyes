@@ -34251,6 +34251,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "leve": [
@@ -37661,6 +37667,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "lenas": [
@@ -49457,6 +49469,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-14",
       "Artículo 14. Disposiciones sobre los campamentos de tur"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "leerse": [

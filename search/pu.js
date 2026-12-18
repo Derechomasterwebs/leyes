@@ -51615,6 +51615,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-44",
       "Artículo 44. Desalojo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "publicitadas": [
@@ -53041,6 +53047,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-282",
       "Artículo 282. Embarcaciones ligeras."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "publiciten": [
@@ -59523,6 +59535,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "puya": [
@@ -59759,6 +59783,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "punzones": [
@@ -59809,6 +59839,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "purgado": [
@@ -59845,6 +59917,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "punzonaran": [
@@ -59853,6 +59931,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "punzonado": [
@@ -59861,6 +59945,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "punzonados": [
@@ -59869,6 +59971,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "purificados": [
@@ -60285,6 +60393,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "pulida": [
@@ -60859,6 +60973,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "puzolanico": [
@@ -61285,6 +61405,44 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-252",
       "Artículo 252. Cuantía básica de la tasa de mercancías."
+    ]
+  ],
+  "puntiaguda": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-146",
+      "Artículo 146."
+    ]
+  ],
+  "punales": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "pugilato": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ]
+  ],
+  "punzonadas": [
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-18",
+      "Artículo 18."
     ]
   ]
 };

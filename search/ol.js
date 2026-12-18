@@ -425,6 +425,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title5",
       "art-74",
       "Artículo 74. Acciones para la prevención de la violenci"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "oleaginosos": [

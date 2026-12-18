@@ -72863,6 +72863,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-234",
       "Artículo 234. Devengo y pago."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "enmendados": [
@@ -86753,6 +86759,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-43",
       "Artículo 43. Modificación de la Ley 16/2010, de 17 de d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "enumeran": [
@@ -96695,6 +96707,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Plan de actuación, informe y memoria anual."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "enumeraran": [
@@ -105285,6 +105315,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-9",
       "Artículo 9. Incompatibilidades."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "entiendase": [
@@ -126521,6 +126557,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "enaire": [
@@ -128527,6 +128569,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-83",
       "Artículo 83. Multas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "entrenadoras": [
@@ -131333,6 +131381,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "enajenaran": [
@@ -131461,6 +131515,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-91",
       "Artículo 91. Enajenación o gravamen de bienes patrimoni"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "entregables": [
@@ -138651,6 +138729,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-15",
       "Artículo 15. Cuerpo electoral."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "encuadrada": [
@@ -144485,6 +144575,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-19",
       "Artículo 19. Intervención del promotor en las consultas"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-68",
+      "Artículo 68."
     ]
   ],
   "enfasis": [
@@ -150849,6 +150951,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Nombramiento de los Consejeros del Consejo"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "encomendarles": [
@@ -154893,6 +155007,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-21",
       "Artículo 21. Venta de saldos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "entregarle": [
@@ -163705,6 +163825,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "encendedores": [
@@ -166031,6 +166157,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-12",
       "Artículo 12. Industrialización avanzada en la construcc"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "enfrentando": [
@@ -172743,6 +172875,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "entraban": [
@@ -175811,6 +175949,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-22",
       "Artículo 22. Duración, horario y calendario."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "encornaduras": [

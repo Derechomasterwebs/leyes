@@ -1629,6 +1629,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-53",
       "Artículo 53. Principios."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "guias": [
@@ -7565,6 +7571,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-107",
       "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "guardar": [
@@ -12633,6 +12651,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "guion": [
@@ -13717,6 +13741,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "gubernamental": [
@@ -14655,6 +14697,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "guardias": [
@@ -16039,6 +16087,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "guiara": [
@@ -18067,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-12",
       "Artículo 12. Carácter oficial de los resultados."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "guardadas": [
@@ -18105,6 +18177,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-102",
       "Artículo 102. Personas menores de edad extranjeras no a"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "guadiana": [
@@ -20423,6 +20525,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-95",
       "Artículo 95. Contenido de la habilitación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "guarnicion": [
@@ -21341,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-13",
       "Artículo 13. Distancias mínimas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "guiandoles": [
@@ -22013,6 +22127,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de ordenación sostenible."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "guionista": [
@@ -23133,6 +23253,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "guadia": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
     ]
   ]
 };

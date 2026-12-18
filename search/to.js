@@ -3301,6 +3301,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Actualización del tope máximo y mínimo de l"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "toxicas": [
@@ -9585,6 +9591,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-104",
       "Artículo 104. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tomo": [
@@ -24371,6 +24383,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-128",
       "Artículo 128. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "topograficas": [
@@ -32983,6 +33007,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-27",
       "Artículo 27. Útiles de pesca."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "totalizandolas": [
@@ -37147,6 +37177,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "torbiscal": [

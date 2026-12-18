@@ -9649,6 +9649,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-42",
       "Artículo 42. Segunda actividad. Ámbito y Naturaleza."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "psicofisicas": [
@@ -12469,6 +12475,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. Estupefacientes y sustancias psicotrópicas"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "psicologicas": [

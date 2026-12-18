@@ -54283,6 +54283,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. Garantía y custodia de los artículos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "ventajosa": [
@@ -78299,6 +78305,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-38",
       "Artículo 38. Composición."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "venza": [
@@ -84659,6 +84671,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Condiciones de la comunicación comercial, "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "vegetacion": [
@@ -90909,6 +90927,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-49-bis",
       "Artículo 49 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "verdes": [
@@ -105451,6 +105481,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo I del título XIV"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "ventana": [
@@ -108373,6 +108409,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "venerados": [
@@ -110941,6 +110983,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "veridicos": [

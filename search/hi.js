@@ -29597,6 +29597,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-96",
       "Artículo 96. Criterios de aplicación del acogimiento re"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "hicieran": [

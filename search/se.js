@@ -76481,6 +76481,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-29",
       "Artículo 29. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "sello": [
@@ -141007,6 +141013,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "separando": [
@@ -145909,6 +145921,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "seprona": [
@@ -158949,6 +158967,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "semen": [
@@ -160065,6 +160089,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-388-14",
       "Artículo 388 octovicies. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "semiautomaticos": [
@@ -160339,6 +160369,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "semapa": [
@@ -164341,6 +164377,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Definición de productos semielaborados."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "selecto": [
@@ -169967,6 +170009,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "seccionadas": [
@@ -169975,6 +170035,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "semiautomatica": [
@@ -169983,6 +170049,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "seminuevos": [

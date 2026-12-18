@@ -20987,6 +20987,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "hungria": [
@@ -25589,6 +25607,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "humedades": [

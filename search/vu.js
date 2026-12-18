@@ -12755,6 +12755,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-22",
       "Artículo 22. El ingreso en el centro."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "vuelquen": [

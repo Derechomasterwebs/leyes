@@ -3337,6 +3337,30 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-7",
       "Artículo 7. Devengo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "administrativo": [
@@ -43559,6 +43583,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-72",
       "Artículo 72. Clases de infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "adicion": [
@@ -130571,6 +130601,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "adquirieron": [
@@ -154349,6 +154385,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-5",
       "Artículo 5. Escuelas infantiles de titularidad autonómi"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "adquirirlo": [
@@ -155411,6 +155465,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-121",
       "Artículo 121. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "adeude": [
@@ -158105,6 +158165,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-117",
       "Artículo 117. Devengo y pago."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "aditivo": [
@@ -180143,6 +180209,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-81",
       "Artículo 81. Transmisión de las participaciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "adelantara": [

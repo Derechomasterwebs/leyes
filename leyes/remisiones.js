@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-17T12:04:21.887684+00:00",
+  "actualizado": "2026-12-18T08:04:03.239274+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813393,7 +813393,615 @@ window.BOE_REMISIONES = {
           }
         ]
       }
+    },
+    "BOE-A-1993-6202": {
+      "citasSalientes": [],
+      "citadaPor": [],
+      "articulos": {
+        "art-1": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-6",
+            "texto": "artículos 6"
+          }
+        ],
+        "art-100": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-49-y",
+            "texto": "artículo 49 y"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-83-y",
+            "texto": "artículos 83 y"
+          }
+        ],
+        "art-101": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-83-y",
+            "texto": "artículos 83 y"
+          }
+        ],
+        "art-107": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-101",
+            "texto": "artículo 101"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115",
+            "texto": "artículo 115"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114-l",
+            "texto": "artículo 114 l"
+          }
+        ],
+        "art-107-bis": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-149",
+            "texto": "artículo 149"
+          }
+        ],
+        "art-109": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-100",
+            "texto": "artículos 100"
+          }
+        ],
+        "art-112": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-72-a",
+            "texto": "artículos 72 a"
+          }
+        ],
+        "art-114": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          }
+        ],
+        "art-116": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114",
+            "texto": "artículo 114"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115",
+            "texto": "artículo 115"
+          }
+        ],
+        "art-117": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-31-d",
+            "texto": "artículo 31 d"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114",
+            "texto": "artículo 114"
+          }
+        ],
+        "art-119": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114",
+            "texto": "artículo 114"
+          }
+        ],
+        "art-122": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-124": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-6-d",
+            "texto": "articulo 6 d"
+          }
+        ],
+        "art-126": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-122",
+            "texto": "artículo 122"
+          }
+        ],
+        "art-130": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-97",
+            "texto": "artículo 97"
+          }
+        ],
+        "art-132": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-49-y",
+            "texto": "artículo 49 y"
+          }
+        ],
+        "art-133": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-83-y",
+            "texto": "artículos 83 y"
+          }
+        ],
+        "art-137": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-94-y",
+            "texto": "artículos 94 y"
+          }
+        ],
+        "art-138": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-137-y",
+            "texto": "artículo 137 y"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-156-e",
+            "texto": "artículo 156 e"
+          }
+        ],
+        "art-139": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115-p",
+            "texto": "artículo 115 p"
+          }
+        ],
+        "art-14": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-28",
+            "texto": "artículos 28"
+          }
+        ],
+        "art-144": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-83",
+            "texto": "artículo 83"
+          }
+        ],
+        "art-148": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-18-d",
+            "texto": "artículo 18 d"
+          }
+        ],
+        "art-152": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-149-d",
+            "texto": "artículo 149 d"
+          }
+        ],
+        "art-153": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-c",
+            "texto": "artículo 107 c"
+          }
+        ],
+        "art-156": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-155",
+            "texto": "artículo 155"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-146-d",
+            "texto": "artículo 146 d"
+          }
+        ],
+        "art-159": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-29-d",
+            "texto": "artículo 29 d"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-105-y",
+            "texto": "artículos 105 y"
+          }
+        ],
+        "art-161": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-32-y",
+            "texto": "artículos 32 y"
+          }
+        ],
+        "art-163": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-30-d",
+            "texto": "artículo 30 d"
+          }
+        ],
+        "art-164": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-36-d",
+            "texto": "artículo 36 d"
+          }
+        ],
+        "art-165": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-126",
+            "texto": "artículo 126"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-93",
+            "texto": "artículo 93"
+          }
+        ],
+        "art-2": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          }
+        ],
+        "art-23": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-20",
+            "texto": "artículo 20"
+          }
+        ],
+        "art-26": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-24",
+            "texto": "artículo 24"
+          }
+        ],
+        "art-28": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          }
+        ],
+        "art-3": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-30": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          }
+        ],
+        "art-4": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          }
+        ],
+        "art-40": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-31",
+            "texto": "artículo 31"
+          }
+        ],
+        "art-43": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-168-y",
+            "texto": "artículos 168 y"
+          }
+        ],
+        "art-46": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-10-d",
+            "texto": "artículo 10 d"
+          }
+        ],
+        "art-48-bis": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-5",
+            "texto": "artículo 5"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          }
+        ],
+        "art-49": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-96-y",
+            "texto": "artículos 96 y"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-100",
+            "texto": "artículos 100"
+          }
+        ],
+        "art-5": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-bis-y",
+            "texto": "artículos 107 bis y"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-d",
+            "texto": "artículo 107 d"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-12",
+            "texto": "artículos 12"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-48-bis",
+            "texto": "artículo 48 bis"
+          }
+        ],
+        "art-50": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-73-d",
+            "texto": "artículo 73 d"
+          }
+        ],
+        "art-56": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          }
+        ],
+        "art-61": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-110",
+            "texto": "artículo 110"
+          }
+        ],
+        "art-64": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-66-d",
+            "texto": "artículo 66 d"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-58",
+            "texto": "artículo 58"
+          }
+        ],
+        "art-65": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-3",
+            "texto": "artículo 3"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-72-y",
+            "texto": "artículos 72 y"
+          }
+        ],
+        "art-66": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-71",
+            "texto": "artículo 71"
+          }
+        ],
+        "art-70": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-72-y",
+            "texto": "artículo 72 y"
+          }
+        ],
+        "art-72": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-112-d",
+            "texto": "artículo 112 d"
+          }
+        ],
+        "art-73": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-51",
+            "texto": "artículo 51"
+          }
+        ],
+        "art-74": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-10",
+            "texto": "artículo 10"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-73",
+            "texto": "artículo 73"
+          }
+        ],
+        "art-75": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-51",
+            "texto": "artículos 51"
+          }
+        ],
+        "art-76": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-73",
+            "texto": "artículo 73"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-bis",
+            "texto": "artículo 107 bis"
+          }
+        ],
+        "art-82": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-39-y",
+            "texto": "artículos 39 y"
+          }
+        ],
+        "art-86": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-48-d",
+            "texto": "artículo 48 d"
+          }
+        ],
+        "art-89": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114-a",
+            "texto": "artículo 114 a"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115",
+            "texto": "artículo 115"
+          }
+        ],
+        "art-9": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-28",
+            "texto": "artículo 28"
+          }
+        ],
+        "art-90": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-114",
+            "texto": "artículo 114"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-7",
+            "texto": "artículo 7"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-157",
+            "texto": "artículo 157"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-165-d",
+            "texto": "artículo 165 d"
+          }
+        ],
+        "art-92": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-90",
+            "texto": "artículos 90"
+          }
+        ],
+        "art-93": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107-y",
+            "texto": "artículos 107 y"
+          }
+        ],
+        "art-94": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115-e",
+            "texto": "artículo 115 e"
+          }
+        ],
+        "art-95": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-46",
+            "texto": "artículo 46"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-55",
+            "texto": "artículo 55"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-115",
+            "texto": "artículo 115"
+          }
+        ],
+        "art-96": [
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-99-a",
+            "texto": "artículos 99 a"
+          },
+          {
+            "idBoe": "BOE-A-1993-6202",
+            "articulo": "art-107",
+            "texto": "artículo 107"
+          }
+        ]
+      }
     }
   },
-  "totalNormasIndexadas": 5660
+  "totalNormasIndexadas": 5661
 };

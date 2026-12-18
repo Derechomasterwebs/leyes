@@ -9813,6 +9813,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "irrogarian": [
@@ -12237,6 +12243,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-10",
       "Artículo 10. Principios generales del etiquetado, la pr"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "irrita": [

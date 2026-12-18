@@ -24255,6 +24255,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Instrumentos de administración del patrimo"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "domingos": [
@@ -40773,6 +40803,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "dotar": [
@@ -44813,6 +44849,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-34",
       "Artículo 34. Prohibiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "donativos": [
@@ -65817,6 +65871,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de modificación gráfica sign"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "domos": [
@@ -67425,6 +67485,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "domicliaria": [
@@ -73865,6 +73943,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas para locales de pública concurrenci"
+    ]
+  ],
+  "documentandola": [
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ]
+  ],
+  "documentarlas": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ]
 };

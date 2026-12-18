@@ -95871,6 +95871,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Derecho de admisión y permanencia."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "aporten": [
@@ -109941,6 +109953,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "aportante": [
@@ -112125,6 +112143,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-40",
       "Artículo 40. De los Planes de Ordenación Cinegética y P"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "apremiadas": [
@@ -115669,6 +115693,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-42",
       "Artículo 42. Adquisición por expropiación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "apercibir": [
@@ -117975,6 +118005,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-17",
       "Artículo 17. Registro de Cooperativas de Navarra."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "aplicandosele": [
@@ -129129,6 +129165,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-61",
       "Artículo 61. Traslado de derechos y situaciones jurídic"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "aprovechan": [

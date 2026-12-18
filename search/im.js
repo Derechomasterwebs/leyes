@@ -72541,6 +72541,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-41",
       "Artículo 41. Control e inspección."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "impusiere": [
@@ -100309,6 +100321,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title11",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "imponibles": [
@@ -111805,6 +111823,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "impusieron": [
@@ -112535,6 +112559,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "implicado": [
@@ -133141,6 +133171,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-60",
       "Artículo 60. Oferta de venta en subasta."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "impositiva": [
@@ -134285,6 +134327,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "imo": [
@@ -135203,6 +135251,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-13",
       "Artículo 13. Limitaciones a la venta."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "imprimiendose": [
@@ -140403,6 +140469,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-11",
       "Artículo 11. Sistemas de inteligencia artificial en la "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "implicaron": [

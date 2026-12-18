@@ -21403,6 +21403,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-36",
       "Artículo 36. La implantación de equipamientos comercial"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "ganaderia": [
@@ -42853,6 +42907,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "garantir": [

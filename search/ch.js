@@ -2211,6 +2211,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-171",
+      "Artículo 171."
     ]
   ],
   "children": [

@@ -76933,6 +76933,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Del Ente Público de Servicios Tributarios "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "sitos": [
@@ -86873,6 +86879,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-95",
       "Artículo 95. Normas peculiares y su modificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "siguiere": [
@@ -93107,6 +93119,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Procedimientos de fiscalización y requerim"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "siniestrados": [
@@ -97193,6 +97211,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "sindicada": [
@@ -102445,6 +102469,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "sintonia": [

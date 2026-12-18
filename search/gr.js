@@ -21501,6 +21501,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "graduaran": [
@@ -25327,6 +25333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-40",
       "Artículo 40. Recogida y tratamiento de datos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "gracias": [
@@ -42425,6 +42437,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-39",
       "Artículo 39. Publicidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "grande": [
@@ -59941,6 +59959,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ]
+  ],
+  "granadas": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ]
 };

@@ -23495,6 +23495,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrumentos de valoración y clasificación"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "nuestra": [
@@ -25483,6 +25489,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-8",
       "Artículo 8. Pliegos para la recogida de firmas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "nutrirse": [
@@ -26797,6 +26809,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "nuestros": [
@@ -27011,6 +27029,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "nucleoelectrica": [

@@ -25673,6 +25673,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-120",
       "Artículo 120. Régimen del socio."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "querella": [

@@ -25057,6 +25057,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "oculten": [

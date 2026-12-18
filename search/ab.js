@@ -60329,6 +60329,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-28",
       "Artículo 28. Información en materia de vivienda."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "aborde": [

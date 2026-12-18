@@ -90513,6 +90513,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-136",
       "Artículo 136. Revisión de actos y acuerdos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "cuantitativas": [
@@ -92883,6 +92889,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-55",
       "Artículo 55. Lugares de venta."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "cuidara": [
@@ -105861,6 +105873,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-17",
       "Artículo 17. Rendimientos del patrimonio y custodia de "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "curacion": [
@@ -106755,6 +106773,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "culminen": [
@@ -107077,6 +107101,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico especial y símbolos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "cuenca": [
@@ -126841,6 +126871,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-54",
       "Artículo 54. Sistema de archivo de la Administración Ge"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "cuidadoso": [
@@ -127187,6 +127223,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. Acceso a los Registros."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "cubicados": [
@@ -130909,6 +130963,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "cubeta": [
@@ -135177,6 +135243,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "curriculums": [
@@ -137637,6 +137715,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Medidas cautelares en el ámbito del litoral"
+    ]
+  ],
+  "culatin": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

@@ -42279,6 +42279,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "ministras": [
@@ -51003,6 +51009,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "mililitro": [
@@ -64277,6 +64295,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-17",
       "Artículo 17. Otras medidas de transparencia."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "mir": [

@@ -130575,6 +130575,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "escaleras": [
@@ -149611,6 +149617,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "estipulada": [
@@ -171451,6 +171463,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-63",
       "Artículo 63. Proceso de recogida de firmas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "estacion": [
@@ -192581,6 +192599,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "estacionado": [
@@ -199317,6 +199341,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "estilo": [
@@ -215643,6 +215673,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-25",
       "Artículo 25. Maestro de ceremonias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "escenografos": [
@@ -215695,6 +215731,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "espectaculo": [
@@ -218321,6 +218363,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "estefano": [
@@ -218493,6 +218553,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "estampe": [
@@ -218757,6 +218829,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-63",
       "Artículo 63. Emisiones de signos de franqueo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "estamparlos": [
@@ -219121,6 +219199,66 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-43",
       "Artículo 43. De las prohibiciones en beneficio de la ca"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "escaseen": [
@@ -240601,6 +240739,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "esofagica": [
@@ -240919,6 +241075,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "estimas": [

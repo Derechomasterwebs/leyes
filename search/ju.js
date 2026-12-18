@@ -61885,6 +61885,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-76-bis",
       "Artículo 76 bis. Designación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
     ]
   ],
   "juzguen": [
@@ -68077,6 +68089,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-132",
       "Artículo 132. Junior cooperativas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "jurais": [
@@ -68859,6 +68877,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "jungholz": [

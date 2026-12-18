@@ -56043,6 +56043,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. Usos permitidos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "cigarrillo": [
@@ -61929,6 +61935,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-22",
       "Artículo 22. Apertura de oficinas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "ciemat": [
@@ -67169,6 +67187,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "citandose": [
@@ -68743,6 +68767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-45",
       "Artículo 45. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ciclologistica": [
@@ -73537,6 +73567,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ciberespacial": [

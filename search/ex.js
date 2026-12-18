@@ -57741,6 +57741,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "externos": [
@@ -143729,6 +143735,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-74",
       "Artículo 74. Beneficiarios."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "examinarse": [
@@ -146449,6 +146461,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "exenta": [
@@ -172873,6 +172909,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-7",
       "Artículo 7. Programas anuales de estadística."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "extrafinancieros": [
@@ -195281,6 +195323,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-4",
       "Artículo 4. Nombramiento y mandato."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "exento": [
@@ -201979,6 +202027,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "existencias": [
@@ -210427,6 +210481,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-71",
       "Artículo 71. Controles documentales y de identidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "exportadas": [
@@ -210567,6 +210627,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-13",
       "Artículo 13. Devoluciones del impuesto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "examinan": [
@@ -222917,6 +222983,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-107",
       "Artículo 107. Construcciones e instalaciones fuera de o"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "expositiva": [
@@ -229199,6 +229271,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "exigirlos": [
@@ -237883,6 +237967,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "explicita": [
@@ -247775,6 +247865,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-19",
       "Artículo 19. Autorización e implantación de establecimi"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "examinarlos": [
@@ -250429,6 +250525,30 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-39",
       "Artículo 39. Competiciones deportivas oficiales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "exponiendose": [
@@ -255607,6 +255727,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "expusiere": [
@@ -269783,6 +269909,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-44",
       "Artículo 44. Órganos de gestión y consejos reguladores:"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "extrapolacion": [
@@ -274759,6 +274891,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos de los juegos y material de jueg"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "explicada": [
@@ -277521,6 +277659,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-123",
       "Artículo 123. Contraprestación económica."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "exhibidores": [
@@ -278651,6 +278795,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-40",
       "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "extrarregistrales": [
@@ -281313,6 +281463,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "exportarlos": [
@@ -288057,6 +288213,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-18",
       "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "exoticas": [
@@ -295375,6 +295537,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-34",
       "Artículo 34. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "exhortacion": [
@@ -298537,6 +298705,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Divisiones de riesgo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "expandiendose": [
@@ -298545,6 +298719,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "extraviase": [
@@ -298553,6 +298733,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "experimentalidad": [

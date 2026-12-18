@@ -9771,6 +9771,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Comercios con libertad de horarios."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-62",
+      "Artículo 62."
     ]
   ],
   "fraudulentas": [
@@ -19287,6 +19293,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "fronterizo": [
@@ -19529,6 +19553,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-71",
       "Artículo 71. Controles documentales y de identidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "fraudulentamente": [

@@ -26861,6 +26861,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "matricula": [
@@ -62549,6 +62555,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-60",
       "Artículo 60. Concurrencia de responsabilidades."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "mayorias": [
@@ -74231,6 +74243,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "magistrados": [
@@ -114885,6 +114903,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "masas": [
@@ -146527,6 +146563,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias del Gobierno de Navarra."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "manto": [
@@ -149911,6 +149965,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-13",
       "Artículo 13. Pastos provenientes de la actividad agríco"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "masculino": [
@@ -158317,6 +158377,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "magnesio": [
@@ -172677,6 +172743,20 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-392-septies",
       "Artículo 392 septies. Tasa por la expedición de autoriz"
+    ]
+  ],
+  "machetes": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ]
 };

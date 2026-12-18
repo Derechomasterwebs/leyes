@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T07:05:24.140253+00:00",
-  "totalNormas": 5667,
+  "actualizado": "2026-12-18T08:04:14.749452+00:00",
+  "totalNormas": 5668,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -6522,177 +6522,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20040305",
       "fechaPublicacion": "20040309",
-      "fechaActualizacionBoe": "20261201T075607Z",
+      "fechaActualizacionBoe": "20261218T071511Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20040310",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rdlg/2004/03/05/2",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2004-4214/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 226,
+      "totalBloques": 8,
       "articulosConHistorial": 40,
-      "modificadosUltimaPasada": 226,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-regu",
-          "titulo": "Artículo único. Aprobación del texto refundido de la Ley Reguladora de las Haciendas Locales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Enumeración de los recursos de las entidades locales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Definición.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Régimen jurídico.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Limitación de destino.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Principios de tributación local.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Delegación.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Colaboración.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Beneficios fiscales, régimen y compensación.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Recargos e intereses de demora.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Infracciones y sanciones tributarias.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Gestión.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Consultas.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Revisión de actos en vía administrativa.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Ordenanzas fiscales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Contenido de las ordenanzas fiscales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Elaboración, publicación y publicidad de las ordenanzas fiscales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Interesados a los efectos de reclamar contra acuerdos provisionales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Recurso contencioso administrativo.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Hecho imponible.",
-          "nota": "Se añade la letra v) al apartado 3 por la disposición final 2.1 de la Ley 9/2025, de 3 de diciembre. Ref. BOE-A-2025-24545#df-2",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Supuestos de no sujeción y de exención.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Compatibilidad con las contribuciones especiales.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Sujetos pasivos.",
-          "nota": "Ref. BOE-A-2004-4214 (vigencia 2004-03-10)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Cuota tributaria.",
-          "nota": "Se modifica el apartado 1 por la disposición final 2.2 de la Ley 9/2025, de 3 de diciembre. Ref. BOE-A-2025-24545#df-2",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "20040310",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "2/2004",
@@ -160266,7 +160117,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19950217",
       "fechaPublicacion": "19950308",
-      "fechaActualizacionBoe": "20251226T083444Z",
+      "fechaActualizacionBoe": "20261218T071511Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -160274,171 +160125,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19950309",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1995/02/17/243",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1995-5917/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 25,
       "totalBloques": 3,
       "articulosConHistorial": 13,
-      "modificadosUltimaPasada": 25,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto del Real Decreto.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Formación de la matrícula.",
-          "nota": "Se modifica por el artículo 3.1 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Exposición de la matrícula.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Recursos contra la matrícula.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Declaraciones de alta.",
-          "nota": "Se modifica por el art. 3.2 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Declaraciones de variación.",
-          "nota": "Se modifica por el art. 3.3 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Declaraciones de baja.",
-          "nota": "Se modifica por el art. 3.4 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Lugar de presentación de las declaraciones.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Exenciones y beneficios fiscales.",
-          "nota": "Se modifica por el art. 3.5 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Consecuencias de las declaraciones de variación y baja.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Inclusión, variación o exclusión de oficio en los censos.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Prueba del ejercicio de la actividad.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Liquidación de las altas e inclusiones de oficio.",
-          "nota": "Se modifica por el art. 3.6 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Notificación de los actos censales y liquidatorios.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Recursos contra actos censales y liquidatorios.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Ingreso de las cuotas.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Baja de oficio como consecuencia de la declaración de fallido.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Comprobación e investigación.",
-          "nota": "Se modifican los apartados 2 y 3 por el art. 3.7 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Infracciones.",
-          "nota": "Se deroga por la disposición derogatoria única.2 b) del Real Decreto 1930/1998, de 11 de septiembre. Ref. BOE-A-1998-21555",
-          "derogado": true
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Solicitud de delegación.",
-          "nota": "Se modifica por el art. 3.8 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Concesión de la delegación.",
-          "nota": "Se modifica por el art. 3.9 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Entidades que pueden solicitar la delegación.",
-          "nota": "Se modifica por el art. 3.10 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Alcance de la delegación.",
-          "nota": "Ref. BOE-A-1995-5917 (vigencia 1995-03-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Vigencia de la delegación.",
-          "nota": "Se modifica el apartado 1 por el art. 3.11 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Intercambio de información censal.",
-          "nota": "Se modifica el apartado 2 por el art. 3.12 del Real Decreto 1041/2003, de 1 de agosto. Ref. BOE-A-2003-17108",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "243/1995"
@@ -737842,6 +737542,191 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "46/2026"
+      ]
+    },
+    "BOE-A-1993-6202": {
+      "idBoe": "BOE-A-1993-6202",
+      "titulo": "Real Decreto 137/1993, de 29 de enero, por el que se aprueba el Reglamento de Armas.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "fechaDisposicion": "19930129",
+      "fechaPublicacion": "19930305",
+      "fechaActualizacionBoe": "20261218T072600Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19930505",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es/rd/1993/01/29/137",
+      "indiceScript": "leyes/BOE-A-1993-6202/indice.js",
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": true,
+      "totalArticulos": 174,
+      "totalBloques": 11,
+      "articulosConHistorial": 86,
+      "modificadosUltimaPasada": 174,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7.",
+          "nota": "Se añade la letra e) por el art. único.4 del Real Decreto 976/2011, de 8 de julio. Ref. BOE-A-2011-11778.",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9.",
+          "nota": "Se modifican los apartados 1 y 4.b) por el art. único del Real Decreto 653/2023, de 18 de julio. Ref. BOE-A-2023-16643",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13.",
+          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16.",
+          "nota": "Redacción anterior:",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21.",
+          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23.",
+          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24.",
+          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "137/1993"
       ]
     }
   }

@@ -67315,6 +67315,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-11",
       "Artículo 11. Causas de abstención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "habia": [
@@ -76089,6 +76095,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Máquinas de juego."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "haciendolas": [

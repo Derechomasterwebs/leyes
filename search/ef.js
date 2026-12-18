@@ -19491,6 +19491,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-26",
       "Artículo 26. Sobrantes de deslindes de dominio público."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "efectuadas": [
@@ -26631,6 +26643,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-66",
       "Artículo 66. Reembolso de las aportaciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "efectuarlas": [
@@ -29641,6 +29659,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-12",
       "Artículo 12. Gestión."
+    ]
+  ],
+  "efectuandolo": [
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-90",
+      "Artículo 90."
     ]
   ]
 };

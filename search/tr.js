@@ -18571,6 +18571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-259",
       "Artículo 259. Liquidación de la tasa."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "transmita": [
@@ -74239,6 +74245,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Privatización de Entidades Públicas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "trasladen": [
@@ -93139,6 +93151,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-16-bis",
       "Artículo 16 bis. Transformación de cajas de ahorros en "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "transformaciones": [
@@ -94505,6 +94529,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16-ter",
       "Artículo 16 ter. Transformación en fundaciones de carác"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "trienal": [
@@ -102659,6 +102689,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "transitorias": [
@@ -119097,6 +119133,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-19",
       "Artículo 19. Escolarización."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "traspasando": [
@@ -142613,6 +142655,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-26",
       "Artículo 26. Destrucción de cadáveres."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "transportistas": [
@@ -157023,6 +157071,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "tranquilidad": [
@@ -195801,6 +195861,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-72",
+      "Artículo 72."
     ]
   ],
   "trasiego": [
@@ -202103,6 +202169,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title25",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "trasiegos": [
@@ -204057,6 +204129,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-27",
       "Artículo 27. Agencia Andaluza del Conocimiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "tramaced": [
@@ -215387,6 +215465,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title15",
       "art-460",
       "Artículo 460. Exención."
+    ]
+  ],
+  "transmitiere": [
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-51",
+      "Artículo 51."
     ]
   ]
 };

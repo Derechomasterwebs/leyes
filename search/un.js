@@ -38741,6 +38741,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-91",
       "Artículo 91. Transformación de cooperativas en otras so"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "unidos": [

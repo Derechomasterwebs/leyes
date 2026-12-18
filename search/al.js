@@ -31581,6 +31581,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Del Impuesto sobre Transmisiones Patrimonia"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "alertas": [
@@ -53923,6 +53929,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-44",
       "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "alegados": [
@@ -61679,6 +61691,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Del Inventario General de Bienes y Derecho"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "alojarse": [
@@ -90837,6 +90855,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-15",
       "Artículo 15. Señalización."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-116",
+      "Artículo 116."
     ]
   ],
   "alzadas": [
@@ -107471,6 +107501,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "albufeira": [
@@ -110599,6 +110635,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-45",
       "Artículo 45. Cierres."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "alquilado": [
@@ -124537,6 +124579,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Formas de constitución."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "allana": [
@@ -127325,6 +127373,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-52",
       "Artículo 52. Cerramiento y vigilancia de las fábricas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "alveografica": [
@@ -132111,6 +132165,14 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-80",
       "Artículo 80. Instituciones consultivas."
+    ]
+  ],
+  "alzas": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ]
 };

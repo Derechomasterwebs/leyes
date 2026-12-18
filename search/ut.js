@@ -21053,6 +21053,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "utilizaron": [

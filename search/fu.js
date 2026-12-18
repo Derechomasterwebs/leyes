@@ -51927,6 +51927,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciativa de los vecinos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "fundamentadas": [
@@ -59741,6 +59753,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "fumarse": [
@@ -61111,6 +61135,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-33",
       "Artículo 33. Desarrollo de la evaluación de la calidad "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "fugas": [
@@ -64495,6 +64549,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Control de especies."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "fundadora": [
@@ -67899,6 +67971,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "fugaren": [
@@ -68865,6 +68949,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-26",
       "Artículo 26. Instrumentos, artes y procedimientos de pe"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "funcionarizacion": [

@@ -2239,6 +2239,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Prioridades."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "gimnasio": [

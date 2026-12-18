@@ -75249,6 +75249,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Infracciones a las denominaciones de orige"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "tendrian": [
@@ -80727,6 +80739,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-37",
       "Artículo 37. Obras y actividades ilegales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "tenedores": [
@@ -127871,6 +127901,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-89",
       "Artículo 89. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
     ]
   ],
   "telescopica": [
@@ -127897,6 +127933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-66",
       "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "terrestrial": [
@@ -134987,6 +135029,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "telepeajes": [

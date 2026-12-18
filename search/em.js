@@ -64347,6 +64347,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-37",
       "Artículo 37. Actuaciones específicas en materia de incl"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "emanen": [
@@ -67903,6 +67915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-66",
       "Artículo 66. Inmigración."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "empresaria": [
@@ -88291,6 +88309,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "embalada": [

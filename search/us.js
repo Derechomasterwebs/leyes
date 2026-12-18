@@ -8325,6 +8325,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-26",
       "Artículo 26. Dotación y cualificación del personal."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "usufructo": [
@@ -11079,6 +11085,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-328",
       "Artículo 328. Sujetos pasivos y responsables subsidiari"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "usufructuario": [

@@ -34771,6 +34771,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-69",
       "Artículo 69. Nombramientos y publicidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "cerradas": [
@@ -59369,6 +59375,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-145",
       "Artículo 145. Obligación de remisión de información."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "cesionarios": [
@@ -74773,6 +74785,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "cervezas": [
@@ -78379,6 +78409,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "certificadoras": [
@@ -82973,6 +83009,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "centralizadamente": [
@@ -89329,6 +89371,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-15",
       "Artículo 15. Otros requisitos que deben cumplir las ent"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "cena": [
@@ -92407,6 +92455,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Retirada de la autorización."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "cerciore": [
@@ -96393,6 +96447,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "centelleo": [
@@ -99547,6 +99607,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "cerbatanas": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

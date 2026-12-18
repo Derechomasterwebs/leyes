@@ -23131,6 +23131,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-99",
       "Artículo 99. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "designaran": [
@@ -160485,6 +160491,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "defectuosa": [
@@ -183841,6 +183853,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-34",
       "Artículo 34. Procedimiento de autorización de actividad"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "definen": [
@@ -291035,6 +291053,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "deberia": [
@@ -293477,6 +293501,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "detenidos": [
@@ -338989,6 +339019,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-65",
       "Artículo 65. Decomiso."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "destinarlas": [
@@ -370489,6 +370531,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-37",
       "Artículo 37. Devengo y pago."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "depositarse": [
@@ -371073,6 +371133,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Devengo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "decretarse": [
@@ -409003,6 +409069,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Infracciones a las indicaciones geográfica"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "decoracion": [
@@ -483257,6 +483329,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "desconocido": [
@@ -530437,6 +530515,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "desalojo": [
@@ -536259,6 +536355,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "despachada": [
@@ -542959,6 +543061,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45-bis",
       "Artículo 45 bis. Inmovilización."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "decanatos": [
@@ -550071,6 +550179,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "descompone": [
@@ -550761,6 +550875,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-79",
       "Artículo 79. Reglas generales en materia de decomisos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "despliega": [
@@ -555857,6 +555977,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "desacoplamiento": [
@@ -556041,6 +556185,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-341",
       "Artículo 341. Embarcaciones en base, en tránsito y en t"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "desleales": [
@@ -563207,6 +563363,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-17",
       "Artículo 17. Protección preventiva de los espacios natu"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "derivativa": [
@@ -563577,6 +563739,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-36",
       "Artículo 36. Aprobación y presentación de cuentas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "deseada": [
@@ -565305,6 +565473,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "desventajosas": [
@@ -578223,6 +578397,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-27",
       "Artículo 27. Personal voluntario expatriado."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "desinviertan": [
@@ -579327,6 +579507,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Generación y contenido del registro de fac"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "desnudo": [
@@ -585515,6 +585701,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios por los que se determinará el car"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "desposeido": [
@@ -585621,6 +585813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-543-2",
       "Artículo 543-2. No presunción de abandono."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-158",
+      "Artículo 158."
     ]
   ],
   "decretarla": [
@@ -592945,6 +593143,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-28",
       "Artículo 28. Tramitación de urgencia y despacho prefere"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "derrame": [
@@ -594207,6 +594411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-96",
       "Artículo 96. Retirada de artes utilizadas en la comisió"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "defectuosas": [
@@ -594323,6 +594533,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-30",
       "Artículo 30. Derecho de retracto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "detonados": [
@@ -595535,6 +595751,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "deteniendolas": [
@@ -605469,6 +605691,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-90",
       "Artículo 90. De las guías y los guías de turismo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "desplazaran": [
@@ -605797,6 +606025,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Condiciones de los establecimientos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "deslindados": [
@@ -620145,6 +620385,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "devolverla": [
@@ -632083,6 +632329,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "despidan": [
@@ -632091,6 +632343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "deformen": [
@@ -632099,6 +632357,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "desbaratar": [
@@ -632107,6 +632371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "despiezadas": [
@@ -632133,6 +632403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Trazabilidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "destinations": [
@@ -635569,6 +635845,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Comiso de especímenes CITES por otras Admi"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "desmontado": [
@@ -646295,6 +646577,20 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-388-21",
       "Artículo 388 septricies. Cuantía."
+    ]
+  ],
+  "depositandolas": [
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-166",
+      "Artículo 166."
     ]
   ]
 };

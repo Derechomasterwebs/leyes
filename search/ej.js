@@ -54843,6 +54843,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-23",
       "Artículo 23. El deporte y la actividad física."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "ejemplarizantes": [

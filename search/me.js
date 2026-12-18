@@ -8185,6 +8185,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "medidas": [
@@ -58455,6 +58461,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "medicion": [
@@ -80315,6 +80333,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-75",
       "Artículo 75. Procedimiento negociado sin convocatoria d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "mecanica": [
@@ -107979,6 +108003,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-387",
       "Artículo 387. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "metal": [
@@ -110599,6 +110629,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-44",
       "Artículo 44. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "metodologico": [
@@ -112677,6 +112713,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-415",
       "Artículo 415. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "metacrilatos": [

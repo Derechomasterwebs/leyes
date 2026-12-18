@@ -82193,6 +82193,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Orden de preferencia en la adjudicación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "aseguradores": [
@@ -106369,6 +106375,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-126",
       "Artículo 126. Concepto de edificios administrativos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "asistent": [

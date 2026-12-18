@@ -104499,6 +104499,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "filmaciones": [
@@ -104621,6 +104627,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-343-sexies",
       "Artículo 343 sexies. Tasa por filmaciones y reportajes "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "fiadores": [
@@ -113959,6 +113983,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-33",
       "Artículo 33. Servicio de control de acceso y llevanza d"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "figuradas": [
@@ -118989,6 +119019,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-64",
       "Artículo 64."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "filo": [

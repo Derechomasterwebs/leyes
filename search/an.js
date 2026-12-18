@@ -23383,6 +23383,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-18",
       "Artículo 18. Organización y competencias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "anomalias": [
@@ -33703,6 +33709,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "anticipos": [
@@ -61147,6 +61165,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "anormales": [
@@ -77157,6 +77181,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "animacion": [
@@ -86289,6 +86349,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "andamios": [
@@ -102085,6 +102157,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-343-5",
       "Artículo 343 septdecies."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "antropologia": [
@@ -102627,6 +102705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9-2",
       "Artículo 9.bis."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "anverso": [
@@ -103077,6 +103161,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-84",
       "Artículo 84. Comunicación al Inventario."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "anonimizado": [
@@ -111441,6 +111531,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. De la actividad editorial pública."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "anac": [
@@ -114877,6 +114997,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "antzuola": [
@@ -116041,6 +116173,22 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-387",
       "Artículo 387. Cuantía."
+    ]
+  ],
+  "anestesiandolos": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "antecendentes": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ]
 };

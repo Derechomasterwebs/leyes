@@ -8595,6 +8595,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-93",
       "Artículo 93. Funciones de los Liquidadores."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "atribuciones": [
@@ -39019,6 +39025,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "atenuando": [
@@ -53681,6 +53693,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-25",
       "Artículo 25. Delimitación de funciones entre Policía Fo"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "atenuara": [

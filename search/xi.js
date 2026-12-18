@@ -2614,5 +2614,13 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "art-183",
       "Artículo 183. Procedimientos registrales."
     ]
+  ],
+  "xiriquetes": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ]
   ]
 };

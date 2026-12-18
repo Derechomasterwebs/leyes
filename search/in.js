@@ -253653,6 +253653,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-102",
       "Artículo 102. La inspección de patrimonio histórico."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-90",
+      "Artículo 90."
     ]
   ],
   "indispensable": [
@@ -282305,6 +282311,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-67-ter",
       "Artículo 67 ter. Derechos de representación de los cuot"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "indirectas": [
@@ -356187,6 +356199,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-12",
       "Artículo 12. Prerrogativas y garantías."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "inciden": [
@@ -405099,6 +405117,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-5",
       "Artículo 5. La figura del mediador."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
     ]
   ],
   "invirtiendo": [
@@ -446459,6 +446489,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-72",
       "Artículo 72. Caducidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "incoarse": [
@@ -464069,6 +464105,36 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-11",
       "Artículo 11. Carta de Empresa Artesana."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "incorporal": [
@@ -465999,6 +466065,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-71",
       "Artículo 71. Controles documentales y de identidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "inmunidades": [
@@ -470155,6 +470227,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-118",
       "Artículo 118. Enajenación de bienes muebles."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "incorrectamente": [
@@ -481467,6 +481551,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "indistinta": [
@@ -492733,6 +492823,24 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-46",
+      "Artículo 46."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "indocumentacion": [
@@ -506577,6 +506685,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-11",
       "Artículo 11. Requisitos para constituir un nuevo munici"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "incurrirse": [
@@ -506771,6 +506885,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-16",
       "Artículo 16. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "intimar": [
@@ -510497,6 +510617,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "inocencia": [
@@ -520665,6 +520791,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-8",
       "Artículo 8. Revocación de las competencias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "inspeccionara": [
@@ -581439,6 +581577,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros de venopunción."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "indisponible": [
@@ -589623,6 +589773,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-33",
       "Artículo 33. Patrimonio de «Puertos Canarios»."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "incluyeran": [
@@ -594031,6 +594187,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title4",
       "art-38",
       "Artículo 38. Otras infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "inminencia": [
@@ -627557,6 +627725,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-10",
       "Artículo 10. Transporte de animales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "incardinado": [
@@ -629377,6 +629551,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "informador": [
@@ -635969,6 +636149,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-38",
       "Artículo 38. Procedimiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "interinstitucionales": [
@@ -664165,6 +664351,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title5",
       "art-66",
       "Artículo 66. Planes Parciales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "introductores": [
@@ -664429,6 +664627,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "introducirlas": [
@@ -664933,6 +665137,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-38",
       "Artículo 38. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "interrumpiesen": [
@@ -665045,6 +665255,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-13",
       "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "intervenirlas": [
@@ -666821,6 +667037,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title3",
       "art-13",
       "Artículo 13. Tasas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "individualicen": [
@@ -686115,6 +686337,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "inhibidas": [
@@ -688647,6 +688875,18 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "art-3",
       "Artículo 3. Mejora de la pensión de viudedad ordinaria."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "indeseada": [
@@ -703945,6 +704185,48 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura y contenido del manual del aero"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "infectos": [
@@ -712055,6 +712337,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "incendiarias": [
@@ -712063,6 +712351,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "incautaran": [
@@ -715387,6 +715681,12 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "ina178": [
@@ -728945,6 +729245,14 @@ window.BOE_SEARCH_SHARDS["in"] = {
       "title7",
       "art-63",
       "Artículo 63. Infracciones leves."
+    ]
+  ],
+  "inutilizandola": [
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ]
 };

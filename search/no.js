@@ -43497,6 +43497,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-27",
       "Artículo 27. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "nota": [
@@ -75453,6 +75459,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-80",
       "Artículo 80. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "normalizadamente": [

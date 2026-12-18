@@ -4529,6 +4529,60 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-343-quater-2",
       "Artículo 343 quaterdecies. Tasa por la expedición de du"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-155",
+      "Artículo 155."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "rodio": [
@@ -15217,6 +15271,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-531-27",
       "Artículo 531-27. Plazos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "robustez": [
@@ -15583,6 +15643,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "rotativamente": [
@@ -17191,6 +17257,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "rompecabezas": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
     ]
   ]
 };

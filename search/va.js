@@ -16103,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-34",
       "Artículo 34. Normas comunes a los Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "valores": [
@@ -47653,6 +47659,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-11",
       "Artículo 11. Fases de proyecto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
     ]
   ],
   "variabilidad": [
@@ -61297,6 +61309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Prohibiciones en el ejercicio de las modal"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "vandalismo": [
@@ -62353,6 +62371,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-148",
       "Artículo 148."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "variarse": [

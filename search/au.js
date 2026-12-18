@@ -29513,6 +29513,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-70-quater",
       "Artículo 70 quater. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "autos": [
@@ -39865,6 +39877,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-392-ter",
       "Artículo 392 ter. Tasa por reconocimiento de la capacit"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "auxiliar": [
@@ -79119,6 +79149,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Secretaría General."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "auditado": [
@@ -82959,6 +82995,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación pública."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "austria": [
@@ -97215,6 +97257,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-8",
       "Artículo 8. Componentes."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "autentificar": [
@@ -99881,6 +99929,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-71",
       "Artículo 71. Incorporaciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "audiofonologica": [

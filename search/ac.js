@@ -70241,6 +70241,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "accede": [
@@ -125581,6 +125587,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-38",
       "Artículo 38. Criterios para la calificación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "acompanando": [
@@ -136019,6 +136031,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-22",
       "Artículo 22. Del funcionamiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "actor": [
@@ -142241,6 +142259,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-95",
       "Artículo 95. Informe final."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "acompanadas": [
@@ -151729,6 +151753,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones de los operadores acogidos a "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "accesorios": [
@@ -154683,6 +154713,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title4",
       "art-62",
       "Artículo 62. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "actualidad": [
@@ -184019,6 +184055,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "accidentados": [
@@ -185783,6 +185825,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "accidentalmente": [
@@ -186191,6 +186245,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "acondicionen": [
@@ -212301,6 +212361,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "acompanamientos": [
@@ -213117,6 +213183,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title3",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "acatado": [
@@ -213935,6 +214007,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title26",
       "art-16-6",
       "Artículo 16. Cubetos de retención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "acetileno": [
@@ -216537,6 +216615,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "accionen": [
@@ -219745,6 +219829,18 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas recreativas y de Juego."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-56",
+      "Artículo 56."
     ]
   ],
   "acoplado": [
@@ -219845,6 +219941,12 @@ window.BOE_SEARCH_SHARDS["ac"] = {
       "title5",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "acatando": [

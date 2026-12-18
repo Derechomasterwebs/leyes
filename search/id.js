@@ -27251,6 +27251,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-31",
       "Artículo 31. Autorizaciones para cazar."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "identificables": [

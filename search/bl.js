@@ -3123,6 +3123,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-343-septies",
       "Artículo 343 septies."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "bloqueo": [
@@ -3911,6 +3923,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "bloque": [
@@ -5379,6 +5397,42 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y denominación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "blandas": [
@@ -5593,6 +5647,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bloquearan": [
@@ -6235,6 +6295,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "blindado": [
@@ -6301,6 +6373,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bloqueadas": [

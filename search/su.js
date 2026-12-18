@@ -72703,6 +72703,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-345",
       "Artículo 345. Exenciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "superarse": [
@@ -107785,6 +107791,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Bienes inmuebles de interés cultural."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "sustituira": [
@@ -133341,6 +133353,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-58-bis",
       "Artículo 58 bis."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-48-bis",
+      "Artículo 48 bis."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "subdelegaciones": [
@@ -232065,6 +232095,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "sustitutas": [
@@ -234685,6 +234721,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-45",
       "Artículo 45. Creación, modificación o supresión."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "suspendan": [
@@ -252435,6 +252477,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-46",
       "Artículo 46. Ejercicio de la representación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "supla": [
@@ -260133,6 +260181,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-80",
       "Artículo 80. Auditoría externa."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "subrogasen": [
@@ -273141,6 +273201,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-19",
       "Artículo 19. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "subalternas": [
@@ -281829,6 +281895,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "subastadores": [
@@ -285373,6 +285451,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-16",
       "Artículo 16. Integración en las Escalas de Médicos y de"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "subconceptos": [
@@ -290859,6 +290943,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-23",
       "Artículo 23. Apertura y convocatoria del proceso electo"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "subcategorias": [
@@ -291309,6 +291399,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-53",
       "Artículo 53. Los niños y los adolescentes como ciudadan"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "subita": [
@@ -293007,6 +293103,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento para la distribución del Fon"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "supeditara": [
@@ -295039,6 +295141,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title10",
       "art-392-octies",
       "Artículo 392 octies. Tasa por la expedición de autoriza"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "subdividira": [
@@ -302415,6 +302523,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-5",
       "Artículo 5. Reserva de terrenos para la construcción de"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "superfluos": [
@@ -304017,6 +304131,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "sucia": [
@@ -311455,6 +311575,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-198",
       "Artículo 198. Sanciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "sucesoria": [
@@ -323157,6 +323283,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "substituyere": [
@@ -329539,6 +329677,14 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. Seguro de responsabilidad civil."
+    ]
+  ],
+  "sutituyan": [
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-138",
+      "Artículo 138."
     ]
   ]
 };

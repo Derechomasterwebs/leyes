@@ -23609,6 +23609,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-17",
       "Artículo 17. Empresas de intermediación turística."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "llevare": [
@@ -25927,6 +25933,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-45",
       "Artículo 45. Compatibilidad en el mismo inmueble de dis"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ],
   "llaves": [
@@ -26325,6 +26361,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "llevo": [
@@ -28369,6 +28423,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "lleida": [

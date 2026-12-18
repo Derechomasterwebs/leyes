@@ -16393,6 +16393,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "posterior": [
@@ -54019,6 +54025,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-261-ter",
       "Artículo 261 ter. Bonificaciones al tráfico de cabotaje"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "potenciara": [
@@ -118867,6 +118885,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "postautorizacion": [
@@ -125777,6 +125801,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-171",
       "Artículo 171. Documentación requerida."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "poderosas": [
@@ -127883,6 +127925,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "poblando": [
@@ -128661,6 +128709,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-27",
       "Artículo 27. Animales abandonados y perdidos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
     ]
   ],
   "podian": [
@@ -132063,6 +132117,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-102",
+      "Artículo 102."
     ]
   ],
   "poseerlas": [
@@ -132077,6 +132137,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-22",
       "Artículo 22. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "pornografico": [
@@ -140863,6 +140929,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-343-5",
       "Artículo 343 septdecies."
+    ]
+  ],
+  "portarse": [
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-133",
+      "Artículo 133."
     ]
   ]
 };

@@ -86027,6 +86027,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14. Obligaciones de las empresas, cargos direc"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "remision": [
@@ -150745,6 +150751,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "resultas": [
@@ -236639,6 +236651,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-400",
       "Artículo 400. Devengo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-130",
+      "Artículo 130."
     ]
   ],
   "remitidas": [
@@ -243331,6 +243361,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-41",
       "Artículo 41. Retirada de objetos abandonados en la zona"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "rebano": [
@@ -247649,6 +247685,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de réplica y protección de la inti"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "reproducibles": [
@@ -280429,6 +280471,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Nombramiento y duración."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "recaidas": [
@@ -330589,6 +330637,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "refleje": [
@@ -343129,6 +343183,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-279",
       "Artículo 279. Pago de la tasa."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-49",
+      "Artículo 49."
     ]
   ],
   "reducido": [
@@ -355093,6 +355153,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "remitiendo": [
@@ -428253,6 +428337,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-28",
       "Artículo 28. Definición y objeto."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "respetuosa": [
@@ -469519,6 +469609,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-46",
       "Artículo 46. Establecimientos de dispensación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "resultasen": [
@@ -479639,6 +479741,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos de los miembros de las comunidades"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "rentabilidades": [
@@ -499457,6 +499565,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. De las limitaciones a la publicidad en los "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-157",
+      "Artículo 157."
     ]
   ],
   "recupere": [
@@ -567281,6 +567407,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-29",
       "Artículo 29. Centros o instalaciones de acuicultura."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "residencial": [
@@ -591519,6 +591651,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Programas de Actuación Integral."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-67",
+      "Artículo 67."
     ]
   ],
   "reagrupados": [
@@ -595605,6 +595743,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Población municipal."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "recibiendo": [
@@ -596907,6 +597051,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-93",
       "Artículo 93. 1 por 100 cultural."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "retrotrayendose": [
@@ -605667,6 +605823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-34",
       "Artículo 34. Formulación de la declaración de impacto a"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "retiren": [
@@ -607863,6 +608025,36 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-65",
       "Artículo 65. Sanciones principales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "reforzado": [
@@ -678161,6 +678353,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-96",
       "Artículo 96. Infracciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "restar": [
@@ -684639,6 +684843,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Autorización e implantación de establecimi"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "recuperada": [
@@ -704649,6 +704859,78 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-168",
+      "Artículo 168."
     ]
   ],
   "redundantes": [
@@ -714997,6 +715279,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-19",
       "Artículo 19. Personal auxiliar técnico farmacéutico."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "recorre": [
@@ -716021,6 +716309,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-27",
       "Artículo 27. Medidas relacionadas con la reutilización "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "refinado": [
@@ -724533,6 +724827,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "repotenciaciones": [
@@ -724963,6 +725269,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Titularidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "rele": [
@@ -725357,6 +725669,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-135",
       "Artículo 135. Determinaciones sobre los usos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "reaccionar": [
@@ -738571,6 +738889,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Deber de mantenimiento y rehabilitación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "recopilada": [
@@ -745037,6 +745367,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director o Directora del Servicio Meteor"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "reproducirla": [
@@ -750659,6 +750995,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-54",
       "Artículo 54. Utilización de los bienes del patrimonio h"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "reinvertirse": [
@@ -752287,6 +752635,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "reabastecerse": [
@@ -755123,6 +755477,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-57",
       "Artículo 57. Procedimientos de experimentación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
     ]
   ],
   "retranqueo": [
@@ -756815,6 +757175,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación continua, validación y verificac"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "reimportado": [
@@ -759893,6 +760259,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-19",
       "Artículo 19. Empresa Pública «Ciudad Deportiva de la Co"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "rebiun": [
@@ -764529,6 +764907,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "reglamentaran": [
@@ -765715,6 +766099,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-388-21",
       "Artículo 388 septricies. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "remesas": [
@@ -767457,6 +767847,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-44",
+      "Artículo 44."
     ]
   ],
   "revolucion": [
@@ -767867,6 +768263,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-23",
       "Artículo 23. Detención, aislamiento y observación de an"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "reexp": [
@@ -768231,6 +768633,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-13",
       "Artículo 13. Generalidades."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "requisitar": [
@@ -768791,6 +769199,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Dirección Gerencial."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-105",
+      "Artículo 105."
     ]
   ],
   "reparta": [
@@ -768893,6 +769307,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-41",
       "Artículo 41. Cargos de la Junta Directiva: Responsabili"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "reexportada": [
@@ -768929,6 +769349,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-149",
       "Artículo 149."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "reparada": [
@@ -778977,6 +779403,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-76",
       "Artículo 76. Acogimiento de urgencia."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "reocupacion": [
@@ -793189,6 +793621,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-32",
       "Artículo 32. Memoria, balance y cuenta de resultados."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "revestida": [
@@ -801819,6 +802257,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "reivindicarlo": [
@@ -814703,6 +815147,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title55",
       "art-994",
       "Artículo 994."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "relatara": [
@@ -821137,6 +821587,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "recortados": [
@@ -821145,6 +821619,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "recamara": [
@@ -821219,6 +821699,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "revolveres": [
@@ -821227,6 +821725,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "relanzar": [
@@ -822185,6 +822707,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligaciones de depósito."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "resinosas": [
@@ -827845,6 +828373,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-102",
       "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "repartirlo": [
@@ -838395,6 +838929,30 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-49",
       "Artículo 49. Accesos."
+    ]
+  ],
+  "reborde": [
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "recogiendoles": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-103",
+      "Artículo 103."
+    ]
+  ],
+  "revistadas": [
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-143",
+      "Artículo 143."
     ]
   ]
 };

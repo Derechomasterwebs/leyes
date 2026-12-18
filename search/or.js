@@ -65623,6 +65623,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-37",
       "Artículo 37. Estaciones de servicio situadas fuera de u"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "origine": [
@@ -67737,6 +67743,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipos de intervención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "ornamental": [
@@ -70715,6 +70727,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "originadas": [
@@ -76231,6 +76249,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-45",
       "Artículo 45. Seguro de responsabilidad civil."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "organizada": [

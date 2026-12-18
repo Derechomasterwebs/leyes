@@ -15259,6 +15259,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-64",
       "Artículo 64. Comiso."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "duplicaran": [
@@ -19001,6 +19007,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "dudarse": [
@@ -19325,6 +19337,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Emblema."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "dudando": [

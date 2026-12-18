@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-2004-4214.
+// Índice de artículos de BOE-A-2004-4214 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-2004-4214"] = {
   "idBoe": "BOE-A-2004-4214",
@@ -7,2499 +7,2955 @@ window.BOE_INDICES["BOE-A-2004-4214"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "20040305",
   "fechaPublicacion": "20040309",
-  "fechaActualizacionBoe": "20261201T075607Z",
+  "fechaVigencia": "20040310",
+  "fechaActualizacionBoe": "20261218T071511Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rdlg/2004/03/05/2",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-18",
   "proximaVigenciaBoe": "",
+  "totalBloques": 8,
   "articulos": [
     {
       "id": "articulo-unico-aprobacion-del-texto-refundido-de-la-ley-regu",
       "titulo": "Artículo único. Aprobación del texto refundido de la Ley Reguladora de las Haciendas Locales.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-2004-4214/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-1",
       "titulo": "Artículo 1. Ámbito de aplicación.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-2004-4214/title2.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO PRELIMINAR — Ámbito de aplicación",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2. Enumeración de los recursos de las entidades locales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO I — Enumeración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3. Definición.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO II — Ingresos de derecho privado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4. Régimen jurídico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO II — Ingresos de derecho privado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5. Limitación de destino.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO II — Ingresos de derecho privado",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6. Principios de tributación local.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7. Delegación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8. Colaboración.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9. Beneficios fiscales, régimen y compensación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10. Recargos e intereses de demora.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11. Infracciones y sanciones tributarias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12. Gestión.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13. Consultas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14. Revisión de actos en vía administrativa.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 1.ª Normas generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15. Ordenanzas fiscales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 2.ª Imposición y ordenación de tributos locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16. Contenido de las ordenanzas fiscales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 2.ª Imposición y ordenación de tributos locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17. Elaboración, publicación y publicidad de las ordenanzas fiscales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 2.ª Imposición y ordenación de tributos locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18. Interesados a los efectos de reclamar contra acuerdos provisionales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 2.ª Imposición y ordenación de tributos locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19. Recurso contencioso administrativo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 2.ª Imposición y ordenación de tributos locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20. Hecho imponible.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21. Supuestos de no sujeción y de exención.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22. Compatibilidad con las contribuciones especiales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23. Sujetos pasivos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24. Cuota tributaria.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25. Acuerdos de establecimiento de tasas: informe técnico-económico.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26. Devengo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27. Gestión.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 3.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28. Hecho imponible.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29. Obras y servicios públicos locales.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30. Sujeto pasivo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31. Base imponible.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32. Cuota tributaria.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33. Devengo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34. Acuerdos de imposición y de ordenación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35. Gestión y recaudación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36. Colaboración ciudadana.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37. Asociación administrativa de contribuyentes.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 4.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38. Impuestos y recargos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO III — Tributos",
       "seccion": "Sección 5.ª Impuestos y recargos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39. Participaciones en los tributos del Estado y de las comunidades autónomas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO IV — Participaciones en los tributos del Estado y de las comunidades autónomas",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40. Subvenciones.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO V — Subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41. Concepto.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 1.ª Concepto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42. Servicios y actividades excluidas.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 1.ª Concepto",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43. Obligados al pago.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 2.ª Obligados al pago",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44. Cuantía.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 3.ª Cuantía y obligación de pago",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45. Gestión.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 3.ª Cuantía y obligación de pago",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46. Cobro.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 4.ª Cobro",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47. Fijación.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "Sección 5.ª Fijación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48. Ámbitos subjetivo y objetivo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48-bis",
       "titulo": "Artículo 48 bis. Principio de prudencia financiera.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49. Finalidad, instrumentos y garantías reales y financieras.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50. Inclusión de las operaciones de crédito en el presupuesto aprobado.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51. Operaciones de crédito a corto plazo.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52. Concertación de operaciones de crédito: régimen jurídico y competencias.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53. Operaciones de crédito a largo plazo: régimen de autorización.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54. Operaciones de crédito a largo plazo de organismos autónomos y sociedades mercantiles.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55. Central de información de riesgos.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-2004-4214/title3.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO I — Recursos de las haciendas locales",
       "capitulo": "CAPÍTULO VII — Operaciones de crédito",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56. Recursos de los municipios.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO I — Enumeración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57. Tasas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 1.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58. Contribuciones especiales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 2.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59. Enumeración de impuestos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60. Naturaleza.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61. Hecho imponible y supuestos de no sujeción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62. Exenciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63. Sujeto pasivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64. Afección real en la transmisión y responsabilidad solidaria en la cotitularidad.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-65",
       "titulo": "Artículo 65. Base imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-66",
       "titulo": "Artículo 66. Base liquidable.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-67",
       "titulo": "Artículo 67. Reducción en base imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-68",
       "titulo": "Artículo 68. Duración y cuantía de la reducción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-69",
       "titulo": "Artículo 69. Valor base de la reducción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-70",
       "titulo": "Artículo 70. Cómputo del período de reducción en supuestos especiales.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-71",
       "titulo": "Artículo 71. Cuota íntegra y cuota líquida.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-72",
       "titulo": "Artículo 72. Tipo de gravamen. Recargo por inmuebles urbanos de uso residencial desocupados con carácter permanente y de alojamientos de uso turístico.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-73",
       "titulo": "Artículo 73. Bonificaciones obligatorias.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-74",
       "titulo": "Artículo 74. Bonificaciones potestativas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-75",
       "titulo": "Artículo 75. Devengo y período impositivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-76",
       "titulo": "Artículo 76. Declaraciones y comunicaciones ante el Catastro Inmobiliario.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-77",
       "titulo": "Artículo 77. Gestión tributaria del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-78",
       "titulo": "Artículo 78. Naturaleza y hecho imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-79",
       "titulo": "Artículo 79. Actividad económica gravada.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-80",
       "titulo": "Artículo 80. Prueba del ejercicio de actividad económica gravada.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-81",
       "titulo": "Artículo 81. Supuestos de no sujeción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-82",
       "titulo": "Artículo 82. Exenciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-83",
       "titulo": "Artículo 83. Sujetos pasivos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-84",
       "titulo": "Artículo 84. Cuota tributaria.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-85",
       "titulo": "Artículo 85. Tarifas del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-86",
       "titulo": "Artículo 86. Coeficiente de ponderación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-87",
       "titulo": "Artículo 87. Coeficiente de situación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-88",
       "titulo": "Artículo 88. Bonificaciones obligatorias y potestativas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-89",
       "titulo": "Artículo 89. Período impositivo y devengo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-90",
       "titulo": "Artículo 90. Gestión tributaria del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-91",
       "titulo": "Artículo 91. Matrícula del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-92",
       "titulo": "Artículo 92. Naturaleza y hecho imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-93",
       "titulo": "Artículo 93. Exenciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-94",
       "titulo": "Artículo 94. Sujetos pasivos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-95",
       "titulo": "Artículo 95. Cuota.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-96",
       "titulo": "Artículo 96. Período impositivo y devengo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-97",
       "titulo": "Artículo 97. Gestión tributaria del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-98",
       "titulo": "Artículo 98. Autoliquidación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-99",
       "titulo": "Artículo 99. Justificación del pago del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-100",
       "titulo": "Artículo 100. Naturaleza y hecho imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-101",
       "titulo": "Artículo 101. Sujetos pasivos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-102",
       "titulo": "Artículo 102. Base imponible, cuota y devengo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-103",
       "titulo": "Artículo 103. Gestión tributaria del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-104",
       "titulo": "Artículo 104. Naturaleza y hecho imponible. Supuestos de no sujeción.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-105",
       "titulo": "Artículo 105. Exenciones.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-106",
       "titulo": "Artículo 106. Sujetos pasivos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-107",
       "titulo": "Artículo 107. Base imponible.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-108",
       "titulo": "Artículo 108. Tipo de gravamen. Cuota íntegra y cuota líquida.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-109",
       "titulo": "Artículo 109. Devengo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-110",
       "titulo": "Artículo 110. Gestión tributaria del impuesto.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO II — Tributos propios",
       "seccion": "Sección 3.ª Impuestos",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-111",
       "titulo": "Artículo 111. Ámbito subjetivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-112",
       "titulo": "Artículo 112. Objeto de la cesión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-113",
       "titulo": "Artículo 113. Rendimientos sobre los que se aplicarán los porcentajes objeto de cesión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-114",
       "titulo": "Artículo 114. Revisión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-115",
       "titulo": "Artículo 115. Alcance de la cesión y puntos de conexión en el Impuesto sobre la Renta de las Personas Físicas.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-116",
       "titulo": "Artículo 116. Alcance de la cesión y punto de conexión en el Impuesto sobre el Valor Añadido.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-117",
       "titulo": "Artículo 117. Alcance de la cesión y punto de conexión en los Impuestos Especiales sobre fabricación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-118",
       "titulo": "Artículo 118. Ámbito subjetivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 1.ª Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-119",
       "titulo": "Artículo 119. Regla general para determinar la participación en el Fondo Complementario de Financiación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 1.ª Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-120",
       "titulo": "Artículo 120. Regla para determinar la participación en el Fondo Complementario de Financiación del año base.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 1.ª Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-121",
       "titulo": "Artículo 121. Índice de evolución.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 1.ª Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-122",
       "titulo": "Artículo 122. Ámbito subjetivo.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 2.ª Participación del resto de municipios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-123",
       "titulo": "Artículo 123. Determinación del importe total de la participación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 2.ª Participación del resto de municipios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-124",
       "titulo": "Artículo 124. Distribución del importe total de la participación.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 2.ª Participación del resto de municipios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-125",
       "titulo": "Artículo 125. Municipios turísticos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 2.ª Participación del resto de municipios",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-126",
       "titulo": "Artículo 126. Revisión.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO IV — Participación de los Municipios en los tributos del Estado",
       "seccion": "Sección 3.ª Revisión del modelo descrito en este capítulo",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-127",
       "titulo": "Artículo 127. Precios públicos.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO V — Precios públicos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-128",
       "titulo": "Artículo 128. Normas comunes.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO VI — Prestación personal y de transporte",
       "seccion": "Sección 1.ª Normas comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-129",
       "titulo": "Artículo 129. Prestación personal.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO VI — Prestación personal y de transporte",
       "seccion": "Sección 2.ª Prestación personal",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-130",
       "titulo": "Artículo 130. Prestaciones de transporte.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-2004-4214/title4.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO II — Recursos de los municipios",
       "capitulo": "CAPÍTULO VI — Prestación personal y de transporte",
       "seccion": "Sección 3.ª Prestaciones de transporte",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-131",
       "titulo": "Artículo 131. Recursos de las Provincias.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO I — Enumeración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-132",
       "titulo": "Artículo 132. Tasas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO II — Recursos tributarios",
       "seccion": "Sección 1.ª Tasas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-133",
       "titulo": "Artículo 133. Contribuciones especiales.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO II — Recursos tributarios",
       "seccion": "Sección 2.ª Contribuciones especiales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-134",
       "titulo": "Artículo 134. Recargo de las Provincias sobre el Impuesto sobre Actividades Económicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO II — Recursos tributarios",
       "seccion": "Sección 3.ª Recargos de las provincias",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-135",
       "titulo": "Artículo 135. Ámbito subjetivo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-136",
       "titulo": "Artículo 136. Objeto de la cesión.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 1.ª Alcance y condiciones generales de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-137",
       "titulo": "Artículo 137. Alcance de la cesión y puntos de conexión en el Impuesto sobre la Renta de las Personas Físicas.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-138",
       "titulo": "Artículo 138. Alcance de la cesión y punto de conexión en el Impuesto sobre el Valor Añadido.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-139",
       "titulo": "Artículo 139. Alcance de la cesión y punto de conexión en los Impuestos Especiales sobre Fabricación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO III — Cesión de recaudación de impuestos del Estado",
       "seccion": "Sección 2.ª Alcance y condiciones específicas de la cesión",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-140",
       "titulo": "Artículo 140. Ámbito subjetivo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 1.ª Participación en el Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-141",
       "titulo": "Artículo 141. Regla general para determinar la participación en el Fondo complementario de financiación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 1.ª Participación en el Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-142",
       "titulo": "Artículo 142. Regla para determinar la participación en el Fondo Complementario de Financiación correspondiente al año base.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 1.ª Participación en el Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-143",
       "titulo": "Artículo 143. Índice de evolución.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 1.ª Participación en el Fondo Complementario de Financiación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-144",
       "titulo": "Artículo 144. Financiación de la asistencia sanitaria.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 2.ª Financiación de la asistencia sanitaria",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-145",
       "titulo": "Artículo 145. Ámbito subjetivo.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 3.ª Participación del resto de provincias y entes asimilados",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-146",
       "titulo": "Artículo 146. Determinación del importe de la participación.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO IV — Participación de las Provincias en los tributos del Estado",
       "seccion": "Sección 3.ª Participación del resto de provincias y entes asimilados",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-147",
       "titulo": "Artículo 147. Subvenciones.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO V — Subvenciones",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-148",
       "titulo": "Artículo 148. Precios públicos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO VI — Precios públicos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-149",
       "titulo": "Artículo 149. Otros recursos.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-2004-4214/title5.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO III — Recursos de las provincias",
       "capitulo": "CAPÍTULO VII — Otros recursos",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-150",
       "titulo": "Artículo 150. Recursos de las entidades supramunicipales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 1.ª Normas comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-151",
       "titulo": "Artículo 151. Contribuciones especiales.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 1.ª Normas comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-152",
       "titulo": "Artículo 152. Ingresos tributarios.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 1.ª Normas comunes",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-153",
       "titulo": "Artículo 153. Recursos de las áreas metropolitanas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 2.ª Áreas metropolitanas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-154",
       "titulo": "Artículo 154. Recursos de las entidades municipales asociativas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 3.ª Entidades municipales asociativas",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-155",
       "titulo": "Artículo 155. Recursos de las comarcas.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO I — Recursos de las entidades supramunicipales",
       "seccion": "Sección 4.ª Comarcas y otras entidades supramunicipales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-156",
       "titulo": "Artículo 156. Recursos de las entidades de ámbito territorial inferior al municipio.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-2004-4214/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO IV — Recursos de otras entidades locales",
       "capitulo": "CAPÍTULO II — Recursos de las entidades de ámbito territorial inferior al municipio",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-157",
       "titulo": "Artículo 157. Financiación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2004-4214/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Regímenes especiales",
       "capitulo": "CAPÍTULO I — Balears",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-158",
       "titulo": "Artículo 158. Financiación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2004-4214/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Regímenes especiales",
       "capitulo": "CAPÍTULO II — Canarias",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-159",
       "titulo": "Artículo 159. Financiación.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2004-4214/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Regímenes especiales",
       "capitulo": "CAPÍTULO III — Ceuta y Melilla",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-160",
       "titulo": "Artículo 160. Régimen financiero especial.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2004-4214/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Regímenes especiales",
       "capitulo": "CAPÍTULO IV — Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-161",
       "titulo": "Artículo 161. Régimen financiero especial.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-2004-4214/title7.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO V — Regímenes especiales",
       "capitulo": "CAPÍTULO V — Barcelona",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-162",
       "titulo": "Artículo 162. Definición.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-163",
       "titulo": "Artículo 163. Ámbito temporal.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-164",
       "titulo": "Artículo 164. Contenido del presupuesto general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-165",
       "titulo": "Artículo 165. Contenido de los presupuestos integrantes del presupuesto general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-166",
       "titulo": "Artículo 166. Anexos al presupuesto general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-167",
       "titulo": "Artículo 167. Estructura de los estados de ingresos y gastos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-168",
       "titulo": "Artículo 168. Procedimiento de elaboración y aprobación inicial.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-169",
       "titulo": "Artículo 169. Publicidad, aprobación definitiva y entrada en vigor.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-170",
       "titulo": "Artículo 170. Reclamación administrativa: legitimación activa y causas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-171",
       "titulo": "Artículo 171. Recurso contencioso-administrativo.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 1.ª Contenido y aprobación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-172",
       "titulo": "Artículo 172. Especialidad y limitación de los créditos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-173",
       "titulo": "Artículo 173. Exigibilidad de las obligaciones, prerrogativas y limitación de los compromisos de gasto.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-174",
       "titulo": "Artículo 174. Compromisos de gasto de carácter plurianual.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-175",
       "titulo": "Artículo 175. Bajas por anulación de créditos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-176",
       "titulo": "Artículo 176. Temporalidad de los créditos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-177",
       "titulo": "Artículo 177. Créditos extraordinarios y suplementos de crédito.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-178",
       "titulo": "Artículo 178. Créditos ampliables.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-179",
       "titulo": "Artículo 179. Transferencias de crédito: límites formales y competencia.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-180",
       "titulo": "Artículo 180. Transferencias de crédito: límites objetivos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-181",
       "titulo": "Artículo 181. Generaciones de crédito.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-182",
       "titulo": "Artículo 182. Incorporaciones de crédito.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 2.ª De los créditos y sus modificaciones",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-183",
       "titulo": "Artículo 183. Régimen jurídico.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-184",
       "titulo": "Artículo 184. Fases del procedimiento de gestión de los gastos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-185",
       "titulo": "Artículo 185. Competencias en materia de gestión de gastos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-186",
       "titulo": "Artículo 186. Ordenación de pagos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-187",
       "titulo": "Artículo 187. Plan de disposición de fondos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-188",
       "titulo": "Artículo 188. Responsabilidad personal.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-189",
       "titulo": "Artículo 189. Requisitos previos a la expedición de órdenes de pago.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-190",
       "titulo": "Artículo 190. Pagos a justificar. Anticipos de caja fija.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-191",
       "titulo": "Artículo 191. Cierre y liquidación del presupuesto.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-192",
       "titulo": "Artículo 192. Cierre y liquidación del presupuesto de organismos autónomos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193",
       "titulo": "Artículo 193. Liquidación del presupuesto con remanente de tesorería negativo. Remisión a otras Administraciones públicas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-193-bis",
       "titulo": "Artículo 193 bis. Derechos de difícil o imposible recaudación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO I — De los presupuestos",
       "seccion": "Sección 3.ª Ejecución y liquidación",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-194",
       "titulo": "Artículo 194. Definición y régimen jurídico.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-195",
       "titulo": "Artículo 195. Control y régimen contable.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-196",
       "titulo": "Artículo 196. Funciones.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-197",
       "titulo": "Artículo 197. Caja y cuentas bancarias.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-198",
       "titulo": "Artículo 198. Medios de ingreso y de pago.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-199",
       "titulo": "Artículo 199. Gestión de la tesorería.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO II — De la tesorería de las entidades locales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-200",
       "titulo": "Artículo 200. Régimen jurídico.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-201",
       "titulo": "Artículo 201. Rendición de cuentas.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-202",
       "titulo": "Artículo 202. Ejercicio contable.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-203",
       "titulo": "Artículo 203. Competencia.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-204",
       "titulo": "Artículo 204. Función contable de la Intervención.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-205",
       "titulo": "Artículo 205. Fines de la contabilidad pública local.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-206",
       "titulo": "Artículo 206. Soporte de las anotaciones contables.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-207",
       "titulo": "Artículo 207. Información periódica para el Pleno de la corporación.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 1.ª Disposiciones generales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-208",
       "titulo": "Artículo 208. Formación de la cuenta general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 2.ª Estados de cuentas anuales de las entidades locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-209",
       "titulo": "Artículo 209. Contenido de la cuenta general de las entidades locales.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 2.ª Estados de cuentas anuales de las entidades locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-210",
       "titulo": "Artículo 210. Competencia.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 2.ª Estados de cuentas anuales de las entidades locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-211",
       "titulo": "Artículo 211. Memorias que acompañan a la cuenta general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 2.ª Estados de cuentas anuales de las entidades locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-212",
       "titulo": "Artículo 212. Rendición, publicidad y aprobación de la cuenta general.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO III — De la contabilidad",
       "seccion": "Sección 2.ª Estados de cuentas anuales de las entidades locales",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-213",
       "titulo": "Artículo 213. Control interno.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-214",
       "titulo": "Artículo 214. Ámbito de aplicación y modalidades de ejercicio de la función interventora.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-215",
       "titulo": "Artículo 215. Reparos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-216",
       "titulo": "Artículo 216. Efectos de los reparos.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-217",
       "titulo": "Artículo 217. Discrepancias.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-218",
       "titulo": "Artículo 218. Informes sobre resolución de discrepancias.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-219",
       "titulo": "Artículo 219. Fiscalización previa.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-220",
       "titulo": "Artículo 220. Ámbito de aplicación y finalidad del control financiero.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-221",
       "titulo": "Artículo 221. Control de eficacia.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-222",
       "titulo": "Artículo 222. Facultades del personal controlador.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-223",
       "titulo": "Artículo 223. Control externo.",
+      "bloque": "title8",
       "archivo": "leyes/BOE-A-2004-4214/title8.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TÍTULO VI — Presupuesto y gasto público",
       "capitulo": "CAPÍTULO IV — Control y fiscalización",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };

@@ -62049,6 +62049,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-36",
       "Artículo 36. Normas especiales de gestión."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "obstaculizada": [
@@ -66595,6 +66601,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Estatutos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "obedecieren": [
@@ -69399,6 +69423,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Acción positiva."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "objetivables": [

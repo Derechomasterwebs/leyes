@@ -15731,6 +15731,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias que se transfieren."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-113",
+      "Artículo 113."
     ]
   ],
   "ampliaciones": [
@@ -18847,6 +18871,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-17",
       "Artículo 17. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "ampliarse": [
@@ -28845,6 +28875,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-13",
       "Artículo 13. Acceso al empleo en condiciones de igualda"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "amortizado": [
@@ -38967,6 +39003,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-20",
       "Artículo 20. Documento simplificado y alternativo a la "
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "amenace": [
@@ -50235,6 +50277,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "amics": [

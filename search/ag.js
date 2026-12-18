@@ -56795,6 +56795,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-56",
       "Artículo 56. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "aglomerado": [

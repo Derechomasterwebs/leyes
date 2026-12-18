@@ -17643,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-9",
       "Artículo 9. Titularidad y composición de los parques pú"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "urbanizadas": [

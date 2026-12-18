@@ -67401,6 +67401,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-20",
       "Artículo 20. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "promover": [
@@ -124061,6 +124067,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones de las Administraciones Públi"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "propietaria": [
@@ -130707,6 +130725,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "procediera": [
@@ -147265,6 +147289,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento de autorización de espectácu"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "prestaran": [
@@ -208117,6 +208147,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-13",
       "Artículo 13. De las limitaciones al consumo."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "prepara": [
@@ -267315,6 +267351,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-316",
       "Artículo 316. Medidas de prevención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-82",
+      "Artículo 82."
     ]
   ],
   "priorizara": [
@@ -283467,6 +283509,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-48",
       "Artículo 48. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-91",
+      "Artículo 91."
     ]
   ],
   "proclamados": [
@@ -327589,6 +327643,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "provista": [
@@ -367569,6 +367629,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-182",
       "Artículo 182. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "prudentes": [
@@ -410827,6 +410893,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-26",
       "Artículo 26. Colaboración en proyectos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "problema": [
@@ -444731,6 +444803,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-21",
       "Artículo 21. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-110",
+      "Artículo 110."
     ]
   ],
   "privativas": [
@@ -454837,6 +454915,72 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-83",
       "Artículo 83. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title6",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-98",
+      "Artículo 98."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "proclamar": [
@@ -455735,6 +455879,42 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-61",
       "Artículo 61. Promoción de la tutela ordinaria de menore"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-64",
+      "Artículo 64."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-137",
+      "Artículo 137."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-148",
+      "Artículo 148."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "presidiere": [
@@ -506573,6 +506753,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-39",
       "Artículo 39. Ordenación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "privativos": [
@@ -517839,6 +518025,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-37",
+      "Artículo 37."
     ]
   ],
   "propulsion": [
@@ -526813,6 +527005,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-59",
       "Artículo 59. Alimentación."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "pretendiendo": [
@@ -528895,6 +529093,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-138",
+      "Artículo 138."
     ]
   ],
   "premisas": [
@@ -548355,6 +548559,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "precocidad": [
@@ -555125,6 +555335,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title10",
       "art-239",
       "Artículo 239. Ejecutoriedad del acuerdo de suspensión."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "prejuzgara": [
@@ -558729,6 +558945,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-60",
+      "Artículo 60."
     ]
   ],
   "precintarlos": [
@@ -568797,6 +569019,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title10",
+      "art-156",
+      "Artículo 156."
     ]
   ],
   "presentandose": [
@@ -572737,6 +572965,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title6",
       "art-42",
       "Artículo 42. Prescripción obligatoria de medicamentos v"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title8",
+      "art-137",
+      "Artículo 137."
     ]
   ],
   "priorizado": [
@@ -576733,6 +576967,18 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-34",
       "Artículo 34. Autorización para llevar acabo obras de mo"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "protocolizada": [
@@ -577453,6 +577699,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title4",
       "art-68",
       "Artículo 68. Zonas de prevención."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-66",
+      "Artículo 66."
     ]
   ],
   "prescriptor": [
@@ -584571,6 +584823,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "propulsoras": [
@@ -589131,6 +589389,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title20",
       "art-333",
       "Artículo 333."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "proyectando": [
@@ -594893,6 +595157,24 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "presenciarlos": [
@@ -597803,6 +598085,30 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title3",
       "art-46",
       "Artículo 46. De los métodos y medios de captura o muert"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-153",
+      "Artículo 153."
     ]
   ],
   "proel": [
@@ -603791,6 +604097,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title5",
       "art-158",
       "Artículo 158. Información pública y alternativas técnic"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "prop": [
@@ -614399,6 +614711,12 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title7",
       "art-73",
       "Artículo 73. Obras de interés general en transformación"
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "proponiendose": [
@@ -616449,6 +616767,22 @@ window.BOE_SEARCH_SHARDS["pr"] = {
       "title9",
       "art-359",
       "Artículo 359. Cuantía."
+    ]
+  ],
+  "prorrogabilidad": [
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-117",
+      "Artículo 117."
+    ]
+  ],
+  "proveyendose": [
+    [
+      "BOE-A-1993-6202",
+      "title11",
+      "art-165",
+      "Artículo 165."
     ]
   ]
 };

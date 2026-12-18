@@ -64951,6 +64951,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. De la publicidad exterior."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "someterla": [
@@ -75585,6 +75591,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Destinos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-65",
+      "Artículo 65."
     ]
   ],
   "societarios": [
@@ -79721,6 +79733,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title13",
       "art-442",
       "Artículo 442. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "sondeos": [
@@ -81341,6 +81359,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "solar": [
@@ -85437,6 +85461,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-29",
       "Artículo 29. Promoción."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title9",
+      "art-147",
+      "Artículo 147."
     ]
   ],
   "solidarios": [
@@ -94943,6 +94973,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-40",
       "Artículo 40. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title5",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "sobrepresiones": [
@@ -96223,6 +96259,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-60",
       "Artículo 60. De los aspectos sanitarios de la caza."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "sospechar": [

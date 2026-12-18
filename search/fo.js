@@ -28469,6 +28469,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-8",
       "Artículo 8. Prohibiciones y restricciones al comercio."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "formados": [
@@ -65351,6 +65357,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-37",
       "Artículo 37. Reclamaciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-55",
+      "Artículo 55."
     ]
   ],
   "fotograficos": [
@@ -68909,6 +68921,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title15",
       "art-462",
       "Artículo 462. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "formaciones": [
@@ -76029,6 +76047,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title14",
       "art-453",
       "Artículo 453. Cuantía."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-97",
+      "Artículo 97."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title7",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "fortalecimiento": [
@@ -85845,6 +85875,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "foliados": [
@@ -89379,6 +89415,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de la violencia machista."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "fotografica": [
@@ -92737,6 +92779,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "formalizan": [
