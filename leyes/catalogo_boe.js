@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T08:04:14.749452+00:00",
+  "actualizado": "2026-12-18T09:04:24.076320+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -689,7 +689,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20100528",
       "fechaPublicacion": "20100612",
-      "fechaActualizacionBoe": "20261210T081530Z",
+      "fechaActualizacionBoe": "20261218T073609Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -699,7 +699,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/2010/05/28/713",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2010-9274/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-18",
       "esNuevaAlta": false,
       "totalArticulos": 17,
       "totalBloques": 3,
@@ -723,7 +723,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20151023",
       "fechaPublicacion": "20151024",
-      "fechaActualizacionBoe": "20261210T081530Z",
+      "fechaActualizacionBoe": "20261218T073610Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -733,7 +733,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rdlg/2015/10/23/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-11430/indice.js",
-      "actualizadoLocal": "2026-12-10",
+      "actualizadoLocal": "2026-12-18",
       "esNuevaAlta": false,
       "totalArticulos": 97,
       "totalBloques": 4,
@@ -5300,7 +5300,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20230322",
       "fechaPublicacion": "20230323",
-      "fechaActualizacionBoe": "20261217T074706Z",
+      "fechaActualizacionBoe": "20261218T082002Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -5310,7 +5310,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/lo/2023/03/22/2",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-7500/indice.js",
-      "actualizadoLocal": "2026-12-17",
+      "actualizadoLocal": "2026-12-18",
       "esNuevaAlta": false,
       "totalArticulos": 100,
       "totalBloques": 11,
@@ -6522,7 +6522,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20040305",
       "fechaPublicacion": "20040309",
-      "fechaActualizacionBoe": "20261218T071511Z",
+      "fechaActualizacionBoe": "20261218T081811Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -160117,7 +160117,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19950217",
       "fechaPublicacion": "19950308",
-      "fechaActualizacionBoe": "20261218T071511Z",
+      "fechaActualizacionBoe": "20261218T081811Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -186765,7 +186765,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20211228",
       "fechaPublicacion": "20211229",
-      "fechaActualizacionBoe": "20251220T144049Z",
+      "fechaActualizacionBoe": "20261218T073636Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -186773,171 +186773,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20211230",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2021/12/28/11",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2021-21650/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 59,
       "totalBloques": 6,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 59,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la ley.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Definición de dopaje.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Ámbito de aplicación de la ley.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Clasificación de los y las deportistas a los efectos de esta ley.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Competencias estatales.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Comunidades Autónomas.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Obligaciones de los y las deportistas sujetos a la ley.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Actividades que comprenden los controles de dopaje.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Clases de controles.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Controles de dopaje a realizar en competiciones internacionales que se celebren en España.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Competencias para la realización de los controles.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Planificación de los controles.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Garantías en la práctica de los controles. Personal habilitado para su realización.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Condiciones de realización de los controles.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Competencia y registro de tratamientos médicos.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Autorizaciones de uso terapéutico.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Titularidad y conservación de las muestras y análisis de las mismas.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Responsabilidad del deportista y de las demás personas y entidades sujetas a la ley.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Infracciones en materia de dopaje.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Sanciones.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Sanciones a clubes, equipos deportivos, ligas profesionales, entidades organizadoras públicas o privadas de competiciones deportivas, entidades responsables de instalaciones deportivas y federaciones deportivas.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Sanciones al personal de apoyo al deportista y al personal de clubes, equipos deportivos, ligas profesionales, entidades organizadoras de competiciones y responsables de establecimientos deportivos y federaciones deportivas.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Imposición de sanciones pecuniarias accesorias.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Otras sanciones accesorias.",
-          "nota": "Ref. BOE-A-2021-21650 (vigencia 2021-12-30)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "11/2021"
@@ -737551,7 +737400,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19930129",
       "fechaPublicacion": "19930305",
-      "fechaActualizacionBoe": "20261218T072600Z",
+      "fechaActualizacionBoe": "20261218T081905Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -737559,171 +737408,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19930505",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/1993/01/29/137",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1993-6202/indice.js",
       "actualizadoLocal": "2026-12-18",
-      "esNuevaAlta": true,
+      "esNuevaAlta": false,
       "totalArticulos": 174,
       "totalBloques": 11,
       "articulosConHistorial": 86,
-      "modificadosUltimaPasada": 174,
-      "ultimosCambios": [
-        {
-          "slug": "articulo-unico",
-          "titulo": "Artículo único.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se añade la letra e) por el art. único.4 del Real Decreto 976/2011, de 8 de julio. Ref. BOE-A-2011-11778.",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Se modifican los apartados 1 y 4.b) por el art. único del Real Decreto 653/2023, de 18 de julio. Ref. BOE-A-2023-16643",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Redacción anterior:",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Se modifican las referencias a piezas fundamentales por componentes esenciales, con efectos desde el 5 de noviembre de 2020, por la disposición adicional 2 del Real Decreto 726/2020, de 4 de agosto. Ref. BOE-A-2020-9134#da-2",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Ref. BOE-A-1993-6202 (vigencia 1993-05-05)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "20261219",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "137/1993"

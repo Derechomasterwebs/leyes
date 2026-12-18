@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
   "fechaDisposicion": "19930129",
   "fechaPublicacion": "19930305",
   "fechaVigencia": "19930505",
-  "fechaActualizacionBoe": "20261218T072600Z",
+  "fechaActualizacionBoe": "20261218T081905Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
@@ -16,7 +16,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/1993/01/29/137",
   "actualizadoLocal": "2026-12-18",
-  "proximaVigenciaBoe": "",
+  "proximaVigenciaBoe": "20261219",
   "totalBloques": 11,
   "articulos": [
     {
@@ -394,7 +394,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
       "capitulo": "CAPITULO I — Fabricación y reparación",
       "seccion": "Sección 4. Señales y marcas",
       "derogado": false,
-      "proximaVigencia": ""
+      "proximaVigencia": "20261219"
     },
     {
       "id": "art-29",
@@ -420,7 +420,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
       "capitulo": "CAPITULO I — Fabricación y reparación",
       "seccion": "Sección 4. Señales y marcas",
       "derogado": false,
-      "proximaVigencia": ""
+      "proximaVigencia": "20261219"
     },
     {
       "id": "art-31",
@@ -1954,7 +1954,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
       "capitulo": "Capítulo VII — Disposiciones comunes sobre tenencia y uso de armas",
       "seccion": "Sección 1. Disposiciones generales",
       "derogado": false,
-      "proximaVigencia": ""
+      "proximaVigencia": "20261219"
     },
     {
       "id": "art-147",
@@ -2084,7 +2084,7 @@ window.BOE_INDICES["BOE-A-1993-6202"] = {
       "capitulo": "Capítulo VIII — Régimen sancionador",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": ""
+      "proximaVigencia": "20261219"
     },
     {
       "id": "art-157",

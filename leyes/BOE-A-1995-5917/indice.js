@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-1995-5917"] = {
   "fechaDisposicion": "19950217",
   "fechaPublicacion": "19950308",
   "fechaVigencia": "19950309",
-  "fechaActualizacionBoe": "20261218T071511Z",
+  "fechaActualizacionBoe": "20261218T081811Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",

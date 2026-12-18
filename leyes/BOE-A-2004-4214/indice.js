@@ -8,7 +8,7 @@ window.BOE_INDICES["BOE-A-2004-4214"] = {
   "fechaDisposicion": "20040305",
   "fechaPublicacion": "20040309",
   "fechaVigencia": "20040310",
-  "fechaActualizacionBoe": "20261218T071511Z",
+  "fechaActualizacionBoe": "20261218T081811Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
   "estatusAnulacion": "",
