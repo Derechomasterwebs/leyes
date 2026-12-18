@@ -1,6 +1,6 @@
 // Cola priorizada de normas pendientes generada por 00_radar_catalogo.py.
 window.BOE_COLA_DESCARGA = {
-  "actualizado": "2026-12-18T04:01:57.950318+00:00",
+  "actualizado": "2026-12-18T05:01:53.502972+00:00",
   "totalRemoto": 10000,
   "excluidasRango": 3187,
   "excluidasDerogadas": 0,
