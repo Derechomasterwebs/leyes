@@ -1,10 +1,70 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-17T23:02:24.331311+00:00",
-  "desde": "2026-11-17",
-  "hasta": "2026-12-17",
-  "total": 99,
+  "generado": "2026-12-18T00:02:28.277234+00:00",
+  "desde": "2026-11-18",
+  "hasta": "2026-12-18",
+  "total": 103,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-25364",
+      "titulo": "Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-17",
+      "totalArticulos": 92,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-25364/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2026-25029",
+      "titulo": "Real Decreto 1074/2026, de 26 de noviembre, por el que se regula el procedimiento de reconocimiento académico y profesional de las titulaciones universitarias oficiales obtenidas en sistemas universitarios extranjeros.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-17",
+      "totalArticulos": 22,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-25029/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-20278",
+      "titulo": "Ley 8/2022, de 11 de noviembre, de sucesión voluntaria paccionada o contractual de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-17",
+      "totalArticulos": 85,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-20278/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2022-17045",
+      "titulo": "Real Decreto 889/2022, de 18 de octubre, por el que se establecen las condiciones y los procedimientos de homologación, de declaración de equivalencia y de convalidación de enseñanzas universitarias de sistemas educativos extranjeros y por el que se regula el procedimiento para establecer la correspondencia al nivel del Marco Español de Cualificaciones para la Educación Superior de los títulos universitarios oficiales pertenecientes a ordenaciones académicas anteriores.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-17",
+      "totalArticulos": 31,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2022-17045/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2002-917",
+      "titulo": "Ley 18/2001, de 19 de diciembre, de Parejas Estables.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-17",
+      "totalArticulos": 14,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2002-917/indice.js"
+    },
     {
       "idBoe": "BOE-A-2026-18283",
       "titulo": "Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
@@ -2635,31 +2695,6 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24189/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-24003",
-      "titulo": "Real Decreto 995/2026, de 16 de noviembre, por el que se amplía y modifica la plantilla orgánica del Ministerio Fiscal para adecuarla a las necesidades existentes.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-17",
-      "totalArticulos": 2,
-      "modificados": 2,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ampliación de la plantilla orgánica del Ministerio Fiscal.",
-          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Plantilla de la Carrera Fiscal.",
-          "nota": "Ref. BOE-A-2026-24003 (vigencia 2026-11-18)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-24003/indice.js"
     }
   ]
 };

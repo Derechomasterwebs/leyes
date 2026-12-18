@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-17T23:02:24.331311+00:00",
-  "total": 96,
+  "generado": "2026-12-18T00:02:28.277234+00:00",
+  "total": 95,
   "entradas": [
     {
       "fecha": "2026-12-16",
@@ -9094,66 +9094,6 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-14112/indice.js"
-    },
-    {
-      "fecha": "2026-06-20",
-      "idBoe": "BOE-A-2026-13373",
-      "titulo": "Ley 2/2026, de 4 de junio, sobre infracciones y sanciones administrativas en materia de agresiones a profesionales sanitarios y demás personal de la red sanitaria de utilización pública de la Región de Murcia, en el ejercicio de sus funciones.",
-      "rango": "Ley",
-      "ambito": "Autonómico",
-      "estado": "Nueva",
-      "proximaVigencia": "",
-      "articulosAfectados": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y finalidad.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Infracciones administrativas.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Sanciones administrativas.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Prioridad del proceso penal.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Procedimiento sancionador. Medidas provisionales.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Competencia para la instrucción del procedimiento y la imposición de sanciones.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Prescripción y caducidad.",
-          "nota": "Ref. BOE-A-2026-13373 (vigencia 2026-06-09)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-13373/indice.js"
     }
   ]
 };
