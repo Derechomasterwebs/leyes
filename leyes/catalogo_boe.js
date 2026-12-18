@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T09:04:24.076320+00:00",
+  "actualizado": "2026-12-18T10:03:55.523636+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -16796,7 +16796,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19981007",
       "fechaPublicacion": "19981008",
-      "fechaActualizacionBoe": "20261214T102540Z",
+      "fechaActualizacionBoe": "20261218T082905Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -16806,7 +16806,7 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/l/1998/10/07/34",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1998-23284/indice.js",
-      "actualizadoLocal": "2026-12-14",
+      "actualizadoLocal": "2026-12-18",
       "esNuevaAlta": false,
       "totalArticulos": 131,
       "totalBloques": 6,
@@ -235230,7 +235230,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20150330",
       "fechaPublicacion": "20150331",
-      "fechaActualizacionBoe": "20251219T183729Z",
+      "fechaActualizacionBoe": "20261218T091821Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -235238,171 +235238,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20150701",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/2015/03/30/4",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2015-3442/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 54,
       "totalBloques": 5,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 54,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Fines.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios rectores de la acción de los poderes públicos en relación con la seguridad ciudadana.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Autoridades y órganos competentes.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Cooperación interadministrativa.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Deber de colaboración.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Acreditación de la identidad de los ciudadanos españoles.",
-          "nota": "Se modifica el apartado 1 por el art. 1 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a1",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Obligaciones y derechos del titular del Documento Nacional de Identidad.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Competencias sobre el Documento Nacional de Identidad.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Pasaporte de ciudadanos españoles.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Competencias sobre el pasaporte.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Acreditación de la identidad de ciudadanos extranjeros.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Órdenes y prohibiciones.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Entrada y registro en domicilio y edificios de organismos oficiales.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Identificación de personas.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Restricción del tránsito y controles en las vías públicas.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Comprobaciones y registros en lugares públicos.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Disposiciones comunes a las diligencias de identificación, registro y comprobación.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Registros corporales externos.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Medidas de seguridad extraordinarias.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Uso de videocámaras.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Reuniones y manifestaciones.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Colaboración entre las Fuerzas y Cuerpos de Seguridad.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25. Obligaciones de registro documental.",
-          "nota": "Ref. BOE-A-2015-3442 (vigencia 2015-07-01)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 3,
       "alias": [
         "4/2015",
@@ -299824,7 +299673,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "20080215",
       "fechaPublicacion": "20080318",
-      "fechaActualizacionBoe": "20251219T114521Z",
+      "fechaActualizacionBoe": "20261218T083426Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -299832,87 +299681,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20080319",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2008/02/15/222",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2008-5159/indice.js",
-      "actualizadoLocal": "2026-12-05",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-18",
+      "esNuevaAlta": false,
       "totalArticulos": 11,
       "totalBloques": 5,
       "articulosConHistorial": 1,
-      "modificadosUltimaPasada": 11,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Actividad de distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Redes de distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Gestores de las redes de distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Retribución de la actividad de distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Modelo de Red de Referencia.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Propuesta de nivel de retribución de referencia de la Comisión Nacional de Energía para el cálculo de la retribución de la distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Retribución anual de la actividad de distribución.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Extensión de las redes de distribución.",
-          "nota": "Se modifica el apartado 3 por la disposición final 4 del Real Decreto 1623/2011, de 14 de noviembre. Ref. BOE-A-2011-19206.",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Retribución por acometidas.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Obligaciones de información.",
-          "nota": "Ref. BOE-A-2008-5159 (vigencia 2008-03-19)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "222/2008"
