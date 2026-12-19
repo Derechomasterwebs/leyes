@@ -34907,6 +34907,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "timon": [

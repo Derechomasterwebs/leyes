@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-18T23:03:51.133353+00:00",
+  "actualizado": "2026-12-19T00:04:05.263934+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -737004,14 +737004,39 @@ window.BOE_CATALOGO = {
       "urlEli": "https://www.boe.es/eli/es/rd/1993/01/29/137",
       "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1993-6202/indice.js",
-      "actualizadoLocal": "2026-12-18",
+      "actualizadoLocal": "2026-12-19",
       "esNuevaAlta": false,
       "totalArticulos": 174,
       "totalBloques": 11,
-      "articulosConHistorial": 86,
-      "modificadosUltimaPasada": 0,
-      "ultimosCambios": [],
-      "proximaVigenciaBoe": "20261219",
+      "articulosConHistorial": 87,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-28",
+          "titulo": "Artículo 28.",
+          "nota": "Se modifica el apartado 10 por el art. único.2 del Real Decreto 1099/2026, de 16 de diciembre. Ref. BOE-A-2026-26478",
+          "derogado": false
+        },
+        {
+          "slug": "art-30",
+          "titulo": "Artículo 30.",
+          "nota": "Se modifica por el art. único.3 del Real Decreto 1099/2026, de 16 de diciembre. Ref. BOE-A-2026-26478",
+          "derogado": false
+        },
+        {
+          "slug": "art-146",
+          "titulo": "Artículo 146.",
+          "nota": "Se modifica el apartado 2 y se añade el 3 por el art. único.4 del Real Decreto 1099/2026, de 16 de diciembre. Ref. BOE-A-2026-26478",
+          "derogado": false
+        },
+        {
+          "slug": "art-156",
+          "titulo": "Artículo 156.",
+          "nota": "Se modifica la letra j) por el art. único.5 del Real Decreto 1099/2026, de 16 de diciembre. Ref. BOE-A-2026-26478",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,

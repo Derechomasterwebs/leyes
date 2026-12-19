@@ -1,6 +1,6 @@
 // Grafo bidireccional de remisiones y concordancias entre normas y artículos.
 window.BOE_REMISIONES = {
-  "actualizado": "2026-12-18T13:05:14.306644+00:00",
+  "actualizado": "2026-12-19T00:03:58.445741+00:00",
   "normas": {
     "BOE-A-2014-318": {
       "citasSalientes": [],
@@ -813616,8 +813616,8 @@ window.BOE_REMISIONES = {
           },
           {
             "idBoe": "BOE-A-1993-6202",
-            "articulo": "art-146-d",
-            "texto": "artículo 146 d"
+            "articulo": "art-146",
+            "texto": "artículo 146"
           }
         ],
         "art-159": [
@@ -813684,13 +813684,6 @@ window.BOE_REMISIONES = {
             "idBoe": "BOE-A-1993-6202",
             "articulo": "art-24",
             "texto": "artículo 24"
-          }
-        ],
-        "art-28": [
-          {
-            "idBoe": "BOE-A-1993-6202",
-            "articulo": "art-107",
-            "texto": "artículo 107"
           }
         ],
         "art-3": [

@@ -45,6 +45,30 @@ c) A declarar, inmediatamente, en la Intervención de Armas correspondiente, la 
 
 1. Queda prohibido portar, exhibir y usar fuera del domicilio, del lugar de trabajo, en su caso, o de las correspondientes actividades deportivas, cualquiera clase de armas de fuego cortas y armas blancas, especialmente aquellas que tengan hoja puntiaguda, así como en general armas de las categorías 5.ª, 6.ª y 7.ª. Queda al prudente criterio de las autoridades y sus agentes apreciar si el portador de las armas tiene o no necesidad de llevarlas consigo, según la ocasión, momento o circunstancia en especial si se trata de armas amparadas en licencias B, por razones de seguridad.
 
+2. Deberá en general estimarse ilícito el hecho de llevar o usar cualquier clase de armas los concurrentes a establecimientos públicos y lugares de reunión, concentración, recreo o esparcimiento, así como en todo caso los que hubieran sufrido condena por delito contra las personas o la propiedad o por uso indebido de armas, o sanción por infracción en materia de armas prevista en la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana o en este Reglamento.
+
+3. Las autoridades competentes en materia de seguridad ciudadana, en el ámbito de sus respectivas competencias, podrán acordar, como medida preventiva, la señalización en establecimientos públicos y lugares de reunión, concentración, recreo o esparcimiento, de las prohibiciones contenidas en los apartados anteriores y de las posibles sanciones asociadas, mediante carteles de advertencia normalizados.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-19 — Nota BOE: Se modifica el apartado 2 y se añade el 3 por el art. único.4 del Real Decreto 1099/2026, de 16 de diciembre. Ref. BOE-A-2026-26478)
+
+# Artículo 146.
+
+1. Queda prohibido portar, exhibir y usar fuera del domicilio, del lugar de trabajo, en su caso, o de las correspondientes actividades deportivas, cualquiera clase de armas de fuego cortas y armas blancas, especialmente aquellas que tengan hoja puntiaguda, así como en general armas de las categorías 5.ª, 6.ª y 7.ª. Queda al prudente criterio de las autoridades y sus agentes apreciar si el portador de las armas tiene o no necesidad de llevarlas consigo, según la ocasión, momento o circunstancia en especial si se trata de armas amparadas en licencias B, por razones de seguridad.
+
+2. Deberá en general estimarse ilícito el hecho de llevar o usar armas los concurrentes a establecimientos públicos y lugares de reunión, concentración, recreo o esparcimiento, así como en todo caso los que hubieran sufrido condena por delito o falta contra las personas o la propiedad o por uso indebido de armas o sanción por infracción de este Reglamento.
+
+---
+
+### Anterior (vigente hasta el 2026-12-19 — en vigor desde 1993-05-05 | redacción BOE-A-1993-6202)
+
+# Artículo 146.
+
+1. Queda prohibido portar, exhibir y usar fuera del domicilio, del lugar de trabajo, en su caso, o de las correspondientes actividades deportivas, cualquiera clase de armas de fuego cortas y armas blancas, especialmente aquellas que tengan hoja puntiaguda, así como en general armas de las categorías 5.ª, 6.ª y 7.ª. Queda al prudente criterio de las autoridades y sus agentes apreciar si el portador de las armas tiene o no necesidad de llevarlas consigo, según la ocasión, momento o circunstancia en especial si se trata de armas amparadas en licencias B, por razones de seguridad.
+
 2. Deberá en general estimarse ilícito el hecho de llevar o usar armas los concurrentes a establecimientos públicos y lugares de reunión, concentración, recreo o esparcimiento, así como en todo caso los que hubieran sufrido condena por delito o falta contra las personas o la propiedad o por uso indebido de armas o sanción por infracción de este Reglamento.
 
 <!-- ART:art-147 -->

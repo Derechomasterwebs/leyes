@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-18T23:01:56.909755+00:00",
-  "desde": "2026-11-18",
-  "hasta": "2026-12-18",
-  "total": 104,
+  "generado": "2026-12-19T00:02:02.667855+00:00",
+  "desde": "2026-11-19",
+  "hasta": "2026-12-19",
+  "total": 103,
   "items": [
     {
       "idBoe": "BOE-A-2026-25364",
@@ -844,18 +844,6 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2002-19804/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-1993-6202",
-      "titulo": "Real Decreto 137/1993, de 29 de enero, por el que se aprueba el Reglamento de Armas.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-19",
-      "totalArticulos": 174,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-1993-6202/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-26373",

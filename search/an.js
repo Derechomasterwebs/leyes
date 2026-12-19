@@ -77217,6 +77217,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-112",
       "Artículo 112."
+    ],
+    [
+      "BOE-A-1993-6202",
+      "title3",
+      "art-30",
+      "Artículo 30."
     ]
   ],
   "animacion": [
