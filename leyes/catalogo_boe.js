@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-19T07:04:27.240896+00:00",
+  "actualizado": "2026-12-19T08:04:13.167263+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -1102,177 +1102,28 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19830225",
       "fechaPublicacion": "19830301",
-      "fechaActualizacionBoe": "20261204T085943Z",
+      "fechaActualizacionBoe": "20261219T061527Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "19830301",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/lo/1983/02/25/3",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1983-6317/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-19",
+      "esNuevaAlta": false,
       "totalArticulos": 64,
+      "totalBloques": 7,
       "articulosConHistorial": 56,
-      "modificadosUltimaPasada": 64,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1.",
-          "nota": "Se modifica por el art. 1.1 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2.",
-          "nota": "Se modifica por el art. 1.2 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3.",
-          "nota": "Ref. BOE-A-1983-6317 (vigencia 1983-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4.",
-          "nota": "Se modifica por el art. 1.3 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5.",
-          "nota": "Se modifica por el art. 1.4 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6.",
-          "nota": "Ref. BOE-A-1983-6317 (vigencia 1983-03-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7.",
-          "nota": "Se modifica por el art. 1.5 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8.",
-          "nota": "Se modifica por el art. 1.6 de la Ley Orgánica 5/1998, 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9.",
-          "nota": "Se modifica por el art. 1.7 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10.",
-          "nota": "Se modifica por el art. 1.8 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11.",
-          "nota": "Se modifica por el art. 1.9 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12.",
-          "nota": "Se modifica por el art. 1.10 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13.",
-          "nota": "Se modifica por el art. 1.11 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14.",
-          "nota": "Se modifica por el art. 1.12 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15.",
-          "nota": "Se modifica por el art. 1.13 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16.",
-          "nota": "Se modifica por el art. 1.14 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17.",
-          "nota": "Se modifica por el art. 1.15 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18.",
-          "nota": "Se modifica el apartado 3 por el art. 1.16 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19.",
-          "nota": "Se modifica el apartado 1 por el art. 1.17 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20.",
-          "nota": "Se modifica por el art. 1.18 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21.",
-          "nota": "Se modifica por el art. 1.19 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22.",
-          "nota": "Se modifica por el art. 1.20 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23.",
-          "nota": "Se modifica por el art. 1.21 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24.",
-          "nota": "Se modifica por el art. 1.22 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        },
-        {
-          "slug": "art-25",
-          "titulo": "Artículo 25.",
-          "nota": "Se modifica por el art. 1.23 de la Ley Orgánica 5/1998, de 7 de julio. Ref. BOE-A-1998-16302",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "fechaVigencia": "19830301",
-      "estatusAnulacion": "",
-      "fechaAnulacion": "",
       "relevancia": 3,
       "alias": [
         "3/1983",
@@ -36705,7 +36556,7 @@ window.BOE_CATALOGO = {
       "ambito": "Estatal",
       "fechaDisposicion": "19941124",
       "fechaPublicacion": "19941125",
-      "fechaActualizacionBoe": "20261113T084105Z",
+      "fechaActualizacionBoe": "20261219T061526Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -36713,171 +36564,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19950101",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/l/1994/11/24/29",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1994-26003/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-19",
+      "esNuevaAlta": false,
       "totalArticulos": 53,
       "totalBloques": 5,
       "articulosConHistorial": 40,
-      "modificadosUltimaPasada": 53,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-1994-26003 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Arrendamiento de vivienda.",
-          "nota": "Se modifica por el art. 3.1 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Arrendamiento para uso distinto del de vivienda.",
-          "nota": "Se modifica el apartado 2 por el art. 3.2 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Régimen aplicable.",
-          "nota": "Se modifica el apartado 2 por el art. 3.3 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Arrendamientos excluidos.",
-          "nota": "Se modifica la letra e) y se añade la f) por el art. 3.4 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Naturaleza de las normas.",
-          "nota": "Ref. BOE-A-1994-26003 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Condición de arrendamiento de vivienda habitual y de arrendamiento de vivienda temporal.",
-          "nota": "Se modifica por el art. 3.5 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Cesión del contrato y subarriendo.",
-          "nota": "Ref. BOE-A-1994-26003 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Plazo mínimo.",
-          "nota": "Se añade el apartado 4 por el art. 3.6 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-9-bis",
-          "titulo": "Artículo 9 bis. Plazo en los arrendamientos de vivienda temporal.",
-          "nota": "Se añade por el art. 3.7 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Prórroga del contrato.",
-          "nota": "Se deja sin efecto la modificación de este artículo establecida por el art. único del Real Decreto-ley 28/2026, de 6 de octubre, por Resolución de 12 de noviembre de 2026, que publica el Acuerdo del Congreso de los Diputados por el que se deroga el citado Real Decreto-ley. Ref. BOE-A-2026-23754",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Desistimiento del contrato.",
-          "nota": "Se modifica por el art. 3.9 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Desistimiento y vencimiento en caso de matrimonio o convivencia del arrendatario.",
-          "nota": "Ref. BOE-A-1994-26003 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Resolución del derecho del arrendador.",
-          "nota": "Se modifica por el art. 1.6 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#ap",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. Enajenación de la vivienda arrendada.",
-          "nota": "Se modifica por el art. 1.7 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#ap",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Separación, divorcio o nulidad del matrimonio del arrendatario.",
-          "nota": "Se modifica por el art. 1.9 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941.",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Muerte del arrendatario.",
-          "nota": "Se modifica el apartado 4 por el art. 1.8 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#ap",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Determinación de la renta.",
-          "nota": "Se modifican los apartados 6 y 7 y se añaden los apartados 8 y 9 por el art. 3.10 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Actualización de la renta.",
-          "nota": "Se modifica el apartado 1 por el art. 3.11 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Elevación de renta por mejoras.",
-          "nota": "Se modifica por el art. 1.10 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#ap",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Gastos generales y de servicios individuales.",
-          "nota": "Se modifica por el art. 3.12 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Conservación de la vivienda.",
-          "nota": "Se añade el apartado 5 por el art. 3.13 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-21-bis",
-          "titulo": "Artículo 21 bis. Conservación de la vivienda temporal.",
-          "nota": "Se añade por el art. 3.14 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a3",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Obras de mejora.",
-          "nota": "Ref. BOE-A-1994-26003 (vigencia 1995-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Obras del arrendatario.",
-          "nota": "Se modifica por el art. 1.15 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941.",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 5,
       "alias": [
         "lau",
@@ -404379,7 +404079,7 @@ window.BOE_CATALOGO = {
       "ambito": "Autonómico",
       "fechaDisposicion": "19970604",
       "fechaPublicacion": "19980403",
-      "fechaActualizacionBoe": "20261009T100556Z",
+      "fechaActualizacionBoe": "20261219T061526Z",
       "estatusDerogacion": "",
       "fechaDerogacion": "",
       "estatusAnulacion": "",
@@ -404387,93 +404087,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "19970611",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es-md/l/1997/06/04/12",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-1998-7942/indice.js",
-      "actualizadoLocal": "2026-12-06",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-19",
+      "esNuevaAlta": false,
       "totalArticulos": 12,
       "totalBloques": 3,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 12,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto de la Ley.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Competencia.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Sujetos responsables.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Multas coercitivas.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Inspección de fianzas.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Actas de Inspección.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Infracciones administrativas y responsables de las mismas.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. De la calificación de las infracciones.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. De las sanciones y su graduación.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Competencia para la imposición de sanciones.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Procedimiento sancionador.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Prescripción.",
-          "nota": "Ref. BOE-A-1998-7942 (vigencia 1997-06-11)",
-          "derogado": false
-        }
-      ],
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
       "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "12/1997"

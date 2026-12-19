@@ -1,4 +1,4 @@
-// Índice de artículos de BOE-A-1983-6317.
+// Índice de artículos de BOE-A-1983-6317 agrupados por Título.
 window.BOE_INDICES = window.BOE_INDICES || {};
 window.BOE_INDICES["BOE-A-1983-6317"] = {
   "idBoe": "BOE-A-1983-6317",
@@ -7,717 +7,849 @@ window.BOE_INDICES["BOE-A-1983-6317"] = {
   "ambito": "Estatal",
   "fechaDisposicion": "19830225",
   "fechaPublicacion": "19830301",
-  "fechaActualizacionBoe": "20261204T085943Z",
+  "fechaVigencia": "19830301",
+  "fechaActualizacionBoe": "20261219T061527Z",
   "estatusDerogacion": "",
   "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/lo/1983/02/25/3",
-  "actualizadoLocal": "2026-12-04",
+  "actualizadoLocal": "2026-12-19",
   "proximaVigenciaBoe": "",
+  "totalBloques": 7,
   "articulos": [
     {
       "id": "art-1",
       "titulo": "Artículo 1.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
       "titulo": "Artículo 2.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
       "titulo": "Artículo 3.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
       "titulo": "Artículo 4.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
       "titulo": "Artículo 5.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-6",
       "titulo": "Artículo 6.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-7",
       "titulo": "Artículo 7.",
+      "bloque": "title1",
       "archivo": "leyes/BOE-A-1983-6317/title1.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO PRELIMINAR",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
       "titulo": "Artículo 8.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-9",
       "titulo": "Artículo 9.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-10",
       "titulo": "Artículo 10.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-11",
       "titulo": "Artículo 11.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-12",
       "titulo": "Artículo 12.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-13",
       "titulo": "Artículo 13.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-14",
       "titulo": "Artículo 14.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-15",
       "titulo": "Artículo 15.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-16",
       "titulo": "Artículo 16.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO I — De la Asamblea de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-17",
       "titulo": "Artículo 17.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-18",
       "titulo": "Artículo 18.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-19",
       "titulo": "Artículo 19.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-20",
       "titulo": "Artículo 20.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-21",
       "titulo": "Artículo 21.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO II — Del Presidente",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-22",
       "titulo": "Artículo 22.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO III — Del Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-23",
       "titulo": "Artículo 23.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO III — Del Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-24",
       "titulo": "Artículo 24.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO III — Del Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-25",
       "titulo": "Artículo 25.",
+      "bloque": "title2",
       "archivo": "leyes/BOE-A-1983-6317/title2.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO I — De la Organización Institucional de la Comunidad de Madrid",
       "capitulo": "CAPITULO III — Del Gobierno",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
       "titulo": "Artículo 26.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-27",
       "titulo": "Artículo 27.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-28",
       "titulo": "Artículo 28.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-29",
       "titulo": "Artículo 29.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-30",
       "titulo": "Artículo 30.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-31",
       "titulo": "Artículo 31.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-32",
       "titulo": "Artículo 32.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-33",
       "titulo": "Artículo 33.",
+      "bloque": "title3",
       "archivo": "leyes/BOE-A-1983-6317/title3.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO II — De las competencias de la Comunidad",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-34",
       "titulo": "Artículo 34.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-35",
       "titulo": "Artículo 35.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-36",
       "titulo": "Artículo 36.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO I — Disposiciones generales",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-37",
       "titulo": "Artículo 37.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO II — De la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-38",
       "titulo": "Artículo 38.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO II — De la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-39",
       "titulo": "Artículo 39.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO II — De la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-40",
       "titulo": "Artículo 40.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO II — De la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-41",
       "titulo": "Artículo 41.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO II — De la Administración",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-42",
       "titulo": "Artículo 42.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO III — Del Control de la Comunidad de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-43",
       "titulo": "Artículo 43.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO III — Del Control de la Comunidad de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-44",
       "titulo": "Artículo 44.",
+      "bloque": "title4",
       "archivo": "leyes/BOE-A-1983-6317/title4.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO III — Del régimen jurídico",
       "capitulo": "CAPITULO III — Del Control de la Comunidad de Madrid",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-45",
       "titulo": "Artículo 45.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-46",
       "titulo": "Artículo 46.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-47",
       "titulo": "Artículo 47.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-48",
       "titulo": "Artículo 48.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-49",
       "titulo": "Artículo 49.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-50",
       "titulo": "Artículo 50.",
+      "bloque": "title5",
       "archivo": "leyes/BOE-A-1983-6317/title5.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO IV — De la organización judicial",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-51",
       "titulo": "Artículo 51.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-52",
       "titulo": "Artículo 52.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-53",
       "titulo": "Artículo 53.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-54",
       "titulo": "Artículo 54.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-55",
       "titulo": "Artículo 55.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-56",
       "titulo": "Artículo 56.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-57",
       "titulo": "Artículo 57.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-58",
       "titulo": "Artículo 58.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-59",
       "titulo": "Artículo 59.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-60",
       "titulo": "Artículo 60.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-61",
       "titulo": "Artículo 61.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-62",
       "titulo": "Artículo 62.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-63",
       "titulo": "Artículo 63.",
+      "bloque": "title6",
       "archivo": "leyes/BOE-A-1983-6317/title6.md",
       "historial": false,
       "libro": "",
       "tituloNorma": "TITULO V — Economía y Hacienda",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     },
     {
       "id": "art-64",
       "titulo": "Artículo 64.",
+      "bloque": "title7",
       "archivo": "leyes/BOE-A-1983-6317/title7.md",
       "historial": true,
       "libro": "",
       "tituloNorma": "TITULO VI — Reforma del Estatuto",
       "capitulo": "",
       "seccion": "",
-      "derogado": false
+      "derogado": false,
+      "proximaVigencia": ""
     }
   ]
 };
