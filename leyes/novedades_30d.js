@@ -1,6 +1,6 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-20T01:01:44.184848+00:00",
+  "generado": "2026-12-20T02:01:51.470744+00:00",
   "desde": "2026-11-20",
   "hasta": "2026-12-20",
   "total": 98,
