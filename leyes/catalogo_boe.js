@@ -1,6 +1,6 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-19T22:03:15.768888+00:00",
+  "actualizado": "2026-12-20T00:03:47.472336+00:00",
   "totalNormas": 5668,
   "meta": {},
   "normas": {
@@ -27031,51 +27031,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20261220",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2026/11/18/1024",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2026-24315/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-20",
+      "esNuevaAlta": false,
       "totalArticulos": 5,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 5,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Requisitos para optar a la acreditación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Tramitación del procedimiento.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Evaluación y resolución de las solicitudes y régimen de reclamaciones.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Comunicación de resultados al Ministerio.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "20261220",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1024/2026",
@@ -27299,51 +27268,20 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20021013",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2002/10/11/1052",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2002-19804/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-20",
+      "esNuevaAlta": false,
       "totalArticulos": 5,
       "totalBloques": 1,
       "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 5,
-      "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2002-19804 (vigencia 2002-10-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Solicitud de evaluación o informe.",
-          "nota": "Ref. BOE-A-2002-19804 (vigencia 2002-10-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Evaluación e informe.",
-          "nota": "Ref. BOE-A-2002-19804 (vigencia 2002-10-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Certificación del resultado de la evaluación o informe.",
-          "nota": "Ref. BOE-A-2002-19804 (vigencia 2002-10-13)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Efectos de la certificación.",
-          "nota": "Ref. BOE-A-2002-19804 (vigencia 2002-10-13)",
-          "derogado": false
-        }
-      ],
-      "proximaVigenciaBoe": "20261220",
+      "modificadosUltimaPasada": 0,
+      "ultimosCambios": [],
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "1052/2002"
@@ -27364,171 +27302,33 @@ window.BOE_CATALOGO = {
       "fechaVigencia": "20230907",
       "vigenciaAgotada": "N",
       "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/678",
+      "metadatosAuditados": false,
       "indiceScript": "leyes/BOE-A-2023-19027/indice.js",
-      "actualizadoLocal": "2026-12-04",
-      "esNuevaAlta": true,
+      "actualizadoLocal": "2026-12-20",
+      "esNuevaAlta": false,
       "totalArticulos": 37,
       "totalBloques": 3,
-      "articulosConHistorial": 0,
-      "modificadosUltimaPasada": 37,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 2,
       "ultimosCambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Necesidad y eficacia de la acreditación estatal.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Principios del procedimiento de acreditación estatal.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Requisitos generales para optar a la acreditación para el acceso al cuerpo de Profesores y Profesoras Titulares de Universidad.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Requisitos generales para optar a la acreditación para el acceso al cuerpo de Catedráticas y Catedráticos de Universidad.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Comisiones de acreditación.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
         {
           "slug": "art-7",
           "titulo": "Artículo 7. Composición de las comisiones.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Procedimiento para la designación de los miembros de las comisiones.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Designación, aceptación y duración.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Código Ético.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-11",
-          "titulo": "Artículo 11. Renuncia, abstención y recusación.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-12",
-          "titulo": "Artículo 12. Publicidad.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-13",
-          "titulo": "Artículo 13. Constitución y funcionamiento de las comisiones.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-14",
-          "titulo": "Artículo 14. La Presidencia, las vocalías y la secretaría de las comisiones.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-15",
-          "titulo": "Artículo 15. Inicio del procedimiento.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-16",
-          "titulo": "Artículo 16. Obligatoriedad de relacionarse electrónicamente en los procedimientos de acreditación.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-17",
-          "titulo": "Artículo 17. Requisitos de la solicitud.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-18",
-          "titulo": "Artículo 18. Tasas.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-19",
-          "titulo": "Artículo 19. Instrucción.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-20",
-          "titulo": "Artículo 20. Procedimiento de evaluación.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-21",
-          "titulo": "Artículo 21. Méritos y competencias evaluables y criterios de evaluación.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-22",
-          "titulo": "Artículo 22. Audiencia y propuesta de resolución.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-23",
-          "titulo": "Artículo 23. Resolución.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
-          "derogado": false
-        },
-        {
-          "slug": "art-24",
-          "titulo": "Artículo 24. Internacionalización.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
+          "nota": "Redacción anterior:",
           "derogado": false
         },
         {
           "slug": "art-25",
           "titulo": "Artículo 25. Reclamaciones.",
-          "nota": "Ref. BOE-A-2023-19027 (vigencia 2023-09-07)",
+          "nota": "Redacción anterior:",
           "derogado": false
         }
       ],
-      "proximaVigenciaBoe": "20261220",
+      "proximaVigenciaBoe": "",
       "historialCompleto": true,
       "remisionesPendientes": false,
       "seoPendiente": false,
       "busquedaIndexada": true,
-      "metadatosAuditados": false,
       "relevancia": 2,
       "alias": [
         "678/2023"

@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-19T22:01:36.437988+00:00",
-  "desde": "2026-11-19",
-  "hasta": "2026-12-19",
-  "total": 103,
+  "generado": "2026-12-20T00:02:04.900053+00:00",
+  "desde": "2026-11-20",
+  "hasta": "2026-12-20",
+  "total": 98,
   "items": [
     {
       "idBoe": "BOE-A-2026-25364",
@@ -808,42 +808,6 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-23271/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-24315",
-      "titulo": "Real Decreto 1024/2026, de 18 de noviembre, por el que se regula el procedimiento para la acreditación del profesorado permanente laboral por la Agencia Nacional de Evaluación de la Calidad y Acreditación, O.A., y se modifica el Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-20",
-      "totalArticulos": 5,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-2026-24315/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2023-19027",
-      "titulo": "Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-20",
-      "totalArticulos": 37,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-2023-19027/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2002-19804",
-      "titulo": "Real Decreto 1052/2002, de 11 de octubre, por el que se regula el procedimiento para la obtención de la evaluación de la Agencia Nacional de Evaluación de la Calidad y Acreditación, y de su certificación, a los efectos de contratación de personal docente e investigador universitario.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "proxima_entrada_vigor",
-      "fecha": "2026-12-20",
-      "totalArticulos": 5,
-      "modificados": 0,
-      "cambios": [],
-      "indiceScript": "leyes/BOE-A-2002-19804/indice.js"
     },
     {
       "idBoe": "BOE-A-2026-26373",
@@ -2277,39 +2241,8 @@ window.BOE_NOVEDADES_30D = {
       "tipo": "nueva_norma",
       "fecha": "2026-11-20",
       "totalArticulos": 5,
-      "modificados": 5,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Requisitos para optar a la acreditación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Tramitación del procedimiento.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Evaluación y resolución de las solicitudes y régimen de reclamaciones.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Comunicación de resultados al Ministerio.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        }
-      ],
+      "modificados": 0,
+      "cambios": [],
       "indiceScript": "leyes/BOE-A-2026-24315/indice.js"
     },
     {
@@ -2585,116 +2518,6 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-24299/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-24190",
-      "titulo": "Real Decreto 1026/2026, de 18 de noviembre, por el que se aprueba el Reglamento relativo al servicio universal de telecomunicaciones y otras obligaciones de servicio público en el suministro de redes y en la prestación de servicios de comunicaciones electrónicas.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-19",
-      "totalArticulos": 38,
-      "modificados": 38,
-      "cambios": [
-        {
-          "slug": "articulo-unico-aprobacion-del-reglamento",
-          "titulo": "Artículo único. Aprobación del reglamento.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto del reglamento.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Sujetos obligados.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Régimen jurídico.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Principios aplicables en la imposición de las obligaciones de servicio público.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Principios aplicables en el cumplimiento de las obligaciones de servicio público.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Administraciones competentes.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Categorías de obligaciones de servicio público.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Concepto y delimitación de los servicios que se incluyen en el ámbito del servicio universal.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Ámbito subjetivo del servicio universal de telecomunicaciones.",
-          "nota": "Ref. BOE-A-2026-24190 (vigencia 2027-01-01)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-24190/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-24189",
-      "titulo": "Real Decreto 1013/2026, de 18 de noviembre, por el que se fija el salario mínimo interprofesional para 2027.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-19",
-      "totalArticulos": 4,
-      "modificados": 4,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Cuantía del salario mínimo interprofesional para 2027.",
-          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Complementos salariales.",
-          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Compensación y absorción.",
-          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Personas trabajadoras con contratos de trabajo de duración determinada cuyos servicios a una misma empresa no excedan de ciento veinte días y empleadas y empleados de hogar.",
-          "nota": "Ref. BOE-A-2026-24189 (vigencia 2027-01-01)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-24189/indice.js"
     }
   ]
 };

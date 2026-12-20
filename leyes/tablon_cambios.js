@@ -1,6 +1,6 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-19T22:01:36.437988+00:00",
+  "generado": "2026-12-20T00:02:04.900053+00:00",
   "total": 95,
   "entradas": [
     {
@@ -2488,39 +2488,8 @@ window.BOE_TABLON_CAMBIOS = {
       "rango": "Real Decreto",
       "ambito": "Estatal",
       "estado": "Nueva",
-      "proximaVigencia": "2026-12-20",
-      "articulosAfectados": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Requisitos para optar a la acreditación.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Tramitación del procedimiento.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Evaluación y resolución de las solicitudes y régimen de reclamaciones.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Comunicación de resultados al Ministerio.",
-          "nota": "Ref. BOE-A-2026-24315 (vigencia 2026-12-20)",
-          "derogado": false
-        }
-      ],
+      "proximaVigencia": "",
+      "articulosAfectados": [],
       "indiceScript": "leyes/BOE-A-2026-24315/indice.js"
     },
     {

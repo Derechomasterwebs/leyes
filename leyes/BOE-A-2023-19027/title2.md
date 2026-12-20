@@ -78,6 +78,56 @@ El periodo de referencia de seis años se prorrogará un año por cada permiso d
 
 En el caso de personal docente o investigador extranjero y otro personal docente e investigador permanente al que no sea de aplicación el reconocimiento de los periodos de actividad investigadora, se le exigirá tener méritos de investigación equiparables.
 
+3. Tanto el personal funcionario de los cuerpos docentes como el personal investigador funcionario de carrera al servicio de los Organismos Públicos de Investigación de la Administración General del Estado deberá tener una antigüedad de al menos dos años como personal funcionario en el momento de ser seleccionado.
+
+4. Los requisitos específicos que puedan exigirse al profesorado de universidades extranjeras, y a las personas expertas de reconocido prestigio, para ser miembros de las comisiones serán equiparables a los requeridos para los miembros procedentes de los cuerpos docentes universitarios y se determinarán por orden de la persona titular del Ministerio de Universidades. El modo de acreditar el cumplimiento de dichos méritos se establecerá por resolución de la persona titular de la dirección de ANECA, que se publicará en el «Boletín Oficial del Estado».
+
+5. El número de miembros titulares de las comisiones variará en función de la diversidad de especialidades de conocimiento asignadas a cada comisión y del número previsible de solicitudes, pero no será inferior a 7 ni superior a 21. Cada comisión estará integrada también por un número de miembros suplentes equivalente a la mitad de los miembros titulares.
+
+6. La mayoría de los miembros titulares y suplentes de cada comisión serán Catedráticos o Catedráticas de Universidad y otro personal docente e investigador permanente con categoría equivalente o personas expertas de reconocido prestigio y con méritos y competencias acreditados equiparables a los requeridos para los miembros procedentes del cuerpo de Catedráticas y Catedráticos de Universidad.
+
+7. Los miembros a que se hace referencia en el apartado anterior integrarán una subcomisión, que tendrá la competencia exclusiva en la evaluación y resolución de las solicitudes de acreditación para el cuerpo de Catedráticas y Catedráticos de Universidad.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-20 — Nota BOE: Redacción anterior:)
+
+# Artículo 7. Composición de las comisiones.
+
+1. Las comisiones que valoren las solicitudes de acreditación deberán estar constituidas mayoritariamente por profesorado de los cuerpos docentes universitarios. Asimismo, podrán formar parte de dichas comisiones el profesorado de universidades extranjeras, así como otro personal docente e investigador permanente y personas expertas de reconocido prestigio, con méritos equiparables a los requeridos para los miembros procedentes de los cuerpos docentes universitarios.
+
+2. Para pertenecer a las comisiones, los Catedráticos y Catedráticas de Universidad, el personal docente e investigador permanente con categoría equivalente y el personal investigador con categoría equivalente perteneciente a Organismos Públicos de Investigación (en adelante, OPIS) deberán haber obtenido el reconocimiento de al menos tres periodos de actividad investigadora o de transferencia del conocimiento. Los Profesores y Profesoras Titulares de Universidad, el personal docente e investigador permanente con categoría equivalente, y el personal investigador de los OPIS con categoría equivalente deberán estar en posesión de al menos dos de dichos periodos. El último periodo de actividad investigadora deberá haber sido reconocido en los últimos seis años.
+
+El periodo de referencia de seis años se prorrogará un año por cada permiso de maternidad o paternidad, situación de excedencia para atender el cuidado de hijas, hijos, o de otros familiares a su cargo o excedencia por razón de violencia de género, en los términos previstos en el artículo 89 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre.
+
+En el caso de personal docente o investigador extranjero y otro personal docente e investigador permanente al que no sea de aplicación el reconocimiento de los periodos de actividad investigadora, se le exigirá tener méritos de investigación equiparables.
+
+3. Tanto el personal funcionario de los cuerpos docentes universitarios como el personal investigador perteneciente a los OPIS deberá tener una antigüedad en sus respectivos cuerpos de al menos dos años en el momento de ser seleccionado.
+
+4. Los requisitos específicos que puedan exigirse al profesorado de universidades extranjeras, y a las personas expertas de reconocido prestigio, para ser miembros de las comisiones serán equiparables a los requeridos para los miembros procedentes de los cuerpos docentes universitarios y se determinarán por orden de la persona titular del Ministerio de Universidades. El modo de acreditar el cumplimiento de dichos méritos se establecerá por resolución de la persona titular de la dirección de ANECA, que se publicará en el «Boletín Oficial del Estado».
+
+5. El número de miembros titulares de las comisiones variará en función de la diversidad de especialidades de conocimiento asignadas a cada comisión y del número previsible de solicitudes, pero no será inferior a 7 ni superior a 21. Cada comisión estará integrada también por un número de miembros suplentes equivalente a la mitad de los miembros titulares.
+
+6. La mayoría de los miembros titulares y suplentes de cada comisión serán Catedráticos o Catedráticas de Universidad y otro personal docente e investigador permanente con categoría equivalente o personas expertas de reconocido prestigio y con méritos y competencias acreditados equiparables a los requeridos para los miembros procedentes del cuerpo de Catedráticas y Catedráticos de Universidad.
+
+7. Los miembros a que se hace referencia en el apartado anterior integrarán una subcomisión, que tendrá la competencia exclusiva en la evaluación y resolución de las solicitudes de acreditación para el cuerpo de Catedráticas y Catedráticos de Universidad.
+
+---
+
+### Anterior (vigente hasta el 2026-12-20 — en vigor desde 2023-09-07 | redacción BOE-A-2023-19027)
+
+# Artículo 7. Composición de las comisiones.
+
+1. Las comisiones que valoren las solicitudes de acreditación deberán estar constituidas mayoritariamente por profesorado de los cuerpos docentes universitarios. Asimismo, podrán formar parte de dichas comisiones el profesorado de universidades extranjeras, así como otro personal docente e investigador permanente y personas expertas de reconocido prestigio, con méritos equiparables a los requeridos para los miembros procedentes de los cuerpos docentes universitarios.
+
+2. Para pertenecer a las comisiones, los Catedráticos y Catedráticas de Universidad, el personal docente e investigador permanente con categoría equivalente y el personal investigador con categoría equivalente perteneciente a Organismos Públicos de Investigación (en adelante, OPIS) deberán haber obtenido el reconocimiento de al menos tres periodos de actividad investigadora o de transferencia del conocimiento. Los Profesores y Profesoras Titulares de Universidad, el personal docente e investigador permanente con categoría equivalente, y el personal investigador de los OPIS con categoría equivalente deberán estar en posesión de al menos dos de dichos periodos. El último periodo de actividad investigadora deberá haber sido reconocido en los últimos seis años.
+
+El periodo de referencia de seis años se prorrogará un año por cada permiso de maternidad o paternidad, situación de excedencia para atender el cuidado de hijas, hijos, o de otros familiares a su cargo o excedencia por razón de violencia de género, en los términos previstos en el artículo 89 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre.
+
+En el caso de personal docente o investigador extranjero y otro personal docente e investigador permanente al que no sea de aplicación el reconocimiento de los periodos de actividad investigadora, se le exigirá tener méritos de investigación equiparables.
+
 3. Tanto el personal funcionario de los cuerpos docentes universitarios como el personal investigador perteneciente a los OPIS deberá tener una antigüedad en sus respectivos cuerpos de al menos dos años en el momento de ser seleccionado.
 
 4. Los requisitos específicos que puedan exigirse al profesorado de universidades extranjeras, y a las personas expertas de reconocido prestigio, para ser miembros de las comisiones serán equiparables a los requeridos para los miembros procedentes de los cuerpos docentes universitarios y se determinarán por orden de la persona titular del Ministerio de Universidades. El modo de acreditar el cumplimiento de dichos méritos se establecerá por resolución de la persona titular de la dirección de ANECA, que se publicará en el «Boletín Oficial del Estado».
@@ -318,6 +368,48 @@ No obstante, en el caso de que la propuesta de resolución sea negativa, la comi
 4. ANECA y las agencias de calidad de las comunidades autónomas que evalúen procesos de acreditación de profesorado acordarán criterios mínimos comunes para el desarrollo de los procedimientos referidos en los apartados 2 y 3.
 
 <!-- ART:art-25 -->
+# Artículo 25. Reclamaciones.
+
+1. Contra las resoluciones a las que se refiere el artículo 23, las personas solicitantes podrán presentar, en el plazo de un mes a partir de su recepción y a través de la sede electrónica del Ministerio de Universidades, una reclamación ante el Consejo de Universidades que será valorada y, en su caso, admitida a trámite y resuelta por la Comisión de Reclamaciones prevista en el artículo 11 del Reglamento del Consejo de Universidades, aprobado por Real Decreto 1677/2009, de 13 de noviembre. Los componentes de esta comisión deberán reunir los mismos requisitos que los miembros de las comisiones de acreditación.
+
+2. La Comisión de Reclamaciones velará por el cumplimiento de los requisitos formales y materiales previstos en este real decreto en relación con los procedimientos de acreditación. Para ello deberá tener en cuenta la reclamación, así como toda la documentación contenida en el expediente de acreditación. La Comisión deberá resolver la reclamación en el plazo desde seis meses desde su interposición. El transcurso del plazo máximo establecido sin dictar y notificar la resolución tendrá efecto desestimatorio.
+
+3. Una vez admitida a trámite, la Comisión de Reclamaciones del Consejo de Universidades determinará si cuenta con elementos de juicio suficientes para resolver la reclamación o si, por el contrario, estima procedente remitir de nuevo el expediente a ANECA para que sea revisado por las comisiones a que se refiere el apartado 4. En este caso, deberá indicar de forma concreta los aspectos de la evaluación que deben ser revisados por dichas comisiones, así como el plazo para hacerlo.
+
+4. ANECA constituirá 5 comisiones de revisión para examinar las reclamaciones remitidas por la Comisión de Reclamaciones del Consejo de Universidades. Los miembros de las comisiones de revisión deben reunir los requisitos establecidos en el artículo 7 y tener experiencia de evaluación en las comisiones de acreditación. Todos ellos serán designados por la persona titular de la dirección de ANECA, por un período de dos años prorrogable por otros dos, entre Catedráticas o Catedráticos de Universidad, personal investigador perteneciente a centros públicos de investigación de categoría equivalente a la de Catedrático o Catedrática de Universidad, así como personas expertas, nacionales o extranjeras, de reconocido prestigio. Las comisiones de revisión estarán integradas por un mínimo de 7 y un máximo de 11 titulares y 3 suplentes.
+
+5. Las comisiones de revisión analizarán los aspectos de la reclamación señalados por la Comisión de Reclamaciones del Consejo de Universidades dentro del plazo otorgado. Podrán recabar el informe no vinculante de una persona experta perteneciente a la especialidad de conocimiento de la persona solicitante cuando lo consideren necesario. En todo caso, elevarán un informe vinculante a la Comisión de Reclamaciones del Consejo de Universidades para que éste resuelva la reclamación, salvo que la resolución impugnada fuera de inadmisión de la solicitud por incumplimiento de requisitos exigidos por los artículos 4 y 5 de este real decreto y la comisión de revisión emita informe favorable a la reclamación, en cuyo supuesto el expediente se retrotraerá a la comisión de acreditación correspondiente para que continúe su tramitación.
+
+6. La resolución de la Comisión de Reclamaciones del Consejo de Universidades pondrá fin a la vía administrativa y frente a ella podrá interponerse recurso potestativo de reposición o bien ser recurrida directamente ante la Jurisdicción Contencioso-administrativa.
+
+7. La elaboración y aprobación de las actas de la Comisión de Reclamaciones del Consejo de Universidades y, en su caso, su remisión y autorización, podrán realizarse de las distintas formas previstas en la Ley 40/2015, de 1 de octubre.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (redacción modificada aprox. el 2026-12-20 — Nota BOE: Redacción anterior:)
+
+# Artículo 25. Reclamaciones.
+
+1. Contra las resoluciones a las que se refiere el artículo 23, las personas solicitantes podrán presentar, en el plazo de un mes a partir de su recepción y a través de la sede electrónica del Ministerio de Universidades, una reclamación ante el Consejo de Universidades que será valorada y, en su caso, admitida a trámite y resuelta por la Comisión de Reclamaciones prevista en el artículo 11 del Reglamento del Consejo de Universidades, aprobado por Real Decreto 1677/2009, de 13 de noviembre. Los componentes de esta comisión deberán reunir los mismos requisitos que los miembros de las comisiones de acreditación.
+
+2. La Comisión de Reclamaciones velará por el cumplimiento de los requisitos formales y materiales previstos en este real decreto en relación con los procedimientos de acreditación. Para ello deberá tener en cuenta la reclamación, así como toda la documentación contenida en el expediente de acreditación. La Comisión deberá resolver la reclamación en el plazo desde seis meses desde su interposición. El transcurso del plazo máximo establecido sin dictar y notificar la resolución tendrá efecto desestimatorio.
+
+3. Una vez admitida a trámite, la Comisión de Reclamaciones del Consejo de Universidades determinará si cuenta con elementos de juicio suficientes para resolver la reclamación o si, por el contrario, estima procedente remitir de nuevo el expediente a ANECA para que sea revisado por las comisiones a que se refiere el apartado 4. En este caso, deberá indicar de forma concreta los aspectos de la evaluación que deben ser revisados por dichas comisiones, así como el plazo para hacerlo.
+
+4. ANECA constituirá 5 comisiones de revisión para examinar las reclamaciones remitidas por la Comisión de Reclamaciones del Consejo de Universidades. Los miembros de las comisiones de revisión deben reunir los requisitos establecidos en el artículo 7 y tener experiencia de evaluación en las comisiones de acreditación. Todos ellos serán designados por la persona titular de la dirección de ANECA, por un período de dos años prorrogable por otros dos, entre Catedráticas o Catedráticos de Universidad, personal investigador perteneciente a centros públicos de investigación de categoría equivalente a la de Catedrático o Catedrática de Universidad, así como personas expertas, nacionales o extranjeras, de reconocido prestigio. Las comisiones de revisión estarán integradas por un mínimo de 7 y un máximo de 11 titulares y 3 suplentes.
+
+5. Las comisiones de revisión analizarán los aspectos de la reclamación señalados por la Comisión de Reclamaciones del Consejo de Universidades dentro del plazo otorgado. Podrán recabar el informe no vinculante de una persona experta perteneciente a la especialidad de conocimiento de la persona solicitante cuando lo consideren necesario. En todo caso, elevarán un informe vinculante a la Comisión de Reclamaciones del Consejo de Universidades para que éste resuelva la reclamación.
+
+6. La resolución de la Comisión de Reclamaciones del Consejo de Universidades pondrá fin a la vía administrativa y frente a ella podrá interponerse recurso potestativo de reposición o bien ser recurrida directamente ante la Jurisdicción Contencioso-administrativa.
+
+7. La elaboración y aprobación de las actas de la Comisión de Reclamaciones del Consejo de Universidades y, en su caso, su remisión y autorización, podrán realizarse de las distintas formas previstas en la Ley 40/2015, de 1 de octubre.
+
+---
+
+### Anterior (vigente hasta el 2026-12-20 — en vigor desde 2023-09-07 | redacción BOE-A-2023-19027)
+
 # Artículo 25. Reclamaciones.
 
 1. Contra las resoluciones a las que se refiere el artículo 23, las personas solicitantes podrán presentar, en el plazo de un mes a partir de su recepción y a través de la sede electrónica del Ministerio de Universidades, una reclamación ante el Consejo de Universidades que será valorada y, en su caso, admitida a trámite y resuelta por la Comisión de Reclamaciones prevista en el artículo 11 del Reglamento del Consejo de Universidades, aprobado por Real Decreto 1677/2009, de 13 de noviembre. Los componentes de esta comisión deberán reunir los mismos requisitos que los miembros de las comisiones de acreditación.

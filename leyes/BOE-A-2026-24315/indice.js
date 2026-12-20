@@ -15,8 +15,8 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2026/11/18/1024",
-  "actualizadoLocal": "2026-12-04",
-  "proximaVigenciaBoe": "20261220",
+  "actualizadoLocal": "2026-12-20",
+  "proximaVigenciaBoe": "",
   "totalBloques": 1,
   "articulos": [
     {
@@ -30,7 +30,7 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-2",
@@ -43,7 +43,7 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-3",
@@ -56,7 +56,7 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-4",
@@ -69,7 +69,7 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-5",
@@ -82,7 +82,7 @@ window.BOE_INDICES["BOE-A-2026-24315"] = {
       "capitulo": "",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     }
   ]
 };

@@ -15,8 +15,8 @@ window.BOE_INDICES["BOE-A-2002-19804"] = {
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2002/10/11/1052",
-  "actualizadoLocal": "2026-12-04",
-  "proximaVigenciaBoe": "20261220",
+  "actualizadoLocal": "2026-12-20",
+  "proximaVigenciaBoe": "",
   "totalBloques": 1,
   "articulos": [
     {

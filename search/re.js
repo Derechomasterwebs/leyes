@@ -594089,6 +594089,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2023-19027",
+      "title2",
+      "art-25",
+      "Artículo 25. Reclamaciones."
     ]
   ],
   "responsabilice": [

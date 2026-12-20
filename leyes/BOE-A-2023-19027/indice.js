@@ -15,8 +15,8 @@ window.BOE_INDICES["BOE-A-2023-19027"] = {
   "fechaAnulacion": "",
   "vigenciaAgotada": "N",
   "urlEli": "https://www.boe.es/eli/es/rd/2023/07/18/678",
-  "actualizadoLocal": "2026-12-04",
-  "proximaVigenciaBoe": "20261220",
+  "actualizadoLocal": "2026-12-20",
+  "proximaVigenciaBoe": "",
   "totalBloques": 3,
   "articulos": [
     {
@@ -102,13 +102,13 @@ window.BOE_INDICES["BOE-A-2023-19027"] = {
       "titulo": "Artículo 7. Composición de las comisiones.",
       "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-19027/title2.md",
-      "historial": false,
+      "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Acreditación estatal",
       "capitulo": "CAPÍTULO II — Comisiones de acreditación estatal",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-8",
@@ -336,13 +336,13 @@ window.BOE_INDICES["BOE-A-2023-19027"] = {
       "titulo": "Artículo 25. Reclamaciones.",
       "bloque": "title2",
       "archivo": "leyes/BOE-A-2023-19027/title2.md",
-      "historial": false,
+      "historial": true,
       "libro": "",
       "tituloNorma": "TÍTULO I — Acreditación estatal",
       "capitulo": "CAPÍTULO IV — Procedimiento para la obtención de la acreditación estatal",
       "seccion": "",
       "derogado": false,
-      "proximaVigencia": "20261220"
+      "proximaVigencia": ""
     },
     {
       "id": "art-26",
